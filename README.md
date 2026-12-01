@@ -17,6 +17,7 @@ Two parts:
 5. **How old the backlog is, and whether things are getting slower.** Open requests split by how long they have waited, and a plain sentence where a service is clearly slower or faster than the same month a year ago.
 6. **Which department.** The same figures per responsible department on each city page.
 7. **A one-page report card** for every neighborhood, ward or district, laid out to print and bring to a meeting.
+   **What changed this month**, for every area and city, with an Atom feed: services clearly slower or faster than a year earlier, and what entered or left the backlog of requests open over 90 days. No accounts and no email addresses; a feed reader does the checking.
 8. **How to find your part of town and how to report a problem.** Name search, your location or an address finds your neighborhood, ward or district; every page links to the city's own 311 line and site.
 9. **What could pay for a fix.** Where [Funding Atlas](https://saj-sudo.github.io/funding-atlas/) covers the state, a service page lists open state programs a city government could apply for.
 

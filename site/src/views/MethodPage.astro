@@ -79,6 +79,11 @@ const min = all[0].meta.min_n;
       ? `Si un lugar tiene menos de ${min} solicitudes de un servicio en un año, no damos cifra. Con tan pocas, un solo caso lento cambiaría el resultado.`
       : `If a place has fewer than ${min} requests for a service in a year, we give no figure. With so few, a single slow case would swing the result.`}</p>
 
+    <h2 id="changes">{es ? "Qué cambió este mes" : "What changed this month"}</h2>
+    <p>{es
+      ? `Cada mes comparamos las solicitudes presentadas en los últimos tres meses completos con las de los mismos tres meses un año antes, en toda la ciudad y en cada zona. Decimos «más lento» o «más rápido» solo con la misma regla que en el resto del sitio: los dos márgenes no se tocan y la diferencia es de al menos un día y una quinta parte de la espera. Ambos lados necesitan al menos ${min} solicitudes. Los casos viejos cuentan las solicitudes que cumplieron 90 días abiertas durante el mes y las antiguas que se cerraron o pasaron a otro sistema; se mencionan solo cuando se movieron al menos cinco. Una cifra con advertencia nunca encabeza la lista.`
+      : `Each month we compare requests filed in the last three full months with those filed in the same three months a year earlier, citywide and in each area. We say "slower" or "faster" only by the rule used everywhere else on this site: the two ranges do not touch, and the gap is at least a day and a fifth of the wait. Both sides need at least ${min} requests. The old backlog counts requests that passed 90 days open during the month, and older ones that were closed or handed on; it is mentioned only when at least five moved. A figure that carries a caution is never a headline.`}</p>
+
     <h2 id="equity">{es ? "Quién espera más" : "Who waits longer"}</h2>
     <p>{es
       ? "Ordenamos los vecindarios según una medida (por ejemplo, el porcentaje de hogares alquilados), los dividimos en tres grupos iguales y juntamos todas las solicitudes de cada grupo. Siempre comparamos el mismo servicio consigo mismo."

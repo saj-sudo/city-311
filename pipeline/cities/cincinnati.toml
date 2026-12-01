@@ -13,7 +13,7 @@ kind = "socrata"
 name = "CincyInsights, Cincinnati 311 (Non-Emergency) Service Requests"
 url = "https://data.cincinnati-oh.gov/d/gcej-gmiw"
 page_size = 50000
-since_days = 400
+since_days = 500
 day_precision = true
 layers = ["https://data.cincinnati-oh.gov/resource/gcej-gmiw.json"]
 

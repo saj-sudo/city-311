@@ -1,0 +1,6 @@
+---
+import ChangesPage from "../../../../views/ChangesPage.astro";
+import { cities } from "../../../../lib/data";
+export const getStaticPaths = () => cities().map((c) => ({ params: { city: c.meta.city } }));
+---
+<ChangesPage lang="es" id={Astro.params.city!} />

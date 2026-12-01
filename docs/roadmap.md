@@ -35,6 +35,8 @@ Shipped after that:
 
 - **New York's outcomes.** The agencies' closing sentences are read and mapped by hand (115 phrases, 99.8% of closures). Duplicates and promises of later work are no longer counted as closures.
 - **A one-page report card** for every neighborhood, ward and district, at `/<city>/<area>/card/`, laid out to print.
+- **What changed this month**, at `/<city>/changes/` and `/<city>/<area>/changes/`, each with an Atom feed (`feed.xml`). Three full months against the same three a year earlier, and moves in the backlog over 90 days. The feed history lives in `site/data/<city>/changes.json`.
+- **Year-on-year was silently empty for eight cities**: a 400-day history cannot hold "the same month a year ago" when that month starts up to 425 days back. Every Socrata and CKAN city now reads 500 days.
 
 ## Known gaps
 
@@ -56,13 +58,11 @@ Shipped after that:
 
 ## Next, in order
 
-1. **A monthly "what changed" feed per area**, the one big-city feature not yet brought over. `site/src/lib/card.ts` already holds the judgments it would reuse.
 1. **Boston**, once its move to the new system is complete.
 2. **Boundaries for Cincinnati and Somerville.** Ask CAGIS and SomerStat for a service address, or add a small shapefile reader if that is the only route.
 3. **A bounding box per city in the city file**, so the location lookup can say "you are in Cincinnati, pick your neighborhood" without outlines.
 4. **Watch the first per-city refresh run** after this branch reaches `main`, and fix what it shows.
 5. **Income in the equity view** (ACS 5-year, block-group population centroids, pure Python). Needs a Census API key.
-6. **"What changed this month"** page and feed per city.
 7. **Tree cover against tree requests**, once livability-map publishes its hex layers. Nothing from that project is usable yet.
 
 ## Why not NYC yet

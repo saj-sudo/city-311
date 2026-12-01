@@ -1,0 +1,86 @@
+---
+// What changed in the month just ended, for one area or the whole city, with earlier months below.
+// Every headline repeats a row of the tables, and a figure with a caution is never a headline.
+import Base from "../layouts/Base.astro";
+import { city, t, href, label, days, num, type Lang } from "../lib/data";
+import { W, monthName, windows, sentence, monthView, cautions } from "../lib/changes";
+interface Props { lang: Lang; id: string; area?: string }
+const { lang, id, area } = Astro.props;
+const es = lang === "es";
+const c = city(id), s = t(lang), w = W[lang];
+const a = area ? c.areas.find((x) => x.slug === area)! : null;
+const place = a ? a.name : c.meta.name;
+const path = a ? `/${id}/${area}/changes/` : `/${id}/changes/`;
+const feed = href(lang, `${path}feed.xml`);
+const latest = c.changes[0];
+const wins = latest ? windows(latest, lang) : null;
+const views = c.changes.map((m) => ({ m, ...monthView(c, m, area) }));
+---
+<Base lang={lang} path={path} city={id} feed={feed} title={`${place}: ${w.title}`}
+  description={es ? `Qué cambió este mes en las solicitudes al 311 de ${place}.` : `What changed this month in 311 requests for ${place}.`}>
+  <p class="crumbs"><a href={href(lang, `/${id}/`)}>{c.meta.name}</a>{a && <> / <a href={href(lang, `/${id}/${area}/`)}>{a.name}</a></>}</p>
+  <div class="stack" style="--space:1rem">
+    <p class="card-kicker">{w.kicker}</p>
+    <h1>{place}: {w.title}</h1>
+    <p class="lede">{w.lede(wins ? wins[0] : null)}</p>
+    <p><a href={feed}>{w.feed}</a><br /><span class="muted small">{w.feed_note}</span></p>
+  </div>
+
+  {!latest && <p class="note" style="margin-top:2rem">{w.no_history}</p>}
+
+  {views.map(({ m, rows, heads }, i) => {
+    const mw = windows(m, lang);
+    const speed = rows.filter((r) => r.speed), back = rows.filter((r) => r.backlog);
+    const notes = cautions(c, rows, lang);
+    const body = (
+      <div class="stack" style="--space:1rem">
+        {heads.length > 0 ? <ul class="card-raise">{heads.map((h) => <li>{sentence(h, m, lang)}</li>)}</ul> : <p>{w.nothing}</p>}
+        {!mw && i === 0 && <p class="muted">{w.no_history}</p>}
+        {speed.length > 0 && mw && (
+          <div class="scroll-x" tabindex="0" role="region" aria-label={w.speed_h}>
+            <table class="rows">
+              <caption class="visually-hidden">{w.speed_h}</caption>
+              <thead><tr><th scope="col">{s.service}</th><th scope="col" class="num">{mw[0]}</th><th scope="col" class="num">{mw[1]}</th><th scope="col">{w.change}</th></tr></thead>
+              <tbody>{speed.map((r) => (
+                <tr>
+                  <th scope="row" class="dept">{label(r.svc, lang)}{r.noted && <sup aria-hidden="true">*</sup>}</th>
+                  <td class="num">{days(r.speed!.now_days, lang)}<br /><span class="muted small">{num(r.speed!.now_n, lang)} {s.requests.toLowerCase()}</span></td>
+                  <td class="num">{days(r.speed!.then_days, lang)}<br /><span class="muted small">{num(r.speed!.then_n, lang)} {s.requests.toLowerCase()}</span></td>
+                  <td><span class:list={["tag", r.speed!.change === "slower" ? "missed" : "kept"]}>{w[r.speed!.change]}</span></td>
+                </tr>
+              ))}</tbody>
+            </table>
+          </div>
+        )}
+        {back.length > 0 && (
+          <div class="scroll-x" tabindex="0" role="region" aria-label={w.backlog_h}>
+            <table class="rows">
+              <caption class="visually-hidden">{w.backlog_h}</caption>
+              <thead><tr><th scope="col">{s.service}</th><th scope="col" class="num">{w.entered}</th><th scope="col" class="num">{w.left}</th><th scope="col" class="num">{w.remain}</th></tr></thead>
+              <tbody>{back.map((r) => (
+                <tr>
+                  <th scope="row" class="dept">{label(r.svc, lang)}{r.noted && <sup aria-hidden="true">*</sup>}</th>
+                  <td class="num">{num(r.backlog!.entered, lang)}</td><td class="num">{num(r.backlog!.left, lang)}</td><td class="num">{num(r.backlog!.open_90, lang)}</td>
+                </tr>
+              ))}</tbody>
+            </table>
+          </div>
+        )}
+        {notes.length > 0 && (
+          <div class="stack small" style="--space:0.3rem">
+            <p><strong>* {w.cautions}</strong></p>
+            {notes.map((n) => <p><strong>{n.name}.</strong> {n.text}</p>)}
+          </div>
+        )}
+      </div>
+    );
+    return i === 0
+      ? <section class="stack" style="--space:1rem; margin-top:2.5rem"><h2>{monthName(m.month, lang)}</h2>{body}</section>
+      : <>{i === 1 && <h2 style="margin-top:3rem">{w.earlier}</h2>}<details style="margin-top:1rem"><summary>{monthName(m.month, lang)}</summary>{body}</details></>;
+  })}
+
+  <p class="small" style="margin-top:3rem">
+    {a ? <><a href={href(lang, `/${id}/${area}/`)}>{w.back_area}</a>. <a href={href(lang, `/${id}/changes/`)}>{w.city_link}</a>.</> : <a href={href(lang, `/${id}/`)}>{w.back_city}</a>}
+    {" "}<a href={href(lang, "/method/")}>{s.nav_method}</a>.
+  </p>
+</Base>

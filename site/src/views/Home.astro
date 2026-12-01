@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import FindArea from "../components/FindArea.astro";
 import { cities, byState, t, href, label, days, inTen, pct, num, areaWord, type Lang } from "../lib/data";
+import { isNoted } from "../lib/card";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const es = lang === "es";
@@ -10,7 +11,7 @@ const s = t(lang);
 // Three findings per city, recomputed from the data on every build.
 function findings(c: (typeof all)[number]) {
   // A figure that carries a caution on its own page is never used as a headline here.
-  const big = c.services.filter((s) => !s.city.suppressed && s.city.n >= 500 && !c.meta.notes?.services?.[s.slug]);
+  const big = c.services.filter((s) => !s.city.suppressed && s.city.n >= 500 && !isNoted(c, s.slug));
   const out: { text: string; to: string }[] = [];
   const late = big.filter((s) => s.city.on_time != null).sort((a, b) => a.city.on_time! - b.city.on_time!)[0];
   if (late) out.push({ to: late.slug, text: es

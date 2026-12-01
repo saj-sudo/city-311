@@ -1,6 +1,6 @@
 // The report card's judgments, kept apart from its layout so they can be tested on their own
 // and reused (a monthly "what changed" page would ask the same questions).
-import type { Area, City, Service, Stat } from "./data";
+import type { Area, City, Service, Stat, ChangeSet, Speed, Backlog } from "./data";
 
 export type Versus = "slower" | "faster" | "same" | null;
 const MIN_GAP_DAYS = 1; // a difference under a day is not called a difference
@@ -16,13 +16,18 @@ export function versusCity(area: Stat, cityStat: Stat): Versus {
   return separate && matters ? (gap > 0 ? "slower" : "faster") : "same";
 }
 
+/** Does this service's figure carry a caution? Such a figure is never singled out anywhere. */
+export function isNoted(c: City, slug: string): boolean {
+  return Boolean(c.meta.notes?.services?.[slug]);
+}
+
 export interface CardRow { svc: Service; st: Stat; city: Stat; versus: Versus; noted: boolean }
 
 /** The area's busiest services that have enough requests to report, most requested first. */
 export function cardRows(c: City, a: Area, max = 8): CardRow[] {
   return c.services
     .filter((svc) => a.services[svc.slug] && !a.services[svc.slug].suppressed)
-    .map((svc) => ({ svc, st: a.services[svc.slug], city: svc.city, versus: versusCity(a.services[svc.slug], svc.city), noted: Boolean(c.meta.notes?.services?.[svc.slug]) }))
+    .map((svc) => ({ svc, st: a.services[svc.slug], city: svc.city, versus: versusCity(a.services[svc.slug], svc.city), noted: isNoted(c, svc.slug) }))
     .sort((x, y) => y.st.n - x.st.n)
     .slice(0, max);
 }
@@ -46,5 +51,44 @@ export function picks(rows: CardRow[], hasDeadlines: boolean): Pick[] {
 
   const ratio = (r: CardRow) => r.st.median_days! / Math.max(r.city.median_days!, 0.1);
   take("versus", clean.filter((r) => r.versus === "slower" && !out.some((p) => p.row === r)).sort((x, y) => ratio(y) - ratio(x))[0]);
+  return out;
+}
+
+// ---- What changed this month ----
+
+export interface ChangeRow { svc: Service; speed?: Speed; backlog?: Backlog; noted: boolean }
+
+/** Every service with a clear change in one month, for the city (area null) or one area, busiest first. */
+export function changeRows(c: City, set: ChangeSet | undefined): ChangeRow[] {
+  if (!set) return [];
+  return c.services
+    .filter((svc) => set.speed[svc.slug] || set.backlog[svc.slug])
+    .map((svc) => ({ svc, speed: set.speed[svc.slug], backlog: set.backlog[svc.slug], noted: isNoted(c, svc.slug) }))
+    .sort((x, y) => (y.svc.city.n ?? 0) - (x.svc.city.n ?? 0));
+}
+
+export interface Headline { kind: "slower" | "faster" | "backlog_up" | "backlog_down"; row: ChangeRow }
+
+/**
+ * Up to five lines worth leading with, one per service: slower first (biggest change), then a growing
+ * old backlog, then faster, then a shrinking backlog. Backlog lines are capped at two so a change in
+ * speed is not crowded out. A cautioned service is never a headline; it stays in the table.
+ */
+export function headlines(rows: ChangeRow[], max = 5): Headline[] {
+  const clean = rows.filter((r) => !r.noted);
+  const ratio = (r: ChangeRow) => r.speed!.now_days / Math.max(r.speed!.then_days, 0.1);
+  const net = (r: ChangeRow) => r.backlog!.entered - r.backlog!.left;
+  const ordered: Headline[] = [
+    ...clean.filter((r) => r.speed?.change === "slower").sort((a, b) => ratio(b) - ratio(a)).map((row) => ({ kind: "slower" as const, row })),
+    ...clean.filter((r) => r.backlog && net(r) > 0).sort((a, b) => net(b) - net(a)).map((row) => ({ kind: "backlog_up" as const, row })),
+    ...clean.filter((r) => r.speed?.change === "faster").sort((a, b) => ratio(a) - ratio(b)).map((row) => ({ kind: "faster" as const, row })),
+    ...clean.filter((r) => r.backlog && net(r) < 0).sort((a, b) => net(a) - net(b)).map((row) => ({ kind: "backlog_down" as const, row })),
+  ];
+  const out: Headline[] = [];
+  for (const h of ordered) {
+    const backlogs = out.filter((x) => x.kind.startsWith("backlog")).length;
+    if (out.length >= max || out.some((x) => x.row === h.row) || (h.kind.startsWith("backlog") && backlogs >= 2)) continue;
+    out.push(h);
+  }
   return out;
 }

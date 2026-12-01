@@ -10,7 +10,7 @@ name = "Cleveland Open Data, 311 Service Requests"
 url = "https://data.clevelandohio.gov/"
 page_size = 2000
 # One layer holds every request since February 2024; only the window is read.
-since_days = 400
+since_days = 500
 layers = ["https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Data_311/FeatureServer/0"]
 
 # Neighborhood outlines, for the map and for "which neighborhood am I in?". Public lines, no request data.

@@ -240,6 +240,48 @@ def equity(cfg: CityConfig, by_cell: dict, people: dict[str, dict], as_of_ms: in
     return out if out["measures"] else None
 
 
+def _compare(now: list[Req], then: list[Req], as_of_ms: int) -> dict | None:
+    """Slower, faster or the same, by the equity view's rule. None when either side cannot be judged."""
+    a, b = summarize(now, as_of_ms), summarize(then, as_of_ms)
+    if a["suppressed"] or b["suppressed"] or None in (a["median_lo"], a["median_hi"], b["median_lo"], b["median_hi"]):
+        return None
+    gap = a["median_days"] - b["median_days"]
+    matters = abs(gap) >= MIN_GAP_DAYS and abs(gap) >= MIN_GAP_SHARE * max(b["median_days"], 0.1)
+    separate = a["median_lo"] > b["median_hi"] or a["median_hi"] < b["median_lo"]
+    return {
+        "now_days": a["median_days"], "then_days": b["median_days"], "now_n": a["n"], "then_n": b["n"],
+        "change": ("slower" if gap > 0 else "faster") if (separate and matters) else "same",
+    }
+
+
+def _month_bounds(as_of_ms: int, tz: ZoneInfo, months: int) -> tuple[datetime, datetime]:
+    """The last `months` full calendar months before the one `as_of_ms` falls in."""
+    now = datetime.fromtimestamp(as_of_ms / 1000, tz)
+    end = now.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+    start = end
+    for _ in range(months):
+        start = (start - timedelta(days=1)).replace(day=1)
+    return start, end
+
+
+def _held_from(cfg: CityConfig, con: sqlite3.Connection, start: datetime) -> bool:
+    """Did we hold this period from its start? (A quiet first couple of days is allowed.)"""
+    oldest = con.execute("SELECT MIN(created_ms) FROM requests WHERE city = ?", (cfg.id,)).fetchone()[0]
+    return oldest is not None and oldest <= int(start.timestamp() * 1000) + 2 * DAY_MS
+
+
+def _year_apart(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int, tz: ZoneInfo, months: int):
+    """Requests filed in the last `months` full months, and in the same months a year earlier."""
+    this_start, this_end = _month_bounds(as_of_ms, tz, months)
+    then_start, then_end = this_start.replace(year=this_start.year - 1), this_end.replace(year=this_end.year - 1)
+    if not _held_from(cfg, con, then_start):
+        return None
+    ms = lambda d: int(d.timestamp() * 1000)
+    now, _ = load_requests(cfg, con, as_of_ms, start_ms=ms(this_start), end_ms=ms(this_end) - 1)
+    then, _ = load_requests(cfg, con, as_of_ms, start_ms=ms(then_start), end_ms=ms(then_end) - 1)
+    return this_start, this_end, now, then
+
+
 def year_on_year(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int, tz: ZoneInfo) -> dict[str, dict]:
     """Is each service slower or faster than a year ago?
 
@@ -249,34 +291,94 @@ def year_on_year(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int, tz: Zo
     intervals do not overlap and the gap is one a person would notice, the same rule as the equity
     view. Anything else, including a month we did not hold in full, says nothing.
     """
-    now = datetime.fromtimestamp(as_of_ms / 1000, tz)
-    this_start = (now.replace(day=1, hour=0, minute=0, second=0, microsecond=0) - timedelta(days=1)).replace(day=1)
-    this_end = now.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
-    then_start, then_end = this_start.replace(year=this_start.year - 1), this_end.replace(year=this_end.year - 1)
-    ms = lambda d: int(d.timestamp() * 1000)
-    oldest = con.execute("SELECT MIN(created_ms) FROM requests WHERE city = ?", (cfg.id,)).fetchone()[0]
-    # We must have held last year's month from its start (a quiet first couple of days is allowed).
-    if oldest is None or oldest > ms(then_start) + 2 * DAY_MS:
+    got = _year_apart(cfg, con, as_of_ms, tz, 1)
+    if got is None:
         return {}
-    groups = {}
-    for key, (a, b) in {"now": (this_start, this_end), "then": (then_start, then_end)}.items():
-        reqs, _ = load_requests(cfg, con, as_of_ms, start_ms=ms(a), end_ms=ms(b) - 1)
-        by: dict[str, list[Req]] = defaultdict(list)
-        for r in reqs:
-            by[r.service].append(r)
-        groups[key] = by
+    this_start, _, now, then = got
+    by_now, by_then = _group(now, lambda r: r.service), _group(then, lambda r: r.service)
     out = {}
     for s in cfg.services:
-        a, b = summarize(groups["now"].get(s.slug, []), as_of_ms), summarize(groups["then"].get(s.slug, []), as_of_ms)
-        if a["suppressed"] or b["suppressed"] or None in (a["median_lo"], a["median_hi"], b["median_lo"], b["median_hi"]):
+        cmp = _compare(by_now.get(s.slug, []), by_then.get(s.slug, []), as_of_ms)
+        if cmp:
+            out[s.slug] = {"month": this_start.strftime("%Y-%m"), "now_days": cmp["now_days"], "then_days": cmp["then_days"], "change": cmp["change"]}
+    return out
+
+
+def _group(reqs: list[Req], key) -> dict:
+    out: dict = defaultdict(list)
+    for r in reqs:
+        out[key(r)].append(r)
+    return out
+
+
+# The "what changed" page: three months against the same three a year earlier, so most areas
+# have enough requests to judge. One month per area is mostly under MIN_N.
+CHANGE_MONTHS = 3
+BACKLOG_DAYS = 90
+# A movement in the old backlog is listed only when at least this many requests moved.
+MIN_BACKLOG_MOVE = 5
+
+
+def backlog_moves(reqs: list[Req], start_ms: int, end_ms: int) -> dict:
+    """Requests that crossed BACKLOG_DAYS open during [start, end), and old ones that left it then.
+
+    Leaving means closed or handed on: either way it is no longer waiting in this system.
+    """
+    age = BACKLOG_DAYS * DAY_MS
+    open_at = lambda r, t: r.created_ms <= t and (r.state == "open" or r.closed_ms is None or r.closed_ms > t)
+    entered = left = old_at_end = 0
+    for r in reqs:
+        if r.state == "duplicate":
             continue
-        gap = a["median_days"] - b["median_days"]
-        matters = abs(gap) >= MIN_GAP_DAYS and abs(gap) >= MIN_GAP_SHARE * max(b["median_days"], 0.1)
-        separate = a["median_lo"] > b["median_hi"] or a["median_hi"] < b["median_lo"]
-        out[s.slug] = {
-            "month": this_start.strftime("%Y-%m"), "now_days": a["median_days"], "then_days": b["median_days"],
-            "change": ("slower" if gap > 0 else "faster") if (separate and matters) else "same",
-        }
+        crossed = r.created_ms + age
+        if start_ms <= crossed < end_ms and open_at(r, crossed):
+            entered += 1
+        if r.created_ms < start_ms - age and open_at(r, start_ms) and r.state != "open" and r.closed_ms is not None and r.closed_ms < end_ms:
+            left += 1
+        if r.created_ms < end_ms - age and open_at(r, end_ms):
+            old_at_end += 1
+    return {"entered": entered, "left": left, "open_90": old_at_end}
+
+
+def changes(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int, tz: ZoneInfo, judged_cells: set[tuple[str, str | None]]) -> dict | None:
+    """What changed in the latest full month, citywide and per area. Only clear changes are kept.
+
+    judged_cells holds (service, area) pairs, area None for citywide, whose 12-month figures are
+    published; nothing is said about a group the site itself calls "not enough to say".
+    """
+    m_start, m_end = _month_bounds(as_of_ms, tz, 1)
+    ms = lambda d: int(d.timestamp() * 1000)
+    out = {"month": m_start.strftime("%Y-%m"), "city": {"speed": {}, "backlog": {}}, "areas": {}}
+
+    def slot(area):
+        if area is None:
+            return out["city"]
+        return out["areas"].setdefault(slugify(area), {"speed": {}, "backlog": {}})
+
+    got = _year_apart(cfg, con, as_of_ms, tz, CHANGE_MONTHS)
+    if got is not None:
+        w_start, w_end, now, then = got
+        out["window"] = [w_start.strftime("%Y-%m"), (w_end - timedelta(days=1)).strftime("%Y-%m")]
+        keys = [lambda r: (r.service, None), lambda r: (r.service, r.area)]
+        for key in keys:
+            g_now, g_then = _group(now, key), _group(then, key)
+            for (svc, area), group in g_now.items():
+                if (svc, area) not in judged_cells:
+                    continue
+                cmp = _compare(group, g_then.get((svc, area), []), as_of_ms)
+                if cmp and cmp["change"] != "same":
+                    slot(area)["speed"][svc] = cmp
+
+    # The backlog: requests filed in the year before the month ended.
+    reqs, _ = load_requests(cfg, con, as_of_ms, start_ms=ms(m_end) - WINDOW_DAYS * DAY_MS, end_ms=ms(m_end) - 1)
+    for key in (lambda r: (r.service, None), lambda r: (r.service, r.area)):
+        for (svc, area), group in _group(reqs, key).items():
+            if (svc, area) not in judged_cells:
+                continue
+            mv = backlog_moves(group, ms(m_start), ms(m_end))
+            if mv["entered"] >= MIN_BACKLOG_MOVE or mv["left"] >= MIN_BACKLOG_MOVE:
+                slot(area)["backlog"][svc] = mv
+    out["areas"] = {k: v for k, v in out["areas"].items() if v["speed"] or v["backlog"]}
     return out
 
 
@@ -372,10 +474,12 @@ def build(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int | None = None,
     for area in areas:
         for cell in area["services"].values():
             cell.pop("done_by", None)
+    judged = {(s["slug"], None) for s in services if not s["city"]["suppressed"]}
+    judged |= {(slug, a["name"]) for a in areas for slug, st in a["services"].items() if not st["suppressed"]}
     eq = equity(cfg, by_cell, people or {}, as_of_ms)
     for measure in (eq or {}).get("measures", {}).values():
         for svc in measure["services"].values():
             for group in svc["groups"]:
                 group.pop("done_by", None)
     return {"meta": meta, "services": services, "areas": areas, "equity": eq, "shapes": shapes,
-            "agencies": by_agency(reqs, as_of_ms) or None}
+            "agencies": by_agency(reqs, as_of_ms) or None, "changes": changes(cfg, con, as_of_ms, tz, judged)}

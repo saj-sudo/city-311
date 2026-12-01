@@ -156,7 +156,7 @@ def test_an_outcome_can_mark_a_closure_as_a_duplicate_or_a_hand_off():
 
 def test_a_socrata_city_must_say_how_far_back_to_read(tmp_path):
     text = (Path(metrics.__file__).parent.parent / "cities" / "somerville.toml").read_text()
-    (tmp_path / "x.toml").write_text(text.replace("since_days = 400\n", ""))
+    (tmp_path / "x.toml").write_text(text.replace("since_days = 500\n", ""))
     with pytest.raises(ConfigError, match="since_days"):
         load_city("x", tmp_path)
 

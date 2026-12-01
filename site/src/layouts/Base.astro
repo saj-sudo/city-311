@@ -3,8 +3,8 @@ import "@fontsource-variable/overpass";
 import "../styles/global.css";
 import { cities, byState, t, href, longDate, ageDays, isStale, num, type Lang } from "../lib/data";
 // `city` narrows the freshness line and the footer source to the one city a page is about.
-interface Props { lang: Lang; title: string; description: string; path: string; city?: string; }
-const { lang, title, description, path, city } = Astro.props;
+interface Props { lang: Lang; title: string; description: string; path: string; city?: string; feed?: string; }
+const { lang, title, description, path, city, feed } = Astro.props;
 const es = lang === "es";
 const STATE_NAMES: Record<string, string> = { DC: "District of Columbia", IL: "Illinois", MI: "Michigan", NY: "New York", PA: "Pennsylvania", LA: "Louisiana", MA: "Massachusetts", MD: "Maryland", MO: "Missouri", OH: "Ohio", TN: "Tennessee", TX: "Texas" };
 const site = import.meta.env.SITE_URL as string | undefined;
@@ -32,6 +32,7 @@ const here = (p: string) => (path === p ? "page" : undefined);
     <meta property="og:locale" content={lang === "es" ? "es_US" : "en_US" } />
     <meta name="twitter:card" content="summary" />
     {site && <link rel="canonical" href={site.replace(/\/$/, "") + href(lang, path)} />}
+    {feed && <link rel="alternate" type="application/atom+xml" href={feed} title={title} />}
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script is:inline>

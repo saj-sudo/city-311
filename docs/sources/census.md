@@ -8,7 +8,7 @@ A city passes when all of these hold:
 
 - the city itself publishes the feed, under terms that allow reuse;
 - the newest request is days old, not months;
-- at least 13 months of history;
+- at least 13 months of history (the pipeline keeps 500 days, so three months can be compared with the same three a year earlier);
 - request number, type, created date and status are filled, and there is a way to time a closure;
 - every request carries an area the city assigned (neighborhood, ward or council district), so no
   address or coordinate has to be downloaded;
