@@ -13,8 +13,11 @@ from typing import Any
 
 import httpx
 
-from . import arcgis, store
+from zoneinfo import ZoneInfo
+
+from . import readers, store
 from .config import CityConfig
+from .times import DAY_MS, start_of_day, to_ms as _to_ms
 
 # Re-read this much before our newest status change, in case edits landed late.
 OVERLAP_MS = 3 * 24 * 3600 * 1000
@@ -28,42 +31,47 @@ def clean(value: Any) -> str | None:
     return text or None
 
 
-def to_ms(value: Any) -> int | None:
-    return int(value) if isinstance(value, (int, float)) else None
-
-
 def normalize(cfg: CityConfig, attrs: dict[str, Any]) -> tuple[dict | None, str | None]:
     """Turn one source row into a database row, or say why it can't be used."""
     f = cfg.fields
+    tz = ZoneInfo(cfg.timezone)
+
+    def when(name: str, whole_days: bool = cfg.day_precision) -> int | None:
+        ms = _to_ms(attrs.get(f[name]), tz) if name in f else None
+        # Where the city gives some dates with no time of day, compare whole days throughout.
+        return start_of_day(ms, tz) if (ms is not None and whole_days) else ms
+
     rid = clean(attrs.get(f["id"]))
     if not rid:
         return None, "no request number"
-    created = to_ms(attrs.get(f["created"]))
+    created = when("created")
     if created is None:
         return None, "no created date"
-    closed = to_ms(attrs.get(f["closed"]))
+    closed = when("closed")
+    status = clean(attrs.get(f["status"]))
+    if closed is None and cfg.closed_fallback and cfg.status.get(status or "") == "closed":
+        closed = when("status_date")
     if closed is not None and closed < created:
         return None, "closed before it was created"
     area = clean(attrs.get(f["area"]))
     if area:
-        area = cfg.area_aliases.get(area, area)
+        if area in cfg.area_aliases:
+            area = cfg.area_aliases[area] or None  # an alias of "" means "this is not a place"
+        elif cfg.area_title_case:
+            area = area.title()
     return {
         "city": cfg.id,
         "id": rid,
         "type": clean(attrs.get(f["type"])),
         "created_ms": created,
-        "due_ms": to_ms(attrs.get(f["due"])) if "due" in f else None,
+        "due_ms": when("due"),
         "closed_ms": closed,
-        "status": clean(attrs.get(f["status"])),
-        "status_ms": to_ms(attrs.get(f["status_date"])),
+        "status": status,
+        "status_ms": when("status_date", False),
         "outcome": clean(attrs.get(f["outcome"])) if "outcome" in f else None,
         "area": area,
         "agency": clean(attrs.get(f["agency"])) if "agency" in f else None,
     }, None
-
-
-def arcgis_timestamp(ms: int) -> str:
-    return datetime.fromtimestamp(ms / 1000, tz=timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
 
 
 def fetch_city(
@@ -76,8 +84,9 @@ def fetch_city(
 ) -> dict:
     """Fetch and store. Returns a summary including why any rows were rejected."""
     own_client = client is None
-    client = client or arcgis.make_client()
-    f = cfg.fields
+    client = client or readers.make_client(cfg)
+    now_ms = int(datetime.now(timezone.utc).timestamp() * 1000)
+    created_since = now_ms - cfg.since_days * DAY_MS if cfg.since_days else None
     rejected: Counter[str] = Counter()
     read = 0
     modes = set()
@@ -86,21 +95,11 @@ def fetch_city(
             # A layer is read in full the first time, then only for recent changes.
             # Tracked per layer so an interrupted first run picks up where it stopped.
             done = con.execute("SELECT 1 FROM layers_done WHERE city = ? AND layer = ?", (cfg.id, layer)).fetchone()
-            newest = store.newest_status_ms(con, cfg.id) if (done and not full) else None
-            where = cfg.where
-            if newest is not None:
-                since = arcgis_timestamp(newest - OVERLAP_MS)
-                where = f"({cfg.where}) AND ({f['status_date']} >= TIMESTAMP '{since}' OR {f['created']} >= TIMESTAMP '{since}')"
+            newest = store.newest_status_ms(con, cfg.id) if (done and not full and "status_date" in cfg.fields) else None
+            changed_since = newest - OVERLAP_MS if newest is not None else None
             modes.add("incremental" if newest is not None else "full")
             batch: list[dict] = []
-            for attrs in arcgis.iter_rows(
-                client,
-                layer,
-                oid_field=arcgis.oid_field(client, layer),
-                out_fields=list(f.values()),
-                where=where,
-                page_size=cfg.page_size,
-            ):
+            for attrs in readers.iter_rows(client, cfg, layer, changed_since_ms=changed_since, created_since_ms=created_since):
                 read += 1
                 row, why = normalize(cfg, attrs)
                 if row is None:
@@ -119,6 +118,9 @@ def fetch_city(
         if own_client:
             client.close()
     mode = "+".join(sorted(modes))
+    if cfg.since_days:
+        # The window moved on; rows that fell out of it are no longer needed.
+        con.execute("DELETE FROM requests WHERE city = ? AND created_ms < ?", (cfg.id, created_since - 30 * DAY_MS))
 
     con.execute(
         "INSERT INTO runs (city, ran_at, mode, rows_read, rows_rejected) VALUES (?, ?, ?, ?, ?)",

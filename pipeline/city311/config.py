@@ -28,6 +28,9 @@ class Service:
     label: str
     label_es: str
     types: tuple[str, ...]
+    what: str = ""      # one sentence on what counts as this service
+    what_es: str = ""
+    funding: str = ""   # funding-atlas category of grants that could pay for the work, or ""
 
 
 @dataclass(frozen=True)
@@ -35,7 +38,7 @@ class CityConfig:
     id: str
     name: str
     timezone: str
-    area_kind: str  # "neighborhood" or "ward": what the city's own area field holds
+    area_kind: str  # what the city's own area field holds; one of AREA_KINDS
     layers: tuple[str, ...]
     page_size: int
     where: str
@@ -50,13 +53,38 @@ class CityConfig:
     status_outcome: dict[str, str] = field(default_factory=dict)
     # Optional: the city's boundary layer with resident counts. Empty means no equity view.
     people: dict = field(default_factory=dict)
+    state: str = ""  # two-letter state, for grouping cities and for state funding programs
+    source_kind: str = "arcgis"  # which reader in readers.py talks to this city
+    # Only read requests filed in the last N days. Needed where one dataset holds every year.
+    since_days: int | None = None
+    # The city publishes dates without a time of day, so waits are whole days.
+    day_precision: bool = False
+    # What sits between date and time in a Socrata text date: "T", or " " for a few portals.
+    date_sep: str = "T"
+    # Where a closed request has no close date, use its last status change (never earlier than the truth).
+    closed_fallback: bool = False
+    # Write "WESTWOOD" as "Westwood" unless [area_aliases] names the area.
+    area_title_case: bool = False
+    # How many days old the newest request may be before the feed is called stalled.
+    stale_after_days: int = 3
+    # Optional: the official boundary layer for the city's areas (map and find-my-area).
+    boundaries: dict = field(default_factory=dict)
+    # Optional: how a resident reports a problem (phone, web, app), checked by hand.
+    report: dict = field(default_factory=dict)
+    # Socrata only: a [fields] name that stands for an expression over the city's columns.
+    computed: dict[str, str] = field(default_factory=dict)
+    # An outcome value that changes what the request counts as (a duplicate, a hand-off).
+    outcome_state: dict[str, str] = field(default_factory=dict)
 
     @property
     def type_to_service(self) -> dict[str, str]:
         return {t: s.slug for s in self.services for t in s.types}
 
 
-REQUIRED_FIELDS = ("id", "type", "created", "closed", "status", "status_date", "area")
+# status_date is optional: without it every run re-reads the whole window.
+REQUIRED_FIELDS = ("id", "type", "created", "closed", "status", "area")
+AREA_KINDS = {"neighborhood", "ward", "council_district"}
+SOURCE_KINDS = {"arcgis", "socrata"}
 
 
 def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
@@ -70,6 +98,13 @@ def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
     missing = [f for f in REQUIRED_FIELDS if f not in raw["fields"]]
     if missing:
         raise ConfigError(f"{path.name}: [fields] is missing {', '.join(missing)}.")
+    if raw["area_kind"] not in AREA_KINDS:
+        raise ConfigError(f"{path.name}: area_kind must be one of {sorted(AREA_KINDS)}; got {raw['area_kind']!r}.")
+    kind = src.get("kind", "arcgis")
+    if kind not in SOURCE_KINDS:
+        raise ConfigError(f"{path.name}: [source] kind must be one of {sorted(SOURCE_KINDS)}; got {kind!r}.")
+    if kind == "socrata" and not src.get("since_days"):
+        raise ConfigError(f"{path.name}: a Socrata source needs since_days, or the first run downloads every year the city has.")
     bad = {k: v for k, v in raw["status"].items() if v not in STATES}
     if bad:
         raise ConfigError(f"{path.name}: [status] values must be one of {sorted(STATES)}; got {bad}.")
@@ -81,10 +116,19 @@ def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
     if bad:
         raise ConfigError(f"{path.name}: [status_outcome] must name statuses from [status] and outcomes from {sorted(OUTCOMES)}; got {bad}.")
 
+    shared = shared_services()
+    unknown = [slug for slug, s in raw["services"].items() if slug not in shared and "label" not in s]
+    if unknown:
+        raise ConfigError(f"{path.name}: services {unknown} are not in pipeline/services.toml and carry no label of their own.")
     services = tuple(
-        Service(slug=slug, label=s["label"], label_es=s["label_es"], types=tuple(s["types"]))
+        Service(slug=slug, types=tuple(s["types"]), **{
+            k: s.get(k, shared.get(slug, {}).get(k, "")) for k in ("label", "label_es", "what", "what_es", "funding")
+        })
         for slug, s in raw["services"].items()
     )
+    bad = {k: v for k, v in raw.get("outcome_state", {}).items() if v not in STATES}
+    if bad:
+        raise ConfigError(f"{path.name}: [outcome_state] values must be one of {sorted(STATES)}; got {bad}.")
     seen: dict[str, str] = {}
     for s in services:
         for t in s.types:
@@ -109,7 +153,23 @@ def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
         area_aliases=dict(raw.get("area_aliases", {})),
         status_outcome=dict(raw.get("status_outcome", {})),
         people=dict(raw.get("people", {})),
+        state=raw.get("state", ""),
+        source_kind=kind,
+        since_days=int(src["since_days"]) if src.get("since_days") else None,
+        day_precision=bool(src.get("day_precision", False)),
+        date_sep=src.get("date_sep", "T"),
+        closed_fallback=bool(src.get("closed_fallback", False)),
+        area_title_case=bool(raw.get("area_title_case", False)),
+        stale_after_days=int(raw.get("stale_after_days", 3)),
+        boundaries=dict(raw.get("boundaries", {})),
+        report=dict(raw.get("report", {})),
+        computed=dict(src.get("computed", {})),
+        outcome_state=dict(raw.get("outcome_state", {})),
     )
+
+
+def shared_services(path: Path = CITIES_DIR.parent / "services.toml") -> dict[str, dict]:
+    return tomllib.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
 
 def list_cities(cities_dir: Path = CITIES_DIR) -> list[str]:

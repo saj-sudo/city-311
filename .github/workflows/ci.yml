@@ -26,6 +26,8 @@ jobs:
         with:
           node-version: 22
       - run: npm ci
+      - name: Types and templates
+        run: npm run check
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - name: Accessibility and layout checks (phone, tablet, laptop; light and dark)
@@ -33,3 +35,5 @@ jobs:
           npx astro preview --port 4321 &
           sleep 4
           node scripts/a11y.mjs
+      - name: Find-your-area box (name, location, address with the geocoder stubbed)
+        run: node scripts/find-area.mjs

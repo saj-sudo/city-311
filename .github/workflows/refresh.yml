@@ -3,7 +3,7 @@ name: Daily refresh
 # Only neighborhood-level aggregates are committed. The row-level database stays in the runner's cache.
 on:
   schedule:
-    - cron: "17 10 * * *" # 5:17am Eastern, after both cities' nightly updates
+    - cron: "17 10 * * *" # 5:17am Eastern, after the cities' nightly updates
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,20 +12,26 @@ concurrency: refresh
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
         with:
           python-version: "3.12"
-      - name: Restore the working database (a miss means a full re-read, about 15 minutes)
+      - name: Restore the working database (a miss means a full re-read, which is slow)
         uses: actions/cache@v4
         with:
           path: data/city311.sqlite
           key: city311-db-${{ github.run_id }}
           restore-keys: city311-db-
       - run: uv sync
+      # A city that fails keeps its last published figures; the others still update. The step
+      # still ends red so the issue below is opened.
       - run: uv run city311 run
+        id: run
+        continue-on-error: true
+        env:
+          SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
       - name: Check the figures against each city's server by a second path
         run: uv run python scripts/verify.py
       - name: Commit the new figures
@@ -38,6 +44,9 @@ jobs:
       - name: Is every city's feed current?
         id: fresh
         run: uv run city311 check | tee fresh.txt
+      - name: Fail the run if any city was not updated
+        if: steps.run.outcome == 'failure'
+        run: exit 1
       - name: Open an issue if a feed has stalled or the run failed
         if: failure()
         env:

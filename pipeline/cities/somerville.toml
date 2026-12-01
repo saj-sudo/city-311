@@ -1,0 +1,98 @@
+# Somerville, Massachusetts. Source notes: docs/sources/somerville.md
+id = "somerville"
+name = "Somerville, MA"
+state = "MA"
+timezone = "America/New_York"
+area_kind = "ward"
+
+[source]
+kind = "socrata"
+name = "Somerville Open Data, 311 Service, Information, and Feedback Requests"
+url = "https://data.somervillema.gov/d/4pyi-uqq6"
+page_size = 50000
+since_days = 400
+# Dates are text written "2026-11-01 08:18:00".
+date_sep = " "
+# More than half the rows are questions answered on the phone; only service requests are read.
+where = "classification = 'Service'"
+layers = ["https://data.somervillema.gov/resource/4pyi-uqq6.json"]
+
+# No close-date column exists: a closed request's most recent status date is when it closed.
+# No due-date column and no outcome column exist.
+[fields]
+id = "id"
+type = "type"
+created = "date_created"
+closed = "most_recent_status_date"
+status = "most_recent_status"
+status_date = "most_recent_status_date"
+area = "ward"
+
+[status]
+"Closed" = "closed"
+"Open" = "open"
+"In Progress" = "open"
+"On Hold" = "open"
+
+[area_aliases]
+"1" = "Ward 1"
+"2" = "Ward 2"
+"3" = "Ward 3"
+"4" = "Ward 4"
+"5" = "Ward 5"
+"6" = "Ward 6"
+"7" = "Ward 7"
+
+[report]
+phone = "311"
+url = "https://www.somervillema.gov/departments/constituent-services/311-service-center"
+checked = "2026-12-01"
+
+[services.pothole]
+types = ["Pothole"]
+[services.street-light]
+types = ["Street light issue"]
+[services.missed-trash]
+types = ["Missed trash pick up"]
+[services.missed-recycling]
+types = ["Missed recycling pick up"]
+[services.yard-waste]
+types = ["Missed yard waste pick up"]
+[services.bulk-pickup]
+label = "Mattress or appliance pickup"
+label_es = "Recogida de colchones o electrodomésticos"
+types = ["Mattress/box spring recycling pick up request", "White goods pick up", "TV/monitor pick up"]
+[services.trash-cart]
+types = ["Damaged trash cart", "Damaged recycling cart", "Missing/stolen trash cart", "Missing/stolen recycling cart"]
+[services.dirty-street]
+types = ["Debris on sidewalk or street"]
+[services.illegal-dumping]
+label = "Abandoned property or illegal dumping"
+label_es = "Objetos abandonados o vertido ilegal"
+types = ["Abandoned Property or Illegal Dumping"]
+[services.high-grass]
+label = "Overgrowth on private property"
+label_es = "Maleza en propiedad privada"
+types = ["Overgrowth or encroachment on private property"]
+[services.rats]
+types = ["Rats"]
+[services.storm-drain]
+types = ["Catch basin complaint"]
+[services.parking]
+types = ["Illegal parking"]
+[services.traffic-signal]
+types = ["Traffic light/crossing signal issue"]
+[services.damaged-sign]
+types = ["Permanent street sign issue"]
+[services.sidewalk]
+types = ["Sidewalk repair"]
+[services.unshoveled-sidewalk]
+types = ["Snow/sidewalk not shoveled"]
+[services.tree-maintenance]
+types = ["Tree trimming/pruning"]
+[services.fallen-tree]
+types = ["Down tree limb branch"]
+[services.graffiti]
+types = ["Graffiti"]
+[services.dead-animal]
+types = ["Dead animal"]

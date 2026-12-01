@@ -1,0 +1,117 @@
+# Kansas City, Missouri. Source notes: docs/sources/kansas-city.md
+id = "kansas-city"
+name = "Kansas City, MO"
+state = "MO"
+timezone = "America/Chicago"
+# The feed carries a council district for each request, not a neighborhood.
+area_kind = "council_district"
+
+[source]
+kind = "socrata"
+name = "Open Data KC, 311 Call Center Reported Issues"
+url = "https://data.kcmo.org/d/d4px-6rwg"
+page_size = 50000
+since_days = 400
+# The resolved date has no time of day, so waits are counted in whole days.
+day_precision = true
+layers = ["https://data.kcmo.org/resource/d4px-6rwg.json"]
+[source.computed]
+# The city splits a request's kind over two columns; neither alone says what was asked for.
+kind_of_issue = "issue_type || ' | ' || issue_sub_type"
+
+# No due-date column and no outcome column exist in this feed.
+[fields]
+id = "reported_issue"
+type = "kind_of_issue"
+created = "open_date_time"
+closed = "resolved_date"
+status = "current_status"
+status_date = "last_updated"
+area = "council_district"
+agency = "department_work_group"
+
+[status]
+"resolved" = "closed"
+"Resolved" = "closed"
+"canceled" = "closed"
+"new" = "open"
+"received" = "open"
+"Received" = "open"
+"assigned" = "open"
+"Assigned" = "open"
+"referred" = "transferred"
+
+[status_outcome]
+"canceled" = "no_action"
+
+[area_aliases]
+"1" = "District 1"
+"2" = "District 2"
+"3" = "District 3"
+"4" = "District 4"
+"5" = "District 5"
+"6" = "District 6"
+
+# District outlines, for the map and for "which district am I in?". Public lines, no request data.
+[boundaries]
+name = "Open Data KC, City Council Districts (effective 2023)"
+url = "https://data.kcmo.org/resource/5qar-bf4m.geojson"
+kind = "geojson"
+name_field = "dist_id"
+name_format = "District {}"
+
+[report]
+phone = "311"
+url = "https://www.kcmo.gov/311"
+checked = "2026-12-01"
+
+[services.pothole]
+types = ["A Pothole | Pothole in the Street"]
+[services.street-light]
+types = ["Streetlights | 1 light out", "Streetlights | 2 to 4 lights out", "Streetlights | 5 or more lights out"]
+[services.missed-trash]
+types = ["Trash Recycling Bulky Services | Missed Trash", "Trash Recycling Bulky Services | Missed Trash Integrated", "Trash Recycling Bulky Services | Missed Trash Non Integrated"]
+[services.missed-recycling]
+types = ["Trash Recycling Bulky Services | Missed Recycling"]
+[services.bulk-pickup]
+label = "Missed bulky item pickup"
+label_es = "Objetos grandes no recogidos"
+types = ["Trash Recycling Bulky Services | Missed Bulky Items"]
+[services.yard-waste]
+types = ["Leaf and Brush Curbside Pickup | Leaf & Brush Missed Pickup"]
+[services.trash-cart]
+types = ["Trash Cart Program | Damaged Trash Cart", "Recycling Cart Program | Damaged Cart"]
+[services.illegal-dumping]
+types = ["Illegal Dumping | Dumping in a Right-of-Way", "Illegal Dumping | Dumping in a Right of Way", "Illegal Dumping | Dumping in the Alley"]
+[services.trash-on-property]
+types = ["Property Violations | Litter and Trash"]
+[services.high-grass]
+types = ["Property Violations | Weeds"]
+[services.water-leak]
+types = ["Water Service | Street/Yard Leak or Repair Issue", "Water Service | Break on Water Main"]
+[services.no-water]
+types = ["Water Service | No Water"]
+[services.sewer-backup]
+types = ["Sewer and Stormwater | Sewer Backup"]
+[services.storm-drain]
+types = ["Sewer and Stormwater | Storm Drain Cleaning"]
+[services.vacant-building]
+label = "Building open to entry"
+label_es = "Edificio abierto al paso"
+types = ["Property Violations | Open to Entry"]
+[services.abandoned-vehicle]
+types = ["Vehicles and Parking | Abandoned on Street"]
+[services.traffic-signal]
+types = ["Traffic Signals | Malfunctioning", "Traffic Signals | Outage", "Traffic Signals | Damage"]
+[services.damaged-sign]
+types = ["Traffic Signs and Street Markings | Other Traffic Signs", "Traffic Signs and Street Markings | Traffic Sign - Essential", "Traffic Signs and Street Markings | Street Name Sign"]
+[services.street-repair]
+types = ["Street Maintenance | Maintenance"]
+[services.sidewalk]
+types = ["Sidewalks and Curbs | Damaged Sidewalk"]
+[services.tree-maintenance]
+types = ["Trees City Row | Trimming", "Trees City Row | Declining Tree", "Trees City Row | Dead Tree"]
+[services.fallen-tree]
+types = ["Trees City Row | Limbs Down", "Trees City Row | Tree Down"]
+[services.dead-animal]
+types = ["Animal Services | Dead Animal On or Within the Right of Way", "Animal Services | SW USE ONLY INTEGRATED DEAD ANIMAL IN THE RIGHT OF WAY"]

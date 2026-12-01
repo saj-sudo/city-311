@@ -1,0 +1,403 @@
+[
+ {
+  "community_council_neighborhood": "EVANSTON",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-11-27T00:00:00.000",
+  "sr_number": "SR26156123",
+  "sr_status": "WDISP",
+  "sr_type_desc": "SIGN, DOWN/MISSING STOP SIGN"
+ },
+ {
+  "community_council_neighborhood": "PADDOCK HILLS",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-11-27T00:00:00.000",
+  "sr_number": "SR26156104",
+  "sr_status": "NEW",
+  "sr_type_desc": "SIGN, DOWN/MISSING"
+ },
+ {
+  "community_council_neighborhood": "WEST END",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "DEPT OF TRANS AND ENG",
+  "planned_end_date": "2026-11-27T00:00:00.000",
+  "sr_number": "SR26156113",
+  "sr_status": "NEW",
+  "sr_type_desc": "SIGNAL, TRAF/PED/SCHOOL REPAIR"
+ },
+ {
+  "community_council_neighborhood": "BOND HILL",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-10T00:00:00.000",
+  "sr_number": "SR26156151",
+  "sr_status": "NEW",
+  "sr_type_desc": "TRASH, BULK ITEM PICK-UP"
+ },
+ {
+  "community_council_neighborhood": "NORTHSIDE -SOUTH CUMMINSVILLE",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-03T00:00:00.000",
+  "sr_number": "SR26156120",
+  "sr_status": "NEW",
+  "sr_type_desc": "ROW FURNITURE/TRASH DUMPING"
+ },
+ {
+  "community_council_neighborhood": "OAKLEY",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-08T00:00:00.000",
+  "sr_number": "SR26156132",
+  "sr_status": "NEW",
+  "sr_type_desc": "POTHOLE, REPAIR"
+ },
+ {
+  "community_council_neighborhood": "HYDE PARK",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "CIN WATER WORKS",
+  "planned_end_date": "2026-12-03T00:00:00.000",
+  "sr_number": "SR26156097",
+  "sr_status": "NEW",
+  "sr_type_desc": "FLOODING, OVERLAND"
+ },
+ {
+  "community_council_neighborhood": "CLIFTON",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "CIN WATER WORKS",
+  "planned_end_date": "2026-12-03T00:00:00.000",
+  "sr_number": "SR26156105",
+  "sr_status": "NEW",
+  "sr_type_desc": "INLETS, CLOGGED"
+ },
+ {
+  "community_council_neighborhood": "COLLEGE HILL",
+  "date_created": "2026-11-23T00:00:00.000",
+  "date_status_change": "2026-11-23T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-07T00:00:00.000",
+  "sr_number": "SR26155262",
+  "sr_status": "NEW",
+  "sr_type_desc": "METAL FURNITURE, SPEC COLLECTN"
+ },
+ {
+  "community_council_neighborhood": "OAKLEY",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-08T00:00:00.000",
+  "sr_number": "SR26156149",
+  "sr_status": "NEW",
+  "sr_type_desc": "POTHOLE, REPAIR"
+ },
+ {
+  "community_council_neighborhood": "CAMP WASHINGTON",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-26T00:00:00.000",
+  "sr_number": "SR26156162",
+  "sr_status": "NEW",
+  "sr_type_desc": "GUARDRAIL, REPAIR"
+ },
+ {
+  "community_council_neighborhood": "SPRING GROVE VILLAGE",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "CIN WATER WORKS",
+  "planned_end_date": "2026-12-03T00:00:00.000",
+  "sr_number": "SR26156129",
+  "sr_status": "NEW",
+  "sr_type_desc": "INLETS, DAMAGED"
+ },
+ {
+  "community_council_neighborhood": "WESTWOOD",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "DEPT OF TRANS AND ENG",
+  "planned_end_date": "2026-12-26T00:00:00.000",
+  "sr_number": "SR26156077",
+  "sr_status": "NEW",
+  "sr_type_desc": "STREET SIGN, NEW/CHANGE"
+ },
+ {
+  "community_council_neighborhood": "COLLEGE HILL",
+  "date_closed": "2026-11-26T00:00:00.000",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-10T00:00:00.000",
+  "sr_number": "SR26156085",
+  "sr_status": "CLOSED",
+  "sr_type_desc": "METAL FURNITURE, SPEC COLLECTN"
+ },
+ {
+  "community_council_neighborhood": "MOUNT AUBURN",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "CIN WATER WORKS",
+  "planned_end_date": "2026-12-10T00:00:00.000",
+  "sr_number": "SR26156155",
+  "sr_status": "NEW",
+  "sr_type_desc": "WATER, LEAKS/BREAKS"
+ },
+ {
+  "community_council_neighborhood": "NORTH AVONDALE",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-11-27T00:00:00.000",
+  "sr_number": "SR26156110",
+  "sr_status": "NEW",
+  "sr_type_desc": "SIGN, STREET SIGN FADED"
+ },
+ {
+  "community_council_neighborhood": "WALNUT HILLS",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-11-28T00:00:00.000",
+  "sr_number": "SR26156138",
+  "sr_status": "NEW",
+  "sr_type_desc": "RIGHT OF WAY, TIRE DUMPING"
+ },
+ {
+  "community_council_neighborhood": "DOWNTOWN",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-03T00:00:00.000",
+  "sr_number": "SR26156134",
+  "sr_status": "NEW",
+  "sr_type_desc": "ROW FURNITURE/TRASH DUMPING"
+ },
+ {
+  "community_council_neighborhood": "OTR",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-11-28T00:00:00.000",
+  "sr_number": "SR26156145",
+  "sr_status": "NEW",
+  "sr_type_desc": "RIGHT OF WAY, TIRE DUMPING"
+ },
+ {
+  "community_council_neighborhood": "EAST WALNUT HILLS",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "DEPT OF TRANS AND ENG",
+  "planned_end_date": "2026-12-03T00:00:00.000",
+  "sr_number": "SR26156157",
+  "sr_status": "NEW",
+  "sr_type_desc": "LIGHT, REPAIR"
+ },
+ {
+  "community_council_neighborhood": "MADISONVILLE",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "CITY MANAGER'S OFFICE",
+  "planned_end_date": "2026-12-11T00:00:00.000",
+  "sr_number": "SR26156109",
+  "sr_status": "ACCEPTED",
+  "sr_type_desc": "RECYCLING, NEW 64 GALLON CART"
+ },
+ {
+  "community_council_neighborhood": "EAST PRICE HILL",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-26T00:00:00.000",
+  "sr_number": "SR26156093",
+  "sr_status": "NEW",
+  "sr_type_desc": "VEHICLE, PARKED > 24 HOURS ON STREET"
+ },
+ {
+  "community_council_neighborhood": "CUF",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "CINC BUILDING DEPT",
+  "planned_end_date": "2026-12-26T00:00:00.000",
+  "sr_number": "SR26156099",
+  "sr_status": "NEW",
+  "sr_type_desc": "GRAFFITI REMOVAL, PRIVATE PROP"
+ },
+ {
+  "community_council_neighborhood": "BOND HILL",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-08T00:00:00.000",
+  "sr_number": "SR26156115",
+  "sr_status": "NEW",
+  "sr_type_desc": "POTHOLE, REPAIR"
+ },
+ {
+  "community_council_neighborhood": "DOWNTOWN",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-03T00:00:00.000",
+  "sr_number": "SR26156135",
+  "sr_status": "WDISP",
+  "sr_type_desc": "CORNER CAN, OVERFLOWING"
+ },
+ {
+  "community_council_neighborhood": "EAST PRICE HILL",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-11-28T00:00:00.000",
+  "sr_number": "SR26156126",
+  "sr_status": "NEW",
+  "sr_type_desc": "RIGHT OF WAY, TIRE DUMPING"
+ },
+ {
+  "community_council_neighborhood": "NORTHSIDE",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-03T00:00:00.000",
+  "sr_number": "SR26156122",
+  "sr_status": "WDISP",
+  "sr_type_desc": "CORNER CAN, OVERFLOWING"
+ },
+ {
+  "community_council_neighborhood": "NORTH AVONDALE",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-08T00:00:00.000",
+  "sr_number": "SR26156111",
+  "sr_status": "NEW",
+  "sr_type_desc": "POTHOLE, REPAIR"
+ },
+ {
+  "community_council_neighborhood": "DOWNTOWN",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-03T00:00:00.000",
+  "sr_number": "SR26156136",
+  "sr_status": "WDISP",
+  "sr_type_desc": "CORNER CAN, OVERFLOWING"
+ },
+ {
+  "community_council_neighborhood": "PADDOCK HILLS",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-26T00:00:00.000",
+  "sr_number": "SR26156108",
+  "sr_status": "NEW",
+  "sr_type_desc": "CURBS, REPAIR"
+ },
+ {
+  "community_council_neighborhood": "BOND HILL",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "DEPT OF TRANS AND ENG",
+  "planned_end_date": "2026-12-03T00:00:00.000",
+  "sr_number": "SR26156098",
+  "sr_status": "NEW",
+  "sr_type_desc": "LIGHT, REPAIR"
+ },
+ {
+  "community_council_neighborhood": "MOUNT WASHINGTON",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-10T00:00:00.000",
+  "sr_number": "SR26156086",
+  "sr_status": "NEW",
+  "sr_type_desc": "TRASH, BULK ITEM PICK-UP"
+ },
+ {
+  "community_council_neighborhood": "NORTHSIDE",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-10T00:00:00.000",
+  "sr_number": "SR26156137",
+  "sr_status": "NEW",
+  "sr_type_desc": "METAL FURNITURE, SPEC COLLECTN"
+ },
+ {
+  "community_council_neighborhood": "EVANSTON",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-10T00:00:00.000",
+  "sr_number": "SR26156131",
+  "sr_status": "NEW",
+  "sr_type_desc": "METAL FURNITURE, SPEC COLLECTN"
+ },
+ {
+  "community_council_neighborhood": "EVANSTON",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-11-28T00:00:00.000",
+  "sr_number": "SR26156147",
+  "sr_status": "NEW",
+  "sr_type_desc": "RIGHT OF WAY, TIRE DUMPING"
+ },
+ {
+  "community_council_neighborhood": "WEST PRICE HILL",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-10T00:00:00.000",
+  "sr_number": "SR26156143",
+  "sr_status": "NEW",
+  "sr_type_desc": "TRASH, BULK ITEM PICK-UP"
+ },
+ {
+  "community_council_neighborhood": "NORTHSIDE -SOUTH CUMMINSVILLE",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-12-03T00:00:00.000",
+  "sr_number": "SR26156118",
+  "sr_status": "NEW",
+  "sr_type_desc": "ROW FURNITURE/TRASH DUMPING"
+ },
+ {
+  "community_council_neighborhood": "EVANSTON",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-11-27T00:00:00.000",
+  "sr_number": "SR26156096",
+  "sr_status": "WDISP",
+  "sr_type_desc": "DEAD ANIMAL REMOVAL"
+ },
+ {
+  "community_council_neighborhood": "NORTHSIDE",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-11-28T00:00:00.000",
+  "sr_number": "SR26156107",
+  "sr_status": "NEW",
+  "sr_type_desc": "RIGHT OF WAY, TIRE DUMPING"
+ },
+ {
+  "community_council_neighborhood": "CLIFTON",
+  "date_created": "2026-11-26T00:00:00.000",
+  "date_status_change": "2026-11-26T00:00:00.000",
+  "dept_name": "PUBLIC SERVICES",
+  "planned_end_date": "2026-11-27T00:00:00.000",
+  "sr_number": "SR26156133",
+  "sr_status": "NEW",
+  "sr_type_desc": "SIGN, STREET SIGN FADED"
+ }
+]

@@ -28,6 +28,8 @@ from .config import CityConfig
 from .survival import km_curve, quantile, quantile_interval, wilson
 
 MIN_N = 30
+# "By day N, this share had closed": the days the site draws the curve at.
+CURVE_DAYS = (1, 2, 3, 5, 7, 10, 14, 21, 30, 45, 60, 90, 120, 180, 270, 365)
 WINDOW_DAYS = 365
 DAY_MS = 24 * 3600 * 1000
 # Unrecognised outcome text is tolerated up to this share of closed requests, then the run stops.
@@ -77,7 +79,11 @@ def load_requests(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int) -> tu
         outcome = cfg.status_outcome.get(r["status"] or "", "unspecified")
         if state == "closed":
             closed_total += 1
-            if r["outcome"]:
+            if r["outcome"] in cfg.outcome_state:
+                # The city files a duplicate or a hand-off as an ordinary closure and says so only here.
+                state = cfg.outcome_state[r["outcome"]]
+                closed_total -= 1
+            elif r["outcome"]:
                 mapped = cfg.outcome.get(r["outcome"])
                 if mapped is None:
                     unknown_outcome[r["outcome"]] += 1
@@ -124,6 +130,18 @@ def summarize(reqs: list[Req], as_of_ms: int) -> dict:
     med = quantile(curve, 0.5)
     lo, hi = quantile_interval(curve, 0.5)
     p90 = quantile(curve, 0.9)
+    # Share closed by each checkpoint, stopping where we have not watched long enough to know.
+    watched = max(durations)
+    done_by = []
+    for day in CURVE_DAYS:
+        if day > watched:
+            break
+        still_open = 1.0
+        for t, share, _, _ in curve:
+            if t > day:
+                break
+            still_open = share
+        done_by.append([day, round(1 - still_open, 3)])
 
     # Kept its date: judge only requests whose due date has already passed, closed or not.
     # Judging every closed request instead would flatter long deadlines: with a one-year
@@ -144,7 +162,7 @@ def summarize(reqs: list[Req], as_of_ms: int) -> dict:
 
     rnd = lambda v: None if v is None else round(v, 1)
     out.update(
-        median_days=rnd(med), median_lo=rnd(lo), median_hi=rnd(hi), p90_days=rnd(p90),
+        median_days=rnd(med), median_lo=rnd(lo), median_hi=rnd(hi), p90_days=rnd(p90), done_by=done_by,
         due_judged=judged, due_met=met,
         promised_days=rnd(statistics.median(promised)) if promised else None,
         closed=len(closed), fixed=oc["fixed"], no_action=oc["no_action"], unspecified=oc["unspecified"],
@@ -231,7 +249,8 @@ def build(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int | None = None,
     if not row[1]:
         raise RuntimeError(f"No {cfg.name} requests in the database yet. Run `city311 fetch {cfg.id}` first.")
     newest_ms, rows_total = row
-    as_of_ms = as_of_ms or newest_ms
+    # A request dated in the future (a typing slip at the city) must not drag the window forward.
+    as_of_ms = as_of_ms or min(newest_ms, int(datetime.now(tz).timestamp() * 1000))
     reqs, coverage = load_requests(cfg, con, as_of_ms)
 
     by_service: dict[str, list[Req]] = defaultdict(list)
@@ -256,6 +275,7 @@ def build(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int | None = None,
             trend.append({"month": m, "n": st["n"], "median_days": st.get("median_days"), "on_time": st.get("on_time")})
         services.append({
             "slug": s.slug, "label": s.label, "label_es": s.label_es, "types": list(s.types),
+            "what": s.what, "what_es": s.what_es, "funding": s.funding,
             "city": summarize(group, as_of_ms), "trend": trend,
         })
 
@@ -281,8 +301,19 @@ def build(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int | None = None,
         "source": {"name": cfg.source_name, "url": cfg.source_url},
         # Some cities do not publish what happened when a request closed. The site says so.
         "records_outcomes": "outcome" in cfg.fields,
+        "has_deadlines": "due" in cfg.fields,
+        "state": cfg.state, "stale_after_days": cfg.stale_after_days, "day_precision": cfg.day_precision,
+        "report": cfg.report or None,
     }
     if cfg.people:
         meta["people_source"] = {"name": cfg.people["name"], "url": cfg.people["url"]}
-    return {"meta": meta, "services": services, "areas": areas,
-            "equity": equity(cfg, by_cell, people or {}, as_of_ms), "shapes": shapes}
+    # The curve is drawn citywide only; dropping it per area keeps the area file small.
+    for area in areas:
+        for cell in area["services"].values():
+            cell.pop("done_by", None)
+    eq = equity(cfg, by_cell, people or {}, as_of_ms)
+    for measure in (eq or {}).get("measures", {}).values():
+        for svc in measure["services"].values():
+            for group in svc["groups"]:
+                group.pop("done_by", None)
+    return {"meta": meta, "services": services, "areas": areas, "equity": eq, "shapes": shapes}

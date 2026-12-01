@@ -1,6 +1,7 @@
 # Washington, DC. Source notes: docs/sources/dc.md
 id = "dc"
 name = "Washington, DC"
+state = "DC"
 timezone = "America/New_York"
 # DC's 311 layer carries a ward for each request, not a neighborhood.
 area_kind = "ward"
@@ -15,6 +16,18 @@ layers = [
   "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/MapServer/21",
   "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/MapServer/18",
 ]
+
+# Ward outlines, for the map and for "which ward am I in?". Public lines, no request data.
+[boundaries]
+name = "Open Data DC, Wards from 2022"
+url = "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Administrative_Other_Boundaries_WebMercator/MapServer/53"
+name_field = "WARD"
+name_format = "Ward {}"
+
+[report]
+phone = "311"
+url = "https://311.dc.gov/"
+checked = "2026-12-01"
 
 # No outcome column exists: DC publishes that a request closed, not what was done.
 [fields]

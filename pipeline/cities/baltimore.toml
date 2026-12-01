@@ -1,6 +1,7 @@
 # Baltimore, Maryland. Source notes: docs/sources/baltimore.md
 id = "baltimore"
 name = "Baltimore"
+state = "MD"
 timezone = "America/New_York"
 area_kind = "neighborhood"
 
@@ -27,6 +28,11 @@ hispanic = "Hisp_Lat"
 white = "White"
 households = "Occ_Occupi"
 renter_households = "Tenure_Ren"
+
+[report]
+phone = "311"
+url = "https://311.baltimorecity.gov/"
+checked = "2026-12-01"
 
 # Our name = the city's column. Address and free text are deliberately absent.
 [fields]

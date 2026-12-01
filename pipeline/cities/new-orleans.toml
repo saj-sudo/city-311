@@ -1,0 +1,145 @@
+# New Orleans, Louisiana. Source notes: docs/sources/new-orleans.md
+id = "new-orleans"
+name = "New Orleans"
+state = "LA"
+timezone = "America/Chicago"
+# The feed carries a council district (A to E) for each request, not a neighborhood.
+area_kind = "council_district"
+
+[source]
+kind = "socrata"
+name = "City of New Orleans Open Data, 311 OPCD Calls (2012-Present)"
+url = "https://data.nola.gov/d/2jgv-pqrq"
+page_size = 50000
+since_days = 400
+# The close time is published five to six hours earlier than the same event's modified time
+# (see the source notes), so a same-morning fix can look closed before it was filed.
+# Whole days sidestep that without us correcting the city's clock for it.
+day_precision = true
+# About a fifth of closed requests carry no close date. Their last-modified date stands in,
+# which can only make the wait look longer than it was, never shorter.
+closed_fallback = true
+layers = ["https://data.nola.gov/resource/2jgv-pqrq.json"]
+
+# No due-date column exists. `request_status` says open or closed; `status` says how it ended.
+[fields]
+id = "service_request"
+type = "request_reason"
+created = "date_created"
+closed = "case_close_date"
+status = "request_status"
+status_date = "date_modified"
+outcome = "status"
+area = "address_councildis"
+agency = "responsible_agency"
+
+[status]
+"Closed" = "closed"
+"Pending" = "open"
+
+# Only what the words plainly say. "Assigned to Contractor", "Inspected" and the like do not
+# say the work was done, so they stay "unspecified".
+[outcome]
+"Resolved" = "fixed"
+"Processed" = "unspecified"
+"Assigned to Contractor" = "unspecified"
+"Pending" = "unspecified"
+"Inspected" = "unspecified"
+"Closed" = "unspecified"
+"Scheduled" = "unspecified"
+"Reviewed" = "unspecified"
+"Captured by Project" = "unspecified"
+"Stump" = "unspecified"
+"Location Added to Clean-Up List" = "unspecified"
+"Located at Hospital" = "unspecified"
+"Reopen" = "unspecified"
+"In progress" = "in_progress"
+"Invalid Request" = "no_action"
+"Invalid Case" = "no_action"
+"GOA - Gone on Arrival" = "no_action"
+"Unfounded" = "no_action"
+"Question Answered." = "no_action"
+"Question Answered" = "no_action"
+"Canceled By Citizen" = "no_action"
+"Cancelled by Requester" = "no_action"
+"Wrong Agency" = "no_action"
+"Not Enough Information- Resubmittal Required" = "no_action"
+"Not Enough Information-Resubmittal Required" = "no_action"
+"Not Enough Information - Resubmittal Required" = "no_action"
+"Additional information requested from citizen" = "no_action"
+"Need Further Information from Resident" = "no_action"
+
+# The city closes these as ordinary requests and says what really happened only in `status`.
+[outcome_state]
+"Duplicate Request" = "duplicate"
+"Duplicate" = "duplicate"
+"Referred to Code Enforcement" = "transferred"
+"Referred to External Agency" = "transferred"
+"Referred to external agency" = "transferred"
+"Referred to Property Owner" = "transferred"
+"Referred to Risk Management" = "transferred"
+"Referred to Entergy" = "transferred"
+"Referred to Another Agency" = "transferred"
+"Referred" = "transferred"
+
+[area_aliases]
+"A" = "District A"
+"B" = "District B"
+"C" = "District C"
+"D" = "District D"
+"E" = "District E"
+
+# District outlines, for the map and for "which district am I in?". Public lines, no request data.
+[boundaries]
+name = "City of New Orleans Open Data, City Council Districts"
+url = "https://data.nola.gov/resource/d49t-wy6p.geojson"
+kind = "geojson"
+name_field = "districtid"
+name_format = "District {}"
+
+[report]
+phone = "311"
+phone_outside = "504-539-3266"
+url = "https://nola311.org/"
+checked = "2026-12-01"
+
+[services.pothole]
+types = ["Pothole"]
+[services.street-light]
+types = ["Streetlight Outage/Malfunction", "Streetlight Knocked Down/Leaning"]
+[services.missed-trash]
+types = ["Missed Trash Pick-Up"]
+[services.missed-recycling]
+types = ["MIssed Recycling Pick-Up"]
+[services.bulk-pickup]
+types = ["Request a Large Item Pick Up"]
+[services.trash-cart]
+types = ["Repair Trash Cart", "Replace Trash Cart", "Repair Recycling Cart", "Replace Recycling Cart"]
+[services.illegal-dumping]
+types = ["Illegal Dumping"]
+[services.rats]
+types = ["Rodent Complaint (Mice & Rats)"]
+[services.storm-drain]
+types = ["Catch Basin Not Draining"]
+[services.property-condition]
+types = ["Property Maintenance"]
+[services.abandoned-vehicle]
+types = ["Abandoned/Junk Vehicles"]
+[services.traffic-signal]
+types = ["Traffic Signal Malfunctioning or Damaged", "Traffic Signal Flashing", "Traffic Signal Completely Dark (Blacked Out)"]
+[services.damaged-sign]
+types = ["Street Name Sign Damaged or Missing", "Stop Sign Missing or Damaged", "Traffic or Parking Sign Damaged or Missing", "One Way Sign Missing or Damaged"]
+[services.street-repair]
+types = ["Street Subsidence (Sinking)", "Abandoned Service Cut", "Push-up/Pavement Expansion"]
+[services.sidewalk]
+types = ["Sidewalk Damaged or Missing"]
+[services.tree-maintenance]
+types = ["Tree Trim", "Dead or Dying Tree"]
+[services.fallen-tree]
+label = "Tree blocking a street or sidewalk"
+label_es = "Árbol que bloquea la calle o la acera"
+types = ["Street or Sidewalk Blocked"]
+[services.graffiti]
+types = ["Graffiti Removal"]
+[services.dead-animal]
+types = ["Dead Animal Pick Up"]

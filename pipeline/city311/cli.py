@@ -4,10 +4,12 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+
+import httpx
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import export, fetch, metrics, people, store
+from . import export, fetch, funding, metrics, people, store
 from .arcgis import SourceError
 from .config import ConfigError, list_cities, load_city
 
@@ -30,30 +32,37 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "check":
             return check(cities)
         con = store.connect(args.db)
-        results = []
+        failed = []
         for cfg in cities:
-            if args.command in ("fetch", "run"):
-                print(f"Fetching {cfg.name}...")
-                summary = fetch.fetch_city(cfg, con, full=args.full)
-                print(f"  {summary['mode']} fetch: {summary['rows_read']:,} rows read, rejected {summary['rejected'] or 'none'}")
-                if cfg.people:
-                    print(f"  {people.fetch_people(cfg, con)} areas with resident counts and outlines")
-            if args.command in ("build", "run"):
-                results.append(metrics.build(cfg, con, people=people.load_people(cfg, con), shapes=people.shapes_svg(cfg, con)))
-        # Nothing is written until every city has computed cleanly. One city's
-        # unexplained status must not leave the site half old and half new.
-        for cfg, result in zip(cities, results):
-            for path in export.write_city(result, DATA_DIR, PUBLIC_DIR):
-                print(f"  wrote {path.relative_to(ROOT)}")
-            m = result["meta"]
-            print(f"  {cfg.name}: newest request {m['newest_request']}, {m['rows_covered']:,} of {m['rows_in_window']:,} recent requests are in a covered service")
-    except (ConfigError, SourceError, metrics.UnmappedError, RuntimeError) as e:
+            # Each city stands alone: a status one city has not explained must not hold back the rest.
+            try:
+                if args.command in ("fetch", "run"):
+                    print(f"Fetching {cfg.name}...")
+                    summary = fetch.fetch_city(cfg, con, full=args.full)
+                    print(f"  {summary['mode']} fetch: {summary['rows_read']:,} rows read, rejected {summary['rejected'] or 'none'}")
+                    if cfg.people:
+                        print(f"  {people.fetch_people(cfg, con)} areas with resident counts and outlines")
+                    if cfg.boundaries:
+                        print(f"  {people.fetch_boundaries(cfg, con)} area outlines")
+                if args.command in ("build", "run"):
+                    result = metrics.build(cfg, con, people=people.load_people(cfg, con), shapes=people.shapes_svg(cfg, con))
+                    grants = funding.fetch_funding(cfg)
+                    if grants or not cfg.state or not any(s.funding for s in cfg.services):
+                        result["funding"] = grants
+                    for path in export.write_city(result, DATA_DIR, PUBLIC_DIR):
+                        print(f"  wrote {path.relative_to(ROOT)}")
+                    m = result["meta"]
+                    print(f"  {cfg.name}: newest request {m['newest_request']}, {m['rows_covered']:,} of {m['rows_in_window']:,} recent requests are in a covered service")
+            except (SourceError, metrics.UnmappedError, RuntimeError, httpx.HTTPError) as e:
+                failed.append(cfg.name)
+                print(f"\n{cfg.name} was not updated and keeps its last published figures: {e}\n", file=sys.stderr)
+        if failed:
+            print(f"Stopped with {len(failed)} city not updated: {', '.join(failed)}.", file=sys.stderr)
+            return 1
+    except ConfigError as e:
         print(f"\nStopped: {e}", file=sys.stderr)
         return 1
     return 0
-
-
-STALE_AFTER_DAYS = 3
 
 
 def check(cities) -> int:
@@ -67,7 +76,7 @@ def check(cities) -> int:
             continue
         newest = datetime.fromisoformat(json.loads(path.read_text())["newest_request"])
         age = (datetime.now(timezone.utc) - newest).days
-        ok = age <= STALE_AFTER_DAYS
+        ok = age <= cfg.stale_after_days
         stale += not ok
         print(f"{cfg.name}: newest request is {age} day(s) old. {'OK' if ok else 'STALE: the city feed may have stalled.'}")
     return 1 if stale else 0

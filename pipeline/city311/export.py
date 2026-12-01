@@ -26,8 +26,10 @@ def write_city(result: dict, data_dir: Path, public_dir: Path) -> list[Path]:
     out_dir = data_dir / city
     out_dir.mkdir(parents=True, exist_ok=True)
     written = []
-    for name in ("meta", "services", "areas", "equity", "shapes"):
+    for name in ("meta", "services", "areas", "equity", "shapes", "funding"):
         path = out_dir / f"{name}.json"
+        if name == "funding" and "funding" not in result:
+            continue  # not read this run: keep whatever was published last
         if result.get(name) is None:
             path.unlink(missing_ok=True)  # a city without this view must not keep a stale file
             continue
