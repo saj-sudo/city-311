@@ -2,6 +2,10 @@
 import Base from "../layouts/Base.astro";
 import Answer from "../components/Answer.astro";
 import AreaMap from "../components/AreaMap.astro";
+import TrendChart from "../components/TrendChart.astro";
+import OfTen from "../components/OfTen.astro";
+import Grants from "../components/Grants.astro";
+import HowToReport from "../components/HowToReport.astro";
 import { city, t, href, label, days, pct, num, areaWord, type Lang } from "../lib/data";
 interface Props { lang: Lang; id: string; service: string }
 const { lang, id, service } = Astro.props;
@@ -16,24 +20,30 @@ const rows = c.areas.filter((a) => a.services[service] && !a.services[service].s
 const scale = Math.max(...rows.map((r) => r.st.median_days ?? 0), 1);
 const months = svc.trend.filter((m) => m.n >= c.meta.min_n && m.median_days != null);
 const tmax = Math.max(...months.map((m) => m.median_days!), 1);
+const barWidth = (value: number, top: number) => `width:${(value / top) * 100}%`;
 const monthName = (m: string) => new Intl.DateTimeFormat(es ? "es-US" : "en-US", { month: "short", year: "2-digit", timeZone: "UTC" }).format(new Date(m + "-15"));
 ---
-<Base lang={lang} path={`/${id}/service/${service}/`} title={`${name}, ${c.meta.name}`}
+<Base lang={lang} path={`/${id}/service/${service}/`} city={id} title={`${name}, ${c.meta.name}`}
   description={es ? `Cuánto tarda ${c.meta.name} con: ${name.toLowerCase()}.` : `How long ${c.meta.name} takes on: ${name.toLowerCase()}.`}>
   <p class="crumbs"><a href={href(lang, `/${id}/`)}>{c.meta.name}</a></p>
-  <h1 style="margin-bottom:2rem">{name}</h1>
+  <div class="stack" style="--space:0.75rem; margin-bottom:2rem">
+    <h1>{name}</h1>
+    {(es ? svc.what_es : svc.what) && <p class="lede">{es ? svc.what_es : svc.what}</p>}
+  </div>
   <Answer st={svc.city} lang={lang} meta={c.meta} id="citywide" heading={s.citywide} />
+  {!svc.city.suppressed && <div style="margin-top:3.5rem"><OfTen st={svc.city} lang={lang} /></div>}
 
   {months.length > 2 && (
     <section class="stack" style="--space:1rem; margin-top:3.5rem">
       <h2>{es ? "Mes a mes" : "Month by month"}</h2>
-      <p class="muted">{es ? "Tiempo típico según el mes en que se hizo el reporte. Los meses recientes pueden subir a medida que cierran las solicitudes lentas." : "Typical time by the month the request was filed."}</p>
+      <p class="muted">{es ? "Tiempo típico según el mes en que se hizo el reporte. Los meses recientes pueden subir a medida que cierran las solicitudes lentas." : "Typical time by the month the request was filed. Recent months can still rise as slow requests close."}</p>
+      <TrendChart months={months} due={c.meta.has_deadlines === false ? null : svc.city.promised_days} lang={lang} />
       <div class="scroll-x">
         <table class="rows">
           <thead><tr><th scope="col">{es ? "Mes" : "Month"}</th><th scope="col" class="num">{s.typical}</th><th scope="col" class="bar-cell"><span class="visually-hidden">{s.typical}</span></th><th scope="col" class="num">{s.on_time}</th></tr></thead>
           <tbody>{months.map((m) => (
             <tr><td>{monthName(m.month)}</td><td class="num">{days(m.median_days!, lang)}</td>
-              <td class="bar-cell" aria-hidden="true"><div class="bar" style={`width:${(m.median_days! / tmax) * 100}%`}></div></td>
+              <td class="bar-cell" aria-hidden="true"><div class="bar" style={barWidth(m.median_days!, tmax)}></div></td>
               <td class="num">{m.on_time != null ? pct(m.on_time) : "—"}</td></tr>
           ))}</tbody>
         </table>
@@ -46,7 +56,7 @@ const monthName = (m: string) => new Intl.DateTimeFormat(es ? "es-US" : "en-US",
     <p class="muted">{es
       ? `Del más lento al más rápido. Solo aparecen los lugares con ${c.meta.min_n} solicitudes o más: ${rows.length} de ${c.areas.length}.`
       : `Slowest first. Only places with ${c.meta.min_n} or more requests are listed: ${rows.length} of ${c.areas.length}.`}</p>
-    {c.shapes && rows.length > 4 && <AreaMap c={c} service={service} lang={lang} base={href(lang, `/${id}/`)} />}
+    {c.shapes && rows.length > 12 && <AreaMap c={c} service={service} lang={lang} base={href(lang, `/${id}/`)} />}
     <div class="scroll-x">
       <table class="rows">
         <thead><tr><th scope="col">{areaWord(c.meta, lang)}</th><th scope="col" class="num">{s.typical}</th><th scope="col" class="bar-cell"><span class="visually-hidden">{s.typical}</span></th><th scope="col" class="num">{s.on_time}</th><th scope="col" class="num">{s.requests}</th></tr></thead>
@@ -54,7 +64,7 @@ const monthName = (m: string) => new Intl.DateTimeFormat(es ? "es-US" : "en-US",
           <tr>
             <td><a href={href(lang, `/${id}/${a.slug}/#${service}`)}>{a.name}</a></td>
             <td class="num">{st.median_days != null ? days(st.median_days, lang) : (es ? "la mayoría sigue abierta" : "most still open")}</td>
-            <td class="bar-cell" aria-hidden="true"><div class:list={["bar", { late: st.median_days == null }]} style={`width:${((st.median_days ?? scale) / scale) * 100}%`}></div></td>
+            <td class="bar-cell" aria-hidden="true"><div class:list={["bar", { late: st.median_days == null }]} style={barWidth(st.median_days ?? scale, scale)}></div></td>
             <td class="num">{st.on_time != null ? pct(st.on_time) : "—"}</td>
             <td class="num">{num(st.n, lang)}</td>
           </tr>
@@ -63,4 +73,6 @@ const monthName = (m: string) => new Intl.DateTimeFormat(es ? "es-US" : "en-US",
     </div>
     <p class="small muted">{es ? "El registro de la ciudad agrupa estos tipos: " : "City request types counted here: "}{svc.types.join("; ")}.</p>
   </section>
+  <Grants c={c} svc={svc} lang={lang} />
+  <div style="margin-top:3.5rem"><HowToReport meta={c.meta} lang={lang} /></div>
 </Base>

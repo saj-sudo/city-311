@@ -1,0 +1,13 @@
+---
+// Where one area sits in its city: every outline drawn faintly, this one filled.
+import { type City, type Lang, t } from "../lib/data";
+interface Props { c: City; slug: string; name: string; lang: Lang }
+const { c, slug, name, lang } = Astro.props;
+const shapes = c.shapes!;
+---
+<figure class="locator no-print">
+  <svg viewBox={`0 0 ${shapes.width} ${shapes.height}`} role="img" aria-label={lang === "es" ? `Mapa de ${c.meta.name} con ${name} resaltado.` : `Map of ${c.meta.name} with ${name} highlighted.`}>
+    {Object.entries(shapes.paths).map(([k, d]) => <path d={d} class={k === slug ? "here" : "there"} />)}
+  </svg>
+  <figcaption class="small muted">{t(lang).where_heading}: {name}</figcaption>
+</figure>

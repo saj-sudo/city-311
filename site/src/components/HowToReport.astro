@@ -1,0 +1,20 @@
+---
+// How to report a problem to this city: its own phone line and web portal, checked by hand.
+import { t, longDate, type Lang, type Meta } from "../lib/data";
+interface Props { meta: Meta; lang: Lang; level?: "h2" | "h3" }
+const { meta, lang, level = "h2" } = Astro.props;
+const s = t(lang);
+const r = meta.report;
+const H = level;
+---
+{r && (
+  <aside class="report stack no-print" style="--space:0.5rem">
+    <H>{s.report_heading}</H>
+    <p>
+      {r.phone && <>{s.report_call}{" "}<a href={`tel:${r.phone}`}><b>{r.phone}</b></a></>}
+      {r.phone_outside && <>{" "}{s.report_or}{" "}<a href={`tel:${r.phone_outside.replace(/[^0-9]/g, "")}`}>{r.phone_outside}</a></>}.
+    </p>
+    {r.url && <p><a href={r.url} rel="noopener">{s.report_online}</a>.</p>}
+    {r.checked && <p class="small muted">{s.report_checked(longDate(r.checked + "T12:00:00Z", lang, "UTC"))}</p>}
+  </aside>
+)}

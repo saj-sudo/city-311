@@ -51,7 +51,7 @@ const share = (k: number | undefined) => (closed ? (k ?? 0) / closed : 0);
           </>
         ) : <p class="small">{s.no_outcomes}{(st.no_action ?? 0) > 0 && ` ${pct(share(st.no_action))} ${s.o_no}.`}</p>}
         <ul class="outcome-list muted">
-          {(st.open ?? 0) > 0 && <li>{s.still_open(num(st.open!, lang), num(st.open_past_due ?? 0, lang))}</li>}
+          {(st.open ?? 0) > 0 && <li>{meta.has_deadlines === false ? s.still_open_plain(num(st.open!, lang)) : s.still_open(num(st.open!, lang), num(st.open_past_due ?? 0, lang))}</li>}
           {(st.transferred ?? 0) > 0 && <li>{s.xfer(num(st.transferred!, lang))}</li>}
           {st.duplicates > 0 && <li>{s.dups(num(st.duplicates, lang))}</li>}
         </ul>

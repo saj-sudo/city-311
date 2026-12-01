@@ -1,0 +1,18 @@
+---
+// A year of one service's typical wait in a few pixels. Decoration for the row it sits in:
+// the row's own numbers and the service page carry the figures.
+interface Props { values: (number | null)[] }
+const { values } = Astro.props;
+const known = values.filter((v): v is number => v != null);
+const top = Math.max(...known, 1);
+const W = 96, H = 26;
+const pts = values.map((v, i) => (v == null ? null : [3 + (i / Math.max(values.length - 1, 1)) * (W - 6), H - 4 - (v / top) * (H - 8)] as const));
+let d = "", pen = false;
+for (const p of pts) { if (!p) { pen = false; continue; } d += `${pen ? "L" : "M"}${p[0].toFixed(1)} ${p[1].toFixed(1)}`; pen = true; }
+const last = [...pts].reverse().find(Boolean);
+---
+{known.length > 2 && (
+  <svg class="spark" viewBox={`0 0 ${W} ${H}`} width={W} height={H} aria-hidden="true">
+    <path d={d} />{last && <circle cx={last[0]} cy={last[1]} r="2.5" />}
+  </svg>
+)}

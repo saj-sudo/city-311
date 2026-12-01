@@ -20,11 +20,30 @@ const min = all[0].meta.min_n;
     <ul>
       {all.map((c) => (
         <li><a href={c.meta.source.url}>{c.meta.source.name}</a>. {es
-          ? `Solicitud más reciente: ${longDate(c.meta.newest_request, lang)}. ${num(c.meta.rows_in_window, lang)} solicitudes en los últimos 12 meses, de las cuales ${num(c.meta.rows_covered, lang)} son de los servicios que cubrimos.`
-          : `Newest request: ${longDate(c.meta.newest_request, lang)}. ${num(c.meta.rows_in_window, lang)} requests in the last 12 months, of which ${num(c.meta.rows_covered, lang)} are in the services we cover.`}</li>
+          ? `Solicitud más reciente: ${longDate(c.meta.newest_request, lang, c.meta.timezone)}. ${num(c.meta.rows_in_window, lang)} solicitudes en los últimos 12 meses, de las cuales ${num(c.meta.rows_covered, lang)} son de los servicios que cubrimos.`
+          : `Newest request: ${longDate(c.meta.newest_request, lang, c.meta.timezone)}. ${num(c.meta.rows_in_window, lang)} requests in the last 12 months, of which ${num(c.meta.rows_covered, lang)} are in the services we cover.`}</li>
       ))}
     </ul>
-    <p>{es ? "Los datos se vuelven a leer todos los días. Si la solicitud más reciente tiene más de tres días, cada página lo dice arriba." : "The data is re-read every day. If the newest request is more than three days old, every page says so at the top."}</p>
+    <p>{es ? "Los datos se vuelven a leer todos los días. Si la solicitud más reciente de una ciudad es más antigua de lo habitual para esa ciudad (tres días en la mayoría), sus páginas lo dicen arriba." : "The data is re-read every day. If a city's newest request is older than is normal for that city (three days for most), its pages say so at the top."}</p>
+
+    <h2>{es ? "Privacidad" : "Privacy"}</h2>
+    <p>{es
+      ? "Nunca descargamos direcciones, coordenadas ni el texto que escriben los residentes. Trabajamos con una zona por solicitud (vecindario o distrito) y solo publicamos cifras de grupos de 30 solicitudes o más."
+      : "We never download street addresses, coordinates or the text residents type. We work from one area per request (a neighborhood, ward or district) and publish figures only for groups of 30 requests or more."}</p>
+    <p>{es
+      ? "La casilla «Encuentre su zona» funciona así. Buscar por nombre y «Usar mi ubicación» se resuelven en su propio dispositivo: su ubicación se compara con los límites públicos de cada zona dentro del navegador y no se envía a ningún lado. La búsqueda por dirección es distinta: su navegador envía la dirección que usted escribe al servicio de direcciones de la Oficina del Censo de EE. UU., que devuelve un punto. Este sitio no recibe esa dirección ni guarda nada."
+      : "The “Find your part of town” box works like this. Searching by name and “Use my location” are worked out on your own device: your location is compared with each area's public boundary inside the browser and is not sent anywhere. The address lookup is different: your browser sends the address you type to the US Census Bureau's address service, which answers with a point. This site does not receive that address and saves nothing."}</p>
+
+    <h2>{es ? "Ciudades sin plazo publicado" : "Cities with no published deadline"}</h2>
+    <p>{es
+      ? "No todas las ciudades publican una fecha límite por solicitud. Donde no existe, mostramos la espera y nada más: no inventamos un plazo."
+      : "Not every city publishes a due date for each request. Where none exists we show the wait and nothing else: we do not invent a deadline."}</p>
+    <ul>
+      {all.filter((c) => c.meta.has_deadlines === false).map((c) => <li>{c.meta.name}</li>)}
+    </ul>
+    <p>{es
+      ? "Algunas ciudades publican fechas sin hora; ahí las esperas se cuentan en días completos, y una solicitud cerrada el mismo día aparece como «menos de un día»."
+      : "Some cities publish dates without a time of day; there, waits are counted in whole days, and a request closed the same day shows as “under a day”."}</p>
 
     <h2>{es ? "Qué cubrimos y qué no" : "What is covered and what is not"}</h2>
     <p>{es

@@ -6,15 +6,28 @@ import fs from "node:fs";
 
 const axeSource = fs.readFileSync(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
 const BASE = process.env.BASE_URL ?? "http://localhost:4321";
-const PAGES = ["/", "/baltimore/", "/baltimore/upton/", "/baltimore/service/pothole/", "/baltimore/equity/", "/dc/", "/dc/ward-7/", "/dc/service/pothole/", "/method/", "/es/", "/es/baltimore/upton/", "/es/method/", "/404.html"];
+// A sample of every kind of page for every city, read from the data the site was built from,
+// so a new city is checked without anyone remembering to list it here.
+const DATA = new URL("../data/", import.meta.url);
+const PAGES = ["/", "/method/", "/es/", "/es/method/", "/404.html"];
+for (const id of fs.readdirSync(DATA).sort()) {
+  if (!fs.existsSync(new URL(`${id}/meta.json`, DATA))) continue;
+  const load = (f) => JSON.parse(fs.readFileSync(new URL(`${id}/${f}`, DATA), "utf8"));
+  const areas = load("areas.json").sort((a, b) => b.requests - a.requests), services = load("services.json").filter((s) => !s.city.suppressed);
+  PAGES.push(`/${id}/`, `/${id}/${areas[0].slug}/`, `/${id}/service/${services[0].slug}/`, `/es/${id}/${areas[0].slug}/`);
+  if (fs.existsSync(new URL(`${id}/equity.json`, DATA))) PAGES.push(`/${id}/equity/`);
+}
 const WIDTHS = [360, 768, 1280];
 
-const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
+const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH, args: ["--no-sandbox"] } : {});
 let problems = 0, checks = 0;
 for (const colorScheme of ["light", "dark"]) {
   for (const width of WIDTHS) {
     const ctx = await browser.newContext({ viewport: { width, height: 900 }, colorScheme });
     const page = await ctx.newPage();
+    // Nothing may be requested from another site just by opening a page. (The address lookup
+    // does so only when a visitor submits it, which this script never does.)
+    page.on("request", (req) => { if (!req.url().startsWith(BASE) && !req.url().startsWith("data:")) { console.log(`FAIL ${page.url()}: requested ${req.url()}`); problems++; } });
     for (const p of PAGES) {
       const res = await page.goto(BASE + p, { waitUntil: "networkidle" });
       checks++;

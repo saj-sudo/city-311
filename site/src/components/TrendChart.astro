@@ -1,0 +1,42 @@
+---
+// Typical wait by the month a request was filed, as a stepped line: each month is one flat step,
+// because the figure describes a whole month, not a moment. The yellow line is the city's deadline.
+import { t, days, type Lang } from "../lib/data";
+import { niceTop, linear } from "../lib/scale";
+interface Props { months: { month: string; median_days: number | null; n: number }[]; due?: number | null; lang: Lang }
+const { months, due, lang } = Astro.props;
+const s = t(lang);
+const es = lang === "es";
+const W = 640, H = 240, L = 8, R = 632, T = 22, B = 196;
+const top = niceTop(Math.max(...months.map((m) => m.median_days ?? 0), due ?? 0, 1) * 1.08);
+const y = linear(top, B, T);
+const step = (R - L) / months.length;
+const name = (m: string, long = false) => new Intl.DateTimeFormat(es ? "es-US" : "en-US", { month: long ? "long" : "short", year: long ? "numeric" : undefined, timeZone: "UTC" }).format(new Date(m + "-15"));
+const pts = months.map((m, i) => ({ ...m, x0: L + i * step, x1: L + (i + 1) * step, y: y(m.median_days!) }));
+const line = pts.map((p, i) => `${i ? "L" : "M"}${p.x0.toFixed(1)} ${p.y.toFixed(1)}L${p.x1.toFixed(1)} ${p.y.toFixed(1)}`).join("");
+const worst = pts.reduce((a, b) => (b.median_days! > a.median_days! ? b : a));
+const last = pts[pts.length - 1];
+const every = months.length > 8 ? 2 : 1;
+---
+<figure class="chart">
+  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={es
+    ? `Tiempo típico por mes. El más lento fue ${name(worst.month, true)}: ${days(worst.median_days!, lang)}. El más reciente, ${name(last.month, true)}: ${days(last.median_days!, lang)}. La tabla de abajo tiene todas las cifras.`
+    : `Typical time by month. Slowest was ${name(worst.month, true)}: ${days(worst.median_days!, lang)}. Most recent, ${name(last.month, true)}: ${days(last.median_days!, lang)}. The table below has every figure.`}>
+    {[0, 0.5, 1].map((f) => <line x1={L} x2={R} y1={y(top * f)} y2={y(top * f)} class="grid" />)}
+    <text x={L} y={y(top) - 6} class="axis">{days(top, lang)}</text>
+    {due != null && due <= top && <>
+      <line x1={L} x2={R} y1={y(due)} y2={y(due)} class="due" />
+      <text x={L + 4} y={y(due) - 7} class="axis strong">{s.k_deadline}: {days(due, lang)}</text>
+    </>}
+    <path d={line} class="series" />
+    {pts.map((p, i) => (
+      <g>
+        <rect x={p.x0} y={T} width={step} height={B - T} class="hit"><title>{name(p.month, true)}: {days(p.median_days!, lang)}</title></rect>
+        {(p === worst || p === last) && <text x={Math.min(Math.max((p.x0 + p.x1) / 2, L + 30), R - 30)} y={p.y - 9} text-anchor="middle" class="axis strong">{days(p.median_days!, lang)}</text>}
+        {i % every === 0 && <text x={(p.x0 + p.x1) / 2} y={H - 22} text-anchor="middle" class="axis">{name(p.month)}</text>}
+      </g>
+    ))}
+    <text x={L} y={H - 4} class="axis">{months[0].month.slice(0, 4)}</text>
+    <text x={R} y={H - 4} text-anchor="end" class="axis">{last.month.slice(0, 4)}</text>
+  </svg>
+</figure>

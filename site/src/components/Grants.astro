@@ -1,0 +1,23 @@
+---
+// Open state programs a city government could apply to for this kind of work, from Funding Atlas.
+import { t, longDate, type Lang, type City, type Service } from "../lib/data";
+interface Props { c: City; svc: Service; lang: Lang }
+const { c, svc, lang } = Astro.props;
+const s = t(lang);
+const rows = (svc.funding && c.funding?.by_category[svc.funding]) || [];
+---
+{rows.length > 0 && (
+  <section class="stack" style="--space:1rem; margin-top:3.5rem">
+    <h2>{s.funding_heading}</h2>
+    <p class="muted">{s.funding_lede}</p>
+    <ul class="grants">
+      {rows.slice(0, 8).map((g) => (
+        <li>
+          <a href={g.url} rel="noopener">{g.title}</a>
+          <span class="small muted">{g.agency}{g.agency ? ". " : ""}{g.status === "open" ? s.funding_open : s.funding_forecast}, {g.closes ? s.funding_closes(longDate(g.closes + "T12:00:00Z", lang, "UTC")) : s.funding_rolling}.</span>
+        </li>
+      ))}
+    </ul>
+    <p class="small muted">{lang === "es" ? "Fuente: " : "Source: "}<a href={c.funding!.source.url}>Funding Atlas</a>{lang === "es" ? `, leído el ${longDate(c.funding!.read_at, lang, "UTC")}. Compruebe cada programa en la página del organismo.` : `, read ${longDate(c.funding!.read_at, lang, "UTC")}. Check each program on the agency's own page.`}</p>
+  </section>
+)}
