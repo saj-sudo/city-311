@@ -1,6 +1,6 @@
 # city-311
 
-How long 311 fixes really take, measured against the city's own deadlines where it publishes them. Ten cities: Baltimore, Cincinnati, Cleveland, Dallas, Kansas City (MO), Nashville, New Orleans, San Antonio, Somerville (MA) and Washington, DC. Which cities were considered and why each is in or out: [`docs/sources/census.md`](docs/sources/census.md).
+How long 311 fixes really take, measured against the city's own deadlines where it publishes them. Fourteen cities: Baltimore, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Nashville, New Orleans, New York City, Pittsburgh, San Antonio, Somerville (MA) and Washington, DC. Which cities were considered and why each is in or out: [`docs/sources/census.md`](docs/sources/census.md).
 
 Two parts:
 
@@ -14,8 +14,10 @@ Two parts:
 3. **What "closed" meant.** Fixed, closed without the work, or closed with no record of what was done.
 4. **Who waits longer.** The same service compared across thirds of the city, with the limits stated on the page.
 
-5. **How to find your part of town and how to report a problem.** Name search, your location or an address finds your neighborhood, ward or district; every page links to the city's own 311 line and site.
-6. **What could pay for a fix.** Where [Funding Atlas](https://saj-sudo.github.io/funding-atlas/) covers the state, a service page lists open state programs a city government could apply for.
+5. **How old the backlog is, and whether things are getting slower.** Open requests split by how long they have waited, and a plain sentence where a service is clearly slower or faster than the same month a year ago.
+6. **Which department.** The same figures per responsible department on each city page.
+7. **How to find your part of town and how to report a problem.** Name search, your location or an address finds your neighborhood, ward or district; every page links to the city's own 311 line and site.
+8. **What could pay for a fix.** Where [Funding Atlas](https://saj-sudo.github.io/funding-atlas/) covers the state, a service page lists open state programs a city government could apply for.
 
 Findings from the first full run are in [`docs/memo.md`](docs/memo.md).
 

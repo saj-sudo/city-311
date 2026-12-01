@@ -1,0 +1,117 @@
+# Pittsburgh, Pennsylvania. Source notes: docs/sources/pittsburgh.md
+id = "pittsburgh"
+name = "Pittsburgh"
+state = "PA"
+timezone = "America/New_York"
+area_kind = "neighborhood"
+# The feed runs several days behind.
+stale_after_days = 8
+
+[source]
+kind = "ckan"
+name = "Western Pennsylvania Regional Data Center, City of Pittsburgh 311 Data"
+url = "https://data.wprdc.org/dataset/pittsburgh-311-data"
+page_size = 20000
+since_days = 400
+layers = ["https://data.wprdc.org#5202679a-d243-402e-b82a-63189995a942"]
+
+# Neighborhood outlines, for the map and for "which neighborhood am I in?". Public lines, no request data.
+[boundaries]
+name = "City of Pittsburgh, Neighborhoods (via WPRDC)"
+url = "https://data.wprdc.org/dataset/e672f13d-71c4-4a66-8f38-710e75ed80a4/resource/4af8e160-57e9-4ebf-a501-76ca1b42fc99/download/neighborhoods.geojson"
+kind = "geojson"
+name_field = "hood"
+
+[report]
+checked = "2026-12-01"
+
+# Our name = the city's column. `street`, `census_tract`, `latitude` and `longitude` are deliberately
+# absent. No due-date column and no outcome column exist.
+[fields]
+id = "case_number"
+type = "subject"
+created = "created_date_et"
+closed = "closed_date_et"
+status = "status"
+status_date = "last_modified_date_et"
+area = "neighborhood"
+agency = "case_owner"
+
+[status]
+"Closed" = "closed"
+"Canceled" = "closed"
+"Open" = "open"
+"In Progress" = "open"
+"New" = "open"
+"Closed (Duplicate)" = "duplicate"
+"Closed(Duplicate)" = "duplicate"
+"Open (Duplicate)" = "duplicate"
+"In Progress (Duplicate)" = "duplicate"
+
+[status_outcome]
+"Canceled" = "no_action"
+
+# The feed writes a census block group where a few requests have no neighborhood.
+[area_aliases]
+"Block Group 1" = ""
+"Block Group 2" = ""
+"Block Group 3" = ""
+"Block Group 4" = ""
+"Block Group 5" = ""
+
+[services.pothole]
+types = ["Potholes"]
+[services.street-light]
+types = ["Street Light Concerns"]
+[services.missed-trash]
+label = "Missed trash or recycling pickup"
+label_es = "Basura o reciclaje no recogido"
+what = ""
+what_es = ""
+types = ["Missed Pick Up"]
+[services.dirty-street]
+types = ["Litter on Public Property", "Street Cleaning/Sweeping"]
+[services.illegal-dumping]
+types = ["Illegal Dumping"]
+[services.trash-on-property]
+types = ["Weeds or Debris"]
+[services.high-grass]
+types = ["Overgrowth"]
+[services.rats]
+types = ["Rodent Control"]
+[services.water-leak]
+types = ["Water Main Break"]
+[services.storm-drain]
+label = "Catch basin, grate or sewer problem"
+label_es = "Problema con un desagüe, rejilla o alcantarilla"
+what = ""
+what_es = ""
+types = ["Catch Basins, Grates, and Sewers"]
+[services.property-condition]
+types = ["Building Maintenance Issues"]
+[services.abandoned-vehicle]
+types = ["Abandoned Vehicle (Parked on Street)"]
+[services.parking]
+types = ["Illegal Parking"]
+[services.traffic-signal]
+types = ["Traffic and Pedestrian Signal Repair"]
+[services.damaged-sign]
+types = ["Repair or Replace a Sign"]
+[services.street-repair]
+types = ["Paving Request or Concern", "Sinkhole"]
+[services.sidewalk]
+types = ["Broken Sidewalk", "Sidewalk/Curb/ADA Ramp Maintenance"]
+[services.unshoveled-sidewalk]
+label = "Snow or ice removal"
+label_es = "Retiro de nieve o hielo"
+what = ""
+what_es = ""
+types = ["Snow/Ice Removal"]
+[services.tree-maintenance]
+types = ["City Tree Maintenance"]
+[services.fallen-tree]
+types = ["Fallen Tree - Street or Sidewalk"]
+[services.graffiti]
+types = ["Graffiti in Right of Way", "Graffiti on Structure"]
+[services.dead-animal]
+types = ["Dead Animal"]

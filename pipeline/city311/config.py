@@ -57,6 +57,9 @@ class CityConfig:
     source_kind: str = "arcgis"  # which reader in readers.py talks to this city
     # Only read requests filed in the last N days. Needed where one dataset holds every year.
     since_days: int | None = None
+    # Socrata only: read the first full window this many days at a time. One huge result set gets
+    # slower with every page; many small ones do not.
+    chunk_days: int | None = None
     # The city publishes dates without a time of day, so waits are whole days.
     day_precision: bool = False
     # What sits between date and time in a Socrata text date: "T", or " " for a few portals.
@@ -67,6 +70,8 @@ class CityConfig:
     area_title_case: bool = False
     # Turn a bare district number into a name, e.g. "District {}". Aliases are applied first.
     area_format: str = ""
+    # Keep only areas named in [area_aliases]; anything else (parks, airports, "Unspecified") is no area.
+    area_strict: bool = False
     # How many days old the newest request may be before the feed is called stalled.
     stale_after_days: int = 3
     # Optional: the official boundary layer for the city's areas (map and find-my-area).
@@ -89,7 +94,7 @@ class CityConfig:
 # status_date is optional: without it every run re-reads the whole window.
 REQUIRED_FIELDS = ("id", "type", "created", "closed", "status", "area")
 AREA_KINDS = {"neighborhood", "ward", "council_district"}
-SOURCE_KINDS = {"arcgis", "socrata"}
+SOURCE_KINDS = {"arcgis", "socrata", "ckan"}
 
 
 def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
@@ -108,8 +113,8 @@ def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
     kind = src.get("kind", "arcgis")
     if kind not in SOURCE_KINDS:
         raise ConfigError(f"{path.name}: [source] kind must be one of {sorted(SOURCE_KINDS)}; got {kind!r}.")
-    if kind == "socrata" and not src.get("since_days"):
-        raise ConfigError(f"{path.name}: a Socrata source needs since_days, or the first run downloads every year the city has.")
+    if kind in ("socrata", "ckan") and not src.get("since_days"):
+        raise ConfigError(f"{path.name}: a Socrata or CKAN source needs since_days, or the first run downloads every year the city has.")
     bad = {k: v for k, v in raw["status"].items() if v not in STATES}
     if bad:
         raise ConfigError(f"{path.name}: [status] values must be one of {sorted(STATES)}; got {bad}.")
@@ -167,11 +172,13 @@ def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
         state=raw.get("state", ""),
         source_kind=kind,
         since_days=int(src["since_days"]) if src.get("since_days") else None,
+        chunk_days=int(src["chunk_days"]) if src.get("chunk_days") else None,
         day_precision=bool(src.get("day_precision", False)),
         date_sep=src.get("date_sep", "T"),
         closed_fallback=bool(src.get("closed_fallback", False)),
         area_title_case=bool(raw.get("area_title_case", False)),
         area_format=raw.get("area_format", ""),
+        area_strict=bool(raw.get("area_strict", False)),
         stale_after_days=int(raw.get("stale_after_days", 3)),
         boundaries=dict(raw.get("boundaries", {})),
         report=dict(raw.get("report", {})),

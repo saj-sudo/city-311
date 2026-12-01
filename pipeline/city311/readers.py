@@ -11,14 +11,16 @@ from typing import Any
 
 import httpx
 
-from . import arcgis, socrata
+from . import arcgis, ckan, socrata
 from .config import CityConfig
-from .times import local_text, utc_text
+import time
+
+from .times import DAY_MS, local_text, utc_text
 from zoneinfo import ZoneInfo
 
 
 def make_client(cfg: CityConfig) -> httpx.Client:
-    return socrata.make_client() if cfg.source_kind == "socrata" else arcgis.make_client()
+    return {"socrata": socrata.make_client, "ckan": ckan.make_client}.get(cfg.source_kind, arcgis.make_client)()
 
 
 def _col(cfg: CityConfig, name: str) -> str:
@@ -32,6 +34,8 @@ def _all(parts: list[str]) -> str:
 
 def _since(cfg: CityConfig, column: str, ms: int) -> str:
     column = _col(cfg, column)
+    if cfg.source_kind == "ckan":
+        return f"\"{column}\" >= '{local_text(ms, ZoneInfo(cfg.timezone), cfg.date_sep)}'"
     if cfg.source_kind == "socrata":
         return f"{column} >= '{local_text(ms, ZoneInfo(cfg.timezone), cfg.date_sep)}'"
     return f"{column} >= TIMESTAMP '{utc_text(ms)}'"
@@ -59,7 +63,19 @@ def iter_rows(
     fields = sorted(set(f.values()))
     if cfg.source_kind == "socrata":
         fields = [f"{cfg.computed[c]} as {c}" if c in cfg.computed else c for c in fields]
+        if cfg.chunk_days and created_since_ms is not None and changed_since_ms is None:
+            # A first full read of a very large dataset, taken a slice of days at a time.
+            step = cfg.chunk_days * DAY_MS
+            start, end = created_since_ms, int(time.time() * 1000) + DAY_MS
+            while start < end:
+                stop = min(start + step, end)
+                window = _all([cfg.where, _since(cfg, f["created"], start), _since(cfg, f["created"], stop).replace(" >= ", " < ", 1)])
+                yield from socrata.iter_rows(client, layer, out_fields=fields, where=window, page_size=cfg.page_size)
+                start = stop
+            return
         yield from socrata.iter_rows(client, layer, out_fields=fields, where=_all(parts), page_size=cfg.page_size)
+    elif cfg.source_kind == "ckan":
+        yield from ckan.iter_rows(client, layer, out_fields=fields, where=_all(parts), page_size=cfg.page_size)
     else:
         yield from arcgis.iter_rows(
             client, layer, oid_field=arcgis.oid_field(client, layer), out_fields=fields,
@@ -71,7 +87,10 @@ def count_rows(client: httpx.Client, cfg: CityConfig, layer: str, *, type_value:
     """How many requests of one type the city itself says were filed in a span."""
     f = cfg.fields
     quoted = type_value.replace("'", "''")
-    where = _all([cfg.where, f"{_col(cfg, f['type'])} = '{quoted}'", _since(cfg, f["created"], created_from_ms), _until(cfg, f["created"], created_to_ms)])
+    type_col = f"\"{f['type']}\"" if cfg.source_kind == "ckan" else _col(cfg, f["type"])
+    where = _all([cfg.where, f"{type_col} = '{quoted}'", _since(cfg, f["created"], created_from_ms), _until(cfg, f["created"], created_to_ms)])
     if cfg.source_kind == "socrata":
         return socrata.count_rows(client, layer, where)
+    if cfg.source_kind == "ckan":
+        return ckan.count_rows(client, layer, where)
     return arcgis.count_rows(client, layer, where)

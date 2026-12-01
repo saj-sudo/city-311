@@ -28,6 +28,10 @@ show the wait and no deadline score.
 | Dallas, TX | Socrata `d7e7-envw` | 458,807 | council district (14) | yes, 73% of rows | yes (49 values) | **In** |
 | Louisville, KY | ArcGIS `LouisvilleMetro`, one layer per year | 175,303 in 2026 | council district (26) | no | no | **Out, after a full read.** The close date equals the filing date on 99% of closed street requests (38,967 of 39,493) and on essentially all closed street light, traffic signal and sidewalk requests. That is a ticket being passed on, not a repair, so a "fix time" from this feed would be false. Dates also carry no time of day, and the types are very broad ("Streets", "Trees"). |
 | Nashville, TN | ArcGIS `NashvilleOpenData` `hubNashville_(311)_Service_Requests_1` | 249,397 in 2026 | council district (35) | no | cancelled only | **In** |
+| Detroit, MI | ArcGIS `improve_detroit` (City of Detroit organisation) | 98,526 | neighborhood (205) | no | "Archived" only | **In** |
+| Pittsburgh, PA | CKAN (WPRDC) resource `5202679a…` | 107,559 | neighborhood (90) | no | no | **In** |
+| Chicago, IL | Socrata `v6vf-nfxy` | 2,265,450 (under half are requests for a fix) | community area (77) | no | cancelled only | **In** |
+| New York, NY | Socrata `erm2-nwe9` | about 3.7 million a year (five agencies read) | community district (59) | on almost no rows | not read yet | **In**, waits only |
 | Oakland, CA | Socrata `quth-gb8e` | 116,141 | council district | no | no | **Out.** 18,510 requests are marked CANCEL with no date of any kind, and no column records when a status changed, so one request in six cannot be timed or set aside honestly. |
 | Norfolk, VA | Socrata `nbyu-xjez` | not counted | none | no | no | **Out.** No area column and no close date. |
 | Honolulu, HI | Socrata `jdy7-ftwe` | not counted | none | no | no | **Out.** No licence stated, no close date, and the only place column is the street. |
@@ -41,7 +45,11 @@ show the wait and no deadline score.
 | Montgomery County, MD | Socrata `5diu-yj9e` | not counted | none | no | no | **Out.** No area column, no close date, no licence stated. |
 | Prince George's County, MD | Socrata `8nyi-qgn7` | not counted | none | no | no | **Out.** No close date; last updated 2026-11-17. |
 | Baton Rouge, LA (ArcGIS copy) | ArcGIS `EBRGIS` | not counted | none | no | no | **Out.** Same gap as its Socrata copy: no area column. |
-| Chicago, IL | Socrata `v6vf-nfxy` | not counted | community area (77) and ward | no | no | **Not added.** The data would pass, but Chicago already has strong public 311 tools; smaller cities come first. |
+| Houston, TX | City ArcGIS server, `HOUSTON311_RECENT_SR_SNOW` | 40,981 | council district, super neighborhood | yes | no | **Out.** The only live layer holds a subset: about 41,000 requests in 13 months for a city of 2.3 million. An archive layer exists but is not current. |
+| Boston, MA | CKAN, "311 Service Requests - NEW SYSTEM" | 99,986 since August 2025 | neighborhood | yes, with an on-time flag | closure reason | **Not yet.** The city is moving between two systems and requests are split across them, so either feed alone undercounts. Best candidate once the move finishes. |
+| Philadelphia, PA | Carto `public_cases_fc` | not counted | none (zip code and coordinates only) | yes | no | **Out.** No area the city assigned. |
+| Sacramento, CA | ArcGIS `Publisher_SacCity` | | | | | **Not found.** The published layers stop in 2020. |
+| Minneapolis, MN | | | | | | **Not found.** |
 | Buffalo, NY; Memphis, TN; Chattanooga, TN | catalog search | | | | | **Not found** on the Socrata catalog. They may publish elsewhere; not yet looked for. |
 | Detroit, MI | not probed | | | | | **Open question.** Its feed may originate from SeeClickFix; check it is the city's own publication first. |
 
@@ -67,6 +75,10 @@ Area outlines (for the maps and for "which area am I in?") come from each city's
 | San Antonio | Redistricted Council Districts 2022 (ArcGIS, same account) | in use |
 | Dallas | Council Districts (Socrata `vda9-h28y`) | in use |
 | Nashville | Council Districts (Current) (ArcGIS, same account) | in use |
+| Detroit | Current City of Detroit Neighborhoods (ArcGIS, same organisation) | in use |
+| Chicago | Boundaries - Community Areas (Socrata `igwz-8jzy`) | in use |
+| New York | Community Districts (Socrata `5crt-au7u`) | in use |
+| Pittsburgh | Neighborhoods (CKAN, WPRDC, published by the City of Pittsburgh) | in use |
 | Cincinnati | Community Council Boundaries (CAGIS) | **not in use.** The catalog entry points at a CAGIS page, and the one ArcGIS service found by search could not be tied to the city or to CAGIS. Also, the 311 feed uses joint names such as "Hyde Park - Oakley" that no single outline matches. |
 | Somerville | Wards (a zipped shapefile from 2017) | **not in use.** Reading it needs a shapefile and projection library this pipeline does not carry. |
 

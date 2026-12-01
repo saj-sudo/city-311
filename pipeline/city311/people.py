@@ -28,6 +28,8 @@ def fetch_people(cfg: CityConfig, con: sqlite3.Connection, client: httpx.Client 
     if not cfg.people:
         return 0
     con.executescript(SCHEMA)
+    if cfg.people.get("kind") == "table":
+        return fetch_people_table(cfg, con, client)
     own = client is None
     client = client or arcgis.make_client()
     p = cfg.people
@@ -56,6 +58,41 @@ def fetch_people(cfg: CityConfig, con: sqlite3.Connection, client: httpx.Client 
         con.execute("INSERT OR REPLACE INTO area_people VALUES (?, ?, ?)", (cfg.id, name, json.dumps(counts)))
         rings = (feat.get("geometry") or {}).get("rings") or []
         con.execute("INSERT OR REPLACE INTO area_shapes VALUES (?, ?, ?)", (cfg.id, name, json.dumps(rings)))
+        n += 1
+    con.commit()
+    return n
+
+
+def fetch_people_table(cfg: CityConfig, con: sqlite3.Connection, client: httpx.Client | None = None) -> int:
+    """Resident counts from a plain table the city publishes (one row per area), with no outlines.
+
+    Area names are matched without regard to capitals, because the census table and the request
+    feed rarely agree on them. An area the table does not name simply has no counts.
+    """
+    p = cfg.people
+    own = client is None
+    client = client or arcgis.make_client()
+    try:
+        r = client.get(p["url"], params=p.get("params", {}))
+        r.raise_for_status()
+        rows = r.json()
+    finally:
+        if own:
+            client.close()
+    plain = lambda text: "".join(ch for ch in str(text).upper() if ch.isalnum())  # "O'Hare" and "OHARE" are one place
+    known = {plain(name): name for name in cfg.area_aliases.values() if name}
+    n = 0
+    for row in rows:
+        name = known.get(plain(row.get(p["name_field"], "")))
+        if not name:
+            continue
+        counts = {}
+        for ours, theirs in p["counts"].items():
+            try:
+                counts[ours] = round(float(row[theirs]))
+            except (KeyError, TypeError, ValueError):
+                counts[ours] = None
+        con.execute("INSERT OR REPLACE INTO area_people VALUES (?, ?, ?)", (cfg.id, name, json.dumps(counts)))
         n += 1
     con.commit()
     return n
@@ -104,7 +141,9 @@ def fetch_boundaries(cfg: CityConfig, con: sqlite3.Connection, client: httpx.Cli
         raw = props.get(b["name_field"])
         if raw is None or not geom.get("coordinates"):
             continue
-        name = b.get("name_format", "{}").format(" ".join(str(raw).split()))
+        key = " ".join(str(raw).split())
+        # A layer that names areas by number is matched to the feed through the same aliases.
+        name = cfg.area_aliases.get(key) or b.get("name_format", "{}").format(key)
         polys = geom["coordinates"] if geom["type"] == "MultiPolygon" else [geom["coordinates"]]
         rings = [[[round(x, 5), round(y, 5)] for x, y, *_ in _thin(ring)] for poly in polys for ring in poly]
         con.execute("INSERT OR REPLACE INTO area_shapes VALUES (?, ?, ?)", (cfg.id, name, json.dumps(rings)))

@@ -8,13 +8,13 @@ const s = t(lang);
 const r = meta.report;
 const H = level;
 ---
-{r && (
+{r && (r.phone || r.url) && (
   <aside class="report stack no-print" style="--space:0.5rem">
     <H>{s.report_heading}</H>
     {st && !st.suppressed && st.median_days != null && <p><b>{s.expect(days(st.median_days, lang))}</b>{st.p90_days != null && <> {s.expect_slow(days(st.p90_days, lang))}</>}</p>}
     <p>
       {r.phone && <>{s.report_call}{" "}<a href={`tel:${r.phone}`}><b>{r.phone}</b></a></>}
-      {r.phone_outside && <>{" "}{s.report_or}{" "}<a href={`tel:${r.phone_outside.replace(/[^0-9]/g, "")}`}>{r.phone_outside}</a></>}.
+      {r.phone_outside && <>{" "}{s.report_or}{" "}<a href={`tel:${r.phone_outside.replace(/[^0-9]/g, "")}`}>{r.phone_outside}</a></>}{r.phone && "."}
     </p>
     {r.url && <p><a href={r.url} rel="noopener">{s.report_online}</a>.</p>}
     {r.checked && <p class="small muted">{s.report_checked(longDate(r.checked + "T12:00:00Z", lang, "UTC"))}</p>}

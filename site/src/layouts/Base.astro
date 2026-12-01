@@ -6,7 +6,7 @@ import { cities, byState, t, href, longDate, ageDays, isStale, num, type Lang } 
 interface Props { lang: Lang; title: string; description: string; path: string; city?: string; }
 const { lang, title, description, path, city } = Astro.props;
 const es = lang === "es";
-const STATE_NAMES: Record<string, string> = { DC: "District of Columbia", LA: "Louisiana", MA: "Massachusetts", MD: "Maryland", MO: "Missouri", OH: "Ohio", TN: "Tennessee", TX: "Texas" };
+const STATE_NAMES: Record<string, string> = { DC: "District of Columbia", IL: "Illinois", MI: "Michigan", NY: "New York", PA: "Pennsylvania", LA: "Louisiana", MA: "Massachusetts", MD: "Maryland", MO: "Missouri", OH: "Ohio", TN: "Tennessee", TX: "Texas" };
 const site = import.meta.env.SITE_URL as string | undefined;
 const s = t(lang);
 const other: Lang = lang === "es" ? "en" : "es";

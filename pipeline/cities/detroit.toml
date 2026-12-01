@@ -1,0 +1,98 @@
+# Detroit, Michigan. Source notes: docs/sources/detroit.md
+id = "detroit"
+name = "Detroit"
+state = "MI"
+timezone = "America/Detroit"
+area_kind = "neighborhood"
+
+[source]
+name = "City of Detroit Open Data, Improve Detroit Issues"
+url = "https://data.detroitmi.gov/"
+page_size = 1000
+# One layer holds every request since 2014; only the window is read.
+since_days = 400
+# "Archived" requests mostly carry no close date; their last update stands in.
+closed_fallback = true
+layers = ["https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/improve_detroit/FeatureServer/0"]
+
+# Neighborhood outlines, for the map and for "which neighborhood am I in?". Public lines, no request data.
+[boundaries]
+name = "City of Detroit Open Data, Current City of Detroit Neighborhoods"
+url = "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/Current_City_of_Detroit_Neighborhoods/FeatureServer/0"
+name_field = "nhood_name"
+
+# The city's reporting page refused an automated check, so nothing is listed until a person confirms it.
+[report]
+checked = "2026-12-01"
+
+# Our name = the city's column. `address`, `issue_url`, the street parts, `zip_code` and the
+# coordinates are deliberately absent. No due-date column and no outcome column exist.
+[fields]
+id = "issue_id"
+type = "request_type"
+created = "created_at"
+closed = "closed_at"
+status = "status"
+status_date = "updated_at"
+area = "neighborhood"
+
+[status]
+"Closed" = "closed"
+"Archived" = "closed"
+"Open" = "open"
+"Acknowledged" = "open"
+
+# "Archived" is the city setting a request aside. It is counted as closed without the work.
+[status_outcome]
+"Archived" = "no_action"
+
+[services.pothole]
+types = ["Potholes"]
+[services.street-light]
+types = ["Street Light Out", "Street Light Pole Down"]
+[services.missed-trash]
+label = "Curbside trash problem"
+label_es = "Problema con la basura en la acera"
+what = ""
+what_es = ""
+types = ["Curbside Solid Waste Issue"]
+[services.illegal-dumping]
+types = ["Illegal Dump Sites"]
+[services.high-grass]
+types = ["Tall Grass and Weeds"]
+[services.rats]
+types = ["Rodent Extermination"]
+[services.water-leak]
+label = "Water main break or leak, investigated"
+label_es = "Rotura o fuga de agua, investigada"
+what = "The city closes these when a crew has looked, which is not always when the leak is repaired."
+what_es = "La ciudad las cierra cuando una cuadrilla ha ido a ver, que no siempre es cuando se repara la fuga."
+types = ["Investigate Water Main Break", "Investigate Service Leak"]
+[services.sewer-in-basement]
+label = "Water in basement"
+label_es = "Agua en el sótano"
+what = ""
+what_es = ""
+types = ["Water In Basement Investigation"]
+[services.storm-drain]
+label = "Blocked catch basin, investigated"
+label_es = "Desagüe tapado, investigado"
+what = "The city closes these when a crew has looked, which is not always when the basin is cleared."
+what_es = "La ciudad las cierra cuando una cuadrilla ha ido a ver, que no siempre es cuando se destapa el desagüe."
+types = ["Investigate Blocked Basin Street", "Investigate Blocked Basin Alley"]
+[services.abandoned-vehicle]
+types = ["Abandoned Vehicle - On Street"]
+[services.traffic-signal]
+types = ["Traffic Signal Issue"]
+[services.damaged-sign]
+types = ["Traffic Sign Issue"]
+[services.tree-maintenance]
+label = "Tree problem"
+label_es = "Problema con un árbol"
+what = ""
+what_es = ""
+types = ["Tree Issue"]
+[services.graffiti]
+types = ["Graffiti Abatement"]
+[services.dead-animal]
+types = ["Dead Animal Removal"]

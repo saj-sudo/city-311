@@ -19,6 +19,9 @@ from . import readers, store
 from .config import CityConfig
 from .times import DAY_MS, start_of_day, to_ms as _to_ms
 
+# The status written for a request the city's own duplicate column flags. City files map it to "duplicate".
+DUPLICATE_STATUS = "(flagged duplicate)"
+
 # Re-read this much before our newest status change, in case edits landed late.
 OVERLAP_MS = 3 * 24 * 3600 * 1000
 
@@ -51,6 +54,9 @@ def normalize(cfg: CityConfig, attrs: dict[str, Any]) -> tuple[dict | None, str 
         return None, "no created date"
     closed = when("closed")
     status = clean(attrs.get(f["status"]))
+    if "duplicate" in f and str(attrs.get(f["duplicate"])).strip().lower() in ("true", "1", "yes", "y"):
+        # The city flags duplicates in a column of their own, whatever the status says.
+        status = DUPLICATE_STATUS
     if closed is None and cfg.closed_fallback and cfg.status.get(status or "") == "closed":
         closed = when("status_date")
     if closed is not None and closed < created:
@@ -59,6 +65,8 @@ def normalize(cfg: CityConfig, attrs: dict[str, Any]) -> tuple[dict | None, str 
     if area:
         if area in cfg.area_aliases:
             area = cfg.area_aliases[area] or None  # an alias of "" means "this is not a place"
+        elif cfg.area_strict:
+            area = None
         elif cfg.area_title_case:
             area = area.title()
         elif cfg.area_format:

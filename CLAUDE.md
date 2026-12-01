@@ -8,7 +8,9 @@ were looked at and why each is in or out.
 
 ## Rules that must not be broken
 
-- **Never request addresses, coordinates or resident-entered text** from a city. Each request carries one
+- **Never request addresses, coordinates or resident-entered text** from a city. Text an agency writes about
+  its own work from set phrases (New York's `resolution_description`) is not resident text and may be read,
+  but only named explicitly in the test's allow list. Each request carries one
   area the city assigned (neighborhood, ward, council district) and that is all. A test checks every
   city file by pattern (`pipeline/tests/test_cities.py`).
 - **Never publish a group under 30 requests** (`metrics.MIN_N`). The site says "not enough to say".
@@ -19,6 +21,10 @@ were looked at and why each is in or out.
   dropped for this: 99% of its street requests "closed" on the day they were filed.
 - **A refusal is a refusal.** If a city's web page answers 403, do not retry with a different identity. Leave the
   detail out and list it for a hand check.
+- **A caution belongs on the page.** If a figure needs a caveat to be read honestly, put it in the city file's
+  `[notes]`, not only in the source note. A noted figure is never used as a home page headline.
+- **Say nothing about a city's own tools that has not been seen.** Chicago's and New York's 311 sites could not
+  be read from the build environment; their source notes say so.
 - **Nothing is invented.** A city with no due date gets no deadline score. An outcome is "fixed" only when
   the city's own words say the work was done. A phone number or link goes in `[report]` only after it
   was seen on the city's own page.
@@ -37,7 +43,7 @@ uv run city311 run [city ...]        # fetch + build; a failed city keeps its la
 uv run city311 build                 # recompute from the local database, no downloads
 uv run python scripts/verify.py      # published figures against each city's server
 uv run python scripts/probe_city.py <domain> <dataset> [--created col --type col --check ... --values ...]
-uv run python scripts/probe_city.py arcgis <layer URL> [same options]
+uv run python scripts/probe_city.py arcgis <layer URL> [same options]   # CKAN portals: query datastore_search_sql by hand
 
 cd site && npm ci && npm run check && npm run build && npx astro preview
 node scripts/a11y.mjs                # axe, sideways scroll, no off-origin request; all cities
@@ -50,8 +56,8 @@ In the Claude Code cloud container the project's Playwright has no browser of it
 ## Adding a city
 
 1. Probe it and add a row to `docs/sources/census.md`, pass or fail, with the reason.
-2. `pipeline/cities/<id>.toml`: source (`kind = "arcgis"` or `"socrata"`), `[fields]`, `[status]`, optional
-   `[outcome]`, `[outcome_state]`, `[status_outcome]`, `[area_aliases]`, `[boundaries]`, `[report]`, and
+2. `pipeline/cities/<id>.toml`: source (`kind = "arcgis"`, `"socrata"` or `"ckan"`), `[fields]`, `[status]`, optional
+   `[outcome]`, `[outcome_state]`, `[status_outcome]`, `[area_aliases]`, `[boundaries]`, `[people]`, `[report]`, `[notes]`, and
    `[services.<slug>]` listing the city's request types. Labels come from `pipeline/services.toml`.
 3. `docs/sources/<id>.md` (fields used, never requested, caveats found), a recorded real page in
    `pipeline/tests/fixtures/<id>_page.json`, a row in `NOTICE.md`.
@@ -61,7 +67,7 @@ In the Claude Code cloud container the project's Playwright has no browser of it
 ## Shape of the code
 
 - `config.py` loads a city file. `readers.py` is the one seam between `fetch.py` / `verify.py` and the
-  portals (`arcgis.py`, `socrata.py`). `times.py` turns the cities' dates into UTC milliseconds using the
+  portals (`arcgis.py`, `socrata.py`, `ckan.py`). `times.py` turns the cities' dates into UTC milliseconds using the
   city's own clock. `metrics.py` computes everything (Kaplan-Meier in `survival.py`). `people.py` reads
   boundary layers and writes map outlines plus the projection a browser needs to place a point.
   `funding.py` reads Funding Atlas. `export.py` writes the site's JSON and CSV.

@@ -1,0 +1,226 @@
+# Chicago, Illinois. Source notes: docs/sources/chicago.md
+id = "chicago"
+name = "Chicago"
+state = "IL"
+timezone = "America/Chicago"
+# Chicago's 77 community areas: the city's own long-standing neighborhood units.
+area_kind = "neighborhood"
+
+[source]
+kind = "socrata"
+name = "Chicago Data Portal, 311 Service Requests"
+url = "https://data.cityofchicago.org/d/v6vf-nfxy"
+page_size = 50000
+since_days = 400
+chunk_days = 7
+# More than half the feed is information-only calls and aircraft noise complaints. Neither is a
+# request waiting on a fix, so they are not downloaded.
+where = "owner_department not in ('311 City Services', 'Aviation')"
+layers = ["https://data.cityofchicago.org/resource/v6vf-nfxy.json"]
+
+# Community area outlines, for the map and for "which area am I in?". Public lines, no request data.
+[boundaries]
+name = "Chicago Data Portal, Boundaries - Community Areas"
+url = "https://data.cityofchicago.org/resource/igwz-8jzy.geojson"
+kind = "geojson"
+name_field = "area_numbe"
+
+# Resident counts per community area, from the city's own table of American Community Survey
+# figures. It has no count of renters, so that comparison is not made for Chicago.
+[people]
+kind = "table"
+name = "Chicago Data Portal, ACS 5 Year Data by Community Area (2023)"
+url = "https://data.cityofchicago.org/resource/t68z-cikk.json"
+name_field = "community_area"
+[people.params]
+"$where" = "acs_year = '2023'"
+"$limit" = "200"
+[people.counts]
+residents = "total_population"
+black = "black_or_african_american"
+hispanic = "hispanic_or_latino"
+white = "white_not_hispanic_or_latino"
+
+[report]
+phone = "311"
+url = "https://311.chicago.gov/"
+checked = "2026-12-01"
+
+# Our name = the city's column. The address, street parts, zip code and coordinates are
+# deliberately absent. No due-date column and no outcome column exist.
+[fields]
+id = "sr_number"
+type = "sr_type"
+created = "created_date"
+closed = "closed_date"
+status = "status"
+status_date = "last_modified_date"
+area = "community_area"
+agency = "owner_department"
+duplicate = "duplicate"
+
+[status]
+"Completed" = "closed"
+"Canceled" = "closed"
+"Open" = "open"
+"(flagged duplicate)" = "duplicate"
+
+[status_outcome]
+"Canceled" = "no_action"
+
+# The feed gives the community area as a number; names are from the city's boundary dataset.
+[area_aliases]
+"1" = "Rogers Park"
+"2" = "West Ridge"
+"3" = "Uptown"
+"4" = "Lincoln Square"
+"5" = "North Center"
+"6" = "Lake View"
+"7" = "Lincoln Park"
+"8" = "Near North Side"
+"9" = "Edison Park"
+"10" = "Norwood Park"
+"11" = "Jefferson Park"
+"12" = "Forest Glen"
+"13" = "North Park"
+"14" = "Albany Park"
+"15" = "Portage Park"
+"16" = "Irving Park"
+"17" = "Dunning"
+"18" = "Montclare"
+"19" = "Belmont Cragin"
+"20" = "Hermosa"
+"21" = "Avondale"
+"22" = "Logan Square"
+"23" = "Humboldt Park"
+"24" = "West Town"
+"25" = "Austin"
+"26" = "West Garfield Park"
+"27" = "East Garfield Park"
+"28" = "Near West Side"
+"29" = "North Lawndale"
+"30" = "South Lawndale"
+"31" = "Lower West Side"
+"32" = "Loop"
+"33" = "Near South Side"
+"34" = "Armour Square"
+"35" = "Douglas"
+"36" = "Oakland"
+"37" = "Fuller Park"
+"38" = "Grand Boulevard"
+"39" = "Kenwood"
+"40" = "Washington Park"
+"41" = "Hyde Park"
+"42" = "Woodlawn"
+"43" = "South Shore"
+"44" = "Chatham"
+"45" = "Avalon Park"
+"46" = "South Chicago"
+"47" = "Burnside"
+"48" = "Calumet Heights"
+"49" = "Roseland"
+"50" = "Pullman"
+"51" = "South Deering"
+"52" = "East Side"
+"53" = "West Pullman"
+"54" = "Riverdale"
+"55" = "Hegewisch"
+"56" = "Garfield Ridge"
+"57" = "Archer Heights"
+"58" = "Brighton Park"
+"59" = "McKinley Park"
+"60" = "Bridgeport"
+"61" = "New City"
+"62" = "West Elsdon"
+"63" = "Gage Park"
+"64" = "Clearing"
+"65" = "West Lawn"
+"66" = "Chicago Lawn"
+"67" = "West Englewood"
+"68" = "Englewood"
+"69" = "Greater Grand Crossing"
+"70" = "Ashburn"
+"71" = "Auburn Gresham"
+"72" = "Beverly"
+"73" = "Washington Heights"
+"74" = "Mount Greenwood"
+"75" = "Morgan Park"
+"76" = "O'Hare"
+"77" = "Edgewater"
+
+[services.pothole]
+types = ["Pothole in Street Complaint"]
+[services.street-light]
+types = ["Street Light Out Complaint", "Street Light Pole Damage Complaint"]
+[services.missed-trash]
+types = ["Missed Garbage Pick-Up Complaint"]
+[services.yard-waste]
+label = "Yard waste pickup"
+label_es = "Recogida de residuos de jardín"
+what = ""
+what_es = ""
+types = ["Yard Waste Pick-Up Request"]
+[services.trash-cart]
+types = ["Garbage Cart Maintenance", "Blue Recycling Cart"]
+[services.dirty-alley]
+label = "Alley pothole"
+label_es = "Bache en un callejón"
+what = ""
+what_es = ""
+types = ["Alley Pothole Complaint"]
+[services.dirty-street]
+label = "Street cleaning request"
+label_es = "Solicitud de limpieza de calle"
+what = ""
+what_es = ""
+types = ["Street Cleaning Request"]
+[services.illegal-dumping]
+types = ["Fly Dumping Complaint"]
+[services.high-grass]
+types = ["Weed Removal Request"]
+[services.rats]
+types = ["Rodent Baiting/Rat Complaint"]
+[services.water-leak]
+types = ["Check for Leak", "Water On Street Complaint"]
+[services.no-water]
+types = ["No Water Complaint"]
+[services.sewer-in-basement]
+label = "Water in basement"
+label_es = "Agua en el sótano"
+what = ""
+what_es = ""
+types = ["Water in Basement Complaint"]
+[services.storm-drain]
+label = "Sewer cleaning"
+label_es = "Limpieza de alcantarilla"
+what = ""
+what_es = ""
+types = ["Sewer Cleaning Inspection Request"]
+[services.vacant-building]
+types = ["Vacant/Abandoned Building Complaint"]
+[services.property-condition]
+types = ["Building Violation"]
+[services.abandoned-vehicle]
+types = ["Abandoned Vehicle Complaint"]
+[services.traffic-signal]
+types = ["Traffic Signal Out Complaint"]
+[services.damaged-sign]
+types = ["Sign Repair Request - All Other Signs", "Sign Repair Request - Stop Sign", "Sign Repair Request - One Way Sign", "Sign Repair Request - Do Not Enter Sign"]
+[services.sidewalk]
+label = "Sidewalk inspection"
+label_es = "Inspección de acera"
+what = ""
+what_es = ""
+types = ["Sidewalk Inspection Request"]
+[services.tree-maintenance]
+label = "Tree removal inspection"
+label_es = "Inspección para retirar un árbol"
+what = ""
+what_es = ""
+types = ["Tree Removal Inspection"]
+[services.fallen-tree]
+types = ["Tree Emergency", "Tree Debris Clean-Up Request"]
+[services.graffiti]
+types = ["Graffiti Removal Request"]
+[services.dead-animal]
+types = ["Dead Animal Pick-Up Request"]

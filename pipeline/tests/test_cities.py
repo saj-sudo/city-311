@@ -22,7 +22,8 @@ HARMLESS = {"date_created", "date_closed", "date_modified", "date_status_change"
             "CreatedDate", "StatusDate", "SERVICECODEDESCRIPTION", "RESOLUTIONDATE",
             "requested_datetime", "updated_datetime", "closed_date", "target_date", "status_description", "created_date",
             "update_date", "overall_service_request_due_date", "OpenedDateTime", "ClosedDateTime", "SLADate",
-            "Date_Time_Opened", "Date_Time_Closed",
+            "Date_Time_Opened", "Date_Time_Closed", "created_at", "updated_at", "closed_at",
+            "created_date_et", "closed_date_et", "last_modified_date_et", "last_modified_date", "resolution_action_updated_date", "descriptor",
             # New Orleans's name for the council district letter (A to E) of the request, not an address.
             "address_councildis"}
 
@@ -41,7 +42,9 @@ def test_no_city_file_asks_for_an_address_coordinates_or_free_text(city):
 def test_every_city_names_its_state_and_uses_the_shared_services(city):
     cfg = load_city(city)
     # A link is listed only once it has been seen on the city's own page, so it may be absent.
-    assert len(cfg.state) == 2 and cfg.report.get("phone") and cfg.report.get("url", "https://").startswith("https://")
+    # A number or link is listed only once it has been seen on the city's own page, so either may be absent;
+    # the date of the last look is always recorded.
+    assert len(cfg.state) == 2 and cfg.report.get("checked") and cfg.report.get("url", "https://").startswith("https://")
     for s in cfg.services:
         assert s.label and s.label_es, f"{city}: {s.slug} has no label in both languages"
         assert s.slug in shared_services(), f"{city}: {s.slug} is not in pipeline/services.toml"
@@ -226,3 +229,14 @@ def test_departments_are_summarized_only_when_there_is_more_than_one():
     reqs += [metrics.Req("rats", "A", 0, None, 5 * metrics.DAY_MS, "closed", "fixed", "Tiny") for _ in range(3)]
     rows = metrics.by_agency(reqs, 10 * metrics.DAY_MS)
     assert [(r["name"], r["n"], r["services"]) for r in rows] == [("Streets", 40, 1), ("Health", 31, 1)] and "done_by" not in rows[0]
+
+
+def test_a_very_large_socrata_city_is_first_read_a_week_at_a_time():
+    cfg = load_city("chicago")
+    client, calls = fake_portal([])
+    now = int(__import__("time").time() * 1000)
+    list(readers.iter_rows(client, cfg, cfg.layers[0], created_since_ms=now - 20 * metrics.DAY_MS))
+    assert len(calls) == 3 and all("created_date >= '" in c["$where"] and "created_date < '" in c["$where"] and "owner_department" in c["$where"] for c in calls)
+    client, calls = fake_portal([])
+    list(readers.iter_rows(client, cfg, cfg.layers[0], created_since_ms=now - 20 * metrics.DAY_MS, changed_since_ms=now - 3 * metrics.DAY_MS))
+    assert len(calls) == 1   # the daily top-up is one small query

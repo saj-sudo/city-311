@@ -22,6 +22,10 @@
 | 311 All Service Calls; Redistricted Council Districts 2022 (outlines) | City of San Antonio, Open Data SA | No named licence; published with the city's "as is" disclaimer. Used with attribution as public open data. |
 | 311 Service Requests October 1, 2020 to Present; Council Districts (outlines) | City of Dallas, Dallas OpenData | Open Data Commons Public Domain Dedication and License (PDDL). |
 | hubNashville (311) Service Requests; Council Districts (outlines) | Metropolitan Government of Nashville and Davidson County, Nashville Open Data | Published under Metro's Open Data Executive Order. |
+| Improve Detroit Issues; Current City of Detroit Neighborhoods (outlines) | City of Detroit | No licence stated. Used with attribution as public open data. |
+| City of Pittsburgh 311 Data | City of Pittsburgh, via the Western Pennsylvania Regional Data Center | Creative Commons Attribution. |
+| 311 Service Requests; Boundaries - Community Areas (outlines); ACS 5 Year Data by Community Area | City of Chicago, Chicago Data Portal | The portal's Terms of Use. |
+| 311 Service Requests from 2020 to Present; Community Districts (outlines) | City of New York, NYC Open Data | NYC Open Data terms of use. |
 | State funding programs shown as "money the city could apply for" | Funding Atlas (github.com/saj-sudo/funding-atlas) | ODbL 1.0. Contains information from Funding Atlas, which is made available under the ODbL. |
 
 **Address lookup:** when a visitor chooses to look up an address, their browser asks the US Census Bureau's public geocoder. Nothing from it is stored or republished.

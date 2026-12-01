@@ -13,7 +13,7 @@
 | Met deadline | Among requests whose due date has passed: closed on or before it. Late or still open counts as missed. Wilson 95% interval. Shown only with 30 or more judged requests. |
 | How they closed | Share of closed requests whose record says: work done; closed without the work; no record of what was done. |
 
-**Cities with no due date.** Kansas City, Nashville, New Orleans and Somerville publish no deadline per request. Their pages show the wait and no deadline score; nothing is put in its place.
+**Cities with no due date.** Chicago, Detroit, Kansas City, Nashville, New Orleans, New York, Pittsburgh and Somerville publish no usable deadline per request. Their pages show the wait and no deadline score; nothing is put in its place.
 
 **Whole days.** Where a city publishes some dates without a time of day (Cincinnati, Kansas City) or its close times are offset from its other times (New Orleans, see `sources/new-orleans.md`), every date is cut to the start of its day on the city's clock and waits are whole days. Dates given as text with no zone are read on the city's own clock.
 
@@ -25,11 +25,19 @@
 
 **Money the city could apply for.** On a service page, open or forecast state programs from Funding Atlas that a city or county government may apply for, in the category matched to the service in `pipeline/services.toml` (transportation, water, housing, parks). It says nothing about whether the city has applied, and none of it is aid to residents.
 
+**How old the backlog is.** Of the requests still open at the as-of time, how many were filed more than 30 and more than 90 days earlier. Shown only where 30 or more are open.
+
+**Slower or faster than a year ago.** The Kaplan-Meier median for requests filed in the latest full month, against the same month one year earlier. "Slower" or "faster" is said only when the two 95% intervals do not overlap and the gap is at least a day and at least a fifth of the earlier wait; otherwise "about the same". Nothing is said when the earlier month was not held in full or either month has fewer than 30 requests.
+
+**By department.** Each responsible department's requests across every covered service, summarized like any other group. Departments do different work, so this compares a department with its own deadline, not with another department. Shown when a city names at least two departments with 30 or more requests.
+
+**Cautions.** Where a figure cannot be read at face value, the city file carries a note that is printed beside it, and that figure is kept off the home page.
+
 **Set aside.** Duplicates (counted, not timed). Information calls and city-initiated work (not covered). Rows with no id, no created date, or a close date before the created date (rejected and counted in `meta.json`).
 
 **Suppression.** Any group under 30 requests shows no figure.
 
-**Who waits longer (Baltimore).** Neighborhoods with 200 or more residents are ranked by a measure (share Black, share Hispanic or Latino, share of occupied homes rented; 2020 Census counts published by the city) and cut into thirds. Each third's requests are pooled and summarized as above, one service at a time. A difference is reported only when the outer thirds' median intervals do not overlap **and** the gap is at least 1 day **and** at least 20% of the wait.
+**Who waits longer (Baltimore, Chicago).** For Chicago the counts are the city's own American Community Survey table by community area, which has no renter count, so that measure is skipped there. Neighborhoods with 200 or more residents are ranked by a measure (share Black, share Hispanic or Latino, share of occupied homes rented; 2020 Census counts published by the city) and cut into thirds. Each third's requests are pooled and summarized as above, one service at a time. A difference is reported only when the outer thirds' median intervals do not overlap **and** the gap is at least 1 day **and** at least 20% of the wait.
 
 ## Limits
 
