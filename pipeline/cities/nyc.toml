@@ -179,6 +179,18 @@ agency = "agency"
 "03 STATEN ISLAND" = "Staten Island 3"
 "503" = "Staten Island 3"
 
+# Shown beside the figures. Evidence is in docs/sources/nyc.md.
+[notes]
+city = "In New York's records a closed request means the agency recorded a response. That is often an inspection, a referral or a finding that nothing was wrong, not a repair. The city publishes what each agency says it did, but this site does not read that yet, so treat the fastest figures here as time to a response."
+city_es = "En los registros de Nueva York, una solicitud cerrada significa que la agencia registró una respuesta. A menudo es una inspección, una remisión o la conclusión de que no había problema, no una reparación. La ciudad publica lo que cada agencia dice que hizo, pero este sitio todavía no lo lee, así que tome las cifras más rápidas como tiempo hasta una respuesta."
+
+[notes.services.pothole]
+en = "About a quarter of these close within an hour of being opened. Some may be work that crews logged themselves, or requests closed on review without a visit. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
+es = "Cerca de una cuarta parte se cierra en menos de una hora. Algunas pueden ser trabajos que las propias cuadrillas registraron, o solicitudes cerradas al revisarlas sin una visita. Los datos de la ciudad no permiten distinguirlas, así que la espera real de un reporte vecinal puede ser mayor que la mostrada."
+[notes.services.rats]
+en = "About a fifth of these close within an hour of being opened. Some may be work that crews logged themselves, or requests closed on review without a visit. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
+es = "Cerca de una quinta parte se cierra en menos de una hora. Algunas pueden ser trabajos que las propias cuadrillas registraron, o solicitudes cerradas al revisarlas sin una visita. Los datos de la ciudad no permiten distinguirlas, así que la espera real de un reporte vecinal puede ser mayor que la mostrada."
+
 [services.pothole]
 types = ["Street Condition | Pothole"]
 [services.street-light]

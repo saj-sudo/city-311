@@ -13,7 +13,8 @@ const due = c.meta.has_deadlines !== false && c.services.some((x) => x.city.prom
 const rows = c.services.filter((x) => !x.city.suppressed).sort((a, b) => due ? (a.city.on_time ?? 2) - (b.city.on_time ?? 2) : (b.city.median_days ?? Infinity) - (a.city.median_days ?? Infinity));
 const noted = rows.filter((x) => c.meta.notes?.services?.[x.slug]);
 const barWidth = (share: number) => `width:${share * 100}%`;
-const busiest = [...c.services].filter((x) => !x.city.suppressed).sort((a, b) => b.city.n - a.city.n)[0];
+// The map never leads with a figure that carries a caution.
+const busiest = [...c.services].filter((x) => !x.city.suppressed && !c.meta.notes?.services?.[x.slug]).sort((a, b) => b.city.n - a.city.n)[0];
 ---
 <Base lang={lang} path={`/${id}/`} city={id} title={c.meta.name}
   description={es ? `Cuánto tarda ${c.meta.name} en atender cada tipo de solicitud al 311, y si cumple su propio plazo.` : `How long ${c.meta.name} takes on each kind of 311 request, and whether it meets its own deadline.`}>

@@ -1,10 +1,10 @@
 # Roadmap
 
-Rewritten 2026-12-01 after the second build-out, and updated the same day after a third batch of cities. The first version of this file planned NYC next; that changed (see "Why not NYC yet").
+Rewritten 2026-12-01 after the second build-out, and updated the same day after a third and a fourth batch of cities. The first version of this file planned NYC next; that changed (see "Why not NYC yet").
 
 ## What exists
 
-Ten cities: Baltimore, Cincinnati, Cleveland, Dallas, Kansas City (MO), Nashville, New Orleans, San Antonio, Somerville (MA), Washington DC. A Python pipeline with two readers (ArcGIS, Socrata), a bilingual static site, an equity page for Baltimore, and a join to Funding Atlas.
+Fourteen cities: Baltimore, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Nashville, New Orleans, New York City, Pittsburgh, San Antonio, Somerville (MA), Washington DC. A Python pipeline with three readers (ArcGIS, Socrata, CKAN), a bilingual static site, an equity page for Baltimore, and a join to Funding Atlas.
 
 Shipped in the second build-out:
 
@@ -23,11 +23,25 @@ Shipped in the third batch:
 - **The probe script reads ArcGIS layers** as well as Socrata datasets.
 - **One working database and one refresh job per city**, so a lost cache or a failed feed costs one city.
 
+Shipped in the fourth batch:
+
+- **Detroit, Pittsburgh, Chicago and New York City.** Pittsburgh needed a CKAN reader. Chicago and New York are read a week at a time on first fetch, and only the departments that fix things are downloaded.
+- **Cautions on the page.** A city file can attach a note to a service or a city; it prints beside the figure and keeps that figure off the home page and out of the city map. Eight services and one city carry one.
+- **Backlog age, slower or faster than a year ago, and a by-department table**, for every city.
+- **Chicago has a "who waits longer" view**, from the city's own census table by community area.
+- **Houston, Boston, Philadelphia, Sacramento and Minneapolis were probed and left out**; reasons are in the census.
+
 ## Known gaps
 
-- **Still not surveyed:** Buffalo, Memphis and Chattanooga were not found on the Socrata catalog; Detroit, Sacramento, Minneapolis, Houston, Philadelphia, Pittsburgh and Boston have not been probed. Chicago and NYC would pass on data but are left for later.
+- **New York's outcomes are not read.** The feed says what each agency did (`resolution_description`); mapping those phrases is the most valuable next step for that city. Until then its pages carry a caution that "closed" often means a response, not a repair.
+- **New York covers five agencies.** Heat and hot water, noise and parking complaints (the bulk of its 311 volume) are not covered and would need services of their own.
+- **What Chicago's and New York's own tools show is not established.** Their sites could not be read from the build environment, so nothing here claims to fill a gap in them. A person needs to look.
+- **Fast closes that may be crew-logged** are flagged, not resolved: San Antonio, Chicago and New York potholes among them. No feed says who opened a request.
+
+- **Still not found:** Buffalo, Memphis, Chattanooga, Sacramento and Minneapolis. Boston is waiting on its system migration.
 - **Nashville has no pothole or street light service.** No request type with those names is mapped; they may sit under a type not yet identified.
 - **San Antonio's fastest figures may include crew-logged work** (see its source note). The feed cannot tell them apart.
+- **Detroit and Pittsburgh list no phone number or link**: Detroit's reporting page refused an automated check and Pittsburgh's was not found.
 - **Cincinnati and Somerville have no map**, so location and address lookup cannot place a point there. Cincinnati: no boundary layer could be confirmed as the city's own, and the feed uses joint neighborhood names no single outline matches. Somerville: its wards are a zipped shapefile this pipeline cannot read.
 - **Location lookup needs an outline to find a city.** A visitor standing in Cincinnati is told to type a name.
 - **Kansas City's 311 link** could not be checked by machine (its site answered 403). **San Antonio and Somerville** list only "311".
@@ -38,7 +52,9 @@ Shipped in the third batch:
 
 ## Next, in order
 
-1. **More cities.** Survey candidates the same way (`docs/sources/census.md` first): Detroit, Sacramento, Minneapolis, Houston, Philadelphia, Pittsburgh. None has been checked.
+1. **New York's outcomes**: read `resolution_description`, map its set phrases, and let the 0.5% guard decide.
+1. **A printable district report card and a monthly "what changed" feed per area**, the two big-city features not yet brought over.
+1. **Boston**, once its move to the new system is complete.
 2. **Boundaries for Cincinnati and Somerville.** Ask CAGIS and SomerStat for a service address, or add a small shapefile reader if that is the only route.
 3. **A bounding box per city in the city file**, so the location lookup can say "you are in Cincinnati, pick your neighborhood" without outlines.
 4. **Watch the first per-city refresh run** after this branch reaches `main`, and fix what it shows.
@@ -65,12 +81,13 @@ NYC has several 311 tools already and about three million rows a year. The citie
 - **A fluent Spanish review.**
 - **January 2027**: Baltimore and DC publish one layer per year (the other eight cities do not). `pipeline/cities/baltimore.toml` and `dc.toml` need the 2027 layer added by hand (DC's layer ids are arbitrary).
 - A Socrata app token as the `SOCRATA_APP_TOKEN` Actions secret (optional; the refresh works without it but is throttled sooner).
-- Check by hand: Kansas City's 311 link, San Antonio's 311 web page, Somerville's outside-the-city number.
+- Check by hand: Kansas City's 311 link, San Antonio's 311 web page, Somerville's outside-the-city number, Detroit's and Pittsburgh's reporting pages.
+- Look at Chicago's and New York's own 311 tools and write down what they show, in `docs/sources/chicago.md` and `nyc.md`.
 - Confirm Baltimore's data licence; resident conversations.
 - Boston is still the best later addition once its move to a new system finishes (expected early 2027).
 
 ## Sizes, 2026-12-01
 
-- `site/data`: 2.7 MB committed across ten cities. Baltimore's `areas.json` (1 MB) changes daily; watch repository growth.
-- Site: 1,351 pages, built in about 9 seconds. The accessibility sweep makes 276 page checks.
-- First full fetch: Baltimore (two yearly layers, over a million rows) and DC take most of the time. San Antonio, Dallas and Nashville are 300,000 to 500,000 rows each and took a few minutes apiece.
+- `site/data`: 5.3 MB committed across fourteen cities. Baltimore's `areas.json` (1 MB) changes daily, and Chicago's and New York's are about half that; watch repository growth.
+- Site: 2,381 pages, built in about 14 seconds. The accessibility sweep makes 378 page checks.
+- First full fetch: Chicago and New York are about 1.1 million rows each and took roughly 20 to 25 minutes read a week at a time. Baltimore is the same order. The rest are minutes.
