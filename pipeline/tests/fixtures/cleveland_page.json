@@ -1,0 +1,524 @@
+{
+ "features": [
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1796064883000,
+    "neighborhood": "Broadway-Slavic Village",
+    "requested_datetime": 1795901874000,
+    "service_name": "Missed Refuse pick up",
+    "service_request_id": "202000450612",
+    "status_description": "Closed",
+    "target_date": 1796304600000,
+    "updated_datetime": 1796064883000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1796062323000,
+    "neighborhood": "Ohio City",
+    "requested_datetime": 1795900496000,
+    "service_name": "Waste Cart Concerns",
+    "service_request_id": "202000450611",
+    "status_description": "Closed",
+    "target_date": 1796650200000,
+    "updated_datetime": 1796062324000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1796068525000,
+    "neighborhood": "Union-Miles",
+    "requested_datetime": 1795900352000,
+    "service_name": "Missed Refuse pick up",
+    "service_request_id": "202000450610",
+    "status_description": "Closed",
+    "target_date": 1796304600000,
+    "updated_datetime": 1796068526000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1796063958000,
+    "neighborhood": "Stockyards",
+    "requested_datetime": 1795900343000,
+    "service_name": "Missed Refuse pick up",
+    "service_request_id": "202000450609",
+    "status_description": "Closed",
+    "target_date": 1796304600000,
+    "updated_datetime": 1796063959000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "Bellaire-Puritas",
+    "requested_datetime": 1796081723000,
+    "service_name": "Scheduled Bulk Pick up",
+    "service_request_id": "202000451794",
+    "status_description": "Open",
+    "target_date": 1796391000000,
+    "updated_datetime": 1796081726000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1796062984000,
+    "neighborhood": "Clark-Fulton",
+    "requested_datetime": 1795900111000,
+    "service_name": "Waste Cart Concerns",
+    "service_request_id": "202000450608",
+    "status_description": "Closed",
+    "target_date": 1796650200000,
+    "updated_datetime": 1796062985000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "Bellaire-Puritas",
+    "requested_datetime": 1796081546000,
+    "service_name": "Pothole Repair",
+    "service_request_id": "202000451793",
+    "status_description": "Open",
+    "target_date": 1796391000000,
+    "updated_datetime": 1796081550000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "Buckeye-Shaker Square",
+    "requested_datetime": 1796081185000,
+    "service_name": "Pothole Repair",
+    "service_request_id": "202000451792",
+    "status_description": "Open",
+    "target_date": 1796391000000,
+    "updated_datetime": 1796081188000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1796062545000,
+    "neighborhood": "Clark-Fulton",
+    "requested_datetime": 1795899954000,
+    "service_name": "Waste Cart Concerns",
+    "service_request_id": "202000450607",
+    "status_description": "Closed",
+    "target_date": 1796650200000,
+    "updated_datetime": 1796062546000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "Detroit Shoreway",
+    "requested_datetime": 1796081146000,
+    "service_name": "Large Set Out or Eviction",
+    "service_request_id": "202000451791",
+    "status_description": "Open",
+    "target_date": 1796391000000,
+    "updated_datetime": 1796081153000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1796047071000,
+    "neighborhood": "Ohio City",
+    "requested_datetime": 1795899761000,
+    "service_name": "Missed Refuse pick up",
+    "service_request_id": "202000450606",
+    "status_description": "Closed",
+    "target_date": 1796304600000,
+    "updated_datetime": 1796047076000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "Glenville",
+    "requested_datetime": 1795899330000,
+    "service_name": "Illegal Dumping",
+    "service_request_id": "202000450605",
+    "status_description": "Open",
+    "target_date": 1796304600000,
+    "updated_datetime": 1795899334000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "Detroit Shoreway",
+    "requested_datetime": 1796080742000,
+    "service_name": "Spills-Trash in Street or Treelawn",
+    "service_request_id": "202000451790",
+    "status_description": "Open",
+    "target_date": 1796304600000,
+    "updated_datetime": 1796080747000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "Fairfax",
+    "requested_datetime": 1796080203000,
+    "service_name": "Illegal Dumping",
+    "service_request_id": "202000451789",
+    "status_description": "Open",
+    "target_date": 1796391000000,
+    "updated_datetime": 1796080208000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "Broadway-Slavic Village",
+    "requested_datetime": 1795898652000,
+    "service_name": "Illegal Dumping",
+    "service_request_id": "202000450604",
+    "status_description": "Open",
+    "target_date": 1796304600000,
+    "updated_datetime": 1795898659000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "St.Clair-Superior",
+    "requested_datetime": 1796078511000,
+    "service_name": "Recycling Opt-in Program",
+    "service_request_id": "202000451767",
+    "status_description": "Open",
+    "target_date": 1796391000000,
+    "updated_datetime": 1796078514000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1796033640000,
+    "neighborhood": "Clark-Fulton",
+    "requested_datetime": 1795895852000,
+    "service_name": "Missed Refuse pick up",
+    "service_request_id": "202000450603",
+    "status_description": "Closed",
+    "target_date": 1796304600000,
+    "updated_datetime": 1796033640000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1796047796000,
+    "neighborhood": "Detroit Shoreway",
+    "requested_datetime": 1795894910000,
+    "service_name": "Missed Refuse pick up",
+    "service_request_id": "202000450602",
+    "status_description": "Closed",
+    "target_date": 1796304600000,
+    "updated_datetime": 1796047797000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "St.Clair-Superior",
+    "requested_datetime": 1796078421000,
+    "service_name": "Waste Cart Concerns",
+    "service_request_id": "202000451766",
+    "status_description": "Open",
+    "target_date": 1796736600000,
+    "updated_datetime": 1796078424000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "Kamm's",
+    "requested_datetime": 1796078415000,
+    "service_name": "Waste Cart Concerns",
+    "service_request_id": "202000451765",
+    "status_description": "Open",
+    "target_date": 1796736600000,
+    "updated_datetime": 1796078423000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1796035052000,
+    "neighborhood": "Detroit Shoreway",
+    "requested_datetime": 1795894621000,
+    "service_name": "Missed Refuse pick up",
+    "service_request_id": "202000450601",
+    "status_description": "Closed",
+    "target_date": 1796304600000,
+    "updated_datetime": 1796035053000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "St.Clair-Superior",
+    "requested_datetime": 1796078334000,
+    "service_name": "Waste Cart Concerns",
+    "service_request_id": "202000451764",
+    "status_description": "Open",
+    "target_date": 1796736600000,
+    "updated_datetime": 1796078337000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Parks & Recreation",
+    "closed_date": 1796045712000,
+    "neighborhood": "Old Brooklyn",
+    "requested_datetime": 1795893956000,
+    "service_name": "Tree Service",
+    "service_request_id": "202000450600",
+    "status_description": "Closed",
+    "target_date": 1799760600000,
+    "updated_datetime": 1796045714000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1796068488000,
+    "neighborhood": "Union-Miles",
+    "requested_datetime": 1795893240000,
+    "service_name": "Missed Refuse pick up",
+    "service_request_id": "202000450599",
+    "status_description": "Closed",
+    "target_date": 1796304600000,
+    "updated_datetime": 1796068489000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1795802328000,
+    "neighborhood": "Jefferson",
+    "requested_datetime": 1795626954000,
+    "service_name": "Waste Cart Concerns",
+    "service_request_id": "202000448639",
+    "status_description": "Closed",
+    "target_date": 1796231700000,
+    "updated_datetime": 1795802329000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "Kamm's",
+    "requested_datetime": 1796078134000,
+    "service_name": "Waste Cart Concerns",
+    "service_request_id": "202000451763",
+    "status_description": "Open",
+    "target_date": 1796736600000,
+    "updated_datetime": 1796078137000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Building & Housing",
+    "closed_date": 1796061272000,
+    "neighborhood": "Clark-Fulton",
+    "requested_datetime": 1795626840000,
+    "service_name": "Rental Registration / Lead Safe Certificate Compla",
+    "service_request_id": "202000448638",
+    "status_description": "Closed",
+    "target_date": 1798218780000,
+    "updated_datetime": 1796061272000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Building & Housing",
+    "closed_date": null,
+    "neighborhood": "Goodrich-Kirtland Pk",
+    "requested_datetime": 1795892044000,
+    "service_name": "No Heat",
+    "service_request_id": "202000450598",
+    "status_description": "Open",
+    "target_date": 1796650200000,
+    "updated_datetime": 1795892051000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "Kamm's",
+    "requested_datetime": 1796078009000,
+    "service_name": "Dead Animal Pickup",
+    "service_request_id": "202000451762",
+    "status_description": "Open",
+    "target_date": 1796304600000,
+    "updated_datetime": 1796078013000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1796062203000,
+    "neighborhood": "Broadway-Slavic Village",
+    "requested_datetime": 1795891925000,
+    "service_name": "Waste Cart Concerns",
+    "service_request_id": "202000450597",
+    "status_description": "Closed",
+    "target_date": 1796650200000,
+    "updated_datetime": 1796062205000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1795802398000,
+    "neighborhood": "Jefferson",
+    "requested_datetime": 1795626839000,
+    "service_name": "Waste Cart Concerns",
+    "service_request_id": "202000448637",
+    "status_description": "Closed",
+    "target_date": 1796231580000,
+    "updated_datetime": 1795802399000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "Bellaire-Puritas",
+    "requested_datetime": 1795891463000,
+    "service_name": "Scheduled Bulk Pick up",
+    "service_request_id": "202000450596",
+    "status_description": "Open",
+    "target_date": 1796304600000,
+    "updated_datetime": 1795891468000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "North Shore Collinwood",
+    "requested_datetime": 1796077392000,
+    "service_name": "Missed Refuse pick up",
+    "service_request_id": "202000451761",
+    "status_description": "Open",
+    "target_date": 1796391000000,
+    "updated_datetime": 1796077395000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1795798330000,
+    "neighborhood": "Buckeye-Shaker Square",
+    "requested_datetime": 1795626716000,
+    "service_name": "Missed Refuse pick up",
+    "service_request_id": "202000448636",
+    "status_description": "Closed",
+    "target_date": 1796058660000,
+    "updated_datetime": 1795798331000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": null,
+    "neighborhood": "Lee-Seville",
+    "requested_datetime": 1796077232000,
+    "service_name": "Missed Refuse pick up",
+    "service_request_id": "202000451760",
+    "status_description": "Open",
+    "target_date": 1796391000000,
+    "updated_datetime": 1796077237000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1796042891000,
+    "neighborhood": "Detroit Shoreway",
+    "requested_datetime": 1795891257000,
+    "service_name": "Illegal Dumping",
+    "service_request_id": "202000450595",
+    "status_description": "Closed",
+    "target_date": 1796304600000,
+    "updated_datetime": 1796060891000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Building & Housing",
+    "closed_date": null,
+    "neighborhood": "Clark-Fulton",
+    "requested_datetime": 1795626580000,
+    "service_name": "Electrical Issue",
+    "service_request_id": "202000448635",
+    "status_description": "Open",
+    "target_date": 1796231340000,
+    "updated_datetime": 1795626591000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Building & Housing",
+    "closed_date": null,
+    "neighborhood": "Edgewater",
+    "requested_datetime": 1796077106000,
+    "service_name": "No Heat",
+    "service_request_id": "202000451759",
+    "status_description": "Open",
+    "target_date": 1796736600000,
+    "updated_datetime": 1796077113000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1796064863000,
+    "neighborhood": "Broadway-Slavic Village",
+    "requested_datetime": 1795890496000,
+    "service_name": "Missed Refuse pick up",
+    "service_request_id": "202000450594",
+    "status_description": "Closed",
+    "target_date": 1796304600000,
+    "updated_datetime": 1796064864000
+   }
+  },
+  {
+   "attributes": {
+    "agency_responsible": "Public Works",
+    "closed_date": 1795775409000,
+    "neighborhood": "Hough",
+    "requested_datetime": 1795626473000,
+    "service_name": "Missed Refuse pick up",
+    "service_request_id": "202000448634",
+    "status_description": "Closed",
+    "target_date": 1796058420000,
+    "updated_datetime": 1795775409000
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+# Nashville, Tennessee. Source notes: docs/sources/nashville.md
+id = "nashville"
+name = "Nashville"
+state = "TN"
+timezone = "America/Chicago"
+# The feed carries a Metro Council district for each request, not a neighborhood.
+area_kind = "council_district"
+area_format = "District {}"
+
+[source]
+name = "Nashville Open Data, hubNashville (311) Service Requests"
+url = "https://data.nashville.gov/"
+page_size = 2000
+# One layer holds every request since 2017; only the window is read.
+since_days = 400
+layers = ["https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/hubNashville_(311)_Service_Requests_1/FeatureServer/0"]
+
+# District outlines, for the map and for "which district am I in?". Public lines, no request data.
+[boundaries]
+name = "Nashville Open Data, Council Districts (Current)"
+url = "https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/2022_Council_Districts_(Future)_view/FeatureServer/0"
+name_field = "DISTRICT"
+name_format = "District {}"
+
+[report]
+phone = "311"
+phone_outside = "615-862-5000"
+url = "https://hub.nashville.gov/"
+checked = "2026-12-01"
+
+# Our name = the city's column. No column records when a status changed, so every run re-reads
+# the window. `Address`, `ZIP` and the coordinates are deliberately absent. No due-date column
+# and no outcome column exist.
+[fields]
+id = "Request__"
+type = "Subrequest_Type"
+created = "Date_Time_Opened"
+closed = "Date_Time_Closed"
+status = "Status"
+area = "Council_District"
+
+# Closed, Canceled, Regret and Accept are the statuses that carry a close date on every row.
+[status]
+"Closed" = "closed"
+"Canceled" = "closed"
+"Regret" = "closed"
+"Accept" = "closed"
+"BATCH CLOSE" = "closed"
+"COMPLETE" = "closed"
+"New" = "open"
+"Assigned" = "open"
+"In Progress" = "open"
+"Active" = "open"
+"PENDING" = "open"
+"PENDING WO COMPLETION" = "open"
+"ENGINEERING REVIEW" = "open"
+"APPEAL" = "open"
+"Escalated" = "open"
+"Stacked" = "open"
+"Transferred" = "transferred"
+"TRANSFER" = "transferred"
+
+[status_outcome]
+"Canceled" = "no_action"
+
+[services.missed-trash]
+types = ["Missed Pickup - Trash Cart Service"]
+[services.missed-recycling]
+types = ["Missed Pickup - Recycle Cart Service"]
+[services.trash-cart]
+label = "Trash or recycling cart service"
+label_es = "Servicio de contenedor de basura o reciclaje"
+what = ""
+what_es = ""
+types = ["Cart Service", "Missing Trash Cart"]
+[services.dirty-street]
+types = ["Remove debris in roadway", "Litter"]
+[services.trash-on-property]
+types = ["Junk and Debris"]
+[services.high-grass]
+types = ["Tall Grass and Weeds"]
+[services.abandoned-vehicle]
+types = ["Abandoned Vehicles"]
+[services.parking]
+types = ["Improperly Parked Vehicles"]
+[services.traffic-signal]
+types = ["Traffic Light Issue"]
+[services.damaged-sign]
+types = ["Damaged Sign"]
+[services.sidewalk]
+types = ["Sidewalks"]
+[services.graffiti]
+types = ["Graffiti"]
+[services.dead-animal]
+types = ["Dead Animal Pickup"]

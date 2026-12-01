@@ -27,6 +27,8 @@ def clean(value: Any) -> str | None:
     """Trim, collapse whitespace (the city's text has non-breaking spaces and padding)."""
     if value is None:
         return None
+    if isinstance(value, float) and value.is_integer():
+        value = int(value)  # some cities store a district or request number as 19.0
     text = " ".join(str(value).replace("\xa0", " ").split())
     return text or None
 
@@ -59,6 +61,8 @@ def normalize(cfg: CityConfig, attrs: dict[str, Any]) -> tuple[dict | None, str 
             area = cfg.area_aliases[area] or None  # an alias of "" means "this is not a place"
         elif cfg.area_title_case:
             area = area.title()
+        elif cfg.area_format:
+            area = cfg.area_format.format(area)
     return {
         "city": cfg.id,
         "id": rid,

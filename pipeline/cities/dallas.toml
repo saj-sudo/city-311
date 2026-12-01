@@ -1,0 +1,151 @@
+# Dallas, Texas. Source notes: docs/sources/dallas.md
+id = "dallas"
+name = "Dallas"
+state = "TX"
+timezone = "America/Chicago"
+# The feed carries a council district for each request, not a neighborhood.
+area_kind = "council_district"
+area_format = "District {}"
+
+[source]
+kind = "socrata"
+name = "Dallas OpenData, 311 Service Requests October 1, 2020 to Present"
+url = "https://www.dallasopendata.com/d/d7e7-envw"
+page_size = 50000
+since_days = 400
+layers = ["https://www.dallasopendata.com/resource/d7e7-envw.json"]
+
+# District outlines, for the map and for "which district am I in?". Public lines, no request data.
+[boundaries]
+name = "Dallas OpenData, Council Districts"
+url = "https://www.dallasopendata.com/resource/vda9-h28y.geojson"
+kind = "geojson"
+name_field = "district"
+name_format = "District {}"
+
+[report]
+phone = "311"
+url = "https://dallascityhall.com/services/311/Pages/default.aspx"
+checked = "2026-12-01"
+
+# Our name = the city's column. `address` and `lat_location` are deliberately absent.
+[fields]
+id = "service_request_number"
+type = "service_request_type"
+created = "created_date"
+due = "overall_service_request_due_date"
+closed = "closed_date"
+status = "status"
+status_date = "update_date"
+outcome = "outcome"
+area = "city_council_district"
+agency = "department"
+
+[status]
+"Closed" = "closed"
+"Canceled" = "closed"
+"Closed (Transferred)" = "transferred"
+"Closed (Duplicate)" = "duplicate"
+"New (Duplicate)" = "duplicate"
+"In Progress (Duplicate)" = "duplicate"
+"New" = "open"
+"In Progress" = "open"
+"Escalated" = "open"
+
+[status_outcome]
+"Canceled" = "no_action"
+
+# Only what the words plainly say. "Investigation Complete", "Final Results" and the like say the
+# case was handled, not that the problem was fixed, so they stay "unspecified".
+[outcome]
+"Work Completed" = "fixed"
+"Service Complete" = "fixed"
+"Repair completed" = "fixed"
+"Completed Work Order" = "fixed"
+"Replaced Roll Cart(s)" = "fixed"
+"Street blockage cleared/addressed" = "fixed"
+"No Action Required" = "no_action"
+"No Futher Action Required" = "no_action"
+"No Work Needed" = "no_action"
+"Work Could not be Completed" = "no_action"
+"Work Not Completed" = "no_action"
+"No street or road blockage found at location" = "no_action"
+"No Violation Found" = "no_action"
+"Outside City Jurisdiction" = "no_action"
+"Individual Not at the Location" = "no_action"
+"Property owner responsibility" = "no_action"
+"Retaliation Complaint Unfound" = "no_action"
+"Investigation Complete" = "unspecified"
+"Final Results" = "unspecified"
+"Information Provided" = "unspecified"
+"Request Documented" = "unspecified"
+"Request Documented - Location being monitored" = "unspecified"
+"Request Complete" = "unspecified"
+"Request Received" = "unspecified"
+"Work Order Issued" = "unspecified"
+"Violation Complied" = "unspecified"
+"Violation Remains" = "unspecified"
+"Violation Confirmed - No Permit" = "unspecified"
+"Retaliation Complaint Confirmed" = "unspecified"
+"See Internal Comments" = "unspecified"
+"Transported Individual To Shelter" = "unspecified"
+"Refused Transportation/Cold Weather Kit" = "unspecified"
+"Refused Transportation/Provided Cold Weather Kit" = "unspecified"
+"OHS Refused Service" = "unspecified"
+"Appeal" = "unspecified"
+"Complaint Resolved by Tenant/Landlord" = "unspecified"
+"Reason For Delay" = "unspecified"
+"Left Voice Mail" = "unspecified"
+"No Answer Minimum 4 Rings" = "unspecified"
+"Spoke with Caller/Resident" = "unspecified"
+"DWU Acct Updated" = "unspecified"
+"Work in progress close" = "in_progress"
+
+# The city closes these as ordinary requests and says what really happened only in `outcome`.
+[outcome_state]
+"Duplicate Request" = "duplicate"
+"Request Transferred" = "transferred"
+"Request Referred" = "transferred"
+"Referred to Responsible Department" = "transferred"
+"Referred to Dallas Water Utilities" = "transferred"
+"Referred to External Agency" = "transferred"
+"Request being addressed by another organization" = "transferred"
+
+[services.pothole]
+types = ["Pot Hole - Routine - TPW", "Pot Hole - Hazardous - TPW"]
+[services.street-repair]
+types = ["Street Repair - Routine - TPW", "Alley/Sidewalk/Street Repair - Hazardous - TPW", "Alley Repair - Routine - TPW"]
+[services.street-light]
+types = ["Street Lighting - Maintenance- TPW"]
+[services.missed-trash]
+types = ["Sanitation Missed Garbage - SAN"]
+[services.missed-recycling]
+types = ["Sanitation Missed Recycle - SAN"]
+[services.bulk-pickup]
+label = "Missed brush or bulky pickup"
+label_es = "Ramas u objetos grandes no recogidos"
+types = ["Sanitation Missed Brush/Bulk - SAN"]
+[services.trash-cart]
+label = "Trash cart repair or delivery"
+label_es = "Reparación o entrega de contenedor de basura"
+what = ""
+what_es = ""
+types = ["Sanitation Roll Cart Maintenance/Delivery - SAN"]
+[services.dirty-street]
+types = ["Clean Sweep Litter Removal - TPW", "Street Spillage/Debris in Right of Way - Hazardous - TPW"]
+[services.water-leak]
+types = ["Water Main Leak/Break - DWU"]
+[services.storm-drain]
+types = ["Inlet/Storm Drain Cleaning - DWU", "Inlet/Storm Drain Stopped Up - Hazardous - DWU"]
+[services.parking]
+types = ["Parking - Report a Violation - TPW"]
+[services.traffic-signal]
+types = ["Traffic Signal - Flashing - TPW", "Traffic Signal - Other Dispatch - TPW", "Traffic Signal - Bulb Out/NonConflict Hd Trn VO - TPW", "Traffic Signal - All Out - TPW"]
+[services.damaged-sign]
+types = ["Traffic Sign - Maintenance (Other) - TPW", "Traffic Sign - Knockdown - TPW"]
+[services.fallen-tree]
+types = ["Tree Down/Low Limbs - TPW"]
+[services.graffiti]
+types = ["Graffiti City Streets & Bridges - TPW"]
+[services.dead-animal]
+types = ["Dead Animal Pick Up - SAN"]

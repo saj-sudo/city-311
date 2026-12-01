@@ -1,0 +1,78 @@
+# Cleveland, Ohio. Source notes: docs/sources/cleveland.md
+id = "cleveland"
+name = "Cleveland"
+state = "OH"
+timezone = "America/New_York"
+area_kind = "neighborhood"
+
+[source]
+name = "Cleveland Open Data, 311 Service Requests"
+url = "https://data.clevelandohio.gov/"
+page_size = 2000
+# One layer holds every request since February 2024; only the window is read.
+since_days = 400
+layers = ["https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Data_311/FeatureServer/0"]
+
+# Neighborhood outlines, for the map and for "which neighborhood am I in?". Public lines, no request data.
+# The layer repeats each outline once per year of census figures; one year is enough.
+[boundaries]
+name = "Cleveland Open Data, Neighborhood Profiles"
+url = "https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Neighborhood_Characteristics/FeatureServer/0"
+name_field = "NEIGHBORHOOD"
+where = "Year = '2024'"
+
+[report]
+phone = "311"
+url = "https://www.clevelandohio.gov/311"
+checked = "2026-12-01"
+
+# Our name = the city's column. Address, parcel and coordinates are deliberately absent.
+[fields]
+id = "service_request_id"
+type = "service_name"
+created = "requested_datetime"
+due = "target_date"
+closed = "closed_date"
+status = "status_description"
+status_date = "updated_datetime"
+area = "neighborhood"
+agency = "agency_responsible"
+
+[status]
+"Open" = "open"
+"Closed" = "closed"
+
+[services.pothole]
+types = ["Pothole Repair"]
+[services.missed-trash]
+types = ["Missed Refuse pick up"]
+[services.bulk-pickup]
+types = ["Scheduled Bulk Pick up"]
+[services.trash-cart]
+label = "Trash cart problem"
+label_es = "Problema con un contenedor de basura"
+what = ""
+what_es = ""
+types = ["Waste Cart Concerns"]
+[services.dirty-street]
+types = ["Debris in Street", "Spills-Trash in Street or Treelawn"]
+[services.illegal-dumping]
+types = ["Illegal Dumping"]
+[services.high-grass]
+types = ["Grass/Weeds/Bushes (Occupied)"]
+[services.vacant-building]
+types = ["Vacant Property Open to Entry", "Vacant Property", "Vacant and Distressed Property"]
+[services.property-condition]
+types = ["General Exterior Maintenance/Fence/Outbuildings"]
+[services.traffic-signal]
+types = ["Traffic Signal Repair"]
+[services.damaged-sign]
+types = ["Damaged or Missing traffic Sign"]
+[services.tree-maintenance]
+types = ["Tree Service"]
+[services.fallen-tree]
+types = ["Fallen or Hanging Branch", "Fallen Trees"]
+[services.graffiti]
+types = ["Graffiti Removal"]
+[services.dead-animal]
+types = ["Dead Animal Pickup"]

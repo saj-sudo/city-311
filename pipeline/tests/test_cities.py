@@ -20,6 +20,9 @@ PRIVATE = re.compile(r"addr|street|lat|lon|lng|geo|zip|x_?coord|y_?coord|point|l
 HARMLESS = {"date_created", "date_closed", "date_modified", "date_status_change", "case_close_date", "resolved_date",
             "planned_end_date", "last_updated", "open_date_time", "most_recent_status_date", "sr_type_desc",
             "CreatedDate", "StatusDate", "SERVICECODEDESCRIPTION", "RESOLUTIONDATE",
+            "requested_datetime", "updated_datetime", "closed_date", "target_date", "status_description", "created_date",
+            "update_date", "overall_service_request_due_date", "OpenedDateTime", "ClosedDateTime", "SLADate",
+            "Date_Time_Opened", "Date_Time_Closed",
             # New Orleans's name for the council district letter (A to E) of the request, not an address.
             "address_councildis"}
 
@@ -37,7 +40,8 @@ def test_no_city_file_asks_for_an_address_coordinates_or_free_text(city):
 @pytest.mark.parametrize("city", list_cities())
 def test_every_city_names_its_state_and_uses_the_shared_services(city):
     cfg = load_city(city)
-    assert len(cfg.state) == 2 and cfg.report.get("phone") and cfg.report.get("url", "").startswith("https://")
+    # A link is listed only once it has been seen on the city's own page, so it may be absent.
+    assert len(cfg.state) == 2 and cfg.report.get("phone") and cfg.report.get("url", "https://").startswith("https://")
     for s in cfg.services:
         assert s.label and s.label_es, f"{city}: {s.slug} has no label in both languages"
         assert s.slug in shared_services(), f"{city}: {s.slug} is not in pipeline/services.toml"
@@ -47,6 +51,8 @@ def test_every_city_names_its_state_and_uses_the_shared_services(city):
 def test_real_rows_normalize_and_every_status_is_explained(city):
     cfg = load_city(city)
     page = json.loads((FIXTURES / f"{city}_page.json").read_text())
+    if isinstance(page, dict):  # an ArcGIS answer wraps each row
+        page = [f["attributes"] for f in page["features"]]
     assert page
     for attrs in page:
         row, why = fetch.normalize(cfg, attrs)

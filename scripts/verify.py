@@ -7,7 +7,7 @@ For each city:
   2. Recompute that service's deadline share in plain SQL, without metrics.py,
      and compare it with what the site publishes.
 
-Run after a refresh:  uv run python scripts/verify.py
+Run after a refresh:  uv run python scripts/verify.py [city ...]
 """
 from __future__ import annotations
 
@@ -28,10 +28,10 @@ DAY = 86_400_000
 
 
 def main() -> int:
-    con = store.connect(ROOT / "data" / "city311.sqlite")
     failures = 0
-    for city_id in list_cities():
+    for city_id in sys.argv[1:] or list_cities():
         cfg = load_city(city_id)
+        con = store.connect(ROOT / "data" / f"{city_id}.sqlite")
         client = readers.make_client(cfg)
         data = ROOT / "site" / "data" / city_id
         meta = json.loads((data / "meta.json").read_text())

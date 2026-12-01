@@ -65,6 +65,8 @@ class CityConfig:
     closed_fallback: bool = False
     # Write "WESTWOOD" as "Westwood" unless [area_aliases] names the area.
     area_title_case: bool = False
+    # Turn a bare district number into a name, e.g. "District {}". Aliases are applied first.
+    area_format: str = ""
     # How many days old the newest request may be before the feed is called stalled.
     stale_after_days: int = 3
     # Optional: the official boundary layer for the city's areas (map and find-my-area).
@@ -160,6 +162,7 @@ def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
         date_sep=src.get("date_sep", "T"),
         closed_fallback=bool(src.get("closed_fallback", False)),
         area_title_case=bool(raw.get("area_title_case", False)),
+        area_format=raw.get("area_format", ""),
         stale_after_days=int(raw.get("stale_after_days", 3)),
         boundaries=dict(raw.get("boundaries", {})),
         report=dict(raw.get("report", {})),

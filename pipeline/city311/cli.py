@@ -14,7 +14,7 @@ from .arcgis import SourceError
 from .config import ConfigError, list_cities, load_city
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_DB = ROOT / "data" / "city311.sqlite"
+DB_DIR = ROOT / "data"
 DATA_DIR = ROOT / "site" / "data"
 PUBLIC_DIR = ROOT / "site" / "public" / "data"
 
@@ -23,7 +23,7 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="city311", description="How long 311 fixes take, against the city's own due dates.")
     p.add_argument("command", choices=["fetch", "build", "run", "check"], help="fetch = download; build = compute and write site data; run = both; check = fail if any city's data is stale")
     p.add_argument("cities", nargs="*", help="city ids (default: every city in pipeline/cities)")
-    p.add_argument("--db", type=Path, default=DEFAULT_DB)
+    p.add_argument("--db", type=Path, default=None, help="one database for every city named (default: data/<city>.sqlite each)")
     p.add_argument("--full", action="store_true", help="re-read every row instead of only recent changes")
     args = p.parse_args(argv)
 
@@ -31,9 +31,9 @@ def main(argv: list[str] | None = None) -> int:
         cities = [load_city(c) for c in (args.cities or list_cities())]
         if args.command == "check":
             return check(cities)
-        con = store.connect(args.db)
         failed = []
         for cfg in cities:
+            con = store.connect(args.db or DB_DIR / f"{cfg.id}.sqlite")
             # Each city stands alone: a status one city has not explained must not hold back the rest.
             try:
                 if args.command in ("fetch", "run"):

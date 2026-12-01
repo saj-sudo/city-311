@@ -92,7 +92,7 @@ def fetch_boundaries(cfg: CityConfig, con: sqlite3.Connection, client: httpx.Cli
             feats = [(f.get("properties") or {}, f.get("geometry") or {}) for f in r.json().get("features", [])]
         else:
             body = arcgis._get(client, f"{b['url']}/query", {
-                "where": "1=1", "outFields": b["name_field"], "returnGeometry": "true", "outSR": 4326,
+                "where": b.get("where", "1=1"), "outFields": b["name_field"], "returnGeometry": "true", "outSR": 4326,
                 "maxAllowableOffset": 0.0003, "geometryPrecision": 5, "f": "geojson",
             })
             feats = [(f.get("properties") or {}, f.get("geometry") or {}) for f in body.get("features", [])]

@@ -1,0 +1,484 @@
+{
+ "features": [
+  {
+   "attributes": {
+    "CaseID": 202002917184,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795192058000,
+    "CouncilDistrict": 5,
+    "Department": "Development Services",
+    "OpenedDateTime": 1794995864380,
+    "SLADate": 1801648620000,
+    "TypeName": "Overgrown Yard/Trash"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002927756,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795255635000,
+    "CouncilDistrict": 3,
+    "Department": "Development Services",
+    "OpenedDateTime": 1795179708750,
+    "SLADate": 1801832460000,
+    "TypeName": "Overgrown Yard/Trash"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002950692,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795798078000,
+    "CouncilDistrict": 5,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1795781520353,
+    "SLADate": 1796040720350,
+    "TypeName": "Cruelty Neglect(Animal Neglect)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002902588,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794919366000,
+    "CouncilDistrict": 2,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1794653288260,
+    "SLADate": 1795517288257,
+    "TypeName": "Animals(Public Nuisance)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002891456,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794844503000,
+    "CouncilDistrict": 6,
+    "Department": "Solid Waste Management",
+    "OpenedDateTime": 1794407240657,
+    "SLADate": 1795098420000,
+    "TypeName": "Carts(Damaged Cart)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002912884,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795442933000,
+    "CouncilDistrict": 7,
+    "Department": "Solid Waste Management",
+    "OpenedDateTime": 1794916080407,
+    "SLADate": 1795520880000,
+    "TypeName": "Carts(Lost-Stolen)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002890664,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794495896000,
+    "CouncilDistrict": 2,
+    "Department": "Solid Waste Management",
+    "OpenedDateTime": 1794397913437,
+    "SLADate": 1795002660000,
+    "TypeName": "Illegal Dumping"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002887958,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794415485000,
+    "CouncilDistrict": 3,
+    "Department": "Solid Waste Management",
+    "OpenedDateTime": 1794327709000,
+    "SLADate": 1794846060000,
+    "TypeName": "No Pickup"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002890503,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794396300000,
+    "CouncilDistrict": 8,
+    "Department": "Solid Waste Management",
+    "OpenedDateTime": 1794395980060,
+    "SLADate": 1795087140000,
+    "TypeName": "Carts(Damaged Cart)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002929393,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795546928000,
+    "CouncilDistrict": 3,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1795196691443,
+    "SLADate": 1796060691443,
+    "TypeName": "Animals(Public Nuisance)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002932714,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795321905000,
+    "CouncilDistrict": 1,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1795316651150,
+    "SLADate": 1795327451150,
+    "TypeName": "Injured-Sick Animal"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002902264,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795687284000,
+    "CouncilDistrict": 6,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1794646420527,
+    "SLADate": 1795510420523,
+    "TypeName": "Animal Bite(Non-Critical)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002916823,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795184154000,
+    "CouncilDistrict": 4,
+    "Department": "Solid Waste Management",
+    "OpenedDateTime": 1794992901227,
+    "SLADate": 1795597680000,
+    "TypeName": "Carts(Lost-Stolen)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002946095,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795782867000,
+    "CouncilDistrict": 5,
+    "Department": "Solid Waste Management",
+    "OpenedDateTime": 1795627400940,
+    "SLADate": 1796286600000,
+    "TypeName": "No Pickup"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002933149,
+    "CaseStatus": "OPEN",
+    "ClosedDateTime": null,
+    "CouncilDistrict": 5,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1795340927890,
+    "SLADate": 1796204927887,
+    "TypeName": "Animal Bite(Critical)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002945375,
+    "CaseStatus": "OPEN",
+    "ClosedDateTime": null,
+    "CouncilDistrict": 5,
+    "Department": "Development Services",
+    "OpenedDateTime": 1795617450160,
+    "SLADate": 1802270220000,
+    "TypeName": "Overgrown Yard/Trash (Vacant Lot)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002895186,
+    "CaseStatus": "OPEN",
+    "ClosedDateTime": null,
+    "CouncilDistrict": 1,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1794486334963,
+    "SLADate": 1794745534963,
+    "TypeName": "Cruelty Neglect(Animal Neglect)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002944659,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795615786000,
+    "CouncilDistrict": 6,
+    "Department": "Solid Waste Management",
+    "OpenedDateTime": 1795609671727,
+    "SLADate": 1795782471723,
+    "TypeName": "Dead Animal Pick Up"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002899057,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794845259000,
+    "CouncilDistrict": 3,
+    "Department": "Public Works",
+    "OpenedDateTime": 1794572157270,
+    "SLADate": 1794917700000,
+    "TypeName": "Pavement Repair (Pothole)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002914210,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794989781000,
+    "CouncilDistrict": 6,
+    "Department": "Solid Waste Management",
+    "OpenedDateTime": 1794927415770,
+    "SLADate": 1795100215767,
+    "TypeName": "Dead Animal Pick Up"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002897366,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795099773000,
+    "CouncilDistrict": 3,
+    "Department": "Public Works",
+    "OpenedDateTime": 1794559385017,
+    "SLADate": 1803026580000,
+    "TypeName": "Drainage Channel"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002928586,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795449367000,
+    "CouncilDistrict": 3,
+    "Department": "Public Works",
+    "OpenedDateTime": 1795187588413,
+    "SLADate": 1795533180000,
+    "TypeName": "Pavement Repair (Pothole)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002913476,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795614759000,
+    "CouncilDistrict": 4,
+    "Department": "Parks and Recreation",
+    "OpenedDateTime": 1794921919140,
+    "SLADate": 1796304300000,
+    "TypeName": "Parks Internal (Carpentry)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002945701,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795654364000,
+    "CouncilDistrict": 3,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1795621273653,
+    "SLADate": 1800805273653,
+    "TypeName": "Animals(Stray Animal)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002896813,
+    "CaseStatus": "OPEN",
+    "ClosedDateTime": null,
+    "CouncilDistrict": 5,
+    "Department": "Development Services",
+    "OpenedDateTime": 1794506092527,
+    "SLADate": 1801211400000,
+    "TypeName": "Overgrown Yard/Trash"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002926132,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795445485000,
+    "CouncilDistrict": 5,
+    "Department": "Solid Waste Management",
+    "OpenedDateTime": 1795165005810,
+    "SLADate": 1796028960000,
+    "TypeName": "Illegal Dumping"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002891025,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794408864000,
+    "CouncilDistrict": 1,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1794402392177,
+    "SLADate": 1794445592177,
+    "TypeName": "Animals(Aggressive Critical)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002909433,
+    "CaseStatus": "OPEN",
+    "ClosedDateTime": null,
+    "CouncilDistrict": 3,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1794842018150,
+    "SLADate": 1795274018147,
+    "TypeName": "Animals(Aggressive Non-Critical)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002909964,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794873378000,
+    "CouncilDistrict": 6,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1794845931420,
+    "SLADate": 1800029931417,
+    "TypeName": "Animals(Stray Animal)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002932062,
+    "CaseStatus": "OPEN",
+    "ClosedDateTime": null,
+    "CouncilDistrict": 4,
+    "Department": "Development Services",
+    "OpenedDateTime": 1795292524610,
+    "SLADate": 1802075400000,
+    "TypeName": "Overgrown Yard/Trash"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002911135,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794952179000,
+    "CouncilDistrict": 4,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1794895190247,
+    "SLADate": 1795759190243,
+    "TypeName": "Animals(Public Nuisance)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002945630,
+    "CaseStatus": "OPEN",
+    "ClosedDateTime": null,
+    "CouncilDistrict": 10,
+    "Department": "Development Services",
+    "OpenedDateTime": 1795620615090,
+    "SLADate": 1802273400000,
+    "TypeName": "Overgrown Yard/Trash"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002898636,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794731962000,
+    "CouncilDistrict": 7,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1794568893403,
+    "SLADate": 1795000893400,
+    "TypeName": "Animals(Aggressive Non-Critical)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002915088,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794934517000,
+    "CouncilDistrict": 10,
+    "Department": "Public Works",
+    "OpenedDateTime": 1794934427627,
+    "SLADate": 1795107180000,
+    "TypeName": "Pavement Repair (Pothole)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002917535,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794999285000,
+    "CouncilDistrict": 2,
+    "Department": "Public Works",
+    "OpenedDateTime": 1794999232317,
+    "SLADate": 1795171980000,
+    "TypeName": "Pavement Repair (Pothole)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002940807,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795538831000,
+    "CouncilDistrict": 2,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1795527809730,
+    "SLADate": 1795538609730,
+    "TypeName": "Injured-Sick Animal"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002941640,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795538245000,
+    "CouncilDistrict": 1,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1795535975153,
+    "SLADate": 1795546775150,
+    "TypeName": "Injured-Sick Animal"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002913592,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794924723000,
+    "CouncilDistrict": 2,
+    "Department": "Animal Care Services",
+    "OpenedDateTime": 1794922838927,
+    "SLADate": 1800106838927,
+    "TypeName": "Animals(Stray Animal)"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002922553,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1795099706000,
+    "CouncilDistrict": 6,
+    "Department": "Solid Waste Management",
+    "OpenedDateTime": 1795087989177,
+    "SLADate": 1795260789173,
+    "TypeName": "Dead Animal Pick Up"
+   }
+  },
+  {
+   "attributes": {
+    "CaseID": 202002886026,
+    "CaseStatus": "CLOSED",
+    "ClosedDateTime": 1794567613000,
+    "CouncilDistrict": 7,
+    "Department": "Public Works",
+    "OpenedDateTime": 1794312346567,
+    "SLADate": 1796990700000,
+    "TypeName": "Traffic Signs (Faded/Graffiti)"
+   }
+  }
+ ]
+}
