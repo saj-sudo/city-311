@@ -34,6 +34,7 @@ Shipped in the fourth batch:
 Shipped after that:
 
 - **New York's outcomes.** The agencies' closing sentences are read and mapped by hand (115 phrases, 99.8% of closures). Duplicates and promises of later work are no longer counted as closures.
+- **Chicago leaves out the city's own entries**: bulk "Mass Entry" and "Generated In House" rows, and requests opened by the department that does the work. Its two fast-close cautions are gone.
 - **A map for Cincinnati**, from CAGIS's community council layer, which draws the joint councils the feed uses.
 - **A one-page report card** for every neighborhood, ward and district, at `/<city>/<area>/card/`, laid out to print.
 - **New York's heat and hot water**, from the housing department's closing sentences (23 phrases, all read). It carries a caution: the landlord restores heat, and the wait is until the department closed the complaint.
@@ -45,11 +46,11 @@ Shipped after that:
 
 - **New York covers five agencies and heat and hot water.** Noise and parking (the bulk of its 311 volume) are left out on purpose: they are police responses that close within a day, not repairs.
 - **What Chicago's and New York's own tools show is not established.** Their sites could not be read from the build environment, so nothing here claims to fill a gap in them. A person needs to look.
-- **Fast closes that may be crew-logged** are flagged, not resolved: San Antonio, Chicago and New York potholes among them. No feed says who opened a request.
+- **Fast closes that may be crew-logged** remain flagged in San Antonio only: its one channel column (web or phone) does not settle it. Chicago's are settled: the feed says who opened each request, and the city's own entries are left out.
 
 - **Buffalo and Sacramento pass the probe and are not built yet.** Buffalo needs a look at whether its own 311 site already shows wait times; Sacramento needs its licence confirmed and its catch-all types left out. Memphis has no feed, Chattanooga publishes only a whole-file CSV, Minneapolis has no area column and is seven weeks behind. Boston's portal was down on the check date.
 - **Nashville has no pothole or street light service.** No request type with those names is mapped; they may sit under a type not yet identified.
-- **San Antonio's fastest figures may include crew-logged work** (see its source note). The feed cannot tell them apart.
+- **San Antonio's fastest figures may include crew-logged work** (see its source note). Its `SourceID` column says only web or phone, which does not tell them apart.
 - **Detroit and Pittsburgh list no phone number or link**: Detroit's reporting page refused an automated check and Pittsburgh's was not found.
 - **Somerville has no map**, so location and address lookup cannot place a point there: its wards exist only as a zipped shapefile this pipeline cannot read.
 - **Location lookup needs an outline to find a city.** A visitor standing in Somerville is told to type a name.
