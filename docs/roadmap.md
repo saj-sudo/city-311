@@ -1,71 +1,65 @@
 # Roadmap
 
-Written 2026-12-01. Step 1 is done except the two items marked below; NYC (step 2) is next.
+Rewritten 2026-12-01 after the second build-out. The first version of this file planned NYC next; that changed (see "Why not NYC yet").
 
-## Context
+## What exists
 
-V1 covers Baltimore and Washington, DC: a Python pipeline, a bilingual static site, an equity page for Baltimore, docs and a memo. New York City is the next city. It roughly doubles the data and adds a third data shape, so the gaps in V1 were closed first.
+Six cities: Baltimore, Cincinnati, Kansas City (MO), New Orleans, Somerville (MA), Washington DC. A Python pipeline with two readers (ArcGIS, Socrata), a bilingual static site, an equity page for Baltimore, and a join to Funding Atlas.
 
-## Step 0: merge to `main`
+Shipped in the second build-out:
 
-GitHub only runs scheduled workflows from the default branch, so the daily refresh starts once V1 is merged.
+- **Four cities** chosen for publishing raw 311 data without giving residents a readable account of it. The census of candidates, with a reason for every rejection, is `docs/sources/census.md`.
+- **Find your part of town**: name search, on-device location, and an address lookup through the Census geocoder.
+- **How to report**, on every city, area and service page, from each city's own 311 page.
+- **Graphics**: "of every 10 requests, how many are done", a stepped month-by-month chart with the deadline drawn on it, a locator map on area pages, a year-long sparkline per service, a named district map for cities with few areas.
+- **Money the city could apply for**, from Funding Atlas, on service pages in Maryland, Missouri and Louisiana.
+- **Refresh**: one city failing no longer holds back the others.
+- **Checks**: privacy test over every city file, recorded fixtures per city, `astro check` and a find-your-area browser test in CI, the accessibility sweep reads its page list from the data.
 
-## Step 1: close the gaps in V1 (done 2026-12-01, except: Lighthouse is recorded in the README but not yet in CI, and the print-layout test is not written)
+## Known gaps
 
-1. **Tests for the code that has none.** `equity()` in `pipeline/city311/metrics.py` and everything in `pipeline/city311/people.py` shipped untested. Add: thirds are cut correctly, small-population areas are dropped, a gap under 1 day or under 20% is "same", missing medians give `None`, and `shapes_svg` output is stable for a fixture polygon.
-2. **A committed verification script.** Two figures were checked against the city's server by hand. Make it `scripts/verify.py`: per city, compare a stored count with the city's own count query and recompute one deadline share in plain SQL. Run it at the end of `refresh.yml`.
-3. **Home picker edge case.** In `site/src/views/Home.astro` the service list is the union across cities, so "bulk trash pickup" plus a Baltimore neighborhood lands on a page with no such section. Filter the service options by the chosen city, with a no-JavaScript fallback that still works.
-4. **Site basics missing:** a 404 page, `sitemap.xml`, social share tags, and `hreflang` on both language versions (only one direction is emitted now in `site/src/layouts/Base.astro`).
-5. **Checks still owed:** Lighthouse on a throttled phone profile (add to `ci.yml`, record numbers in the README), and a print-layout screenshot test for a neighborhood page.
-6. **Refresh hardening.** `refresh.yml` commits to whatever branch it runs on and pushes directly. Add a guard that the run only publishes when `city311 build` succeeded for every city, so one city's unmapped status can't publish a half-updated site.
+- **Four new cities, not the six to ten aimed for.** Only four passed. Buffalo, Memphis and Chattanooga were not found on the Socrata catalog; Detroit was not checked; cities that publish through ArcGIS hubs have not been surveyed.
+- **Cincinnati and Somerville have no map**, so location and address lookup cannot place a point there. Cincinnati: no boundary layer could be confirmed as the city's own, and the feed uses joint neighborhood names no single outline matches. Somerville: its wards are a zipped shapefile this pipeline cannot read.
+- **Location lookup needs an outline to find a city.** A visitor standing in Cincinnati is told to type a name.
+- **Kansas City's 311 link** could not be checked by machine (its site answered 403). **Somerville** lists only "311".
+- **Funding** covers three of six cities and four kinds of work. Ohio and DC have no Funding Atlas file; Massachusetts has no matching open program.
+- **The refresh still uses one database and one cache entry** for all cities. A cache miss means re-reading everything. A per-city matrix would bound that.
+- **Lighthouse is still not in CI**; the numbers in the README predate this build-out. **No print screenshot test**, though the print layout exists.
+- **Spanish strings added in this build-out have not had a fluent review.**
 
-## Step 2: NYC (next session)
+## Next, in order
 
-NYC is not configuration-only. It needs one new reader, then a city file.
+1. **More cities through ArcGIS hubs.** Survey candidates the same way (`docs/sources/census.md` first). Sacramento, Minneapolis, Louisville and Detroit are the ones to look at; none has been checked.
+2. **Boundaries for Cincinnati and Somerville.** Ask CAGIS and SomerStat for a service address, or add a small shapefile reader if that is the only route.
+3. **A bounding box per city in the city file**, so the location lookup can say "you are in Cincinnati, pick your neighborhood" without outlines.
+4. **Per-city refresh**: one database file and cache entry per city, a matrix job, a failed city opens its own issue.
+5. **Income in the equity view** (ACS 5-year, block-group population centroids, pure Python). Needs a Census API key.
+6. **"What changed this month"** page and feed per city.
+7. **Tree cover against tree requests**, once livability-map publishes its hex layers. Nothing from that project is usable yet.
 
-**New code**
+## Why not NYC yet
 
-- `pipeline/city311/socrata.py`: page through a Socrata dataset with `$select`, `$where`, `$order` by `:id`, `$limit`, sending an app token header. Same shape as `arcgis.iter_rows` so `fetch.py` barely changes.
-- `pipeline/city311/config.py`: add `source.kind = "arcgis" | "socrata"`; `fetch.fetch_city` picks the reader by kind. Dates arrive as ISO text, not epoch milliseconds, so `fetch.to_ms` learns to parse both.
-- Incremental fetch by a text timestamp column instead of `TIMESTAMP '...'` syntax.
+NYC has several 311 tools already and about three million rows a year. The cities added instead have feeds and no public account of them. The Socrata reader NYC needs now exists; what is left is an app token, a community-district area mapping and a decision on whether its free-text resolution field can be mapped.
 
-**City file** `pipeline/cities/nyc.toml`
+## Decided against
 
-- Source: NYC Open Data `erm2-nwe9` (2020 to present), official portal only.
-- Area: community district (59), which makes the equity comparison workable. Borough as a fallback.
-- Status and outcome mapping: NYC has no outcome code, but it has an agency-written `resolution_description`. That is free text from the agency, not from residents. Plan: map the most common descriptions to fixed / no action / unspecified, and let the existing 0.5% unmapped guard in `metrics.load_requests` decide whether the mapping is good enough. If the long tail is too long, NYC ships with no outcome split, like DC, and says so.
+- **Cross-city rankings.** "Closed" means different things in different cities, and half have no deadline.
+- **SeeClickFix and Open311 cities.** One refuses automated requests; the other cannot be asked to leave out addresses and coordinates.
+- **Oakland.** One request in six is cancelled with no date of any kind.
+- **Using the portal's point-in-region columns or request coordinates to assign areas.** Only an area the city itself wrote on the request is used.
 
-**First thing to verify before writing any of it**
+## Needs a person
 
-- Is the per-request due date populated well enough to score deadlines? NYC's separate service-level table (`cs9t-e3x8`) was last updated March 2024 and is not usable. If the due date field is thin, NYC leads with fix times and outcomes and shows no deadline score. The site already handles a missing score.
-- Volume: about 3 million rows a year. Check fetch time and whether the Actions cache (10 GB limit) holds the database for three cities. Likely fix: fetch only the 13 months the window needs instead of whole yearly layers.
-- Community district resident counts from an official NYC source (Department of City Planning). Confirm the dataset and its fields live, as I did for Baltimore's boundary layer.
+- **Hosting**: Vercel (the existing `vercel.json`) or GitHub Pages. "Use my location" needs HTTPS. Set `SITE_URL` for canonical links and the sitemap.
+- **A fluent Spanish review.**
+- **January 2027**: Baltimore and DC publish one layer per year. `pipeline/cities/baltimore.toml` and `dc.toml` need the 2027 layer added by hand (DC's layer ids are arbitrary).
+- A Socrata app token as the `SOCRATA_APP_TOKEN` Actions secret (optional; the refresh works without it but is throttled sooner).
+- Check Kansas City's 311 link and Somerville's outside-the-city number by hand.
+- Confirm Baltimore's data licence; resident conversations.
+- Boston is still the best later addition once its move to a new system finishes (expected early 2027).
 
-**Site**
+## Sizes, 2026-12-01
 
-- No new page types. Check the header nav at 360px with three cities; it may need a city menu instead of three links.
-- `site/scripts/a11y.mjs`: add NYC pages to the list.
-
-**Deliverable**
-
-A second memo, `docs/memo-nyc.md`, built on one finding the city's own request maps and the Council's district tool don't show. NYC already has several 311 tools; a specific finding is what adds something.
-
-## Step 3: after NYC
-
-- **Income in the equity view** once a Census API key exists: ACS 5-year tract figures, area-weighted to neighborhoods. New module, new tests, margins of error carried through.
-- **Hosting:** Vercel with the existing `vercel.json`, or GitHub Pages.
-
-## Open, not code
-
-- A pull request to `main`, so the daily refresh can start.
-- An NYC Open Data app token, stored as a GitHub Actions secret.
-- A Census API key, a fluent Spanish review, resident conversations, and confirming Baltimore's data license.
-- Boston is the best later addition: it publishes on-time and closure-reason fields directly. Wait until its move to a new system finishes (expected early 2027).
-
-## Verification
-
-- `uv run pytest`, with the new equity, people and Socrata tests. Socrata tests use a recorded real response page, like `pipeline/tests/fixtures/baltimore_page.json`.
-- `scripts/verify.py` passes for all three cities.
-- `node site/scripts/a11y.mjs` clean with NYC pages added.
-- Lighthouse numbers recorded.
-- One manual read of five NYC community district pages against the city's own portal.
+- `site/data`: 2.0 MB committed across six cities. Baltimore's `areas.json` (1 MB) changes daily; watch repository growth.
+- Site: 1,035 pages, built in about 7 seconds.
+- First full fetch: Baltimore (two yearly layers, over a million rows) and DC take most of the time; the four Socrata cities together took under 3 minutes.
