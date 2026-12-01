@@ -382,6 +382,21 @@ def changes(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int, tz: ZoneInf
     return out
 
 
+# More than this share of a service's requests handed on, and the site prints a caution by rule
+# (site/src/lib/card.ts, TRANSFER_CAUTION). Kept here too so a run says which services trip it.
+TRANSFER_CAUTION = 0.5
+
+
+def handed_on(result: dict) -> list[tuple[str, float]]:
+    """Citywide services where most requests were handed to another system: (slug, share)."""
+    out = []
+    for s in result["services"]:
+        st = s["city"]
+        if not st["suppressed"] and st["n"] and st.get("transferred", 0) / st["n"] > TRANSFER_CAUTION:
+            out.append((s["slug"], round(st["transferred"] / st["n"], 2)))
+    return out
+
+
 def by_agency(reqs: list[Req], as_of_ms: int) -> list[dict]:
     """The same figures per responsible department, across every covered service it handles."""
     groups: dict[str, list[Req]] = defaultdict(list)

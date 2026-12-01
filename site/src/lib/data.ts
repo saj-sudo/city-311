@@ -50,8 +50,6 @@ export function city(id: string): City {
   return cache.get(id)!;
 }
 export const cities = () => cityIds().map(city);
-/** The caveat a city file attaches to one service, if any. */
-export const noteFor = (meta: Meta, slug: string, lang: Lang) => meta.notes?.services?.[slug]?.[lang] ?? null;
 export const label = (s: Service, lang: Lang) => (lang === "es" ? s.label_es : s.label);
 export const href = (lang: Lang, p: string) => (lang === "es" ? "/es" : "") + p;
 

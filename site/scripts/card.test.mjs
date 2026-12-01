@@ -1,7 +1,7 @@
 // Tests for the report card's judgments. Run with: node --test scripts/card.test.mjs
 import test from "node:test";
 import assert from "node:assert/strict";
-import { versusCity, picks, isNoted, changeRows, headlines } from "../src/lib/card.ts";
+import { versusCity, picks, isNoted, noteFor, changeRows, headlines } from "../src/lib/card.ts";
 
 const st = (median, lo, hi, extra = {}) => ({ n: 100, duplicates: 0, suppressed: false, median_days: median, median_lo: lo, median_hi: hi, ...extra });
 const row = (slug, area, city, extra = {}) => ({ svc: { slug }, st: area, city, versus: versusCity(area, city), noted: false, ...extra });
@@ -50,4 +50,18 @@ test("what changed: a cautioned service is never a headline, and slower comes fi
   // One line per service, and no more than two about the backlog.
   const many = { speed: { trees: sp(12, 6, "slower") }, backlog: { trees: { entered: 50, left: 0, open_90: 60 }, trash: { entered: 30, left: 0, open_90: 30 }, lights: { entered: 20, left: 0, open_90: 20 } } };
   assert.deepEqual(headlines(changeRows(c, many)).map((h) => [h.kind, h.row.svc.slug]), [["slower", "trees"], ["backlog_up", "trash"], ["backlog_up", "lights"]]);
+});
+
+test("a service mostly handed on carries a caution by rule, and a written caution wins", () => {
+  const stat = (n, transferred) => ({ n, transferred, duplicates: 0, suppressed: false });
+  const c = { meta: { notes: { services: { street: { en: "Written.", es: "Escrita." } } } },
+    services: [{ slug: "dumping", city: stat(100, 59) }, { slug: "pothole", city: stat(100, 50) }, { slug: "street", city: stat(100, 66) }] };
+  assert.match(noteFor(c, "dumping", "en"), /^6 in 10 of these requests were handed/);
+  assert.match(noteFor(c, "dumping", "es"), /^6 de cada 10/);
+  assert.equal(noteFor(c, "pothole", "en"), null);                         // half is not more than half
+  assert.equal(noteFor(c, "street", "en"), "Written.");                    // never both
+  assert.match(noteFor(c, "pothole", "en", stat(40, 30)), /^8 in 10/);    // one area where most are handed on
+  assert.equal(isNoted(c, "dumping"), true);
+  assert.equal(isNoted(c, "pothole"), false);
+  assert.equal(noteFor(c, "pothole", "en", { n: 10, transferred: 9, duplicates: 0, suppressed: true }), null); // too few to say anything
 });

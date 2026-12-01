@@ -1,7 +1,7 @@
 // Words for the monthly "what changed" page and its feed. The judgments are in card.ts; this file
 // only says them, in English and Spanish, so the page and the feed never disagree.
-import { cities, days, num, label, noteFor, type City, type ChangeMonth, type ChangeSet, type Lang } from "./data";
-import { cardRows, changeRows, headlines, type Headline, type ChangeRow } from "./card";
+import { cities, days, num, label, type City, type ChangeMonth, type ChangeSet, type Lang } from "./data";
+import { cardRows, noteFor, changeRows, headlines, type Headline, type ChangeRow } from "./card";
 
 /** "October 2026" from "2026-10". */
 export function monthName(m: string, lang: Lang): string {
@@ -63,13 +63,13 @@ export function sentence(h: Headline, month: ChangeMonth, lang: Lang): string {
 /** The month's rows and headlines for the city (area undefined) or one area. */
 export function monthView(c: City, month: ChangeMonth, area?: string): { rows: ChangeRow[]; heads: Headline[]; set: ChangeSet | undefined } {
   const set = area ? month.areas[area] : month.city;
-  const rows = changeRows(c, set);
+  const rows = changeRows(c, set, area ? c.areas.find((a) => a.slug === area) : undefined);
   return { rows, heads: headlines(rows), set };
 }
 
 /** The cautions that apply to the rows shown, each printed once. */
 export const cautions = (c: City, rows: ChangeRow[], lang: Lang) =>
-  rows.filter((r) => r.noted).map((r) => ({ name: label(r.svc, lang), text: noteFor(c.meta, r.svc.slug, lang) }));
+  rows.filter((r) => r.noted).map((r) => ({ name: label(r.svc, lang), text: noteFor(c, r.svc.slug, lang) }));
 
 /** A change page exists wherever a report card does: some service in the area has enough requests to report. */
 export const changePaths = () =>

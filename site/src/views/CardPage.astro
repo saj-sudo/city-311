@@ -4,8 +4,8 @@
 // this page chooses what matters most and fits it on one side of paper.
 import Base from "../layouts/Base.astro";
 import HowToReport from "../components/HowToReport.astro";
-import { city, t, href, label, days, pct, num, longDate, noteFor, type Lang } from "../lib/data";
-import { cardRows, picks } from "../lib/card";
+import { city, t, href, label, days, pct, num, longDate, type Lang } from "../lib/data";
+import { cardRows, picks, noteFor } from "../lib/card";
 interface Props { lang: Lang; id: string; area: string }
 const { lang, id, area } = Astro.props;
 const es = lang === "es";
@@ -89,7 +89,7 @@ const noted = rows.filter((r) => r.noted);
     {noted.length > 0 && (
       <section class="stack small" style="--space:0.3rem">
         <p><strong>* {W.cautions}</strong></p>
-        {noted.map((r) => <p><strong>{name(r)}.</strong> {noteFor(c.meta, r.svc.slug, lang)}</p>)}
+        {noted.map((r) => <p><strong>{name(r)}.</strong> {noteFor(c, r.svc.slug, lang, r.st)}</p>)}
       </section>
     )}
 

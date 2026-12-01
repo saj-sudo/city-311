@@ -36,6 +36,7 @@ Shipped after that:
 - **New York's outcomes.** The agencies' closing sentences are read and mapped by hand (115 phrases, 99.8% of closures). Duplicates and promises of later work are no longer counted as closures.
 - **A one-page report card** for every neighborhood, ward and district, at `/<city>/<area>/card/`, laid out to print.
 - **New York's heat and hot water**, from the housing department's closing sentences (23 phrases, all read). It carries a caution: the landlord restores heat, and the wait is until the department closed the complaint.
+- **A caution by rule where most requests are handed on.** More than half of a service's requests transferred, citywide or in an area, and the page says so without anyone writing a note. It caught Baltimore's illegal dumping (59%) and New Orleans's property condition (73%). A written note still wins; a run prints which services trip the rule.
 - **What changed this month**, at `/<city>/changes/` and `/<city>/<area>/changes/`, each with an Atom feed (`feed.xml`). Three full months against the same three a year earlier, and moves in the backlog over 90 days. The feed history lives in `site/data/<city>/changes.json`.
 - **Year-on-year was silently empty for eight cities**: a 400-day history cannot hold "the same month a year ago" when that month starts up to 425 days back. Every Socrata and CKAN city now reads 500 days.
 

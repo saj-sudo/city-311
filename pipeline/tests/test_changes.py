@@ -80,3 +80,10 @@ def test_the_published_history_keeps_twelve_months_and_replaces_a_rerun(tmp_path
     months = json.loads(path.read_text())["months"]
     assert [m["month"] for m in months][:2] == ["2026-12", "2026-11"] and len(months) == 12
     assert months[0]["city"] == {"x": 2} and months[-1]["month"] == "2026-01"
+
+
+def test_services_mostly_handed_on_are_named():
+    st = lambda n, t: {"n": n, "transferred": t, "suppressed": False}
+    result = {"services": [{"slug": "a", "city": st(100, 51)}, {"slug": "b", "city": st(100, 50)},
+                           {"slug": "c", "city": {"n": 10, "suppressed": True}}]}
+    assert metrics.handed_on(result) == [("a", 0.51)]
