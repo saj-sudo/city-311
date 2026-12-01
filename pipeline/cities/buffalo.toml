@@ -1,0 +1,121 @@
+# Buffalo, New York. Source notes: docs/sources/buffalo.md
+id = "buffalo"
+name = "Buffalo"
+state = "NY"
+timezone = "America/New_York"
+# The 35 planning neighborhoods the city writes on every request. "UNKNOWN" counts citywide only.
+area_kind = "neighborhood"
+
+[source]
+kind = "socrata"
+name = "City of Buffalo Open Data, 311 Service Requests (May 2024 - Present)"
+url = "https://data.buffalony.gov/d/3tj7-3tdz"
+page_size = 50000
+since_days = 500
+layers = ["https://data.buffalony.gov/resource/3tj7-3tdz.json"]
+[source.computed]
+# The city flags a repeat of an earlier report in its own checkbox column, whatever the status says.
+# Folding the flag into the status sets those aside as duplicates.
+status_or_duplicate = "case(duplicate_request, 'Duplicate', true, status)"
+
+# Neighborhood outlines, for the map and for "which neighborhood am I in?". The city's own GIS server;
+# public lines, no request data.
+[boundaries]
+name = "City of Buffalo GIS, Neighborhood Boundaries"
+url = "https://gis.buffalony.gov/server/rest/services/BaseFiles/Neighborhood_Boundaries/FeatureServer/0"
+name_field = "NbhdName"
+
+# The city's 311 web page refused an automated request (HTTP 403) on 2026-12-01. Nothing is listed
+# until a person has seen it.
+[report]
+checked = "2026-12-01"
+
+# Our name = the city's column. The reported location, street, cross street, assessment and property
+# numbers, coordinates and census columns are deliberately absent. `statusdescription` is one set
+# sentence per request type, not what was done, so it is not read. No due date, no outcome.
+[fields]
+id = "casenumber"
+type = "type"
+created = "createddate"
+closed = "closeddate"
+status = "status_or_duplicate"
+area = "planningneighborhood"
+agency = "department"
+
+[status]
+"Closed" = "closed"
+"Cancelled" = "closed"
+"New" = "open"
+"In Progress" = "open"
+"On Hold" = "open"
+"Duplicate" = "duplicate"
+
+# A cancelled request is closed without the work.
+[status_outcome]
+"Cancelled" = "no_action"
+
+[area_aliases]
+"UNKNOWN" = ""
+
+# Shown beside the figures. Evidence is in docs/sources/buffalo.md.
+[notes.services.pothole]
+en = "About one in eight of these close within an hour of being opened, and a third the same day. Some may be repairs crews logged themselves, or requests closed on review without a visit. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
+es = "Cerca de una de cada ocho se cierra en menos de una hora, y un tercio el mismo día. Algunas pueden ser reparaciones que las cuadrillas registraron por su cuenta, o solicitudes cerradas tras revisarlas sin visitar el lugar. Los datos de la ciudad no permiten distinguirlas, así que la espera real de un reporte vecinal puede ser más larga que la mostrada."
+[notes.services.illegal-dumping]
+en = "About one in seven of these close within an hour of being opened. Some may be pickups crews logged themselves, or requests closed on review without a visit. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
+es = "Cerca de una de cada siete se cierra en menos de una hora. Algunas pueden ser recogidas que las cuadrillas registraron por su cuenta, o solicitudes cerradas tras revisarlas sin visitar el lugar. Los datos de la ciudad no permiten distinguirlas, así que la espera real de un reporte vecinal puede ser más larga que la mostrada."
+
+# Street Paving Request is left out: 54% close the same day, with no word on what was done.
+
+[services.pothole]
+types = ["Pothole Issue"]
+[services.street-light]
+types = ["Streetlight(s) Issues", "Damaged or Missing Street Light Pole"]
+[services.missed-trash]
+types = ["Garbage Missed Pick Up"]
+[services.missed-recycling]
+types = ["Recycling Missed Pick Up"]
+[services.bulk-pickup]
+label = "Missed large trash pickup"
+label_es = "Basura grande no recogida"
+what = "Large items set out for collection that the crew did not pick up."
+what_es = "Objetos grandes que se dejaron para recoger y la cuadrilla no recogió."
+types = ["Missed Pickup; 2 Piece Large Trash", "Missed Pickup; 3 Piece Large Trash"]
+[services.yard-waste]
+label = "Leaves and yard debris"
+label_es = "Hojas y restos de jardín"
+what = "Leaves, branches or lawn debris waiting to be collected."
+what_es = "Hojas, ramas o restos de césped esperando a ser recogidos."
+types = ["Leaves / Lawn Debris"]
+[services.trash-cart]
+types = ["Replacement Garbage Totes Request", "Recycling Tote Replace"]
+[services.high-grass]
+types = ["High Grass/Weeds", "Vacant Lot Cutting"]
+[services.rats]
+types = ["Rodent Control Issue"]
+[services.dead-animal]
+types = ["Dead Animal Removal Request"]
+[services.illegal-dumping]
+types = ["Illegal Dumping Curb", "Illegal Dumping Street", "Illegal Dumping Private Property / Vacant Lot"]
+[services.property-condition]
+types = ["Housing or Building Violations(Exterior)"]
+[services.traffic-signal]
+types = ["Signal Out or Flashing", "Signal Issue"]
+[services.damaged-sign]
+types = ["Sign Maintenance", "Sign Issue"]
+[services.street-repair]
+types = ["Cave In"]
+[services.sidewalk]
+types = ["Sidewalk(s) Repair Request"]
+[services.unshoveled-sidewalk]
+types = ["Sidewalk Snow/Ice Removal Inspection"]
+[services.tree-maintenance]
+types = ["Tree Pruning Request", "Tree Removal"]
+[services.fallen-tree]
+types = ["Fallen Tree, split tree, hanging limb"]
+[services.abandoned-vehicle]
+types = ["Abandoned Vehicles (Parking Dept)"]
+[services.parking]
+types = ["General Parking Issue(s)"]
+[services.graffiti]
+types = ["Graffiti Private Property"]

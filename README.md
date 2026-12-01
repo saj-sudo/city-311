@@ -1,6 +1,6 @@
 # city-311
 
-How long 311 fixes really take, measured against the city's own deadlines where it publishes them. Fourteen cities: Baltimore, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Nashville, New Orleans, New York City, Pittsburgh, San Antonio, Somerville (MA) and Washington, DC. Which cities were considered and why each is in or out: [`docs/sources/census.md`](docs/sources/census.md).
+How long 311 fixes really take, measured against the city's own deadlines where it publishes them. Fifteen cities: Baltimore, Buffalo, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Nashville, New Orleans, New York City, Pittsburgh, San Antonio, Somerville (MA) and Washington, DC. Which cities were considered and why each is in or out: [`docs/sources/census.md`](docs/sources/census.md).
 
 Two parts:
 

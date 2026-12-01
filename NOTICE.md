@@ -12,6 +12,8 @@
 | Neighborhood Statistical Area boundaries, with 2020 Census counts | Baltimore City | As above. Census counts are US government work in the public domain. |
 | 311 City Service Requests | District of Columbia (OUC and OCTO), Open Data DC | CC BY 4.0 per the data.gov catalog entry. |
 | Wards from 2022 (outlines) | District of Columbia, Open Data DC | As above. |
+| 311 Service Requests (May 2024 - Present) | City of Buffalo, Division of Citizen Services | Public Domain U.S. Government per the dataset metadata. |
+| Neighborhood Boundaries (outlines) | City of Buffalo GIS | No licence stated on the layer; the city's own public map service, used with attribution. |
 | Cincinnati 311 (Non-Emergency) Service Requests | City of Cincinnati, CincyInsights | Public Domain per the dataset metadata. |
 | Community Council Boundaries (outlines) | CAGIS (Cincinnati Area GIS, City of Cincinnati and Hamilton County) | No licence stated on the layer; public map service, used with attribution. |
 | 311 Call Center Reported Issues | City of Kansas City, Missouri, Open Data KC | Public Domain per the dataset metadata. |

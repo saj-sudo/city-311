@@ -4,7 +4,7 @@ Rewritten 2026-12-01 after the second build-out, and updated the same day after 
 
 ## What exists
 
-Fourteen cities: Baltimore, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Nashville, New Orleans, New York City, Pittsburgh, San Antonio, Somerville (MA), Washington DC. A Python pipeline with three readers (ArcGIS, Socrata, CKAN), a bilingual static site, an equity page for Baltimore, and a join to Funding Atlas.
+Fifteen cities: Baltimore, Buffalo, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Nashville, New Orleans, New York City, Pittsburgh, San Antonio, Somerville (MA), Washington DC. A Python pipeline with three readers (ArcGIS, Socrata, CKAN), a bilingual static site, an equity page for Baltimore, and a join to Funding Atlas.
 
 Shipped in the second build-out:
 
@@ -35,6 +35,7 @@ Shipped after that:
 
 - **New York's outcomes.** The agencies' closing sentences are read and mapped by hand (115 phrases, 99.8% of closures). Duplicates and promises of later work are no longer counted as closures.
 - **Chicago leaves out the city's own entries**: bulk "Mass Entry" and "Generated In House" rows, and requests opened by the department that does the work. Its two fast-close cautions are gone.
+- **Buffalo**, by planning neighborhood, with the city's own outlines. Potholes and illegal dumping carry a fast-close caution; street paving is left out.
 - **A map for Cincinnati**, from CAGIS's community council layer, which draws the joint councils the feed uses.
 - **A one-page report card** for every neighborhood, ward and district, at `/<city>/<area>/card/`, laid out to print.
 - **New York's heat and hot water**, from the housing department's closing sentences (23 phrases, all read). It carries a caution: the landlord restores heat, and the wait is until the department closed the complaint.
@@ -48,7 +49,7 @@ Shipped after that:
 - **What Chicago's and New York's own tools show is not established.** Their sites could not be read from the build environment, so nothing here claims to fill a gap in them. A person needs to look.
 - **Fast closes that may be crew-logged** remain flagged in San Antonio only: its one channel column (web or phone) does not settle it. Chicago's are settled: the feed says who opened each request, and the city's own entries are left out.
 
-- **Buffalo and Sacramento pass the probe and are not built yet.** Buffalo needs a look at whether its own 311 site already shows wait times; Sacramento needs its licence confirmed and its catch-all types left out. Memphis has no feed, Chattanooga publishes only a whole-file CSV, Minneapolis has no area column and is seven weeks behind. Boston's portal was down on the check date.
+- **Buffalo's own 311 page refused an automated check**, so no contact details are listed and whether it shows wait times is unconfirmed. Memphis has no feed, Chattanooga publishes only a whole-file CSV, Minneapolis has no area column and is seven weeks behind. Boston's portal was down on the check date.
 - **Nashville has no pothole or street light service.** No request type with those names is mapped; they may sit under a type not yet identified.
 - **San Antonio's fastest figures may include crew-logged work** (see its source note). Its `SourceID` column says only web or phone, which does not tell them apart.
 - **Detroit and Pittsburgh list no phone number or link**: Detroit's reporting page refused an automated check and Pittsburgh's was not found.
@@ -63,12 +64,11 @@ Shipped after that:
 ## Next, in order
 
 1. **Boston**, once its move to the new system is complete.
-2. **Buffalo, then Sacramento**, once the two open questions above are answered.
-3. **Boundaries for Somerville.** Ask SomerStat for a service address, or add a small shapefile reader.
-4. **A bounding box per city in the city file**, so the location lookup can say "you are in Somerville, pick your ward" without outlines.
-5. **Watch the first per-city refresh run** after this branch reaches `main`, and fix what it shows.
-6. **Income in the equity view** (ACS 5-year, block-group population centroids, pure Python). Needs a Census API key.
-7. **Tree cover against tree requests**, once livability-map publishes its hex layers. Nothing from that project is usable yet.
+2. **Boundaries for Somerville.** Ask SomerStat for a service address, or add a small shapefile reader.
+3. **A bounding box per city in the city file**, so the location lookup can say "you are in Somerville, pick your ward" without outlines.
+4. **Watch the first per-city refresh run** after this branch reaches `main`, and fix what it shows.
+5. **Income in the equity view** (ACS 5-year, block-group population centroids, pure Python). Needs a Census API key.
+6. **Tree cover against tree requests**, once livability-map publishes its hex layers. Nothing from that project is usable yet.
 
 ## Why not NYC yet
 
