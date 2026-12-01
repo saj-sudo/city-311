@@ -13,7 +13,7 @@
 | Met deadline | Among requests whose due date has passed: closed on or before it. Late or still open counts as missed. Wilson 95% interval. Shown only with 30 or more judged requests. |
 | How they closed | Share of closed requests whose record says: work done; closed without the work; no record of what was done. |
 
-**Cities with no due date.** Kansas City, New Orleans and Somerville publish no deadline per request. Their pages show the wait and no deadline score; nothing is put in its place.
+**Cities with no due date.** Kansas City, Nashville, New Orleans and Somerville publish no deadline per request. Their pages show the wait and no deadline score; nothing is put in its place.
 
 **Whole days.** Where a city publishes some dates without a time of day (Cincinnati, Kansas City) or its close times are offset from its other times (New Orleans, see `sources/new-orleans.md`), every date is cut to the start of its day on the city's clock and waits are whole days. Dates given as text with no zone are read on the city's own clock.
 
@@ -41,5 +41,6 @@
 - **Deadlines differ by city and service** and are set by the city. A generous deadline is easy to meet. Compare typical times, not only scores.
 - **Cross-city comparison is not like for like.** Service definitions, statuses and deadlines differ. The site does not rank cities.
 - **Type mapping is a judgment call.** Each service lists the city request types it includes, on its page and in `pipeline/cities/`.
-- **Districts are large.** Kansas City, New Orleans, Somerville and DC publish a council district or ward, not a neighborhood. A district figure can hide large differences inside it.
+- **A fast close is not always a fast fix.** Some systems close a ticket when it is handed to a crew. A city whose close dates mostly match its filing dates is left out altogether (Louisville), and single services that look that way are dropped (Nashville's tree maintenance). Where it is less clear, the source note says so (San Antonio's potholes).
+- **Districts are large.** Dallas, Kansas City, Nashville, New Orleans, San Antonio, Somerville and DC publish a council district or ward, not a neighborhood. A district figure can hide large differences inside it.
 - **Recent months move.** As slow requests close, a recent month's typical time can rise.

@@ -1,6 +1,6 @@
 # city-311
 
-How long 311 fixes really take, measured against the city's own deadlines where it publishes them. Six cities: Baltimore, Cincinnati, Kansas City (MO), New Orleans, Somerville (MA) and Washington, DC. Which cities were considered and why each is in or out: [`docs/sources/census.md`](docs/sources/census.md).
+How long 311 fixes really take, measured against the city's own deadlines where it publishes them. Ten cities: Baltimore, Cincinnati, Cleveland, Dallas, Kansas City (MO), Nashville, New Orleans, San Antonio, Somerville (MA) and Washington, DC. Which cities were considered and why each is in or out: [`docs/sources/census.md`](docs/sources/census.md).
 
 Two parts:
 
@@ -35,10 +35,10 @@ node scripts/find-area.mjs  # the find-your-area box: name, location, address (g
 Measured 2026-12-01 with Lighthouse's default throttled-phone profile, on the home, neighborhood and service pages: performance 100, accessibility 100, best practices 100, SEO 90 (it wants full addresses, which need `SITE_URL` set at build time). Pages weigh 49 to 67 KB.
 
 ```
-uv run python scripts/verify.py   # checks published figures against each city's server by a second path
+uv run python scripts/verify.py [city ...]   # checks published figures against each city's server by a second path
 ```
 
-`.github/workflows/refresh.yml` runs the pipeline daily and commits the new figures. It opens an issue if a feed stalls or the run fails.
+`.github/workflows/refresh.yml` runs the pipeline daily, one job per city with its own working database (`data/<city>.sqlite`), and commits the new figures. A city that fails keeps its last published figures while the others update, and an issue is opened.
 
 ## Add a city
 

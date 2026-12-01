@@ -14,6 +14,11 @@ were looked at and why each is in or out.
 - **Never publish a group under 30 requests** (`metrics.MIN_N`). The site says "not enough to say".
 - **Official city sources only.** No third-party copies, no scraping. If a portal refuses a request
   (SeeClickFix answers 403), stop; do not work around it.
+- **A close date must mean something.** After the first full read of a new city, check how many closed requests
+  close the same day in services where that cannot be a repair (streets, sidewalks, trees). Louisville was
+  dropped for this: 99% of its street requests "closed" on the day they were filed.
+- **A refusal is a refusal.** If a city's web page answers 403, do not retry with a different identity. Leave the
+  detail out and list it for a hand check.
 - **Nothing is invented.** A city with no due date gets no deadline score. An outcome is "fixed" only when
   the city's own words say the work was done. A phone number or link goes in `[report]` only after it
   was seen on the city's own page.
@@ -32,6 +37,7 @@ uv run city311 run [city ...]        # fetch + build; a failed city keeps its la
 uv run city311 build                 # recompute from the local database, no downloads
 uv run python scripts/verify.py      # published figures against each city's server
 uv run python scripts/probe_city.py <domain> <dataset> [--created col --type col --check ... --values ...]
+uv run python scripts/probe_city.py arcgis <layer URL> [same options]
 
 cd site && npm ci && npm run check && npm run build && npx astro preview
 node scripts/a11y.mjs                # axe, sideways scroll, no off-origin request; all cities
@@ -49,7 +55,7 @@ In the Claude Code cloud container the project's Playwright has no browser of it
    `[services.<slug>]` listing the city's request types. Labels come from `pipeline/services.toml`.
 3. `docs/sources/<id>.md` (fields used, never requested, caveats found), a recorded real page in
    `pipeline/tests/fixtures/<id>_page.json`, a row in `NOTICE.md`.
-4. `uv run city311 run <id>`, `scripts/verify.py`, build the site, run both site scripts, read five
+4. `uv run city311 run <id>`, `scripts/verify.py <id>`, build the site, run both site scripts, read five
    area pages against the city's portal. Commit `site/data/<id>/` and the CSV.
 
 ## Shape of the code
@@ -61,4 +67,4 @@ In the Claude Code cloud container the project's Playwright has no browser of it
   `funding.py` reads Funding Atlas. `export.py` writes the site's JSON and CSV.
 - `site/src/lib/data.ts` reads the JSON at build time and holds every string. Views are in
   `site/src/views/`, graphics in `site/src/components/`, shared scales in `site/src/lib/scale.ts`.
-- The working database (`data/city311.sqlite`) is never committed.
+- Each city has its own working database, `data/<city>.sqlite`. None is ever committed or uploaded.

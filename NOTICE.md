@@ -18,6 +18,10 @@
 | 311 OPCD Calls (2012-Present) | Orleans Parish Communication District, City of New Orleans open data | CC0 1.0 per the dataset metadata. |
 | City Council Districts (outlines) | City of New Orleans open data | As published on the portal; used with attribution. |
 | 311 Service, Information, and Feedback Requests | City of Somerville, SomerStat | Open Database License (ODbL) 1.0. The totals published here are a produced work from that database. |
+| 311 Service Requests; Neighborhood Profiles (outlines) | City of Cleveland, Cleveland Open Data | Open Database License (ODbL) 1.0 per the ArcGIS item. The totals published here are a produced work from that database. |
+| 311 All Service Calls; Redistricted Council Districts 2022 (outlines) | City of San Antonio, Open Data SA | No named licence; published with the city's "as is" disclaimer. Used with attribution as public open data. |
+| 311 Service Requests October 1, 2020 to Present; Council Districts (outlines) | City of Dallas, Dallas OpenData | Open Data Commons Public Domain Dedication and License (PDDL). |
+| hubNashville (311) Service Requests; Council Districts (outlines) | Metropolitan Government of Nashville and Davidson County, Nashville Open Data | Published under Metro's Open Data Executive Order. |
 | State funding programs shown as "money the city could apply for" | Funding Atlas (github.com/saj-sudo/funding-atlas) | ODbL 1.0. Contains information from Funding Atlas, which is made available under the ODbL. |
 
 **Address lookup:** when a visitor chooses to look up an address, their browser asks the US Census Bureau's public geocoder. Nothing from it is stored or republished.
