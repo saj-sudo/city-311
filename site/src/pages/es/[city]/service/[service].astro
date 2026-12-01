@@ -1,0 +1,6 @@
+---
+import ServicePage from "../../../../views/ServicePage.astro";
+import { cities } from "../../../../lib/data";
+export const getStaticPaths = () => cities().flatMap((c) => c.services.filter((s) => !s.city.suppressed).map((s) => ({ params: { city: c.meta.city, service: s.slug } })));
+---
+<ServicePage lang="es" id={Astro.params.city!} service={Astro.params.service!} />

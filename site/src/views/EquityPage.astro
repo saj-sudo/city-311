@@ -1,0 +1,85 @@
+---
+import Base from "../layouts/Base.astro";
+import { city, t, href, label, days, pct, num, type Lang } from "../lib/data";
+interface Props { lang: Lang; id: string }
+const { lang, id } = Astro.props;
+const es = lang === "es";
+const c = city(id), s = t(lang);
+const eq = c.equity!;
+const NAMES: Record<string, { en: string; es: string; lo: [string, string]; hi: [string, string] }> = {
+  black: { en: "Share of residents who are Black", es: "Porcentaje de residentes negros", lo: ["Fewest Black residents", "Menos residentes negros"], hi: ["Most Black residents", "Más residentes negros"] },
+  hispanic: { en: "Share of residents who are Hispanic or Latino", es: "Porcentaje de residentes hispanos o latinos", lo: ["Fewest Hispanic residents", "Menos residentes hispanos"], hi: ["Most Hispanic residents", "Más residentes hispanos"] },
+  renters: { en: "Share of homes that are rented", es: "Porcentaje de hogares alquilados", lo: ["Fewest renters", "Menos inquilinos"], hi: ["Most renters", "Más inquilinos"] },
+};
+const keys = Object.keys(eq.measures);
+const mid = es ? "Tercio del medio" : "Middle third";
+---
+<Base lang={lang} path={`/${id}/equity/`} title={`${s.nav_equity}: ${c.meta.name}`}
+  description={es ? `¿Esperan más unos vecindarios de ${c.meta.name} que otros por el mismo servicio?` : `Do some ${c.meta.name} neighborhoods wait longer than others for the same service?`}>
+  <p class="crumbs"><a href={href(lang, `/${id}/`)}>{c.meta.name}</a></p>
+  <div class="stack" style="--space:1rem">
+    <h1>{es ? "¿Quién espera más?" : "Who waits longer?"}</h1>
+    <p class="lede">{es
+      ? `Ordenamos ${eq.areas_used} vecindarios de ${c.meta.name} según quién vive en ellos, los dividimos en tres grupos iguales y comparamos el mismo servicio entre los grupos.`
+      : `We ranked ${eq.areas_used} ${c.meta.name} neighborhoods by who lives there, cut the list into three equal groups, and compared the same service across the groups.`}</p>
+    <div class="note stack" style="--space:0.5rem">
+      <p><strong>{es ? "Lea esto antes de sacar conclusiones." : "Read this before drawing conclusions."}</strong></p>
+      <p>{es
+        ? "Estas cifras muestran qué pasa con los problemas que alguien reportó. No muestran dónde hay más problemas: las investigaciones encuentran que en los vecindarios con menos ingresos se reporta menos aunque la necesidad sea mayor. Una diferencia aquí es una asociación, no una prueba de por qué ocurre."
+        : "These figures show what happens to problems somebody reported. They do not show where problems are: research finds that lower-income neighborhoods report less even when need is greater. A gap here is an association, not proof of why it happens."}
+        {" "}<a href={href(lang, "/method/#equity")}>{es ? "Cómo lo medimos" : "How we measured it"}</a>.</p>
+    </div>
+    <nav class="tabs no-print" aria-label={es ? "Medidas" : "Measures"}>{keys.map((k) => <a href={`#${k}`}>{NAMES[k][lang]}</a>)}</nav>
+  </div>
+
+  {keys.map((k) => {
+    const m = eq.measures[k];
+    const rows = c.services.filter((x) => m.services[x.slug]).map((x) => ({ x, v: m.services[x.slug] }))
+      .sort((a, b) => (a.v.high_vs_low === "same" ? 1 : 0) - (b.v.high_vs_low === "same" ? 1 : 0));
+    const names = [NAMES[k].lo[es ? 1 : 0], mid, NAMES[k].hi[es ? 1 : 0]];
+    const differ = rows.filter((r) => r.v.high_vs_low && r.v.high_vs_low !== "same").length;
+    return (
+      <section id={k} style="margin-top:3.5rem">
+        <div class="stack" style="--space:0.75rem">
+          <h2>{NAMES[k][lang]}</h2>
+          <p>{es
+            ? `Los tres grupos: de ${pct(m.cuts[0].share_lo)} a ${pct(m.cuts[0].share_hi)}, de ${pct(m.cuts[1].share_lo)} a ${pct(m.cuts[1].share_hi)}, y de ${pct(m.cuts[2].share_lo)} a ${pct(m.cuts[2].share_hi)}.`
+            : `The three groups: ${pct(m.cuts[0].share_lo)} to ${pct(m.cuts[0].share_hi)}, ${pct(m.cuts[1].share_lo)} to ${pct(m.cuts[1].share_hi)}, and ${pct(m.cuts[2].share_lo)} to ${pct(m.cuts[2].share_hi)}.`}</p>
+          <p><strong>{es
+            ? `En ${differ} de ${rows.length} servicios, el tiempo típico difiere de forma clara entre el primer grupo y el último.`
+            : `In ${differ} of ${rows.length} services, the typical wait clearly differs between the first group and the last.`}</strong></p>
+        </div>
+        {rows.map(({ x, v }) => {
+          const top = Math.max(...v.groups.map((g) => g.median_hi ?? g.median_days ?? 0), 1) * 1.1;
+          const pos = (d: number) => `${Math.min(100, (d / top) * 100)}%`;
+          const verdict = v.high_vs_low === "slower" ? (es ? "Más lento donde la proporción es mayor" : "Slower where the share is highest")
+            : v.high_vs_low === "faster" ? (es ? "Más rápido donde la proporción es mayor" : "Quicker where the share is highest")
+            : v.high_vs_low === "same" ? (es ? "Sin diferencia clara" : "No clear difference")
+            : (es ? "Demasiadas siguen abiertas para comparar" : "Too many still open to compare");
+          return (
+            <div class="eq">
+              <div class="answer-head">
+                <h3><a href={href(lang, `/${id}/service/${x.slug}/`)}>{label(x, lang)}</a></h3>
+                <span class:list={["tag", v.high_vs_low === "slower" ? "missed" : v.high_vs_low === "faster" ? "kept" : "unknown"]}>{verdict}</span>
+              </div>
+              <div class="thirds">
+                {v.groups.map((g, i) => (
+                  <div class="third">
+                    <span>{names[i]}</span>
+                    <span class="track" aria-hidden="true">
+                      {g.median_lo != null && g.median_hi != null && <span class="rng" style={`left:${pos(g.median_lo)};width:calc(${pos(g.median_hi)} - ${pos(g.median_lo)})`}></span>}
+                      {g.median_days != null && <span class="dot" style={`left:${pos(g.median_days)}`}></span>}
+                    </span>
+                    <span><b>{g.median_days != null ? days(g.median_days, lang) : "—"}</b>{g.on_time != null && <span class="muted">, {pct(g.on_time)} {es ? "a tiempo" : "on time"}</span>}</span>
+                  </div>
+                ))}
+              </div>
+              <p class="small muted" style="margin-top:0.5rem">{es ? "Reportes por cada 1,000 residentes: " : "Reports per 1,000 residents: "}{v.groups.map((g) => num(g.per_1000, lang)).join(" / ")}. {es ? "Esto mide quién reporta, no dónde está el problema." : "This measures who reports, not where the problem is."}</p>
+            </div>
+          );
+        })}
+      </section>
+    );
+  })}
+  <p class="small muted" style="margin-top:3rem">{es ? "Residentes y hogares: " : "Residents and households: "}<a href={c.meta.people_source?.url}>{c.meta.people_source?.name}</a>. {es ? "Los ingresos no están incluidos todavía." : "Income is not included yet."}</p>
+</Base>

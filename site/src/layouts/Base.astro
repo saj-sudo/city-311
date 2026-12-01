@@ -1,0 +1,78 @@
+---
+import "@fontsource-variable/overpass";
+import "../styles/global.css";
+import { cities, t, href, longDate, ageDays, STALE_AFTER_DAYS, type Lang } from "../lib/data";
+interface Props { lang: Lang; title: string; description: string; path: string; }
+const { lang, title, description, path } = Astro.props;
+const s = t(lang);
+const other: Lang = lang === "es" ? "en" : "es";
+const all = cities();
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} | {s.site}</title>
+    <meta name="description" content={description} />
+    <link rel="alternate" hreflang="en" href={href("en", path)} />
+    <link rel="alternate" hreflang="es" href={href("es", path)} />
+    <link rel="alternate" hreflang="x-default" href={href("en", path)} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={s.site} />
+    <meta property="og:locale" content={lang === "es" ? "es_US" : "en_US" } />
+    <meta name="twitter:card" content="summary" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script is:inline>
+      // Apply a saved theme before first paint. Nothing else is stored, and nothing leaves the device.
+      try { const m = localStorage.getItem("theme"); if (m) document.documentElement.dataset.theme = m; } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">{s.skip}</a>
+    <header class="site-head">
+      <div class="wrap">
+        <a class="brand" href={href(lang, "/")}>{s.site}</a>
+        <nav class="site-nav" aria-label={lang === "es" ? "Principal" : "Main"}>
+          {all.map((c) => <a href={href(lang, `/${c.meta.city}/`)}>{c.meta.name}</a>)}
+          {all.some((c) => c.equity) && <a href={href(lang, `/${all.find((c) => c.equity)!.meta.city}/equity/`)}>{s.nav_equity}</a>}
+          <a href={href(lang, "/method/")}>{s.nav_method}</a>
+          <a href={href(other, path)} lang={other} hreflang={other}>{s.other_lang}</a>
+          <button type="button" id="theme-toggle">{s.theme}</button>
+        </nav>
+      </div>
+    </header>
+    <div class:list={["fresh", { "is-stale": all.some((c) => ageDays(c.meta) > STALE_AFTER_DAYS) }]}>
+      <div class="wrap">
+        {all.map((c) => {
+          const age = ageDays(c.meta);
+          return <span>{age > STALE_AFTER_DAYS ? s.stale(c.meta.name, age) : s.fresh(c.meta.name, longDate(c.meta.newest_request, lang))}</span>;
+        })}
+      </div>
+    </div>
+    <main id="main"><div class="wrap"><slot /></div></main>
+    <footer class="site-foot">
+      <div class="wrap">
+        <p>{lang === "es"
+          ? "Un proyecto independiente. No es un sitio oficial de ninguna ciudad. Para reportar un problema, llame al 311."
+          : "An independent project. Not an official city website. To report a problem, call 311."}</p>
+        <p>{lang === "es" ? "Fuentes: " : "Sources: "}
+          {all.map((c, i) => <>{i > 0 && "; "}<a href={c.meta.source.url}>{c.meta.source.name}</a></>)}.
+          {" "}<a href={href(lang, "/method/")}>{s.nav_method}</a>
+        </p>
+        <p class="muted">{lang === "es" ? "Sin cuentas, sin rastreo, sin datos personales." : "No accounts, no tracking, no personal data."}</p>
+      </div>
+    </footer>
+    <script is:inline>
+      document.getElementById("theme-toggle").addEventListener("click", () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        root.dataset.theme = dark ? "light" : "dark";
+        try { localStorage.setItem("theme", root.dataset.theme); } catch {}
+      });
+    </script>
+  </body>
+</html>

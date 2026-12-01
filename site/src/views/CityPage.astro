@@ -1,0 +1,44 @@
+---
+import Base from "../layouts/Base.astro";
+import { city, t, href, label, days, pct, num, areaWord, type Lang } from "../lib/data";
+interface Props { lang: Lang; id: string }
+const { lang, id } = Astro.props;
+const es = lang === "es";
+const c = city(id), s = t(lang);
+const rows = c.services.filter((x) => !x.city.suppressed).sort((a, b) => (a.city.on_time ?? 2) - (b.city.on_time ?? 2));
+---
+<Base lang={lang} path={`/${id}/`} title={c.meta.name}
+  description={es ? `Cuánto tarda ${c.meta.name} en atender cada tipo de solicitud al 311, y si cumple su propio plazo.` : `How long ${c.meta.name} takes on each kind of 311 request, and whether it meets its own deadline.`}>
+  <div class="stack" style="--space:1rem">
+    <h1>{c.meta.name}</h1>
+    <p class="lede">{es
+      ? "Cada servicio, ordenado desde el que menos cumple su plazo. El tiempo típico cuenta también las solicitudes que siguen abiertas."
+      : "Every service, starting with the one that misses its deadline most. The typical time counts requests that are still open, not just the ones that closed."}</p>
+  </div>
+  <div class="scroll-x" style="margin-top:2rem">
+    <table class="rows">
+      <thead><tr>
+        <th scope="col">{s.service}</th><th scope="col" class="num">{s.typical}</th>
+        <th scope="col" class="num">{s.k_deadline}</th><th scope="col" class="num">{s.on_time}</th><th scope="col" class="bar-cell"><span class="visually-hidden">{s.on_time}</span></th>
+      </tr></thead>
+      <tbody>
+        {rows.map((x) => (
+          <tr>
+            <td><a href={href(lang, `/${id}/service/${x.slug}/`)}>{label(x, lang)}</a><br /><span class="muted">{num(x.city.n, lang)} {s.requests.toLowerCase()}</span></td>
+            <td class="num">{x.city.median_days != null ? days(x.city.median_days, lang) : "—"}</td>
+            <td class="num">{x.city.promised_days != null ? days(x.city.promised_days, lang) : "—"}</td>
+            <td class="num">{x.city.on_time != null ? pct(x.city.on_time) : "—"}</td>
+            <td class="bar-cell" aria-hidden="true">{x.city.on_time != null && <div class:list={["bar", { late: x.city.on_time < 0.5 }]} style={`width:${x.city.on_time * 100}%`}></div>}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="small" style="margin-top:1rem"><a href={`/data/${id}-fix-times.csv`}>{s.download}</a></p>
+  {c.equity && <p style="margin-top:2rem"><a class="btn" href={href(lang, `/${id}/equity/`)}>{s.nav_equity}</a></p>}
+
+  <section class="stack" style="--space:1rem; margin-top:3.5rem">
+    <h2>{areaWord(c.meta, lang, true)}</h2>
+    <ul class="linklist">{c.areas.map((a) => <li><a href={href(lang, `/${id}/${a.slug}/`)}>{a.name}</a></li>)}</ul>
+  </section>
+</Base>

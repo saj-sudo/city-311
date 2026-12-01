@@ -1,0 +1,206 @@
+{
+ "objectIdFieldName": "RowID",
+ "uniqueIdField": {
+  "name": "RowID",
+  "isSystemMaintained": true
+ },
+ "globalIdFieldName": "",
+ "geometryType": "esriGeometryPoint",
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "fields": [
+  {
+   "name": "Agency",
+   "type": "esriFieldTypeString",
+   "alias": "Agency",
+   "sqlType": "sqlTypeOther",
+   "length": 50,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "CloseDate",
+   "type": "esriFieldTypeDate",
+   "alias": "CloseDate",
+   "sqlType": "sqlTypeOther",
+   "length": 8,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "CreatedDate",
+   "type": "esriFieldTypeDate",
+   "alias": "CreatedDate",
+   "sqlType": "sqlTypeOther",
+   "length": 8,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "DueDate",
+   "type": "esriFieldTypeDate",
+   "alias": "DueDate",
+   "sqlType": "sqlTypeOther",
+   "length": 8,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "Neighborhood",
+   "type": "esriFieldTypeString",
+   "alias": "Neighborhood",
+   "sqlType": "sqlTypeOther",
+   "length": 255,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "Outcome",
+   "type": "esriFieldTypeString",
+   "alias": "Outcome",
+   "sqlType": "sqlTypeOther",
+   "length": 2000,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "RowID",
+   "type": "esriFieldTypeOID",
+   "alias": "RowID",
+   "sqlType": "sqlTypeOther",
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "SRStatus",
+   "type": "esriFieldTypeString",
+   "alias": "SRStatus",
+   "sqlType": "sqlTypeOther",
+   "length": 40,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "SRType",
+   "type": "esriFieldTypeString",
+   "alias": "SRType",
+   "sqlType": "sqlTypeOther",
+   "length": 75,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "ServiceRequestNum",
+   "type": "esriFieldTypeString",
+   "alias": "ServiceRequestNum",
+   "sqlType": "sqlTypeOther",
+   "length": 12,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "StatusDate",
+   "type": "esriFieldTypeDate",
+   "alias": "StatusDate",
+   "sqlType": "sqlTypeOther",
+   "length": 8,
+   "domain": null,
+   "defaultValue": null
+  }
+ ],
+ "exceededTransferLimit": true,
+ "features": [
+  {
+   "attributes": {
+    "Agency": "ECC                                               ",
+    "CloseDate": 1780179358000,
+    "CreatedDate": 1780179357000,
+    "DueDate": 1780164957000,
+    "Neighborhood": null,
+    "Outcome": null,
+    "RowID": 500001,
+    "SRStatus": "Closed",
+    "SRType": "ECC-Information Request",
+    "ServiceRequestNum": "26-00499752",
+    "StatusDate": 1780179358000
+   }
+  },
+  {
+   "attributes": {
+    "Agency": "ECC                                               ",
+    "CloseDate": 1780179197000,
+    "CreatedDate": 1780179196000,
+    "DueDate": 1780164796000,
+    "Neighborhood": null,
+    "Outcome": null,
+    "RowID": 500002,
+    "SRStatus": "Closed",
+    "SRType": "ECC-Information Request",
+    "ServiceRequestNum": "26-00499747",
+    "StatusDate": 1780179197000
+   }
+  },
+  {
+   "attributes": {
+    "Agency": "ECC                                               ",
+    "CloseDate": 1780188660000,
+    "CreatedDate": 1780183687000,
+    "DueDate": 1780356487000,
+    "Neighborhood": "Waverly",
+    "Outcome": "Work completed",
+    "RowID": 500003,
+    "SRStatus": "Closed",
+    "SRType": "ECC-Miscellaneous Request",
+    "ServiceRequestNum": "26-00499849",
+    "StatusDate": 1780188660000
+   }
+  },
+  {
+   "attributes": {
+    "Agency": "ECC                                               ",
+    "CloseDate": 1780174368000,
+    "CreatedDate": 1780174367000,
+    "DueDate": 1780159967000,
+    "Neighborhood": null,
+    "Outcome": null,
+    "RowID": 500004,
+    "SRStatus": "Closed",
+    "SRType": "ECC-Information Request",
+    "ServiceRequestNum": "26-00499626",
+    "StatusDate": 1780174367000
+   }
+  },
+  {
+   "attributes": {
+    "Agency": "ECC                                               ",
+    "CloseDate": 1780179259000,
+    "CreatedDate": 1780179258000,
+    "DueDate": 1780164858000,
+    "Neighborhood": null,
+    "Outcome": null,
+    "RowID": 500005,
+    "SRStatus": "Closed",
+    "SRType": "ECC-Information Request",
+    "ServiceRequestNum": "26-00499748",
+    "StatusDate": 1780179259000
+   }
+  },
+  {
+   "attributes": {
+    "Agency": "Health                                            ",
+    "CloseDate": 1780185420000,
+    "CreatedDate": 1780168055000,
+    "DueDate": 1781032055000,
+    "Neighborhood": "Hampden",
+    "Outcome": "Work completed",
+    "RowID": 500006,
+    "SRStatus": "Closed",
+    "SRType": "HLTH-Animal Wildlife Complaint",
+    "ServiceRequestNum": "26-00499475",
+    "StatusDate": 1780185420000
+   }
+  }
+ ]
+}

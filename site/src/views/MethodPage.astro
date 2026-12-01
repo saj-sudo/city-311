@@ -1,0 +1,90 @@
+---
+import Base from "../layouts/Base.astro";
+import { cities, href, num, longDate, type Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const es = lang === "es";
+const all = cities();
+const min = all[0].meta.min_n;
+---
+<Base lang={lang} path="/method/" title={es ? "Cómo funciona" : "How this works"}
+  description={es ? "De dónde vienen los datos, cómo se calcula cada cifra y qué no puede decirle este sitio." : "Where the data comes from, how each figure is worked out, and what this site cannot tell you."}>
+  <div class="prose stack" style="--space:1rem">
+    <h1>{es ? "Cómo funciona" : "How this works"}</h1>
+    <p class="lede">{es
+      ? "Este sitio responde una pregunta: cuando alguien reporta un problema al 311, ¿cuánto tarda la ciudad y cumple su propio plazo? Aquí está de dónde sale cada cifra y dónde se queda corta."
+      : "This site answers one question: when someone reports a problem to 311, how long does the city take, and does it meet its own deadline? Here is where each figure comes from and where it falls short."}</p>
+
+    <h2>{es ? "De dónde vienen los datos" : "Where the data comes from"}</h2>
+    <p>{es ? "Solo de los portales oficiales de datos abiertos de cada ciudad. No usamos copias de terceros ni datos extraídos de páginas web." : "Only from each city's official open data portal. No third-party copies and nothing scraped from web pages."}</p>
+    <ul>
+      {all.map((c) => (
+        <li><a href={c.meta.source.url}>{c.meta.source.name}</a>. {es
+          ? `Solicitud más reciente: ${longDate(c.meta.newest_request, lang)}. ${num(c.meta.rows_in_window, lang)} solicitudes en los últimos 12 meses, de las cuales ${num(c.meta.rows_covered, lang)} son de los servicios que cubrimos.`
+          : `Newest request: ${longDate(c.meta.newest_request, lang)}. ${num(c.meta.rows_in_window, lang)} requests in the last 12 months, of which ${num(c.meta.rows_covered, lang)} are in the services we cover.`}</li>
+      ))}
+    </ul>
+    <p>{es ? "Los datos se vuelven a leer todos los días. Si la solicitud más reciente tiene más de tres días, cada página lo dice arriba." : "The data is re-read every day. If the newest request is more than three days old, every page says so at the top."}</p>
+
+    <h2>{es ? "Qué cubrimos y qué no" : "What is covered and what is not"}</h2>
+    <p>{es
+      ? "Cubrimos los servicios en los que un residente espera un arreglo: baches, basura, farolas, fugas de agua. Dejamos fuera las llamadas de información y el trabajo que la ciudad inicia por su cuenta, porque nadie está esperando una respuesta."
+      : "We cover services where a resident is waiting on a fix: potholes, trash, street lights, water leaks. Information calls and work the city starts on its own are left out, because nobody is waiting on an answer."}</p>
+    <p>{es
+      ? "En Baltimore dejamos fuera «hierba alta y maleza»: todos sus registros llegaron por una vía automática y ninguno por teléfono, así que no pudimos confirmar que un residente los hubiera reportado."
+      : "In Baltimore we left out “high grass and weeds”: every one of its records arrived through an automated channel and none by phone, so we could not confirm a resident had reported them."}</p>
+
+    <h2>{es ? "El tiempo típico" : "The typical time"}</h2>
+    <p>{es
+      ? "Es el punto en que la mitad de las solicitudes ya se había cerrado. No usamos el promedio de las solicitudes cerradas, porque eso deja fuera justo las más lentas, que siguen abiertas. Usamos un método estadístico (Kaplan-Meier) que cuenta cada solicitud abierta por el tiempo que lleva esperando."
+      : "It is the point by which half of requests had closed. We do not average the closed requests, because that leaves out exactly the slow ones, which are still open. We use a statistical method (Kaplan-Meier) that counts every open request for as long as it has been waiting."}</p>
+    <p>{es ? "«Una de cada diez tarda más de…» es el punto en que nueve de cada diez ya se habían cerrado." : "“One in ten takes longer than…” is the point by which nine in ten had closed."}</p>
+
+    <h2>{es ? "El plazo de la ciudad" : "The city's deadline"}</h2>
+    <p>{es
+      ? "Cada solicitud lleva una fecha límite que pone la propia ciudad. Solo juzgamos las solicitudes cuya fecha ya pasó. Cuenta como cumplida si se cerró en esa fecha o antes, y como incumplida si se cerró tarde o sigue abierta. Las que todavía no vencen quedan fuera, para no calificar un plazo de un año solo con las más rápidas."
+      : "Each request carries a due date the city itself sets. We judge only requests whose date has already passed. One counts as met if it closed on or before that date, and as missed if it closed late or is still open. Requests not yet due are left out, so a service with a year-long deadline is not scored on the quick ones alone."}</p>
+
+    <h2>{es ? "Cómo se cerraron" : "How they closed"}</h2>
+    <p>{es
+      ? "«Cerrada» no siempre quiere decir «arreglada». Donde la ciudad registra un resultado, separamos tres casos: el registro dice que el trabajo se hizo; se cerró sin hacer el trabajo; o se cerró sin registrar qué se hizo. No podemos comprobar en la calle si el arreglo ocurrió."
+      : "“Closed” does not always mean “fixed”. Where the city records an outcome, we separate three cases: the record says the work was done; it was closed without the work; or it was closed with no record of what was done. We cannot check on the street whether a fix happened."}</p>
+    <ul>
+      <li>{es ? "Los reportes duplicados se apartan y se cuentan por separado." : "Duplicate reports are set aside and counted separately."}</li>
+      <li>{es ? "Una solicitud transferida a otro sistema deja de verse. La contamos como «seguía esperando cuando la perdimos de vista», no como cerrada." : "A request transferred to another system drops out of view. We count it as “still waiting when we lost sight of it”, not as closed."}</li>
+      {all.filter((c) => !c.meta.records_outcomes).map((c) => <li>{es ? `${c.meta.name} no publica el resultado de cada solicitud, solo si se canceló.` : `${c.meta.name} does not publish an outcome for each request, only whether it was canceled.`}</li>)}
+    </ul>
+
+    <h2>{es ? "Cuando no alcanza para decir" : "When there is not enough to say"}</h2>
+    <p>{es
+      ? `Si un lugar tiene menos de ${min} solicitudes de un servicio en un año, no damos cifra. Con tan pocas, un solo caso lento cambiaría el resultado.`
+      : `If a place has fewer than ${min} requests for a service in a year, we give no figure. With so few, a single slow case would swing the result.`}</p>
+
+    <h2 id="equity">{es ? "Quién espera más" : "Who waits longer"}</h2>
+    <p>{es
+      ? "Ordenamos los vecindarios según una medida (por ejemplo, el porcentaje de hogares alquilados), los dividimos en tres grupos iguales y juntamos todas las solicitudes de cada grupo. Siempre comparamos el mismo servicio consigo mismo."
+      : "We rank neighborhoods by one measure (for example, the share of homes that are rented), cut the list into three equal groups, and pool every request in each group. We only ever compare a service with itself."}</p>
+    <p>{es
+      ? "Decimos que hay diferencia solo si los márgenes de error de los dos grupos extremos no se tocan y, además, la diferencia es de al menos un día y de al menos una quinta parte de la espera. Los vecindarios con menos de 200 residentes no entran en la comparación."
+      : "We call it a difference only if the margins of error for the two outer groups do not touch and the gap is also at least one day and at least a fifth of the wait. Neighborhoods with fewer than 200 residents are left out of the comparison."}</p>
+    <p>{es
+      ? "Los datos de residentes son los conteos del Censo de 2020 que publica la propia ciudad con sus límites de vecindario. Los ingresos todavía no están incluidos."
+      : "Resident figures are the 2020 Census counts the city itself publishes with its neighborhood boundaries. Income is not included yet."}</p>
+    <p>{es ? "Lo que esto no puede decir: por qué existe una diferencia, ni dónde hay más problemas. Varios estudios muestran que quién reporta depende de los ingresos, la educación y la raza:" : "What this cannot say: why a gap exists, or where problems are. Several studies show that who reports depends on income, education and race:"}</p>
+    <ul>
+      <li><a href="https://www.nature.com/articles/s43588-023-00572-6">Liu, Bhandaram &amp; Garg, <i>Nature Computational Science</i> (2023)</a></li>
+      <li><a href="https://projecteuclid.org/journals/annals-of-applied-statistics/volume-19/issue-2/Estimating-reporting-bias-in-311-complaint-data/10.1214/24-AOAS2003.short"><i>Annals of Applied Statistics</i> (2025)</a></li>
+    </ul>
+
+    <h2>{es ? "Privacidad" : "Privacy"}</h2>
+    <p>{es
+      ? "Nunca descargamos direcciones ni el texto que escriben los residentes. Solo publicamos totales por vecindario. Este sitio no tiene cuentas, no usa cookies de rastreo y no recoge datos personales."
+      : "We never download street addresses or the text residents type. Only neighborhood totals are published. This site has no accounts, no tracking cookies, and collects no personal data."}</p>
+
+    <h2>{es ? "Descargas y código" : "Downloads and code"}</h2>
+    <ul>
+      {all.map((c) => <li><a href={`/data/${c.meta.city}-fix-times.csv`}>{c.meta.name} (CSV)</a></li>)}
+      <li><a href="https://github.com/saj-sudo/city-311">{es ? "Código y documentación de fuentes" : "Code and source notes"}</a></li>
+    </ul>
+  </div>
+</Base>

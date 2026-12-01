@@ -1,0 +1,38 @@
+---
+// The wait strip: a stretch of road where distance is days.
+// White dot = typical request. Pale lane = from the typical one out to the slowest one in ten.
+// Yellow paint line = the city's own deadline.
+import { t, days, type Lang, type Stat } from "../lib/data";
+interface Props { st: Stat; lang: Lang; max?: number; id: string; }
+const { st, lang, id } = Astro.props;
+const s = t(lang);
+const med = st.median_days ?? null, p90 = st.p90_days ?? null, due = st.promised_days ?? null;
+const reach = Math.max(med ?? 0, p90 ?? 0, due ?? 0, 1);
+const max = Astro.props.max ?? reach * 1.12;
+const W = 600, H = 92, L = 16, R = 584, Y = 34;
+const x = (d: number) => L + (Math.min(d, max) / max) * (R - L);
+const open = p90 == null; // the slow end has not closed yet: the lane runs off the edge
+const parts = [
+  med != null ? `${s.k_typical}: ${days(med, lang)}` : s.no_median,
+  due != null ? `${s.k_deadline}: ${days(due, lang)}` : null,
+  p90 != null ? s.slow(days(p90, lang)) : s.slow_open,
+].filter(Boolean).join(". ");
+---
+<figure class="strip">
+  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby={`${id}-t`}>
+    <title id={`${id}-t`}>{s.strip_alt}. {parts}</title>
+    <rect x="0" y={Y - 30} width={W} height="60" fill="var(--road)" />
+    <line x1={L} x2={R} y1={Y} y2={Y} stroke="var(--road-mark)" stroke-width="2" stroke-dasharray="14 16" opacity="0.3" />
+    {med != null && <rect x={x(med)} y={Y - 9} width={Math.max(2, (open ? W : x(p90!)) - x(med))} height="18" fill="var(--road-mark)" opacity="0.55" />}
+    {open && med != null && <path d={`M${W - 20} ${Y - 14} l14 14 l-14 14`} fill="none" stroke="var(--road-mark)" stroke-width="4" />}
+    {due != null && <rect x={x(due) - 4} y={Y - 30} width="8" height="60" fill="var(--paint)" stroke="var(--road)" stroke-width="1" />}
+    {med != null && <circle cx={x(med)} cy={Y} r="14" fill="var(--road-mark)" stroke="var(--road)" stroke-width="3" />}
+    <text x="0" y={H - 4} font-size="16" fill="var(--muted)">{s.day0}</text>
+    <text x={W} y={H - 4} font-size="16" fill="var(--muted)" text-anchor="end">{days(max, lang)}</text>
+  </svg>
+  <div class="key" aria-hidden="true">
+    <span><i style="background:var(--road-mark);border:2px solid var(--road);border-radius:50%"></i>{s.k_typical}</span>
+    <span><i style="background:var(--paint);border:1px solid var(--road);width:0.4em"></i>{s.k_deadline}</span>
+    <span><i style="background:var(--unknown);height:0.5em"></i>{s.k_range}</span>
+  </div>
+</figure>

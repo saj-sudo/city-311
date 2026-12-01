@@ -1,0 +1,90 @@
+"""Who lives where, and the outline of each area, from the city's own boundary layer.
+
+Baltimore publishes 2020 Census counts on its Neighborhood Statistical Area
+layer, so residents, race and renter figures come straight from the city with
+no estimation on our side. Outlines are simplified for drawing and projected to
+flat SVG paths; they are public boundaries, not request locations.
+"""
+from __future__ import annotations
+
+import json
+import math
+import sqlite3
+
+import httpx
+
+from . import arcgis
+from .config import CityConfig
+from .metrics import slugify
+
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS area_people (city TEXT NOT NULL, area TEXT NOT NULL, counts TEXT NOT NULL, PRIMARY KEY (city, area));
+CREATE TABLE IF NOT EXISTS area_shapes (city TEXT NOT NULL, area TEXT NOT NULL, rings TEXT NOT NULL, PRIMARY KEY (city, area));
+"""
+
+
+def fetch_people(cfg: CityConfig, con: sqlite3.Connection, client: httpx.Client | None = None) -> int:
+    """Download counts and outlines for every area. Returns how many areas were stored."""
+    if not cfg.people:
+        return 0
+    con.executescript(SCHEMA)
+    own = client is None
+    client = client or arcgis.make_client()
+    p = cfg.people
+    try:
+        body = arcgis._get(
+            client,
+            f"{p['url']}/query",
+            {
+                "where": "1=1",
+                "outFields": ",".join([p["name_field"], *p["counts"].values()]),
+                "returnGeometry": "true",
+                "outSR": 4326,
+                "maxAllowableOffset": 0.0004,  # about 40 metres: plenty for a small map
+                "geometryPrecision": 5,
+                "f": "json",
+            },
+        )
+    finally:
+        if own:
+            client.close()
+    n = 0
+    for feat in body.get("features", []):
+        a = feat["attributes"]
+        name = " ".join(str(a[p["name_field"]]).split())
+        counts = {ours: a.get(theirs) for ours, theirs in p["counts"].items()}
+        con.execute("INSERT OR REPLACE INTO area_people VALUES (?, ?, ?)", (cfg.id, name, json.dumps(counts)))
+        rings = (feat.get("geometry") or {}).get("rings") or []
+        con.execute("INSERT OR REPLACE INTO area_shapes VALUES (?, ?, ?)", (cfg.id, name, json.dumps(rings)))
+        n += 1
+    con.commit()
+    return n
+
+
+def load_people(cfg: CityConfig, con: sqlite3.Connection) -> dict[str, dict]:
+    con.executescript(SCHEMA)
+    return {r[0]: json.loads(r[1]) for r in con.execute("SELECT area, counts FROM area_people WHERE city = ?", (cfg.id,))}
+
+
+def shapes_svg(cfg: CityConfig, con: sqlite3.Connection, width: int = 600) -> dict | None:
+    """Area outlines as SVG path strings in one shared frame."""
+    con.executescript(SCHEMA)
+    rows = [(r[0], json.loads(r[1])) for r in con.execute("SELECT area, rings FROM area_shapes WHERE city = ?", (cfg.id,))]
+    rows = [(name, rings) for name, rings in rows if rings]
+    if not rows:
+        return None
+    pts = [pt for _, rings in rows for ring in rings for pt in ring]
+    min_x, max_x = min(p[0] for p in pts), max(p[0] for p in pts)
+    min_y, max_y = min(p[1] for p in pts), max(p[1] for p in pts)
+    # A degree of longitude is narrower than a degree of latitude away from the equator.
+    squeeze = math.cos(math.radians((min_y + max_y) / 2))
+    scale = width / ((max_x - min_x) * squeeze)
+    height = round((max_y - min_y) * scale)
+    paths = {}
+    for name, rings in rows:
+        d = []
+        for ring in rings:
+            xy = [f"{(x - min_x) * squeeze * scale:.1f} {(max_y - y) * scale:.1f}" for x, y in ring]
+            d.append("M" + "L".join(xy) + "Z")
+        paths[slugify(name)] = "".join(d)
+    return {"width": width, "height": height, "paths": paths}

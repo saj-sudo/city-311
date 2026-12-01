@@ -1,0 +1,6 @@
+---
+import EquityPage from "../../../views/EquityPage.astro";
+import { cities } from "../../../lib/data";
+export const getStaticPaths = () => cities().filter((c) => c.equity).map((c) => ({ params: { city: c.meta.city } }));
+---
+<EquityPage lang="es" id={Astro.params.city!} />
