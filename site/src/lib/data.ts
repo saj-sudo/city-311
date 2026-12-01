@@ -36,7 +36,8 @@ export function city(id: string): City {
   if (!cache.has(id)) {
     const dir = path.join(DATA, id);
     const opt = (f: string) => (fs.existsSync(path.join(dir, f)) ? read(path.join(dir, f)) : null);
-    cache.set(id, { meta: read(path.join(dir, "meta.json")), services: read(path.join(dir, "services.json")), areas: read(path.join(dir, "areas.json")), equity: opt("equity.json"), shapes: opt("shapes.json"), funding: opt("funding.json") });
+    cache.set(id, { meta: read(path.join(dir, "meta.json")), services: read(path.join(dir, "services.json")), // "District 2" before "District 10": names are sorted the way a person reads them.
+      areas: (read(path.join(dir, "areas.json")) as Area[]).sort((a, b) => a.name.localeCompare(b.name, "en", { numeric: true })), equity: opt("equity.json"), shapes: opt("shapes.json"), funding: opt("funding.json") });
   }
   return cache.get(id)!;
 }
