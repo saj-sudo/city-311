@@ -14,7 +14,7 @@ const NAMES: Record<string, { en: string; es: string; lo: [string, string]; hi: 
 const keys = Object.keys(eq.measures);
 const mid = es ? "Tercio del medio" : "Middle third";
 ---
-<Base lang={lang} path={`/${id}/equity/`} title={`${s.nav_equity}: ${c.meta.name}`}
+<Base lang={lang} path={`/${id}/equity/`} city={id} title={`${s.nav_equity}: ${c.meta.name}`}
   description={es ? `¿Esperan más unos vecindarios de ${c.meta.name} que otros por el mismo servicio?` : `Do some ${c.meta.name} neighborhoods wait longer than others for the same service?`}>
   <p class="crumbs"><a href={href(lang, `/${id}/`)}>{c.meta.name}</a></p>
   <div class="stack" style="--space:1rem">

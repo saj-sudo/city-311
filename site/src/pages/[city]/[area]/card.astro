@@ -1,0 +1,8 @@
+---
+import CardPage from "../../../views/CardPage.astro";
+import { cities } from "../../../lib/data";
+import { cardRows } from "../../../lib/card";
+// A card exists only where at least one service has enough requests to report.
+export const getStaticPaths = () => cities().flatMap((c) => c.areas.filter((a) => cardRows(c, a).length > 0).map((a) => ({ params: { city: c.meta.city, area: a.slug } })));
+---
+<CardPage lang="en" id={Astro.params.city!} area={Astro.params.area!} />

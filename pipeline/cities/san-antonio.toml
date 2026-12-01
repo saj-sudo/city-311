@@ -1,0 +1,102 @@
+# San Antonio, Texas. Source notes: docs/sources/san-antonio.md
+id = "san-antonio"
+name = "San Antonio"
+state = "TX"
+timezone = "America/Chicago"
+# The feed carries a council district for each request, not a neighborhood.
+area_kind = "council_district"
+area_format = "District {}"
+# The feed runs several days behind.
+stale_after_days = 7
+
+[source]
+name = "City of San Antonio Open Data, 311 All Service Calls"
+url = "https://data.sanantonio.gov/dataset/311-all-service-calls"
+page_size = 2000
+since_days = 400
+layers = ["https://services.arcgis.com/g1fRTDLeMgspWrYp/arcgis/rest/services/311_All_Service_Calls/FeatureServer/0"]
+
+# District outlines, for the map and for "which district am I in?". Public lines, no request data.
+[boundaries]
+name = "City of San Antonio Open Data, Redistricted Council Districts 2022"
+url = "https://services.arcgis.com/g1fRTDLeMgspWrYp/arcgis/rest/services/RedistrictedCouncilDistricts2022/FeatureServer/0"
+name_field = "District"
+name_format = "District {}"
+
+# The city's 311 page refused an automated check, so only the number itself is listed.
+[report]
+phone = "311"
+checked = "2026-12-01"
+
+# Our name = the city's column. No column records when a status changed, so every run re-reads
+# the window. ObjectDescription, XCOORD and YCOORD are deliberately absent.
+[fields]
+id = "CaseID"
+type = "TypeName"
+created = "OpenedDateTime"
+due = "SLADate"
+closed = "ClosedDateTime"
+status = "CaseStatus"
+area = "CouncilDistrict"
+agency = "Department"
+
+[status]
+"OPEN" = "open"
+"CLOSED" = "closed"
+
+[area_aliases]
+# The city files requests with no district under 0.
+"0" = ""
+
+# Shown beside the figures. Evidence is in docs/sources/san-antonio.md.
+[notes.services.pothole]
+en = "About a third of these close within an hour of being opened, and most arrive by web form, not by phone. Some may be repairs that crews logged themselves. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
+es = "Cerca de un tercio se cierra en menos de una hora, y la mayoría llega por formulario web y no por teléfono. Algunas pueden ser reparaciones que las propias cuadrillas registraron. Los datos de la ciudad no permiten distinguirlas, así que la espera real de un reporte vecinal puede ser mayor que la mostrada."
+[notes.services.traffic-signal]
+en = "About a third of these close within an hour of being opened, and most arrive by web form, not by phone. Some may be work that crews logged themselves. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
+es = "Cerca de un tercio se cierra en menos de una hora, y la mayoría llega por formulario web y no por teléfono. Algunas pueden ser trabajos que las propias cuadrillas registraron. Los datos de la ciudad no permiten distinguirlos, así que la espera real de un reporte vecinal puede ser mayor que la mostrada."
+
+[services.pothole]
+types = ["Pavement Repair (Pothole)"]
+[services.street-repair]
+types = ["Pavement Repair"]
+[services.missed-trash]
+types = ["No Pickup"]
+[services.bulk-pickup]
+label = "Missed brush or bulky pickup"
+label_es = "Ramas u objetos grandes no recogidos"
+types = ["No Pickup(Missed Pickup-Brush/Bulky)"]
+[services.trash-cart]
+types = ["Carts(Damaged Cart)", "Carts(Lost-Stolen)"]
+[services.illegal-dumping]
+types = ["Illegal Dumping"]
+[services.high-grass]
+label = "Overgrown yard or trash"
+label_es = "Patio descuidado o con basura"
+what = ""
+what_es = ""
+types = ["Overgrown Yard/Trash", "Overgrown Yard/Trash (Vacant Lot)"]
+[services.storm-drain]
+label = "Drainage channel problem"
+label_es = "Problema en un canal de desagüe"
+what = ""
+what_es = ""
+types = ["Drainage Channel"]
+[services.abandoned-vehicle]
+label = "Junk vehicle"
+label_es = "Vehículo chatarra"
+types = ["Junk Vehicle"]
+[services.parking]
+types = ["Illegal Parking (Front-Side Yard Parking)", "Illegal Parking (ROW Obstruction)"]
+[services.traffic-signal]
+types = ["Traffic Signals (Maintenance)", "Traffic Signals (Maintenance_Emergency)"]
+[services.damaged-sign]
+types = ["Traffic Signs (Down/Missing)", "Traffic Signs (Faded/Graffiti)", "Traffic Signs (Down/Missing_Stop/Yield)"]
+[services.sidewalk]
+types = ["Sidewalk Investigation"]
+[services.fallen-tree]
+types = ["Tree Fallen"]
+[services.graffiti]
+types = ["Graffiti (Public Property)", "Graffiti (Private Property)"]
+[services.dead-animal]
+types = ["Dead Animal Pick Up"]

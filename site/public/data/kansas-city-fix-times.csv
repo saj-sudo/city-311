@@ -1,0 +1,161 @@
+city,area,service,requests,duplicates,median_days,median_low,median_high,p90_days,city_due_days,judged_against_due_date,met_due_date,share_on_time,closed,fixed,closed_without_work,closed_no_detail,transferred,still_open,open_past_due
+kansas-city,(citywide),pothole,5897,0,5.0,5.0,5.0,15.0,,0,0,,5734,0,587,5147,0,163,0
+kansas-city,(citywide),street-light,1547,0,1.0,1.0,1.0,4.0,,0,0,,1533,0,220,1313,0,14,0
+kansas-city,(citywide),missed-trash,17510,0,1.0,1.0,1.0,2.0,,0,0,,17364,0,21,17343,0,146,0
+kansas-city,(citywide),missed-recycling,6722,0,4.0,4.0,4.0,22.0,,0,0,,6642,0,84,6558,0,80,0
+kansas-city,(citywide),bulk-pickup,532,0,4.0,4.0,5.0,14.0,,0,0,,506,0,8,498,0,26,0
+kansas-city,(citywide),yard-waste,625,0,1.0,1.0,1.0,3.0,,0,0,,624,0,0,624,0,1,0
+kansas-city,(citywide),trash-cart,789,0,10.0,9.0,11.0,,,0,0,,679,0,8,671,0,110,0
+kansas-city,(citywide),illegal-dumping,3600,0,6.0,5.0,6.0,100.0,,0,0,,3306,0,138,3168,158,136,0
+kansas-city,(citywide),trash-on-property,4397,0,43.0,35.0,52.0,,,0,0,,2831,0,1035,1796,0,1566,0
+kansas-city,(citywide),high-grass,6326,0,53.0,43.0,62.0,,,0,0,,3524,0,1247,2277,0,2802,0
+kansas-city,(citywide),water-leak,2269,0,1.0,1.0,2.0,8.0,,0,0,,2220,0,3,2217,5,44,0
+kansas-city,(citywide),no-water,1349,0,1.0,1.0,1.0,4.0,,0,0,,1340,0,0,1340,0,9,0
+kansas-city,(citywide),sewer-backup,1456,0,1.0,1.0,1.0,51.0,,0,0,,1429,0,8,1421,4,23,0
+kansas-city,(citywide),storm-drain,1436,0,6.0,5.0,6.0,204.0,,0,0,,1363,0,2,1361,63,10,0
+kansas-city,(citywide),vacant-building,1164,0,2.0,2.0,2.0,7.0,,0,0,,1143,0,90,1053,0,21,0
+kansas-city,(citywide),abandoned-vehicle,3708,0,6.0,5.0,6.0,14.0,,0,0,,3592,0,46,3546,20,96,0
+kansas-city,(citywide),traffic-signal,1995,0,1.0,1.0,1.0,4.0,,0,0,,1949,0,235,1714,0,46,0
+kansas-city,(citywide),damaged-sign,1836,0,3.0,2.0,3.0,30.0,,0,0,,1758,0,93,1665,0,78,0
+kansas-city,(citywide),street-repair,1333,0,107.0,96.0,122.0,,,0,0,,771,0,240,531,0,562,0
+kansas-city,(citywide),sidewalk,1169,0,4.0,4.0,4.0,20.0,,0,0,,1168,0,24,1144,0,1,0
+kansas-city,(citywide),tree-maintenance,3577,0,17.0,16.0,19.0,278.0,,0,0,,2745,0,338,2407,0,832,0
+kansas-city,(citywide),fallen-tree,4446,0,1.0,1.0,2.0,31.0,,0,0,,4307,0,632,3675,0,139,0
+kansas-city,(citywide),dead-animal,3460,0,1.0,1.0,2.0,,,0,0,,2556,0,138,2418,0,904,0
+kansas-city,District 1,pothole,629,0,6.0,5.0,6.0,15.0,,0,0,,610,0,68,542,0,19,0
+kansas-city,District 1,street-light,263,0,1.0,1.0,1.0,3.0,,0,0,,260,0,44,216,0,3,0
+kansas-city,District 1,missed-trash,2109,0,1.0,1.0,1.0,1.0,,0,0,,2099,0,2,2097,0,10,0
+kansas-city,District 1,missed-recycling,959,0,6.0,5.0,6.0,29.0,,0,0,,934,0,4,930,0,25,0
+kansas-city,District 1,bulk-pickup,74,0,4.0,3.0,6.0,13.0,,0,0,,70,0,2,68,0,4,0
+kansas-city,District 1,yard-waste,124,0,1.0,1.0,1.0,2.0,,0,0,,124,0,0,124,0,0,0
+kansas-city,District 1,trash-cart,128,0,11.0,9.0,13.0,,,0,0,,110,0,1,109,0,18,0
+kansas-city,District 1,illegal-dumping,127,0,6.0,5.0,7.0,87.0,,0,0,,118,0,2,116,6,3,0
+kansas-city,District 1,trash-on-property,133,0,17.0,14.0,20.0,,,0,0,,105,0,34,71,0,28,0
+kansas-city,District 1,high-grass,393,0,21.0,18.0,28.0,,,0,0,,232,0,95,137,0,161,0
+kansas-city,District 1,water-leak,280,0,1.0,1.0,2.0,7.0,,0,0,,276,0,0,276,1,3,0
+kansas-city,District 1,no-water,178,0,1.0,1.0,1.0,4.0,,0,0,,178,0,0,178,0,0,0
+kansas-city,District 1,sewer-backup,48,0,0.0,0.0,0.0,36.0,,0,0,,46,0,0,46,1,1,0
+kansas-city,District 1,storm-drain,70,0,5.0,4.0,12.0,210.0,,0,0,,65,0,0,65,4,1,0
+kansas-city,District 1,abandoned-vehicle,367,0,4.0,4.0,5.0,11.0,,0,0,,362,0,6,356,3,2,0
+kansas-city,District 1,traffic-signal,143,0,1.0,0.0,1.0,3.0,,0,0,,141,0,21,120,0,2,0
+kansas-city,District 1,damaged-sign,229,0,2.0,2.0,3.0,27.0,,0,0,,222,0,11,211,0,7,0
+kansas-city,District 1,street-repair,187,0,,269.0,,,,0,0,,52,0,20,32,0,135,0
+kansas-city,District 1,sidewalk,242,0,4.0,4.0,5.0,21.0,,0,0,,242,0,1,241,0,0,0
+kansas-city,District 1,tree-maintenance,398,0,23.0,18.0,29.0,161.0,,0,0,,263,0,18,245,0,135,0
+kansas-city,District 1,fallen-tree,337,0,2.0,2.0,3.0,24.0,,0,0,,328,0,39,289,0,9,0
+kansas-city,District 1,dead-animal,266,0,2.0,1.0,2.0,,,0,0,,206,0,23,183,0,60,0
+kansas-city,District 2,pothole,810,0,5.0,4.0,5.0,13.0,,0,0,,790,0,66,724,0,20,0
+kansas-city,District 2,street-light,228,0,1.0,1.0,1.0,5.0,,0,0,,226,0,44,182,0,2,0
+kansas-city,District 2,missed-trash,1831,0,1.0,1.0,1.0,3.0,,0,0,,1811,0,0,1811,0,20,0
+kansas-city,District 2,missed-recycling,879,0,5.0,5.0,6.0,21.0,,0,0,,853,0,7,846,0,26,0
+kansas-city,District 2,bulk-pickup,96,0,4.0,3.0,5.0,11.0,,0,0,,91,0,3,88,0,5,0
+kansas-city,District 2,yard-waste,105,0,1.0,1.0,2.0,5.0,,0,0,,104,0,0,104,0,1,0
+kansas-city,District 2,trash-cart,147,0,10.0,9.0,11.0,,,0,0,,124,0,2,122,0,23,0
+kansas-city,District 2,illegal-dumping,159,0,6.0,5.0,7.0,74.0,,0,0,,152,0,8,144,5,2,0
+kansas-city,District 2,trash-on-property,261,0,19.0,17.0,21.0,,,0,0,,202,0,74,128,0,59,0
+kansas-city,District 2,high-grass,621,0,25.0,22.0,28.0,,,0,0,,414,0,140,274,0,207,0
+kansas-city,District 2,water-leak,303,0,1.0,1.0,2.0,11.0,,0,0,,299,0,0,299,2,2,0
+kansas-city,District 2,no-water,184,0,1.0,1.0,1.0,4.0,,0,0,,184,0,0,184,0,0,0
+kansas-city,District 2,sewer-backup,139,0,0.0,0.0,1.0,35.0,,0,0,,137,0,1,136,1,1,0
+kansas-city,District 2,storm-drain,170,0,7.0,6.0,11.0,225.0,,0,0,,147,0,0,147,21,2,0
+kansas-city,District 2,vacant-building,30,0,2.0,1.0,4.0,7.0,,0,0,,30,0,5,25,0,0,0
+kansas-city,District 2,abandoned-vehicle,308,0,5.0,5.0,5.0,13.0,,0,0,,299,0,3,296,3,6,0
+kansas-city,District 2,traffic-signal,137,0,1.0,0.0,1.0,3.0,,0,0,,128,0,15,113,0,9,0
+kansas-city,District 2,damaged-sign,190,0,3.0,2.0,4.0,27.0,,0,0,,182,0,5,177,0,8,0
+kansas-city,District 2,street-repair,241,0,301.0,207.0,,,,0,0,,90,0,45,45,0,151,0
+kansas-city,District 2,sidewalk,96,0,4.0,3.0,6.0,22.0,,0,0,,96,0,2,94,0,0,0
+kansas-city,District 2,tree-maintenance,384,0,17.0,14.0,23.0,221.0,,0,0,,290,0,25,265,0,94,0
+kansas-city,District 2,fallen-tree,523,0,1.0,1.0,2.0,27.0,,0,0,,504,0,58,446,0,19,0
+kansas-city,District 2,dead-animal,435,0,2.0,1.0,2.0,,,0,0,,317,0,29,288,0,118,0
+kansas-city,District 3,pothole,813,0,4.0,4.0,5.0,15.0,,0,0,,779,0,46,733,0,34,0
+kansas-city,District 3,street-light,244,0,1.0,1.0,1.0,3.0,,0,0,,241,0,29,212,0,3,0
+kansas-city,District 3,missed-trash,3272,0,1.0,1.0,1.0,1.0,,0,0,,3248,0,7,3241,0,24,0
+kansas-city,District 3,missed-recycling,746,0,2.0,2.0,2.0,10.0,,0,0,,742,0,7,735,0,4,0
+kansas-city,District 3,bulk-pickup,70,0,4.0,3.0,6.0,14.0,,0,0,,65,0,2,63,0,5,0
+kansas-city,District 3,yard-waste,43,0,1.0,1.0,2.0,3.0,,0,0,,43,0,0,43,0,0,0
+kansas-city,District 3,trash-cart,98,0,11.0,9.0,13.0,,,0,0,,82,0,0,82,0,16,0
+kansas-city,District 3,illegal-dumping,1371,0,6.0,6.0,6.0,108.0,,0,0,,1240,0,60,1180,52,79,0
+kansas-city,District 3,trash-on-property,1583,0,74.0,66.0,80.0,,,0,0,,978,0,344,634,0,605,0
+kansas-city,District 3,high-grass,2133,0,216.0,111.0,,,,0,0,,1003,0,343,660,0,1130,0
+kansas-city,District 3,water-leak,404,0,2.0,1.0,2.0,10.0,,0,0,,389,0,0,389,0,15,0
+kansas-city,District 3,no-water,194,0,1.0,1.0,1.0,4.0,,0,0,,189,0,0,189,0,5,0
+kansas-city,District 3,sewer-backup,352,0,1.0,0.0,5.0,53.0,,0,0,,345,0,2,343,1,6,0
+kansas-city,District 3,storm-drain,232,0,6.0,5.0,7.0,196.0,,0,0,,218,0,1,217,12,2,0
+kansas-city,District 3,vacant-building,604,0,2.0,1.0,2.0,6.0,,0,0,,590,0,58,532,0,14,0
+kansas-city,District 3,abandoned-vehicle,965,0,6.0,6.0,6.0,16.0,,0,0,,918,0,12,906,5,42,0
+kansas-city,District 3,traffic-signal,381,0,1.0,1.0,1.0,4.0,,0,0,,371,0,26,345,0,10,0
+kansas-city,District 3,damaged-sign,271,0,2.0,1.0,2.0,32.0,,0,0,,262,0,12,250,0,9,0
+kansas-city,District 3,street-repair,173,0,76.0,49.0,96.0,300.0,,0,0,,115,0,20,95,0,58,0
+kansas-city,District 3,sidewalk,163,0,4.0,3.0,5.0,21.0,,0,0,,162,0,7,155,0,1,0
+kansas-city,District 3,tree-maintenance,438,0,8.0,6.0,10.0,,,0,0,,344,0,35,309,0,94,0
+kansas-city,District 3,fallen-tree,813,0,2.0,1.0,2.0,29.0,,0,0,,785,0,113,672,0,28,0
+kansas-city,District 3,dead-animal,744,0,1.0,1.0,2.0,,,0,0,,539,0,18,521,0,205,0
+kansas-city,District 4,pothole,1238,0,4.0,4.0,5.0,15.0,,0,0,,1190,0,98,1092,0,48,0
+kansas-city,District 4,street-light,332,0,1.0,1.0,1.0,4.0,,0,0,,328,0,49,279,0,4,0
+kansas-city,District 4,missed-trash,2107,0,1.0,1.0,1.0,2.0,,0,0,,2076,0,3,2073,0,31,0
+kansas-city,District 4,missed-recycling,694,0,3.0,2.0,3.0,20.0,,0,0,,685,0,18,667,0,9,0
+kansas-city,District 4,bulk-pickup,61,0,4.0,3.0,6.0,12.0,,0,0,,58,0,0,58,0,3,0
+kansas-city,District 4,yard-waste,129,0,1.0,1.0,2.0,4.0,,0,0,,129,0,0,129,0,0,0
+kansas-city,District 4,trash-cart,106,0,9.0,8.0,12.0,37.0,,0,0,,96,0,1,95,0,10,0
+kansas-city,District 4,illegal-dumping,675,0,5.0,5.0,6.0,109.0,,0,0,,622,0,29,593,29,24,0
+kansas-city,District 4,trash-on-property,698,0,20.0,15.0,32.0,,,0,0,,482,0,193,289,0,216,0
+kansas-city,District 4,high-grass,761,0,32.0,26.0,49.0,,,0,0,,455,0,188,267,0,306,0
+kansas-city,District 4,water-leak,401,0,1.0,1.0,1.0,7.0,,0,0,,398,0,0,398,1,2,0
+kansas-city,District 4,no-water,233,0,1.0,1.0,1.0,5.0,,0,0,,232,0,0,232,0,1,0
+kansas-city,District 4,sewer-backup,213,0,10.0,1.0,14.0,54.0,,0,0,,206,0,0,206,1,6,0
+kansas-city,District 4,storm-drain,266,0,5.0,4.0,6.0,172.0,,0,0,,259,0,0,259,5,2,0
+kansas-city,District 4,vacant-building,250,0,2.0,1.0,2.0,6.0,,0,0,,248,0,22,226,0,2,0
+kansas-city,District 4,abandoned-vehicle,895,0,6.0,5.0,6.0,13.0,,0,0,,862,0,16,846,7,26,0
+kansas-city,District 4,traffic-signal,538,0,1.0,1.0,1.0,5.0,,0,0,,525,0,66,459,0,13,0
+kansas-city,District 4,damaged-sign,544,0,3.0,2.0,4.0,37.0,,0,0,,513,0,34,479,0,31,0
+kansas-city,District 4,street-repair,266,0,58.0,36.0,81.0,,,0,0,,164,0,67,97,0,102,0
+kansas-city,District 4,sidewalk,235,0,4.0,3.0,5.0,20.0,,0,0,,235,0,2,233,0,0,0
+kansas-city,District 4,tree-maintenance,615,0,13.0,9.0,16.0,,,0,0,,476,0,97,379,0,139,0
+kansas-city,District 4,fallen-tree,775,0,1.0,1.0,2.0,31.0,,0,0,,749,0,115,634,0,26,0
+kansas-city,District 4,dead-animal,440,0,2.0,1.0,2.0,,,0,0,,309,0,21,288,0,131,0
+kansas-city,District 5,pothole,796,0,6.0,6.0,6.0,17.0,,0,0,,779,0,86,693,0,17,0
+kansas-city,District 5,street-light,224,0,1.0,1.0,1.0,3.0,,0,0,,223,0,17,206,0,1,0
+kansas-city,District 5,missed-trash,3857,0,1.0,1.0,1.0,2.0,,0,0,,3828,0,4,3824,0,29,0
+kansas-city,District 5,missed-recycling,1478,0,4.0,4.0,4.0,24.0,,0,0,,1472,0,18,1454,0,6,0
+kansas-city,District 5,bulk-pickup,111,0,5.0,3.0,7.0,16.0,,0,0,,105,0,1,104,0,6,0
+kansas-city,District 5,yard-waste,73,0,1.0,0.0,1.0,3.0,,0,0,,73,0,0,73,0,0,0
+kansas-city,District 5,trash-cart,94,0,8.0,8.0,10.0,,,0,0,,77,0,1,76,0,17,0
+kansas-city,District 5,illegal-dumping,967,0,6.0,5.0,6.0,89.0,,0,0,,900,0,28,872,47,20,0
+kansas-city,District 5,trash-on-property,1169,0,77.0,68.0,91.0,,,0,0,,675,0,262,413,0,494,0
+kansas-city,District 5,high-grass,1602,0,91.0,66.0,120.0,,,0,0,,824,0,305,519,0,778,0
+kansas-city,District 5,water-leak,351,0,1.0,1.0,2.0,8.0,,0,0,,343,0,2,341,0,8,0
+kansas-city,District 5,no-water,248,0,1.0,1.0,1.0,4.0,,0,0,,246,0,0,246,0,2,0
+kansas-city,District 5,sewer-backup,425,0,1.0,1.0,2.0,50.0,,0,0,,420,0,3,417,0,5,0
+kansas-city,District 5,storm-drain,313,0,5.0,4.0,7.0,205.0,,0,0,,297,0,0,297,13,3,0
+kansas-city,District 5,vacant-building,197,0,2.0,1.0,2.0,9.0,,0,0,,193,0,2,191,0,4,0
+kansas-city,District 5,abandoned-vehicle,645,0,6.0,5.0,6.0,14.0,,0,0,,629,0,8,621,1,15,0
+kansas-city,District 5,traffic-signal,222,0,1.0,1.0,1.0,5.0,,0,0,,218,0,20,198,0,4,0
+kansas-city,District 5,damaged-sign,254,0,3.0,2.0,3.0,27.0,,0,0,,245,0,7,238,0,9,0
+kansas-city,District 5,street-repair,203,0,67.0,33.0,98.0,236.0,,0,0,,156,0,33,123,0,47,0
+kansas-city,District 5,sidewalk,146,0,4.0,3.0,4.0,17.0,,0,0,,146,0,6,140,0,0,0
+kansas-city,District 5,tree-maintenance,475,0,10.0,8.0,13.0,329.0,,0,0,,379,0,22,357,0,96,0
+kansas-city,District 5,fallen-tree,700,0,1.0,1.0,1.0,28.0,,0,0,,678,0,98,580,0,22,0
+kansas-city,District 5,dead-animal,868,0,2.0,1.0,2.0,,,0,0,,622,0,27,595,0,246,0
+kansas-city,District 6,pothole,1203,0,5.0,5.0,6.0,14.0,,0,0,,1180,0,187,993,0,23,0
+kansas-city,District 6,street-light,209,0,1.0,1.0,1.0,4.0,,0,0,,208,0,28,180,0,1,0
+kansas-city,District 6,missed-trash,3570,0,1.0,1.0,1.0,3.0,,0,0,,3538,0,5,3533,0,32,0
+kansas-city,District 6,missed-recycling,1718,0,5.0,5.0,5.0,22.0,,0,0,,1708,0,26,1682,0,10,0
+kansas-city,District 6,bulk-pickup,86,0,6.0,4.0,7.0,17.0,,0,0,,83,0,0,83,0,3,0
+kansas-city,District 6,yard-waste,151,0,1.0,1.0,1.0,4.0,,0,0,,151,0,0,151,0,0,0
+kansas-city,District 6,trash-cart,195,0,11.0,9.0,12.0,,,0,0,,170,0,3,167,0,25,0
+kansas-city,District 6,illegal-dumping,244,0,5.0,4.0,6.0,106.0,,0,0,,222,0,8,214,19,3,0
+kansas-city,District 6,trash-on-property,389,0,15.0,9.0,18.0,,,0,0,,295,0,96,199,0,94,0
+kansas-city,District 6,high-grass,804,0,12.0,9.0,16.0,,,0,0,,589,0,176,413,0,215,0
+kansas-city,District 6,water-leak,421,0,2.0,1.0,2.0,8.0,,0,0,,406,0,1,405,1,14,0
+kansas-city,District 6,no-water,245,0,1.0,1.0,1.0,3.0,,0,0,,244,0,0,244,0,1,0
+kansas-city,District 6,sewer-backup,270,0,1.0,1.0,11.0,54.0,,0,0,,266,0,2,264,0,4,0
+kansas-city,District 6,storm-drain,373,0,5.0,5.0,6.0,206.0,,0,0,,365,0,1,364,8,0,0
+kansas-city,District 6,vacant-building,42,0,3.0,2.0,5.0,8.0,,0,0,,41,0,1,40,0,1,0
+kansas-city,District 6,abandoned-vehicle,373,0,5.0,5.0,6.0,12.0,,0,0,,367,0,1,366,1,5,0
+kansas-city,District 6,traffic-signal,485,0,1.0,1.0,1.0,5.0,,0,0,,477,0,75,402,0,8,0
+kansas-city,District 6,damaged-sign,291,0,3.0,3.0,4.0,30.0,,0,0,,279,0,17,262,0,12,0
+kansas-city,District 6,street-repair,254,0,63.0,35.0,92.0,296.0,,0,0,,186,0,51,135,0,68,0
+kansas-city,District 6,sidewalk,285,0,4.0,3.0,5.0,20.0,,0,0,,285,0,6,279,0,0,0
+kansas-city,District 6,tree-maintenance,1216,0,26.0,23.0,29.0,244.0,,0,0,,943,0,139,804,0,273,0
+kansas-city,District 6,fallen-tree,1274,0,2.0,1.0,2.0,35.0,,0,0,,1239,0,206,1033,0,35,0
+kansas-city,District 6,dead-animal,570,0,1.0,1.0,2.0,,,0,0,,432,0,16,416,0,138,0

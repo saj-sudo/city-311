@@ -1,0 +1,322 @@
+[
+ {
+  "date_created": "2026-11-10 12:09:00",
+  "id": "1651946",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 14:56:00",
+  "type": "Debris on sidewalk or street",
+  "ward": "4"
+ },
+ {
+  "date_created": "2026-11-10 08:10:00",
+  "id": "1651771",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 11:09:00",
+  "type": "Illegal parking",
+  "ward": "4"
+ },
+ {
+  "date_created": "2026-11-10 15:26:00",
+  "id": "1652044",
+  "most_recent_status": "Open",
+  "most_recent_status_date": "2026-11-11 15:29:00",
+  "type": "Debris on sidewalk or street",
+  "ward": "4"
+ },
+ {
+  "date_created": "2026-11-10 14:44:00",
+  "id": "1652019",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-13 07:51:00",
+  "type": "TV/monitor pick up",
+  "ward": "4"
+ },
+ {
+  "date_created": "2026-11-10 12:49:00",
+  "id": "1651959",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-17 20:48:00",
+  "type": "Temporary no parking sign posting",
+  "ward": "4"
+ },
+ {
+  "date_created": "2026-11-10 09:59:00",
+  "id": "1651819",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 09:59:00",
+  "type": "Replacement permit",
+  "ward": "4"
+ },
+ {
+  "date_created": "2026-11-10 11:16:00",
+  "id": "1651908",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-12 08:24:00",
+  "type": "Meter Placement",
+  "ward": "4"
+ },
+ {
+  "date_created": "2026-11-10 22:32:00",
+  "id": "1652140",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-12 07:40:00",
+  "type": "Illegal parking",
+  "ward": "4"
+ },
+ {
+  "date_created": "2026-11-10 13:43:00",
+  "id": "1651989",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 15:17:00",
+  "type": "White goods pick up",
+  "ward": "4"
+ },
+ {
+  "date_created": "2026-11-10 14:26:00",
+  "id": "1652013",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 14:38:00",
+  "type": "Consideration request",
+  "ward": "4"
+ },
+ {
+  "date_created": "2026-11-10 22:58:00",
+  "id": "1652143",
+  "most_recent_status": "In Progress",
+  "most_recent_status_date": "2026-11-12 16:27:00",
+  "type": "Building permit violation/illegal construction",
+  "ward": "4"
+ },
+ {
+  "date_created": "2026-11-10 10:15:00",
+  "id": "1651836",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-13 07:52:00",
+  "type": "TV/monitor pick up",
+  "ward": "1"
+ },
+ {
+  "date_created": "2026-11-10 10:31:00",
+  "id": "1651856",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 10:31:00",
+  "type": "Mattress/box spring recycling pick up request",
+  "ward": "5"
+ },
+ {
+  "date_created": "2026-11-10 10:32:00",
+  "id": "1651857",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 10:32:00",
+  "type": "White goods pick up",
+  "ward": "5"
+ },
+ {
+  "date_created": "2026-11-10 10:34:00",
+  "id": "1651859",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 10:34:00",
+  "type": "Report extra trash",
+  "ward": "5"
+ },
+ {
+  "date_created": "2026-11-10 07:46:00",
+  "id": "1651769",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-12 08:18:00",
+  "type": "Damaged or missing meter",
+  "ward": "5"
+ },
+ {
+  "date_created": "2026-11-10 09:27:00",
+  "id": "1651804",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-24 07:38:00",
+  "type": "Traffic light/crossing signal issue",
+  "ward": "5"
+ },
+ {
+  "date_created": "2026-11-10 11:33:00",
+  "id": "1651917",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 11:36:00",
+  "type": "Registry hold release request",
+  "ward": "5"
+ },
+ {
+  "date_created": "2026-11-10 15:57:00",
+  "id": "1652060",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 15:57:00",
+  "type": "Payment issue report",
+  "ward": "5"
+ },
+ {
+  "date_created": "2026-11-10 14:11:00",
+  "id": "1652003",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-24 14:03:00",
+  "type": "Missing/stolen trash cart",
+  "ward": "5"
+ },
+ {
+  "date_created": "2026-11-10 16:44:00",
+  "id": "1652096",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 16:44:00",
+  "type": "TV/monitor pick up",
+  "ward": "5"
+ },
+ {
+  "date_created": "2026-11-10 14:40:00",
+  "id": "1652017",
+  "most_recent_status": "In Progress",
+  "most_recent_status_date": "2026-11-10 14:48:00",
+  "type": "City building maintenance & repairs",
+  "ward": "5"
+ },
+ {
+  "date_created": "2026-11-10 11:19:00",
+  "id": "1651910",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 12:42:00",
+  "type": "Trash issues",
+  "ward": "6"
+ },
+ {
+  "date_created": "2026-11-10 16:34:00",
+  "id": "1652084",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-19 15:07:00",
+  "type": "Street light issue",
+  "ward": "5"
+ },
+ {
+  "date_created": "2026-11-10 10:54:00",
+  "id": "1651881",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 11:31:00",
+  "type": "Missed yard waste pick up",
+  "ward": "6"
+ },
+ {
+  "date_created": "2026-11-10 16:34:00",
+  "id": "1652083",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 16:34:00",
+  "type": "Power outage/electricity issue",
+  "ward": "6"
+ },
+ {
+  "date_created": "2026-11-10 11:40:00",
+  "id": "1651923",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 11:52:00",
+  "type": "White goods pick up",
+  "ward": "5"
+ },
+ {
+  "date_created": "2026-11-10 10:05:00",
+  "id": "1651831",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-17 20:59:00",
+  "type": "Temporary no parking sign posting",
+  "ward": "6"
+ },
+ {
+  "date_created": "2026-11-10 16:49:00",
+  "id": "1652100",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-23 15:05:00",
+  "type": "Traffic light/crossing signal issue",
+  "ward": "6"
+ },
+ {
+  "date_created": "2026-11-10 16:38:00",
+  "id": "1652087",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 16:38:00",
+  "type": "Power outage/electricity issue",
+  "ward": "6"
+ },
+ {
+  "date_created": "2026-11-10 16:39:00",
+  "id": "1652089",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 16:39:00",
+  "type": "Power outage/electricity issue",
+  "ward": "6"
+ },
+ {
+  "date_created": "2026-11-10 15:19:00",
+  "id": "1652041",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-12 08:36:00",
+  "type": "Debris on sidewalk or street",
+  "ward": "6"
+ },
+ {
+  "date_created": "2026-11-10 16:47:00",
+  "id": "1652099",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 16:47:00",
+  "type": "Power outage/electricity issue",
+  "ward": "6"
+ },
+ {
+  "date_created": "2026-11-10 16:40:00",
+  "id": "1652093",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 16:40:00",
+  "type": "Power outage/electricity issue",
+  "ward": "6"
+ },
+ {
+  "date_created": "2026-11-10 11:19:00",
+  "id": "1651911",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-23 07:27:00",
+  "type": "Flag poles & banners",
+  "ward": "6"
+ },
+ {
+  "date_created": "2026-11-10 21:23:00",
+  "id": "1652135",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-12 10:44:00",
+  "type": "Abandoned Property or Illegal Dumping",
+  "ward": "6"
+ },
+ {
+  "date_created": "2026-11-10 18:23:00",
+  "id": "1652125",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-12 10:39:00",
+  "type": "Abandoned Property or Illegal Dumping",
+  "ward": "6"
+ },
+ {
+  "date_created": "2026-11-10 11:12:00",
+  "id": "1651902",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 11:19:00",
+  "type": "Illegal parking",
+  "ward": "6"
+ },
+ {
+  "date_created": "2026-11-10 08:46:00",
+  "id": "1651781",
+  "most_recent_status": "Closed",
+  "most_recent_status_date": "2026-11-10 14:57:00",
+  "type": "Dead animal",
+  "ward": "7"
+ },
+ {
+  "date_created": "2026-11-10 11:16:00",
+  "id": "1651907",
+  "most_recent_status": "Open",
+  "most_recent_status_date": "2026-11-10 11:16:00",
+  "type": "City building maintenance & repairs",
+  "ward": "7"
+ }
+]

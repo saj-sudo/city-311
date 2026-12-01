@@ -1,0 +1,111 @@
+# Cincinnati, Ohio. Source notes: docs/sources/cincinnati.md
+id = "cincinnati"
+name = "Cincinnati"
+state = "OH"
+timezone = "America/New_York"
+area_kind = "neighborhood"
+area_title_case = true
+# The city publishes dates without times and the feed runs a few days behind.
+stale_after_days = 7
+
+[source]
+kind = "socrata"
+name = "CincyInsights, Cincinnati 311 (Non-Emergency) Service Requests"
+url = "https://data.cincinnati-oh.gov/d/gcej-gmiw"
+page_size = 50000
+since_days = 400
+day_precision = true
+layers = ["https://data.cincinnati-oh.gov/resource/gcej-gmiw.json"]
+
+# Our name = the city's column. Address, coordinates and free text are deliberately absent.
+[fields]
+id = "sr_number"
+type = "sr_type_desc"
+created = "date_created"
+due = "planned_end_date"
+closed = "date_closed"
+status = "sr_status"
+status_date = "date_status_change"
+area = "community_council_neighborhood"
+agency = "dept_name"
+
+# Open or closed follows the city's own sr_status_flag for each status (checked 2026-12-01).
+[status]
+"CLOSED" = "closed"
+"CLOS-NO" = "closed"
+"CLOS-RI" = "closed"
+"ABAT-OWN" = "closed"
+"DUPLICAT" = "duplicate"
+"NEW" = "open"
+"ACCEPTED" = "open"
+"APPEAL" = "open"
+"CIVIL" = "open"
+"COMPLETE" = "open"
+"CRIMINAL" = "open"
+"DISPATCH" = "open"
+"INPROGRS" = "open"
+"ORDERS1" = "open"
+"ORDERS2" = "open"
+"ORDERS3" = "open"
+"ORDERS4" = "open"
+"RESEARCH" = "open"
+"ROUTE" = "open"
+"SECURE" = "open"
+"WDISP" = "open"
+
+[area_aliases]
+"N/A" = ""
+"CUF" = "CUF"
+"OTR" = "OTR"
+"CUF - HEIGHTS" = "CUF - Heights"
+
+[report]
+phone = "311"
+phone_outside = "513-765-1212"
+url = "https://311cincy.com/"
+checked = "2026-12-01"
+
+[services.pothole]
+types = ["POTHOLE, REPAIR"]
+[services.street-light]
+types = ["LIGHT, REPAIR", "STREET LIGHTING REPAIR"]
+[services.missed-trash]
+types = ["TRASH, MISSED COLLECTION"]
+[services.yard-waste]
+types = ["YARD WASTE, MISSED COLLECTION"]
+[services.bulk-pickup]
+types = ["TRASH, BULK ITEM PICK-UP"]
+[services.trash-cart]
+types = ["TRASH CART, REPAIR", "TRASH CART, REPAIR 65 GALLON", "RECYCLING, REPAIR/REPLACE 96", "RECYCLING, REPAIR 96", "RECYCLING, CART MISSING 96"]
+[services.illegal-dumping]
+types = ["RIGHT OF WAY- TRASH & DUMPING", "ROW FURNITURE/TRASH DUMPING", "RIGHT OF WAY, TIRE DUMPING"]
+[services.trash-on-property]
+types = ["LITTER, PRIVATE PROPERTY", "DUMPING, PRV PROP <2500 SQ FT"]
+[services.high-grass]
+types = ["TALL GRASS/WEEDS, PRIVATE PROP"]
+[services.water-leak]
+types = ["WATER, LEAKS/BREAKS"]
+[services.vacant-building]
+types = ["BUILDING, VACANT AND OPEN RES"]
+[services.property-condition]
+types = ["BUILDING, RESIDENTIAL"]
+[services.abandoned-vehicle]
+types = ["VEHICLE, ROW JUNK/ABAN", "VEHICLE, ABANDONED DISABLED ON STREET", "VEHICLE, PARKED > 24 HOURS ON STREET"]
+[services.parking]
+types = ["VEHICLE, OVERTIME PARKER"]
+[services.traffic-signal]
+types = ["SIGNAL, TRAF/PED/SCHOOL REPAIR"]
+[services.damaged-sign]
+types = ["SIGN, DOWN/MISSING", "SIGN, DOWN/MISSING STOP SIGN", "SIGN, STREET SIGN FADED"]
+[services.street-repair]
+types = ["GENERAL REPAIR, STREET"]
+[services.sidewalk]
+types = ["SIDEWALK, REPAIR HAZ", "SIDEWALK REPAIR, INVSTG", "SIDEWALK REPAIR HAZ, INVSTG"]
+[services.tree-maintenance]
+types = ["TREE, PRUNE REQUIRED PUBLIC", "TREE, SPLIT OR HANGING"]
+[services.fallen-tree]
+types = ["TREE, LIMBS DOWN ROW", "TREE, LIMBS, DOWN ROW"]
+[services.graffiti]
+types = ["GRAFFITI, REMOVAL"]
+[services.dead-animal]
+types = ["DEAD ANIMAL REMOVAL"]

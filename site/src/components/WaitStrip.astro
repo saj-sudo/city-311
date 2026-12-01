@@ -32,7 +32,7 @@ const parts = [
   </svg>
   <div class="key" aria-hidden="true">
     <span><i style="background:var(--road-mark);border:2px solid var(--road);border-radius:50%"></i>{s.k_typical}</span>
-    <span><i style="background:var(--paint);border:1px solid var(--road);width:0.4em"></i>{s.k_deadline}</span>
+    {due != null && <span><i style="background:var(--paint);border:1px solid var(--road);width:0.4em"></i>{s.k_deadline}</span>}
     <span><i style="background:var(--unknown);height:0.5em"></i>{s.k_range}</span>
   </div>
 </figure>

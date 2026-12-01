@@ -1,20 +1,16 @@
 ---
 import Base from "../layouts/Base.astro";
-import { cities, t, href, label, days, inTen, pct, num, areaWord, type Lang } from "../lib/data";
+import FindArea from "../components/FindArea.astro";
+import { cities, byState, t, href, label, days, inTen, pct, num, areaWord, type Lang } from "../lib/data";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const es = lang === "es";
 const all = cities();
-// One list of services across cities, by slug.
-const services = new Map<string, string>();
-for (const c of all) for (const s of c.services) if (!s.city.suppressed) services.set(s.slug, label(s, lang));
-const sorted = [...services].sort((a, b) => a[1].localeCompare(b[1], lang));
-// Which cities offer each service, so the picker never points at a page section that does not exist.
-const offeredIn = (slug: string) => all.filter((c) => c.services.some((s) => s.slug === slug && !s.city.suppressed)).map((c) => c.meta.city).join(" ");
-
+const s = t(lang);
 // Three findings per city, recomputed from the data on every build.
 function findings(c: (typeof all)[number]) {
-  const big = c.services.filter((s) => !s.city.suppressed && s.city.n >= 500);
+  // A figure that carries a caution on its own page is never used as a headline here.
+  const big = c.services.filter((s) => !s.city.suppressed && s.city.n >= 500 && !c.meta.notes?.services?.[s.slug]);
   const out: { text: string; to: string }[] = [];
   const late = big.filter((s) => s.city.on_time != null).sort((a, b) => a.city.on_time! - b.city.on_time!)[0];
   if (late) out.push({ to: late.slug, text: es
@@ -41,56 +37,26 @@ function findings(c: (typeof all)[number]) {
 ---
 <Base lang={lang} path="/" title={es ? "Cuánto tarda la ciudad en arreglarlo" : "How long the city takes to fix it"}
   description={es ? "Cuánto tardan de verdad las solicitudes al 311 en su vecindario, comparado con el plazo de la propia ciudad." : "How long 311 requests really take in your neighborhood, measured against the city's own deadline."}>
-  <form id="ask" class="stack" style="--space:1.5rem" action={href(lang, `/${all[0].meta.city}/`)}>
-    <h1 class="ask">
-      <label for="svc">{es ? "¿Cuánto tarda la ciudad con" : "How long does the city take on"}</label>
-      <select id="svc" name="service">{sorted.map(([slug, name]) => <option value={slug} data-cities={offeredIn(slug)} selected={slug === "pothole"}>{name.toLowerCase()}</option>)}</select>
-      <label for="place">{es ? "en" : "in"}</label>
-      <select id="place" name="place">
-        {all.map((c) => (
-          <optgroup label={c.meta.name}>
-            <option value={`/${c.meta.city}/`}>{es ? `todo ${c.meta.name}` : `all of ${c.meta.name}`}</option>
-            {c.areas.map((a) => <option value={`/${c.meta.city}/${a.slug}/`}>{a.name}</option>)}
-          </optgroup>
-        ))}
-      </select>?
-    </h1>
-    <p><button class="btn" type="submit">{es ? "Ver la respuesta" : "Show the answer"}</button></p>
-  </form>
-  <script is:inline define:vars={{ prefix: lang === "es" ? "/es" : "" }}>
-    // The two pickers pick a page. Without JavaScript, the lists below do the same job.
-    const form = document.getElementById("ask"), place = document.getElementById("place"), svc = document.getElementById("svc");
-    const cityOf = () => place.value.split("/").filter(Boolean)[0];
-    // Only offer services the chosen city has. If the current pick is not one of them, fall back to the first that is.
-    function sync() {
-      const city = cityOf();
-      for (const o of svc.options) o.hidden = o.disabled = !o.dataset.cities.split(" ").includes(city);
-      if (svc.selectedOptions[0].disabled) svc.value = [...svc.options].find((o) => !o.disabled).value;
-    }
-    place.addEventListener("change", sync);
-    sync();
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const cityWide = place.value.split("/").filter(Boolean).length === 1;
-      location.href = prefix + (cityWide ? place.value + "service/" + svc.value + "/" : place.value + "#" + svc.value);
-    });
-  </script>
+  <FindArea lang={lang} />
 
-  <div class="stack" style="--space:1.25rem; margin-top:3.5rem">
-    <p class="lede">{es
-      ? "Cuando usted reporta un bache o una farola apagada, la ciudad se pone un plazo. Este sitio muestra si lo cumple, cuánto tarda de verdad y qué dice el registro al cerrar su solicitud."
-      : "When you report a pothole or a dead street light, the city sets itself a deadline. This site shows whether it keeps it, how long the wait really is, and what the record says happened when your request was closed."}</p>
-  </div>
+  <p class="lede" style="margin-top:3rem">{es
+    ? "Cuando usted reporta un bache o una farola apagada, la ciudad abre un expediente y, en muchas ciudades, se pone un plazo. Este sitio muestra cuánto tarda de verdad, si cumple ese plazo y qué dice el registro al cerrar su solicitud."
+    : "When you report a pothole or a dead street light, the city opens a ticket and, in many cities, sets itself a deadline. This site shows how long the wait really is, whether that deadline is kept, and what the record says happened when your request was closed."}</p>
 
-  {all.map((c) => (
-    <section class="stack" style="--space:1rem; margin-top:3.5rem">
-      <h2><a href={href(lang, `/${c.meta.city}/`)}>{c.meta.name}</a></h2>
-      <ul class="stack" style="list-style:none;padding:0;--space:0.75rem">
-        {findings(c).map((f) => <li class="note"><a href={href(lang, `/${c.meta.city}/service/${f.to}/`)}>{f.text}</a></li>)}
-      </ul>
-      <p class="small muted">{es
-        ? `${num(c.meta.rows_covered, lang)} solicitudes de los últimos 12 meses, en ${c.areas.length} ${areaWord(c.meta, lang, true).toLowerCase()}.`
-        : `${num(c.meta.rows_covered, lang)} requests from the last 12 months, across ${c.areas.length} ${areaWord(c.meta, lang, true).toLowerCase()}.`}</p>
-    </section>
-  ))}
+  <section class="stack" style="--space:1.25rem; margin-top:3.5rem" aria-labelledby="cities-h">
+    <h2 id="cities-h">{s.nav_cities}</h2>
+    <ul class="blades">
+      {byState().flatMap(([, list]) => list).map((c) => (
+        <li>
+          <a class="blade" href={href(lang, `/${c.meta.city}/`)}>
+            <span class="blade-name">{c.meta.name}</span>
+            <span class="blade-meta">{c.areas.length} {areaWord(c.meta, lang, true).toLowerCase()}<br />{num(c.meta.rows_covered, lang)} {s.requests.toLowerCase()}</span>
+          </a>
+          <ul class="blade-notes">
+            {findings(c).slice(0, 2).map((f) => <li><a href={href(lang, `/${c.meta.city}/service/${f.to}/`)}>{f.text}</a></li>)}
+          </ul>
+        </li>
+      ))}
+    </ul>
+  </section>
 </Base>

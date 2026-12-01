@@ -1,6 +1,6 @@
 # city-311
 
-How long 311 fixes really take, measured against the city's own deadlines. Baltimore and Washington, DC.
+How long 311 fixes really take, measured against the city's own deadlines where it publishes them. Fourteen cities: Baltimore, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Nashville, New Orleans, New York City, Pittsburgh, San Antonio, Somerville (MA) and Washington, DC. Which cities were considered and why each is in or out: [`docs/sources/census.md`](docs/sources/census.md).
 
 Two parts:
 
@@ -14,31 +14,38 @@ Two parts:
 3. **What "closed" meant.** Fixed, closed without the work, or closed with no record of what was done.
 4. **Who waits longer.** The same service compared across thirds of the city, with the limits stated on the page.
 
+5. **How old the backlog is, and whether things are getting slower.** Open requests split by how long they have waited, and a plain sentence where a service is clearly slower or faster than the same month a year ago.
+6. **Which department.** The same figures per responsible department on each city page.
+7. **A one-page report card** for every neighborhood, ward or district, laid out to print and bring to a meeting.
+8. **How to find your part of town and how to report a problem.** Name search, your location or an address finds your neighborhood, ward or district; every page links to the city's own 311 line and site.
+9. **What could pay for a fix.** Where [Funding Atlas](https://saj-sudo.github.io/funding-atlas/) covers the state, a service page lists open state programs a city government could apply for.
+
 Findings from the first full run are in [`docs/memo.md`](docs/memo.md).
 
 ## Run it
 
 ```
 uv sync
-uv run city311 run          # fetch both cities and write site/data (first run: about 15 minutes)
-uv run city311 check        # exits 1 if any city's feed is more than 3 days old
+uv run city311 run          # fetch every city and write site/data (the first run is long: Baltimore alone is over a million rows)
+uv run city311 check        # exits 1 if any city's feed is older than its limit (3 days for most)
 uv run pytest
 
 cd site && npm ci && npm run build && npx astro preview
-node scripts/a11y.mjs       # axe + sideways-scroll check at 360, 768 and 1280px, light and dark
+node scripts/a11y.mjs       # axe + sideways-scroll check at 360, 768 and 1280px, light and dark, every city
+node scripts/find-area.mjs  # the find-your-area box: name, location, address (geocoder stubbed)
 ```
 
 Measured 2026-12-01 with Lighthouse's default throttled-phone profile, on the home, neighborhood and service pages: performance 100, accessibility 100, best practices 100, SEO 90 (it wants full addresses, which need `SITE_URL` set at build time). Pages weigh 49 to 67 KB.
 
 ```
-uv run python scripts/verify.py   # checks published figures against each city's server by a second path
+uv run python scripts/verify.py [city ...]   # checks published figures against each city's server by a second path
 ```
 
-`.github/workflows/refresh.yml` runs the pipeline daily and commits the new figures. It opens an issue if a feed stalls or the run fails.
+`.github/workflows/refresh.yml` runs the pipeline daily, one job per city with its own working database (`data/<city>.sqlite`), and commits the new figures. A city that fails keeps its last published figures while the others update, and an issue is opened.
 
 ## Add a city
 
-Add `pipeline/cities/<id>.toml`: the layer URLs, which column is which, what each status and outcome means, and which request types make up each service. DC was added this way. The loader refuses a file with an unexplained status, and a run stops if the city starts using one.
+Probe the feed first (`scripts/probe_city.py`) and record the result in `docs/sources/census.md`. Then add `pipeline/cities/<id>.toml`: the layer URLs, which column is which, what each status and outcome means, and which request types make up each service. DC was added this way. The loader refuses a file with an unexplained status, and a run stops if the city starts using one.
 
 Two things DC needed that became general features, not DC code: a status that carries its own outcome ("Canceled"), and reading each layer's id column from the layer itself.
 
@@ -46,7 +53,9 @@ Two things DC needed that became general features, not DC code: a status that ca
 
 Sources are the cities' official portals only. What comes next is in [`docs/roadmap.md`](docs/roadmap.md). See [`docs/sources/`](docs/sources/), the [methodology card](docs/methodology.md) and the [data dictionary](docs/data-dictionary.md).
 
-The pipeline never requests street addresses, coordinates or resident-entered text. The working database is gitignored. Only neighborhood-level aggregates with 30 or more requests are published.
+The pipeline never requests street addresses, coordinates or resident-entered text. The working database is gitignored. Only neighborhood-, ward- or district-level aggregates with 30 or more requests are published.
+
+On the site, searching by name and "Use my location" are worked out in the visitor's browser against public boundary outlines; nothing is sent anywhere. The address lookup is the one exception: when a visitor submits it, their browser sends the typed address to the US Census Bureau's geocoder. This project never receives it.
 
 ## License
 
@@ -54,4 +63,4 @@ Code is MIT. Writing and computed figures are CC BY 4.0. Source data belongs to 
 
 ## Not official
 
-An independent project. Not affiliated with Baltimore City or the District of Columbia.
+An independent project. Not affiliated with any of the cities it covers.

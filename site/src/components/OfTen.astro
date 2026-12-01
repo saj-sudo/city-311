@@ -1,0 +1,30 @@
+---
+// "Of every 10 requests, how many are done": the closure curve as rows of ten lane markings.
+// A filled block is a request that has closed by that day. Each row also says the count in words.
+import { t, days, type Lang, type Stat } from "../lib/data";
+interface Props { st: Stat; lang: Lang }
+const { st, lang } = Astro.props;
+const s = t(lang);
+const curve = new Map(st.done_by ?? []);
+// A day, a week, a month, a season, half a year: the checkpoints a person plans around.
+// "10 of 10" is only said when it is true to the nearest half percent; 96% is 9 of 10, not all of them.
+const count = (share: number) => (share >= 0.995 ? 10 : Math.min(9, Math.round(share * 10)));
+const all = [1, 7, 30, 90, 180].filter((d) => curve.has(d)).map((d) => ({ d, k: count(curve.get(d)!) }));
+// Once every request is done there is nothing more for later rows to say.
+const full = all.findIndex((r) => r.k === 10);
+const rows = full === -1 ? all : all.slice(0, full + 1);
+---
+{rows.length >= 2 && (
+  <section class="often stack" style="--space:0.75rem">
+    <h2>{s.of_ten_heading}</h2>
+    <ul class="often-rows">
+      {rows.map((r) => (
+        <li>
+          <span class="often-when">{s.by_day(days(r.d, lang))}</span>
+          <span class="often-blocks" aria-hidden="true">{Array.from({ length: 10 }, (_, i) => <i class={i < r.k ? "on" : ""}></i>)}</span>
+          <b>{s.of_ten(r.k)}</b>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

@@ -1,0 +1,228 @@
+# One vocabulary of services for every city: the label, what counts, and which kind of public
+# grant could pay for the underlying work (blank where funding-atlas has no matching category).
+# A city file lists only the city's own request types under [services.<slug>]; it may still
+# give its own label where the city's version of the service really is different.
+
+[pothole]
+label = "Pothole"
+label_es = "Bache"
+what = "A hole in the road surface of a city street."
+what_es = "Un hoyo en el pavimento de una calle de la ciudad."
+funding = "transportation"
+
+[street-light]
+label = "Street light out"
+label_es = "Farola apagada"
+what = "A street light that is out, flickering or on all day."
+what_es = "Una farola apagada, que parpadea o que queda encendida todo el día."
+funding = ""
+
+[missed-trash]
+label = "Missed trash pickup"
+label_es = "Basura no recogida"
+what = "Household trash the crew did not collect on your pickup day."
+what_es = "Basura doméstica que no se recogió en su día de recolección."
+funding = ""
+
+[missed-recycling]
+label = "Missed recycling pickup"
+label_es = "Reciclaje no recogido"
+what = "Recycling the crew did not collect on your pickup day."
+what_es = "Reciclaje que no se recogió en su día de recolección."
+funding = ""
+
+[bulk-pickup]
+label = "Bulk trash pickup"
+label_es = "Recogida de objetos grandes"
+what = "A scheduled pickup of furniture, mattresses or other large items."
+what_es = "Una recogida programada de muebles, colchones u otros objetos grandes."
+funding = ""
+
+[yard-waste]
+label = "Missed yard waste pickup"
+label_es = "Residuos de jardín no recogidos"
+what = "Leaves, brush or yard bags the crew did not collect."
+what_es = "Hojas, ramas o bolsas de jardín que no se recogieron."
+funding = ""
+
+[trash-cart]
+label = "Broken or missing trash cart"
+label_es = "Contenedor de basura roto o perdido"
+what = "A city trash or recycling cart that is broken, missing or needs replacing."
+what_es = "Un contenedor municipal de basura o reciclaje roto, perdido o que hay que reemplazar."
+funding = ""
+
+[lost-trash-can]
+label = "Lost or stolen trash can"
+label_es = "Contenedor de basura perdido o robado"
+what = "A city trash can that is lost or stolen."
+what_es = "Un contenedor municipal de basura perdido o robado."
+funding = ""
+
+[dirty-alley]
+label = "Dirty alley"
+label_es = "Callejón sucio"
+what = "Trash or debris in a public alley."
+what_es = "Basura o escombros en un callejón público."
+funding = ""
+
+[dirty-street]
+label = "Dirty street"
+label_es = "Calle sucia"
+what = "Trash or debris on a public street."
+what_es = "Basura o escombros en una calle pública."
+funding = ""
+
+[illegal-dumping]
+label = "Illegal dumping"
+label_es = "Vertido ilegal"
+what = "Trash, tires or furniture dumped on public land or the roadside."
+what_es = "Basura, llantas o muebles tirados en terreno público o al borde de la calle."
+funding = ""
+
+[trash-on-property]
+label = "Trash or junk on a property"
+label_es = "Basura o chatarra en una propiedad"
+what = "Trash or junk piling up on a private lot."
+what_es = "Basura o chatarra acumulada en un terreno privado."
+funding = ""
+
+[high-grass]
+label = "High grass and weeds"
+label_es = "Hierba alta y maleza"
+what = "Grass or weeds grown past the height the city allows."
+what_es = "Hierba o maleza más alta de lo que permite la ciudad."
+funding = ""
+
+[rats]
+label = "Rats"
+label_es = "Ratas"
+what = "Rats or mice seen outside or signs of burrows."
+what_es = "Ratas o ratones vistos en el exterior, o señales de madrigueras."
+funding = ""
+
+[water-leak]
+label = "Water leak in the street"
+label_es = "Fuga de agua en la calle"
+what = "Water coming up through the street or leaking from a main."
+what_es = "Agua que brota en la calle o que se fuga de una tubería principal."
+funding = "water"
+
+[no-water]
+label = "No water"
+label_es = "Sin agua"
+what = "No water coming from the tap."
+what_es = "No sale agua del grifo."
+funding = "water"
+
+[sewer-in-basement]
+label = "Sewage in basement"
+label_es = "Aguas residuales en el sótano"
+what = "Sewage backing up into a basement."
+what_es = "Aguas residuales que suben al sótano."
+funding = "water"
+
+[sewer-backup]
+label = "Sewer backup"
+label_es = "Desbordamiento de alcantarillado"
+what = "A sewer line backing up or overflowing."
+what_es = "Una alcantarilla sanitaria que se desborda o se atasca."
+funding = "water"
+
+[storm-drain]
+label = "Clogged storm drain"
+label_es = "Alcantarilla tapada"
+what = "A storm drain or catch basin that is blocked or not draining."
+what_es = "Un desagüe pluvial tapado o que no drena."
+funding = "water"
+
+[vacant-building]
+label = "Vacant building"
+label_es = "Edificio vacío"
+what = "A vacant building that is open, unsafe or unsecured."
+what_es = "Un edificio vacío que está abierto, inseguro o sin asegurar."
+funding = "housing"
+
+[property-condition]
+label = "Unsafe or neglected building"
+label_es = "Edificio inseguro o descuidado"
+what = "A building that looks unsafe or badly kept, reported for inspection."
+what_es = "Un edificio que parece inseguro o mal mantenido, reportado para inspección."
+funding = "housing"
+
+[abandoned-vehicle]
+label = "Abandoned vehicle"
+label_es = "Vehículo abandonado"
+what = "A vehicle left on the street that looks abandoned."
+what_es = "Un vehículo dejado en la calle que parece abandonado."
+funding = ""
+
+[parking]
+label = "Parking complaint"
+label_es = "Queja de estacionamiento"
+what = "A vehicle parked illegally."
+what_es = "Un vehículo estacionado ilegalmente."
+funding = ""
+
+[traffic-signal]
+label = "Traffic signal problem"
+label_es = "Problema con un semáforo"
+what = "A traffic light that is out, stuck or mistimed."
+what_es = "Un semáforo apagado, atascado o mal sincronizado."
+funding = "transportation"
+
+[damaged-sign]
+label = "Damaged street sign"
+label_es = "Señal de tránsito dañada"
+what = "A street or traffic sign that is down, missing or unreadable."
+what_es = "Una señal de calle o de tránsito caída, perdida o ilegible."
+funding = "transportation"
+
+[street-repair]
+label = "Street repair"
+label_es = "Reparación de calle"
+what = "Damage to the road beyond a single pothole."
+what_es = "Daños en la calle más allá de un solo bache."
+funding = "transportation"
+
+[sidewalk]
+label = "Broken sidewalk"
+label_es = "Acera rota"
+what = "A sidewalk that is cracked, raised or missing."
+what_es = "Una acera agrietada, levantada o que falta."
+funding = "transportation"
+
+[unshoveled-sidewalk]
+label = "Sidewalk not shoveled"
+label_es = "Acera sin despejar de nieve"
+what = "A sidewalk not cleared of snow after a storm."
+what_es = "Una acera sin despejar de nieve después de una tormenta."
+funding = ""
+
+[tree-maintenance]
+label = "Tree needs trimming"
+label_es = "Árbol que necesita poda"
+what = "A city tree that needs trimming or inspection."
+what_es = "Un árbol municipal que necesita poda o inspección."
+funding = "parks"
+
+[fallen-tree]
+label = "Fallen tree or limb"
+label_es = "Árbol o rama caída"
+what = "A tree or large limb down on a street or sidewalk."
+what_es = "Un árbol o una rama grande caída en la calle o la acera."
+funding = "parks"
+
+[graffiti]
+label = "Graffiti"
+label_es = "Grafiti"
+what = "Graffiti to be removed."
+what_es = "Grafiti para borrar."
+funding = ""
+
+[dead-animal]
+label = "Dead animal pickup"
+label_es = "Recogida de animal muerto"
+what = "A dead animal on a street or sidewalk."
+what_es = "Un animal muerto en la calle o la acera."
+funding = ""

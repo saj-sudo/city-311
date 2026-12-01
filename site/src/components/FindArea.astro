@@ -1,0 +1,127 @@
+---
+// Find your part of town three ways: type its name, use your location, or look up an address.
+// Names and location are matched on the visitor's device. Only the address lookup sends anything
+// anywhere, and only when asked: the typed address goes from the browser to the Census Bureau.
+// Without JavaScript the city lists further down the page do the same job.
+import { t, href, type Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+const words = {
+  none: s.find_none, locating: s.find_locating, youAre: s.find_you_are, wrong: s.find_wrong,
+  outside: s.find_outside, failed: s.find_failed, denied: s.find_denied, prefix: href(lang, ""),
+};
+---
+<section class="find" aria-labelledby="find-h">
+  <h1 id="find-h">{lang === "es" ? "¿Cuánto tarda la ciudad en arreglarlo donde usted vive?" : "How long does the city take to fix it where you live?"}</h1>
+  <div class="find-box">
+    <label for="find-name">{s.find_name}</label>
+    <input id="find-name" type="search" autocomplete="off" spellcheck="false" aria-describedby="find-hint" aria-controls="find-results" />
+    <p id="find-hint" class="small muted">{s.find_name_hint}</p>
+    <ul id="find-results" class="find-results" aria-live="polite"></ul>
+    <div class="find-more">
+      <button type="button" class="btn quiet" id="find-locate" hidden>{s.find_locate}</button>
+      <details class="find-address" hidden>
+        <summary>{s.find_address_btn}</summary>
+        <form id="find-address-form">
+          <label for="find-address">{s.find_address}</label>
+          <div class="find-row">
+            <input id="find-address" type="text" autocomplete="street-address" />
+            <button type="submit" class="btn">{s.find_address_btn}</button>
+          </div>
+          <p class="small muted">{s.find_address_note}</p>
+        </form>
+      </details>
+    </div>
+    <p id="find-status" class="find-status" role="status"></p>
+  </div>
+</section>
+<script is:inline define:vars={{ words }}>
+  const $ = (id) => document.getElementById(id);
+  const input = $("find-name"), results = $("find-results"), status = $("find-status");
+  const locate = $("find-locate"), addrBox = document.querySelector(".find-address"), addrForm = $("find-address-form");
+  locate.hidden = !("geolocation" in navigator);
+  addrBox.hidden = false;
+  let places = null;
+  const load = () => (places ??= fetch("/data/places.json").then((r) => r.json()));
+  const fold = (x) => x.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const link = (city, slug, name) => {
+    const li = document.createElement("li"), a = document.createElement("a");
+    a.href = `${words.prefix}/${city.id}/${slug ? slug + "/" : ""}`;
+    a.textContent = slug ? name : city.name;
+    li.append(a);
+    if (slug) li.append(Object.assign(document.createElement("span"), { className: "muted", textContent: " " + city.name }));
+    return li;
+  };
+
+  input.addEventListener("focus", load, { once: true });
+  input.addEventListener("input", async () => {
+    const q = fold(input.value.trim());
+    results.replaceChildren();
+    if (q.length < 2) return;
+    const hits = [];
+    for (const c of await load()) {
+      if (fold(c.name).includes(q)) hits.push([fold(c.name).startsWith(q) ? 0 : 2, link(c)]);
+      for (const [slug, name] of c.areas) if (fold(name).includes(q)) hits.push([fold(name).startsWith(q) ? 1 : 3, link(c, slug, name)]);
+    }
+    hits.sort((a, b) => a[0] - b[0]);
+    if (hits.length) results.append(...hits.slice(0, 8).map((h) => h[1]));
+    else results.append(Object.assign(document.createElement("li"), { className: "muted", textContent: words.none }));
+  });
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") { const first = results.querySelector("a"); if (first) location.href = first.href; }
+  });
+
+  // Which area holds this point? Each city's outlines are tested in the browser; the point goes nowhere.
+  async function place(lon, lat) {
+    const ctx = document.createElement("canvas").getContext("2d");
+    for (const c of await load()) {
+      if (!c.box || lon < c.box[0] || lon > c.box[2] || lat < c.box[1] || lat > c.box[3]) continue;
+      const { paths, proj } = await fetch(`/data/${c.id}-shapes.json`).then((r) => r.json());
+      const x = (lon - proj.min_lon) * proj.kx, y = (proj.max_lat - lat) * proj.ky;
+      for (const [slug, d] of Object.entries(paths)) {
+        if (ctx.isPointInPath(new Path2D(d), x, y, "evenodd")) {
+          const name = (c.areas.find((a) => a[0] === slug) ?? [slug, slug])[1];
+          return { c, slug: c.areas.some((a) => a[0] === slug) ? slug : "", name };
+        }
+      }
+    }
+    return null;
+  }
+  function show(hit) {
+    status.replaceChildren();
+    if (!hit) { status.textContent = words.outside; input.focus(); return; }
+    const a = document.createElement("a");
+    a.href = `${words.prefix}/${hit.c.id}/${hit.slug ? hit.slug + "/" : ""}`;
+    a.textContent = `${hit.name}, ${hit.c.name}`;
+    a.className = "find-hit";
+    status.append(words.youAre + " ", a, ". " + words.wrong);
+    a.focus();
+  }
+  locate.addEventListener("click", () => {
+    status.textContent = words.locating;
+    navigator.geolocation.getCurrentPosition(
+      async (pos) => show(await place(pos.coords.longitude, pos.coords.latitude).catch(() => null)),
+      () => { status.textContent = words.denied; input.focus(); },
+      { maximumAge: 600000, timeout: 15000 },
+    );
+  });
+  addrForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const address = $("find-address").value.trim();
+    if (!address) return;
+    status.textContent = words.locating;
+    // The Census geocoder answers a script request, not a fetch, so this adds one script tag on demand.
+    const cb = "cb311_" + Date.now(), tag = document.createElement("script");
+    const done = (fn) => { clearTimeout(timer); delete window[cb]; tag.remove(); fn(); };
+    const fail = () => done(() => { status.textContent = words.failed; input.focus(); });
+    const timer = setTimeout(fail, 15000);
+    window[cb] = (body) => done(async () => {
+      const m = body?.result?.addressMatches?.[0]?.coordinates;
+      show(m ? await place(m.x, m.y).catch(() => null) : null);
+    });
+    tag.onerror = fail;
+    tag.src = "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=jsonp&callback=" + cb + "&address=" + encodeURIComponent(address);
+    document.head.append(tag);
+  });
+</script>

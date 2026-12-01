@@ -1,33 +1,75 @@
 name: Daily refresh
 # Re-reads each city's feed, recomputes the figures and commits them.
-# Only neighborhood-level aggregates are committed. The row-level database stays in the runner's cache.
+# Each city runs on its own, with its own working database, so a lost cache or a failed
+# feed costs one city and the others still publish. Only area-level aggregates leave a job:
+# the row-level database stays in that job's cache and is never uploaded.
 on:
   schedule:
-    - cron: "17 10 * * *" # 5:17am Eastern, after both cities' nightly updates
+    - cron: "17 10 * * *" # 5:17am Eastern, after the cities' nightly updates
   workflow_dispatch:
 permissions:
   contents: write
   issues: write
 concurrency: refresh
 jobs:
-  refresh:
+  cities:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    outputs:
+      ids: ${{ steps.list.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: list
+        run: echo "ids=$(ls pipeline/cities/*.toml | grep -v -- '-outcomes.toml' | xargs -n1 basename | sed 's/\.toml$//' | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+
+  city:
+    needs: cities
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        city: ${{ fromJson(needs.cities.outputs.ids) }}
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
         with:
           python-version: "3.12"
-      - name: Restore the working database (a miss means a full re-read, about 15 minutes)
+      - name: Restore this city's working database (a miss means a full re-read)
         uses: actions/cache@v4
         with:
-          path: data/city311.sqlite
-          key: city311-db-${{ github.run_id }}
-          restore-keys: city311-db-
+          path: data/${{ matrix.city }}.sqlite
+          key: city311-db-${{ matrix.city }}-${{ github.run_id }}
+          restore-keys: city311-db-${{ matrix.city }}-
       - run: uv sync
-      - run: uv run city311 run
-      - name: Check the figures against each city's server by a second path
-        run: uv run python scripts/verify.py
+      - run: uv run city311 run ${{ matrix.city }}
+        env:
+          SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
+      - name: Check the figures against the city's server by a second path
+        run: uv run python scripts/verify.py ${{ matrix.city }}
+      - name: Hand the aggregates to the publish job
+        uses: actions/upload-artifact@v4
+        with:
+          name: figures-${{ matrix.city }}
+          retention-days: 1
+          path: |
+            site/data/${{ matrix.city }}/
+            site/public/data/${{ matrix.city }}-fix-times.csv
+
+  publish:
+    needs: city
+    # Runs even when a city failed: the cities that succeeded are still published.
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: figures-*
+          path: site
+          merge-multiple: true
       - name: Commit the new figures
         run: |
           git config user.name "city311 refresh"
@@ -35,14 +77,17 @@ jobs:
           git add site/data site/public/data
           git diff --cached --quiet || git commit -m "Data refresh $(date -u +%F)"
           git push
+      - run: uv sync
       - name: Is every city's feed current?
-        id: fresh
         run: uv run city311 check | tee fresh.txt
-      - name: Open an issue if a feed has stalled or the run failed
+      - name: Fail the run if any city was not updated
+        if: needs.city.result != 'success'
+        run: exit 1
+      - name: Open an issue if a feed has stalled or a city failed
         if: failure()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          body="$(cat fresh.txt 2>/dev/null || echo 'The refresh failed before the freshness check.') Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          body="$(cat fresh.txt 2>/dev/null || echo 'The refresh failed before the freshness check.') City jobs: ${{ needs.city.result }}. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           gh issue list --state open --search "Data refresh needs attention in:title" --json number --jq 'length' | grep -q '^0$' \
             && gh issue create --title "Data refresh needs attention" --body "$body" || echo "An issue is already open."

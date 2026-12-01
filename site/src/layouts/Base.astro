@@ -1,12 +1,19 @@
 ---
 import "@fontsource-variable/overpass";
 import "../styles/global.css";
-import { cities, t, href, longDate, ageDays, STALE_AFTER_DAYS, type Lang } from "../lib/data";
-interface Props { lang: Lang; title: string; description: string; path: string; }
-const { lang, title, description, path } = Astro.props;
+import { cities, byState, t, href, longDate, ageDays, isStale, num, type Lang } from "../lib/data";
+// `city` narrows the freshness line and the footer source to the one city a page is about.
+interface Props { lang: Lang; title: string; description: string; path: string; city?: string; }
+const { lang, title, description, path, city } = Astro.props;
+const es = lang === "es";
+const STATE_NAMES: Record<string, string> = { DC: "District of Columbia", IL: "Illinois", MI: "Michigan", NY: "New York", PA: "Pennsylvania", LA: "Louisiana", MA: "Massachusetts", MD: "Maryland", MO: "Missouri", OH: "Ohio", TN: "Tennessee", TX: "Texas" };
+const site = import.meta.env.SITE_URL as string | undefined;
 const s = t(lang);
 const other: Lang = lang === "es" ? "en" : "es";
 const all = cities();
+const shown = city ? all.filter((c) => c.meta.city === city) : all;
+const stale = shown.filter((c) => isStale(c.meta));
+const here = (p: string) => (path === p ? "page" : undefined);
 ---
 <!doctype html>
 <html lang={lang}>
@@ -24,6 +31,7 @@ const all = cities();
     <meta property="og:site_name" content={s.site} />
     <meta property="og:locale" content={lang === "es" ? "es_US" : "en_US" } />
     <meta name="twitter:card" content="summary" />
+    {site && <link rel="canonical" href={site.replace(/\/$/, "") + href(lang, path)} />}
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script is:inline>
@@ -37,20 +45,34 @@ const all = cities();
       <div class="wrap">
         <a class="brand" href={href(lang, "/")}>{s.site}</a>
         <nav class="site-nav" aria-label={lang === "es" ? "Principal" : "Main"}>
-          {all.map((c) => <a href={href(lang, `/${c.meta.city}/`)}>{c.meta.name}</a>)}
-          {all.some((c) => c.equity) && <a href={href(lang, `/${all.find((c) => c.equity)!.meta.city}/equity/`)}>{s.nav_equity}</a>}
-          <a href={href(lang, "/method/")}>{s.nav_method}</a>
+          <details class="menu">
+            <summary>{s.nav_cities}</summary>
+            <div class="menu-panel">
+              {byState().map(([state, list]) => (
+                <div>
+                  <p class="menu-state">{STATE_NAMES[state] ?? state}</p>
+                  <ul>{list.map((c) => <li><a href={href(lang, `/${c.meta.city}/`)} aria-current={city === c.meta.city ? "true" : undefined}>{c.meta.name}</a></li>)}</ul>
+                </div>
+              ))}
+            </div>
+          </details>
+          {all.some((c) => c.equity) && <a href={href(lang, `/${all.find((c) => c.equity)!.meta.city}/equity/`)} aria-current={here(`/${all.find((c) => c.equity)!.meta.city}/equity/`)}>{s.nav_equity}</a>}
+          <a href={href(lang, "/method/")} aria-current={here("/method/")}>{s.nav_method}</a>
           <a href={href(other, path)} lang={other} hreflang={other}>{s.other_lang}</a>
-          <button type="button" id="theme-toggle">{s.theme}</button>
+          <button type="button" id="theme-toggle" aria-pressed="false">{s.theme}</button>
         </nav>
       </div>
     </header>
-    <div class:list={["fresh", { "is-stale": all.some((c) => ageDays(c.meta) > STALE_AFTER_DAYS) }]}>
+    <div class:list={["fresh", { "is-stale": stale.length > 0 }]}>
       <div class="wrap">
-        {all.map((c) => {
-          const age = ageDays(c.meta);
-          return <span>{age > STALE_AFTER_DAYS ? s.stale(c.meta.name, age) : s.fresh(c.meta.name, longDate(c.meta.newest_request, lang))}</span>;
-        })}
+        {city
+          ? shown.map((c) => <span>{isStale(c.meta) ? s.stale(c.meta.name, ageDays(c.meta)) : s.fresh(c.meta.name, longDate(c.meta.newest_request, lang, c.meta.timezone))}</span>)
+          : <>
+              <span>{es
+                ? `${all.length} ciudades, ${num(all.reduce((n, c) => n + c.meta.rows_covered, 0), lang)} solicitudes del último año, leídas cada día de los portales de las propias ciudades.`
+                : `${all.length} cities, ${num(all.reduce((n, c) => n + c.meta.rows_covered, 0), lang)} requests from the last year, read daily from the cities' own portals.`}</span>
+              {stale.map((c) => <span>{s.stale(c.meta.name, ageDays(c.meta))}</span>)}
+            </>}
       </div>
     </div>
     <main id="main"><div class="wrap"><slot /></div></main>
@@ -59,20 +81,29 @@ const all = cities();
         <p>{lang === "es"
           ? "Un proyecto independiente. No es un sitio oficial de ninguna ciudad. Para reportar un problema, llame al 311."
           : "An independent project. Not an official city website. To report a problem, call 311."}</p>
-        <p>{lang === "es" ? "Fuentes: " : "Sources: "}
-          {all.map((c, i) => <>{i > 0 && "; "}<a href={c.meta.source.url}>{c.meta.source.name}</a></>)}.
-          {" "}<a href={href(lang, "/method/")}>{s.nav_method}</a>
+        <p>{city
+          ? <>{es ? "Fuente: " : "Source: "}{shown.map((c) => <a href={c.meta.source.url}>{c.meta.source.name}</a>)}.{" "}</>
+          : (es ? "Fuentes: el portal de datos abiertos de cada ciudad. " : "Sources: each city's own open data portal. ")}
+          <a href={href(lang, "/method/")}>{s.nav_method}</a>
         </p>
-        <p class="muted">{lang === "es" ? "Sin cuentas, sin rastreo, sin datos personales." : "No accounts, no tracking, no personal data."}</p>
+        <p class="muted">{lang === "es" ? "Sin cuentas, sin rastreo, sin datos personales. Solo la búsqueda por dirección, si usted la usa, envía algo fuera de su dispositivo." : "No accounts, no tracking, no personal data. Only the address lookup, if you choose to use it, sends anything off your device."}</p>
       </div>
     </footer>
     <script is:inline>
-      document.getElementById("theme-toggle").addEventListener("click", () => {
-        const root = document.documentElement;
-        const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-        root.dataset.theme = dark ? "light" : "dark";
-        try { localStorage.setItem("theme", root.dataset.theme); } catch {}
-      });
+      {
+        const root = document.documentElement, btn = document.getElementById("theme-toggle");
+        const isDark = () => (root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches);
+        btn.setAttribute("aria-pressed", String(isDark()));
+        btn.addEventListener("click", () => {
+          root.dataset.theme = isDark() ? "light" : "dark";
+          btn.setAttribute("aria-pressed", String(isDark()));
+          try { localStorage.setItem("theme", root.dataset.theme); } catch {}
+        });
+        // The city menu closes when you click away or press Escape.
+        const menu = document.querySelector(".menu");
+        document.addEventListener("click", (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+        document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); } });
+      }
     </script>
   </body>
 </html>

@@ -1,0 +1,404 @@
+{
+ "features": [
+  {
+   "attributes": {
+    "Council_District": 21,
+    "Date_Time_Closed": 1794837345000,
+    "Date_Time_Opened": 1794269106000,
+    "Request__": 2335818,
+    "Status": "Closed",
+    "Subrequest_Type": "Missed Pickup - Trash Cart Service"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 17,
+    "Date_Time_Closed": 1794269149000,
+    "Date_Time_Opened": 1794269149000,
+    "Request__": 2335819,
+    "Status": "Closed",
+    "Subrequest_Type": "Control Number Request for Towing"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 15,
+    "Date_Time_Closed": null,
+    "Date_Time_Opened": 1794269797000,
+    "Request__": 2335821,
+    "Status": "Assigned",
+    "Subrequest_Type": "Junk and Debris"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 13,
+    "Date_Time_Closed": 1794314515000,
+    "Date_Time_Opened": 1794270169000,
+    "Request__": 2335824,
+    "Status": "Closed",
+    "Subrequest_Type": "Remove debris in roadway"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 29,
+    "Date_Time_Closed": null,
+    "Date_Time_Opened": 1794270292000,
+    "Request__": 2335825,
+    "Status": "New",
+    "Subrequest_Type": "Other"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 5,
+    "Date_Time_Closed": 1794272698000,
+    "Date_Time_Opened": 1794270307000,
+    "Request__": 2335826,
+    "Status": "Closed",
+    "Subrequest_Type": "Noise Violations"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 24,
+    "Date_Time_Closed": 1794334164000,
+    "Date_Time_Opened": 1794270472000,
+    "Request__": 2335827,
+    "Status": "Closed",
+    "Subrequest_Type": "Missed Pickup - Recycle Cart Service"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": null,
+    "Date_Time_Closed": 1794270474000,
+    "Date_Time_Opened": 1794270474000,
+    "Request__": 2335828,
+    "Status": "Closed",
+    "Subrequest_Type": "Repossessed Vehicle"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 29,
+    "Date_Time_Closed": 1794519738000,
+    "Date_Time_Opened": 1794270485000,
+    "Request__": 2335829,
+    "Status": "Closed",
+    "Subrequest_Type": "Abandoned Vehicles"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 24,
+    "Date_Time_Closed": 1794327106000,
+    "Date_Time_Opened": 1794270522000,
+    "Request__": 2335830,
+    "Status": "Closed",
+    "Subrequest_Type": "Missed Pickup - Trash Cart Service"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 15,
+    "Date_Time_Closed": 1794270710000,
+    "Date_Time_Opened": 1794270710000,
+    "Request__": 2335832,
+    "Status": "Closed",
+    "Subrequest_Type": "Control Number Request for Towing"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 12,
+    "Date_Time_Closed": 1794277516000,
+    "Date_Time_Opened": 1794271019000,
+    "Request__": 2335833,
+    "Status": "Closed",
+    "Subrequest_Type": "Narcotics/Prostitution/Loitering"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": null,
+    "Date_Time_Closed": 1794271173000,
+    "Date_Time_Opened": 1794271173000,
+    "Request__": 2335834,
+    "Status": "Closed",
+    "Subrequest_Type": "Repossessed Vehicle"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 10,
+    "Date_Time_Closed": 1794271237000,
+    "Date_Time_Opened": 1794271237000,
+    "Request__": 2335835,
+    "Status": "Closed",
+    "Subrequest_Type": "Control Number Request for Towing"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 2,
+    "Date_Time_Closed": 1794492129000,
+    "Date_Time_Opened": 1794271455000,
+    "Request__": 2335836,
+    "Status": "Closed",
+    "Subrequest_Type": "Unwanted Recycling or Trash"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 3,
+    "Date_Time_Closed": 1794325431000,
+    "Date_Time_Opened": 1794271533000,
+    "Request__": 2335837,
+    "Status": "Closed",
+    "Subrequest_Type": "Noise Violations"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 5,
+    "Date_Time_Closed": null,
+    "Date_Time_Opened": 1794271804000,
+    "Request__": 2335839,
+    "Status": "Assigned",
+    "Subrequest_Type": "File a Trash or Recycling Complaint"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 16,
+    "Date_Time_Closed": null,
+    "Date_Time_Opened": 1794272475000,
+    "Request__": 2335843,
+    "Status": "Assigned",
+    "Subrequest_Type": "Abandoned Vehicles"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 24,
+    "Date_Time_Closed": 1794272778000,
+    "Date_Time_Opened": 1794272778000,
+    "Request__": 2335844,
+    "Status": "Closed",
+    "Subrequest_Type": "Clerk - Do Not Knock Registry"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 2,
+    "Date_Time_Closed": 1795028249000,
+    "Date_Time_Opened": 1794272986000,
+    "Request__": 2335846,
+    "Status": "Closed",
+    "Subrequest_Type": "File a Trash or Recycling Complaint"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 20,
+    "Date_Time_Closed": 1794499476000,
+    "Date_Time_Opened": 1794274132000,
+    "Request__": 2335847,
+    "Status": "Closed",
+    "Subrequest_Type": "Missed Pickup - Trash Cart Service"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 24,
+    "Date_Time_Closed": null,
+    "Date_Time_Opened": 1794274266000,
+    "Request__": 2335848,
+    "Status": "New",
+    "Subrequest_Type": "Other"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 17,
+    "Date_Time_Closed": 1794312202000,
+    "Date_Time_Opened": 1794274350000,
+    "Request__": 2335849,
+    "Status": "Closed",
+    "Subrequest_Type": "Brush Collection"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 20,
+    "Date_Time_Closed": 1794327106000,
+    "Date_Time_Opened": 1794274395000,
+    "Request__": 2335850,
+    "Status": "Closed",
+    "Subrequest_Type": "Missed Pickup - Recycle Cart Service"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 6,
+    "Date_Time_Closed": 1794589060000,
+    "Date_Time_Opened": 1794274917000,
+    "Request__": 2335853,
+    "Status": "Closed",
+    "Subrequest_Type": "Tree Concerns"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 20,
+    "Date_Time_Closed": 1794275671000,
+    "Date_Time_Opened": 1794275401000,
+    "Request__": 2335855,
+    "Status": "Closed",
+    "Subrequest_Type": "Noise Violations"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 19,
+    "Date_Time_Closed": 1794327106000,
+    "Date_Time_Opened": 1794275552000,
+    "Request__": 2335859,
+    "Status": "Closed",
+    "Subrequest_Type": "Missed Pickup - Recycle Cart Service"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 35,
+    "Date_Time_Closed": null,
+    "Date_Time_Opened": 1794275595000,
+    "Request__": 2335860,
+    "Status": "Transferred",
+    "Subrequest_Type": "Junk and Debris"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 7,
+    "Date_Time_Closed": 1794275662000,
+    "Date_Time_Opened": 1794275662000,
+    "Request__": 2335861,
+    "Status": "Closed",
+    "Subrequest_Type": "Clerk - Do Not Knock Registry"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 9,
+    "Date_Time_Closed": null,
+    "Date_Time_Opened": 1794275907000,
+    "Request__": 2335862,
+    "Status": "Assigned",
+    "Subrequest_Type": "Junk and Debris"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 20,
+    "Date_Time_Closed": null,
+    "Date_Time_Opened": 1794275984000,
+    "Request__": 2335863,
+    "Status": "Assigned",
+    "Subrequest_Type": "Cart Service"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 25,
+    "Date_Time_Closed": 1794276295000,
+    "Date_Time_Opened": 1794276295000,
+    "Request__": 2335866,
+    "Status": "Closed",
+    "Subrequest_Type": "Control Number Request for Towing"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": null,
+    "Date_Time_Closed": 1794276634000,
+    "Date_Time_Opened": 1794276634000,
+    "Request__": 2335867,
+    "Status": "Closed",
+    "Subrequest_Type": "Repossessed Vehicle"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 14,
+    "Date_Time_Closed": 1794276954000,
+    "Date_Time_Opened": 1794276954000,
+    "Request__": 2335868,
+    "Status": "Closed",
+    "Subrequest_Type": "Clerk - Do Not Knock Registry"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 7,
+    "Date_Time_Closed": null,
+    "Date_Time_Opened": 1794277309000,
+    "Request__": 2335870,
+    "Status": "New",
+    "Subrequest_Type": "Other"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 29,
+    "Date_Time_Closed": 1794277614000,
+    "Date_Time_Opened": 1794277614000,
+    "Request__": 2335871,
+    "Status": "Closed",
+    "Subrequest_Type": "Control Number Request for Towing"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": null,
+    "Date_Time_Closed": 1794277760000,
+    "Date_Time_Opened": 1794277760000,
+    "Request__": 2335873,
+    "Status": "Closed",
+    "Subrequest_Type": "Report Fraud"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 23,
+    "Date_Time_Closed": 1794341370000,
+    "Date_Time_Opened": 1794278043000,
+    "Request__": 2335874,
+    "Status": "Closed",
+    "Subrequest_Type": "Missed Pickup - Trash Cart Service"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 17,
+    "Date_Time_Closed": 1794312206000,
+    "Date_Time_Opened": 1794278122000,
+    "Request__": 2335875,
+    "Status": "Closed",
+    "Subrequest_Type": "Shared Scooter and Bike Issues"
+   }
+  },
+  {
+   "attributes": {
+    "Council_District": 17,
+    "Date_Time_Closed": 1794312194000,
+    "Date_Time_Opened": 1794278209000,
+    "Request__": 2335876,
+    "Status": "Closed",
+    "Subrequest_Type": "Shared Scooter and Bike Issues"
+   }
+  }
+ ]
+}

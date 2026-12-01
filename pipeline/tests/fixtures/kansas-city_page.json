@@ -1,0 +1,384 @@
+[
+ {
+  "council_district": "5",
+  "current_status": "Received",
+  "department_work_group": "PW Solid Waste",
+  "kind_of_issue": "Animal Services | SW USE ONLY INTEGRATED DEAD ANIMAL IN THE RIGHT OF WAY",
+  "last_updated": "2026-11-16T13:36:20.000",
+  "open_date_time": "2026-11-16T10:06:00.000",
+  "reported_issue": "3510798"
+ },
+ {
+  "council_district": "1",
+  "current_status": "received",
+  "department_work_group": "Animal Services",
+  "kind_of_issue": "Animal Services | Cruelty or Neglect",
+  "last_updated": "2026-11-18T09:57:45.000",
+  "open_date_time": "2026-11-16T10:03:00.000",
+  "reported_issue": "3510791"
+ },
+ {
+  "council_district": "3",
+  "current_status": "resolved",
+  "department_work_group": "WSD Wastewater Investigation",
+  "kind_of_issue": "Sewer and Stormwater | Sewer Backup",
+  "last_updated": "2026-11-23T11:24:37.000",
+  "open_date_time": "2026-11-16T10:02:00.000",
+  "reported_issue": "3510790",
+  "resolved_date": "2026-11-16T00:00:00.000"
+ },
+ {
+  "council_district": "5",
+  "current_status": "assigned",
+  "department_work_group": "PW Solid Waste",
+  "kind_of_issue": "Solid Waste Services | Opportunity for Improvement (South Trash/Recycling)",
+  "last_updated": "2026-11-19T14:32:48.000",
+  "open_date_time": "2026-11-16T10:00:00.000",
+  "reported_issue": "3510785"
+ },
+ {
+  "council_district": "3",
+  "current_status": "Received",
+  "department_work_group": "PW Solid Waste",
+  "kind_of_issue": "Animal Services | SW USE ONLY INTEGRATED DEAD ANIMAL IN THE RIGHT OF WAY",
+  "last_updated": "2026-11-16T13:45:21.000",
+  "open_date_time": "2026-11-16T09:58:00.000",
+  "reported_issue": "3510779"
+ },
+ {
+  "council_district": "2",
+  "current_status": "resolved",
+  "department_work_group": "Animal Services",
+  "kind_of_issue": "Animal Services | Questionable Activity",
+  "last_updated": "2026-11-16T11:09:27.000",
+  "open_date_time": "2026-11-16T09:56:00.000",
+  "reported_issue": "3510766",
+  "resolved_date": "2026-11-16T00:00:00.000"
+ },
+ {
+  "council_district": "5",
+  "current_status": "resolved",
+  "department_work_group": "WSD Wastewater Investigation",
+  "kind_of_issue": "Sewer and Stormwater | Sewer Backup",
+  "last_updated": "2026-11-23T11:29:47.000",
+  "open_date_time": "2026-11-16T09:53:00.000",
+  "reported_issue": "3510759",
+  "resolved_date": "2026-11-23T00:00:00.000"
+ },
+ {
+  "council_district": "2",
+  "current_status": "new",
+  "department_work_group": "PW Solid Waste",
+  "kind_of_issue": "Solid Waste Services | Opportunity for Improvement (Bulky Items)",
+  "last_updated": "2026-11-16T09:52:00.000",
+  "open_date_time": "2026-11-16T09:52:00.000",
+  "reported_issue": "3510755"
+ },
+ {
+  "council_district": "3",
+  "current_status": "resolved",
+  "department_work_group": "PW Solid Waste",
+  "kind_of_issue": "Illegal Dumping | NPD Illegal Dumping Abatement",
+  "last_updated": "2026-11-25T02:50:43.000",
+  "open_date_time": "2026-11-16T09:51:00.000",
+  "reported_issue": "3510750",
+  "resolved_date": "2026-11-25T00:00:00.000"
+ },
+ {
+  "council_district": "4",
+  "current_status": "resolved",
+  "department_work_group": "Health Environmental Services",
+  "kind_of_issue": "Healthy Homes | Rental Property  Healthy Homes Rental Inspection",
+  "last_updated": "2026-11-20T12:25:36.000",
+  "open_date_time": "2026-11-16T09:49:00.000",
+  "reported_issue": "3510740",
+  "resolved_date": "2026-11-20T00:00:00.000"
+ },
+ {
+  "council_district": "6",
+  "current_status": "resolved",
+  "department_work_group": "Health Food Safety",
+  "kind_of_issue": "Food Safety | Restaurant",
+  "last_updated": "2026-11-17T11:07:46.000",
+  "open_date_time": "2026-11-16T09:49:00.000",
+  "reported_issue": "3510739",
+  "resolved_date": "2026-11-17T00:00:00.000"
+ },
+ {
+  "council_district": "3",
+  "current_status": "resolved",
+  "department_work_group": "NHS Preservation",
+  "kind_of_issue": "Property Violations | Contractor Board Up Referrals",
+  "last_updated": "2026-11-23T08:43:39.000",
+  "open_date_time": "2026-11-16T09:46:00.000",
+  "reported_issue": "3510732",
+  "resolved_date": "2026-11-23T00:00:00.000"
+ },
+ {
+  "council_district": "5",
+  "current_status": "resolved",
+  "department_work_group": "PW Solid Waste",
+  "kind_of_issue": "Trash Cart Program | X SW USE ONLY Trash Cart Delivery",
+  "last_updated": "2026-11-18T12:32:43.000",
+  "open_date_time": "2026-11-16T09:45:00.000",
+  "reported_issue": "3510730",
+  "resolved_date": "2026-11-18T00:00:00.000"
+ },
+ {
+  "council_district": "3",
+  "current_status": "resolved",
+  "department_work_group": "PW Solid Waste",
+  "kind_of_issue": "Illegal Dumping | NPD Illegal Dumping Abatement",
+  "last_updated": "2026-11-18T11:36:29.000",
+  "open_date_time": "2026-11-16T09:42:00.000",
+  "reported_issue": "3510721",
+  "resolved_date": "2026-11-18T00:00:00.000"
+ },
+ {
+  "council_district": "4",
+  "current_status": "received",
+  "department_work_group": "PW Permits",
+  "kind_of_issue": "Right-of-Way / Inspections | Street Utility/Contractor Work Site",
+  "last_updated": "2026-11-24T10:40:04.000",
+  "open_date_time": "2026-11-16T09:42:00.000",
+  "reported_issue": "3510720"
+ },
+ {
+  "council_district": "6",
+  "current_status": "resolved",
+  "department_work_group": "PW Permits",
+  "kind_of_issue": "Right-of-Way / Inspections | Street Utility/Contractor Work Site",
+  "last_updated": "2026-11-24T11:22:47.000",
+  "open_date_time": "2026-11-16T09:41:00.000",
+  "reported_issue": "3510717",
+  "resolved_date": "2026-11-24T00:00:00.000"
+ },
+ {
+  "council_district": "5",
+  "current_status": "canceled",
+  "department_work_group": "Parks and Recreation - Forestry",
+  "kind_of_issue": "Trees City Row | Trimming",
+  "last_updated": "2026-11-16T10:09:55.000",
+  "open_date_time": "2026-11-16T09:41:00.000",
+  "reported_issue": "3510716",
+  "resolved_date": "2026-11-16T00:00:00.000"
+ },
+ {
+  "council_district": "3",
+  "current_status": "received",
+  "department_work_group": "Animal Services",
+  "kind_of_issue": "Animal Services | Stray At Large",
+  "last_updated": "2026-11-16T09:54:06.000",
+  "open_date_time": "2026-11-16T09:40:00.000",
+  "reported_issue": "3510713"
+ },
+ {
+  "council_district": "3",
+  "current_status": "assigned",
+  "department_work_group": "Health Environmental Services",
+  "kind_of_issue": "Health Code Violations | Rats",
+  "last_updated": "2026-11-25T10:38:48.000",
+  "open_date_time": "2026-11-16T09:34:00.000",
+  "reported_issue": "3510702"
+ },
+ {
+  "council_district": "3",
+  "current_status": "resolved",
+  "department_work_group": "WSD Leak Investigation",
+  "kind_of_issue": "Water Service | Street/Yard Leak or Repair Issue",
+  "last_updated": "2026-11-17T15:58:08.000",
+  "open_date_time": "2026-11-16T09:33:00.000",
+  "reported_issue": "3510701",
+  "resolved_date": "2026-11-17T00:00:00.000"
+ },
+ {
+  "council_district": "5",
+  "current_status": "assigned",
+  "department_work_group": "WSD Stormwater Maintenance",
+  "kind_of_issue": "Street Cleaning / Sweeping | Sweeping",
+  "last_updated": "2026-11-20T07:55:42.000",
+  "open_date_time": "2026-11-16T09:33:00.000",
+  "reported_issue": "3510699"
+ },
+ {
+  "council_district": "5",
+  "current_status": "resolved",
+  "department_work_group": "Health Environmental Services",
+  "kind_of_issue": "Healthy Homes | Rental Property  Healthy Homes Rental Inspection",
+  "last_updated": "2026-11-20T12:24:14.000",
+  "open_date_time": "2026-11-16T09:30:00.000",
+  "reported_issue": "3510691",
+  "resolved_date": "2026-11-20T00:00:00.000"
+ },
+ {
+  "council_district": "2",
+  "current_status": "Assigned",
+  "department_work_group": "PW Solid Waste",
+  "kind_of_issue": "Animal Services | SW USE ONLY INTEGRATED DEAD ANIMAL IN THE RIGHT OF WAY",
+  "last_updated": "2026-11-16T15:55:47.000",
+  "open_date_time": "2026-11-16T09:29:00.000",
+  "reported_issue": "3510689"
+ },
+ {
+  "council_district": "2",
+  "current_status": "resolved",
+  "department_work_group": "NHS Preservation",
+  "kind_of_issue": "Property Violations | Open to Entry",
+  "last_updated": "2026-11-19T12:43:54.000",
+  "open_date_time": "2026-11-16T09:26:00.000",
+  "reported_issue": "3510681",
+  "resolved_date": "2026-11-19T00:00:00.000"
+ },
+ {
+  "council_district": "2",
+  "current_status": "new",
+  "department_work_group": "NHS Dangerous Buildings",
+  "kind_of_issue": "Dangerous Buildings | Dangerous/Damaged Structure",
+  "last_updated": "2026-11-16T09:24:00.000",
+  "open_date_time": "2026-11-16T09:24:00.000",
+  "reported_issue": "3510676"
+ },
+ {
+  "council_district": "1",
+  "current_status": "resolved",
+  "department_work_group": "PW Solid Waste",
+  "kind_of_issue": "Recycling Cart Program | CONTRACTOR USE ONLY Delivery Request",
+  "last_updated": "2026-11-18T12:00:18.000",
+  "open_date_time": "2026-11-16T09:23:00.000",
+  "reported_issue": "3510675",
+  "resolved_date": "2026-11-18T00:00:00.000"
+ },
+ {
+  "council_district": "3",
+  "current_status": "received",
+  "department_work_group": "NHS Preservation",
+  "kind_of_issue": "Property Violations | Other Property Maintenance Issues",
+  "last_updated": "2026-11-16T13:55:46.000",
+  "open_date_time": "2026-11-16T09:23:00.000",
+  "reported_issue": "3510673"
+ },
+ {
+  "council_district": "4",
+  "current_status": "assigned",
+  "department_work_group": "WSD Stormwater Maintenance",
+  "kind_of_issue": "Street Cleaning / Sweeping | Sweeping",
+  "last_updated": "2026-11-20T07:56:31.000",
+  "open_date_time": "2026-11-16T09:23:00.000",
+  "reported_issue": "3510672"
+ },
+ {
+  "council_district": "3",
+  "current_status": "received",
+  "department_work_group": "Animal Services",
+  "kind_of_issue": "Animal Services | Animal on Animal Bite",
+  "last_updated": "2026-11-16T09:49:04.000",
+  "open_date_time": "2026-11-16T09:22:00.000",
+  "reported_issue": "3510671"
+ },
+ {
+  "council_district": "3",
+  "current_status": "received",
+  "department_work_group": "NHS Preservation",
+  "kind_of_issue": "Property Violations | Weeds",
+  "last_updated": "2026-11-16T13:55:49.000",
+  "open_date_time": "2026-11-16T09:21:00.000",
+  "reported_issue": "3510664"
+ },
+ {
+  "council_district": "1",
+  "current_status": "resolved",
+  "department_work_group": "PW Solid Waste",
+  "kind_of_issue": "Trash Cart Program | X SW USE ONLY Trash Cart Delivery",
+  "last_updated": "2026-11-18T12:32:43.000",
+  "open_date_time": "2026-11-16T09:21:00.000",
+  "reported_issue": "3510665",
+  "resolved_date": "2026-11-18T00:00:00.000"
+ },
+ {
+  "council_district": "5",
+  "current_status": "received",
+  "department_work_group": "Animal Services",
+  "kind_of_issue": "Animal Services | Wildlife",
+  "last_updated": "2026-11-16T09:47:00.000",
+  "open_date_time": "2026-11-16T09:21:00.000",
+  "reported_issue": "3510662"
+ },
+ {
+  "council_district": "6",
+  "current_status": "resolved",
+  "department_work_group": "NHS Preservation",
+  "kind_of_issue": "Property Violations | Weeds",
+  "last_updated": "2026-11-18T15:30:35.000",
+  "open_date_time": "2026-11-16T09:19:00.000",
+  "reported_issue": "3510658",
+  "resolved_date": "2026-11-18T00:00:00.000"
+ },
+ {
+  "council_district": "4",
+  "current_status": "received",
+  "department_work_group": "CPD Land Use",
+  "kind_of_issue": "Zoning and Permits | Property Used In Ways Not Allowed By Zoning",
+  "last_updated": "2026-11-16T09:21:58.000",
+  "open_date_time": "2026-11-16T09:19:00.000",
+  "reported_issue": "3510660"
+ },
+ {
+  "council_district": "3",
+  "current_status": "resolved",
+  "department_work_group": "PW Solid Waste",
+  "kind_of_issue": "Trash  Recycling  Bulky Services | Bulky Cancellation",
+  "last_updated": "2026-11-16T10:25:36.000",
+  "open_date_time": "2026-11-16T09:19:00.000",
+  "reported_issue": "3510659",
+  "resolved_date": "2026-11-16T00:00:00.000"
+ },
+ {
+  "council_district": "2",
+  "current_status": "Resolved",
+  "department_work_group": "PW Solid Waste",
+  "kind_of_issue": "Trash  Recycling  Bulky Services | Missed Trash",
+  "last_updated": "2026-11-17T16:36:53.000",
+  "open_date_time": "2026-11-16T09:15:00.000",
+  "reported_issue": "3510653",
+  "resolved_date": "2026-11-17T00:00:00.000"
+ },
+ {
+  "council_district": "2",
+  "current_status": "Resolved",
+  "department_work_group": "PW Solid Waste",
+  "kind_of_issue": "Trash  Recycling  Bulky Services | Missed Trash",
+  "last_updated": "2026-11-17T16:47:08.000",
+  "open_date_time": "2026-11-16T09:15:00.000",
+  "reported_issue": "3510651",
+  "resolved_date": "2026-11-17T00:00:00.000"
+ },
+ {
+  "council_district": "4",
+  "current_status": "resolved",
+  "department_work_group": "Parks and Recreation - Maintenance",
+  "kind_of_issue": "Parks and Recreation | Trash or Dumping",
+  "last_updated": "2026-11-19T05:56:51.000",
+  "open_date_time": "2026-11-16T09:11:00.000",
+  "reported_issue": "3510643",
+  "resolved_date": "2026-11-19T00:00:00.000"
+ },
+ {
+  "council_district": "2",
+  "current_status": "resolved",
+  "department_work_group": "PW Solid Waste",
+  "kind_of_issue": "Trash  Recycling  Bulky Services | Missed Recycling",
+  "last_updated": "2026-11-16T10:14:19.000",
+  "open_date_time": "2026-11-16T09:11:00.000",
+  "reported_issue": "3510644",
+  "resolved_date": "2026-11-16T00:00:00.000"
+ },
+ {
+  "council_district": "3",
+  "current_status": "received",
+  "department_work_group": "Animal Services",
+  "kind_of_issue": "Animal Services | Cruelty or Neglect",
+  "last_updated": "2026-11-16T09:43:33.000",
+  "open_date_time": "2026-11-16T09:09:00.000",
+  "reported_issue": "3510639"
+ }
+]

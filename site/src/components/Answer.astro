@@ -2,13 +2,17 @@
 // One service in one place: the sentence, the wait strip, and how requests closed.
 import WaitStrip from "./WaitStrip.astro";
 import { t, days, inTen, num, pct, verdict, type Lang, type Stat, type Meta } from "../lib/data";
-interface Props { st?: Stat; lang: Lang; meta: Meta; heading: string; headingHref?: string; id: string; level?: "h2" | "h3"; }
-const { st, lang, meta, heading, headingHref, id, level = "h2" } = Astro.props;
+// `note` is a caveat from the city file for this service; `yoy` is a ready-made sentence.
+interface Props { st?: Stat; lang: Lang; meta: Meta; heading: string; headingHref?: string; id: string; level?: "h2" | "h3"; note?: string | null; yoy?: string | null; }
+const { st, lang, meta, heading, headingHref, id, level = "h2", note, yoy } = Astro.props;
 const s = t(lang);
 const H = level;
 const v = st && !st.suppressed ? verdict(st) : null;
 const closed = st?.closed ?? 0;
 const share = (k: number | undefined) => (closed ? (k ?? 0) / closed : 0);
+const open = st?.open ?? 0, o30 = st?.open_30, o90 = st?.open_90 ?? 0;
+// The backlog's age is shown only when there is enough of a backlog to describe.
+const aged = o30 != null && open >= meta.min_n;
 ---
 <section class="answer" id={id}>
   <div class="answer-head">
@@ -29,7 +33,9 @@ const share = (k: number | undefined) => (closed ? (k ?? 0) / closed : 0);
         </p>
         <p>{st.p90_days != null ? s.slow(days(st.p90_days, lang)) : s.slow_open}</p>
         <WaitStrip st={st} lang={lang} id={`${id}-strip`} />
+        {yoy && <p>{yoy}</p>}
         <p class="small muted">{s.based_on(num(st.n, lang))}</p>
+        {note && <p class="note warn small"><strong>{s.note_label}</strong> {note}</p>}
       </div>
       <div class="stack" style="--space:0.6rem">
         <p><strong>{s.how_closed}</strong></p>
@@ -49,12 +55,21 @@ const share = (k: number | undefined) => (closed ? (k ?? 0) / closed : 0);
               <li><b>{pct(share(st.unspecified))}</b> {s.o_unk}</li>
             </ul>
           </>
-        ) : <p class="small">{s.no_outcomes}{(st.no_action ?? 0) > 0 && ` ${pct(share(st.no_action))} ${s.o_no}.`}</p>}
+        ) : <p class="small">{s.no_outcomes}{share(st.no_action) >= 0.005 && ` ${pct(share(st.no_action))} ${s.o_no}.`}</p>}
         <ul class="outcome-list muted">
-          {(st.open ?? 0) > 0 && <li>{s.still_open(num(st.open!, lang), num(st.open_past_due ?? 0, lang))}</li>}
+          {(st.open ?? 0) > 0 && <li>{meta.has_deadlines === false ? s.still_open_plain(num(st.open!, lang)) : s.still_open(num(st.open!, lang), num(st.open_past_due ?? 0, lang))}</li>}
           {(st.transferred ?? 0) > 0 && <li>{s.xfer(num(st.transferred!, lang))}</li>}
           {st.duplicates > 0 && <li>{s.dups(num(st.duplicates, lang))}</li>}
         </ul>
+        {aged && (
+          <div class="backlog">
+            <div class="backlog-bar" aria-hidden="true">
+              <span class="b-new" style={`flex:${open - o30!}`}></span><span class="b-mid" style={`flex:${o30! - o90}`}></span><span class="b-old" style={`flex:${o90}`}></span>
+            </div>
+            <p class="small">{s.backlog(num(open, lang), num(o30!, lang), num(o90, lang))}</p>
+            <p class="backlog-key small muted" aria-hidden="true"><span><i class="b-new"></i>{s.backlog_key[0]}</span><span><i class="b-mid"></i>{s.backlog_key[1]}</span><span><i class="b-old"></i>{s.backlog_key[2]}</span></p>
+          </div>
+        )}
       </div>
     </>
   )}

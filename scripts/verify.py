@@ -7,7 +7,7 @@ For each city:
   2. Recompute that service's deadline share in plain SQL, without metrics.py,
      and compare it with what the site publishes.
 
-Run after a refresh:  uv run python scripts/verify.py
+Run after a refresh:  uv run python scripts/verify.py [city ...]
 """
 from __future__ import annotations
 
@@ -19,19 +19,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "pipeline"))
 
-from city311 import arcgis, store  # noqa: E402
+from city311 import readers, store  # noqa: E402
 from city311.config import list_cities, load_city  # noqa: E402
-from city311.fetch import arcgis_timestamp  # noqa: E402
+from city311.times import start_of_day  # noqa: E402
+from zoneinfo import ZoneInfo  # noqa: E402
 
 DAY = 86_400_000
 
 
 def main() -> int:
-    con = store.connect(ROOT / "data" / "city311.sqlite")
-    client = arcgis.make_client()
     failures = 0
-    for city_id in list_cities():
+    for city_id in sys.argv[1:] or list_cities():
         cfg = load_city(city_id)
+        con = store.connect(ROOT / "data" / f"{city_id}.sqlite")
+        client = readers.make_client(cfg)
         data = ROOT / "site" / "data" / city_id
         meta = json.loads((data / "meta.json").read_text())
         services = {s["slug"]: s for s in json.loads((data / "services.json").read_text())}
@@ -39,20 +40,25 @@ def main() -> int:
         req_type = svc.types[0]
         as_of = int(datetime.fromisoformat(meta["as_of"]).timestamp() * 1000)
         since = as_of - 30 * DAY
+        until = as_of
+        if cfg.day_precision:
+            # We hold whole days for this city, so ask the city about the same whole days.
+            tz = ZoneInfo(cfg.timezone)
+            since, until = start_of_day(since, tz), start_of_day(as_of, tz) + DAY - 1000
         f = cfg.fields
 
         ours = con.execute(
             "SELECT COUNT(*) FROM requests WHERE city = ? AND type = ? AND created_ms >= ? AND created_ms <= ?",
-            (city_id, req_type, since, as_of),
+            (city_id, req_type, since, until),
         ).fetchone()[0]
-        quoted = req_type.replace("'", "''")
-        where = (f"({cfg.where}) AND {f['type']} = '{quoted}' AND {f['created']} >= TIMESTAMP '{arcgis_timestamp(since)}' "
-                 f"AND {f['created']} <= TIMESTAMP '{arcgis_timestamp(as_of)}'")
-        theirs = sum(arcgis.count_rows(client, layer, where) for layer in cfg.layers)
+        theirs = sum(readers.count_rows(client, cfg, layer, type_value=req_type, created_from_ms=since, created_to_ms=until) for layer in cfg.layers)
         ok = theirs > 0 and ours <= theirs and ours >= theirs * 0.98
         failures += not ok
         print(f"{cfg.name}: '{req_type}' in the last 30 days: ours {ours:,}, city {theirs:,}. {'OK' if ok else 'MISMATCH'}")
 
+        if "due" not in cfg.fields:
+            print(f"{cfg.name}: publishes no due date, so there is no deadline share to recompute.")
+            continue
         dup = [s for s, v in cfg.status.items() if v in ("duplicate", "transferred")]
         closed = [s for s, v in cfg.status.items() if v == "closed"]
         marks = lambda xs: ",".join("?" * len(xs))

@@ -1,0 +1,402 @@
+[
+ {
+  "case_number": "26-00116143",
+  "case_owner": "Police - Narcotics",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T02:33:24",
+  "last_modified_date_et": "2026-11-10T02:33:26",
+  "neighborhood": "Polish Hill",
+  "status": "Open",
+  "subject": "Narcotics ,Vice, or Gang Related Issues"
+ },
+ {
+  "case_number": "26-00116153",
+  "case_owner": "Police Zones 1-6",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T06:47:37",
+  "last_modified_date_et": "2026-11-10T06:47:39",
+  "neighborhood": "Homewood North",
+  "status": "Open",
+  "subject": "Police - Submit a Tip"
+ },
+ {
+  "case_number": "26-00116144",
+  "case_owner": "DPW ES Enforcement",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T05:19:25",
+  "last_modified_date_et": "2026-11-13T16:03:21",
+  "neighborhood": "East Liberty",
+  "status": "Open (Duplicate)",
+  "subject": "Refuse or Recycling Violations"
+ },
+ {
+  "case_number": "26-00116156",
+  "case_owner": "Police Zones 1-6",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T06:49:16",
+  "last_modified_date_et": "2026-11-10T06:49:17",
+  "neighborhood": "Homewood North",
+  "status": "Open",
+  "subject": "Police - Submit a Tip"
+ },
+ {
+  "case_number": "26-00116154",
+  "case_owner": "Police Zones 1-6",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T06:48:06",
+  "last_modified_date_et": "2026-11-10T06:48:08",
+  "neighborhood": "Homewood North",
+  "status": "Open",
+  "subject": "Police - Submit a Tip"
+ },
+ {
+  "case_number": "26-00116155",
+  "case_owner": "Police Zones 1-6",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T06:48:44",
+  "last_modified_date_et": "2026-11-10T06:48:46",
+  "neighborhood": "Homewood North",
+  "status": "Open",
+  "subject": "Police - Submit a Tip"
+ },
+ {
+  "case_number": "26-00116147",
+  "case_owner": "PLI",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T06:40:25",
+  "last_modified_date_et": "2026-11-16T11:04:56",
+  "neighborhood": "Bloomfield",
+  "status": "Open",
+  "subject": "Construction Site Concerns"
+ },
+ {
+  "case_number": "26-00116146",
+  "case_owner": "DPW Environmental Services",
+  "closed_date_et": "2026-11-10T09:49:27",
+  "created_date_et": "2026-11-10T06:38:26",
+  "last_modified_date_et": "2026-11-10T09:49:32",
+  "neighborhood": "Central Lawrenceville",
+  "status": "Closed",
+  "subject": "Missed Pick Up"
+ },
+ {
+  "case_number": "26-00116284",
+  "case_owner": "DPW - Street Maintenance",
+  "closed_date_et": "2026-11-13T13:21:24",
+  "created_date_et": "2026-11-10T12:11:17",
+  "last_modified_date_et": "2026-11-13T13:21:30",
+  "neighborhood": "Mount Washington",
+  "status": "Closed",
+  "subject": "Litter on Public Property"
+ },
+ {
+  "case_number": "26-00116220",
+  "case_owner": "Police Zones 1-6",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T09:42:31",
+  "last_modified_date_et": "2026-11-10T09:42:38",
+  "neighborhood": "Hazelwood",
+  "status": "Open",
+  "subject": "Abandoned Vehicle (Parked on Street)"
+ },
+ {
+  "case_number": "26-00116286",
+  "case_owner": "DPW - Parks Maintenance",
+  "closed_date_et": "2026-11-12T06:46:29",
+  "created_date_et": "2026-11-10T12:15:26",
+  "last_modified_date_et": "2026-11-12T06:46:33",
+  "neighborhood": "Bluff",
+  "status": "Closed",
+  "subject": "Parks and Playground Maintenance Request"
+ },
+ {
+  "case_number": "26-00116264",
+  "case_owner": "DOMI - Traffic Shop",
+  "closed_date_et": "2026-11-13T13:45:42",
+  "created_date_et": "2026-11-10T11:24:45",
+  "last_modified_date_et": "2026-11-13T13:45:47",
+  "neighborhood": "New Homestead",
+  "status": "Closed",
+  "subject": "Signage Requests"
+ },
+ {
+  "case_number": "26-00116300",
+  "case_owner": "Police Zones 1-6",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T12:45:13",
+  "last_modified_date_et": "2026-11-10T12:45:18",
+  "neighborhood": "Homewood West",
+  "status": "Open",
+  "subject": "Illegal Parking"
+ },
+ {
+  "case_number": "26-00116235",
+  "case_owner": "PLI",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T10:12:09",
+  "last_modified_date_et": "2026-11-16T09:03:05",
+  "neighborhood": "Shadyside",
+  "status": "Open",
+  "subject": "Broken Sidewalk"
+ },
+ {
+  "case_number": "26-00116287",
+  "case_owner": "Police Zones 1-6",
+  "closed_date_et": "2026-11-10T13:33:50",
+  "created_date_et": "2026-11-10T12:16:00",
+  "last_modified_date_et": "2026-11-10T13:33:57",
+  "neighborhood": "Lincoln-Lemington-Belmar",
+  "status": "Closed",
+  "subject": "Abandoned Vehicle (Parked on Street)"
+ },
+ {
+  "case_number": "26-00116164",
+  "case_owner": "DOMI - Traffic",
+  "closed_date_et": "2026-11-10T10:00:35",
+  "created_date_et": "2026-11-10T08:04:12",
+  "last_modified_date_et": "2026-11-10T10:00:41",
+  "neighborhood": "Squirrel Hill South",
+  "status": "Closed",
+  "subject": "Traffic Signal or Pedestrian Signal Requests"
+ },
+ {
+  "case_number": "26-00116199",
+  "case_owner": "Animal Care and Control",
+  "closed_date_et": "2026-11-10T13:34:46",
+  "created_date_et": "2026-11-10T08:58:44",
+  "last_modified_date_et": "2026-11-10T13:34:51",
+  "neighborhood": "Carrick",
+  "status": "Closed",
+  "subject": "Dead Animal"
+ },
+ {
+  "case_number": "26-00116196",
+  "case_owner": "DOMI - Asphalt",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T08:54:48",
+  "last_modified_date_et": "2026-11-10T08:54:55",
+  "neighborhood": "Central Business District",
+  "status": "Open",
+  "subject": "Paving Request or Concern"
+ },
+ {
+  "case_number": "26-00116274",
+  "case_owner": "Animal Care and Control",
+  "closed_date_et": "2026-11-10T14:08:39",
+  "created_date_et": "2026-11-10T11:56:19",
+  "last_modified_date_et": "2026-11-10T14:08:45",
+  "neighborhood": "Oakwood",
+  "status": "Closed",
+  "subject": "Dead Animal"
+ },
+ {
+  "case_number": "26-00116190",
+  "case_owner": "PWSA",
+  "closed_date_et": "2026-11-11T21:22:34",
+  "created_date_et": "2026-11-10T08:41:56",
+  "last_modified_date_et": "2026-11-11T21:22:40",
+  "neighborhood": "Central Business District",
+  "status": "Closed",
+  "subject": "Catch Basins, Grates, and Sewers"
+ },
+ {
+  "case_number": "26-00116282",
+  "case_owner": "DPW Environmental Services",
+  "closed_date_et": "2026-11-10T12:15:06",
+  "created_date_et": "2026-11-10T12:06:44",
+  "last_modified_date_et": "2026-11-10T12:15:13",
+  "neighborhood": "Squirrel Hill South",
+  "status": "Closed",
+  "subject": "Missed Pick Up"
+ },
+ {
+  "case_number": "26-00116249",
+  "case_owner": "DOMI - Traffic Shop",
+  "closed_date_et": "2026-11-12T13:47:49",
+  "created_date_et": "2026-11-10T10:52:12",
+  "last_modified_date_et": "2026-11-12T13:47:54",
+  "neighborhood": null,
+  "status": "Closed",
+  "subject": "Repair or Replace a Sign"
+ },
+ {
+  "case_number": "26-00116229",
+  "case_owner": "DOMI - Traffic",
+  "closed_date_et": "2026-11-16T15:18:05",
+  "created_date_et": "2026-11-10T09:50:57",
+  "last_modified_date_et": "2026-11-16T15:18:12",
+  "neighborhood": "Knoxville",
+  "status": "Closed",
+  "subject": "Signage Requests"
+ },
+ {
+  "case_number": "26-00116213",
+  "case_owner": "DOMI - Permits",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T09:22:31",
+  "last_modified_date_et": "2026-11-10T09:22:33",
+  "neighborhood": "Lower Lawrenceville",
+  "status": "Open",
+  "subject": "Road Work - Utility Cuts, Construction, Closures, and Obstructions"
+ },
+ {
+  "case_number": "26-00116310",
+  "case_owner": "Police Zones 1-6",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T13:00:31",
+  "last_modified_date_et": "2026-11-10T14:40:59",
+  "neighborhood": "Marshall-Shadeland",
+  "status": "In Progress",
+  "subject": "Abandoned Vehicle (Parked on Street)"
+ },
+ {
+  "case_number": "26-00116184",
+  "case_owner": "DPW - Street Maintenance",
+  "closed_date_et": "2026-11-17T13:25:22",
+  "created_date_et": "2026-11-10T08:28:06",
+  "last_modified_date_et": "2026-11-17T13:25:28",
+  "neighborhood": "Marshall-Shadeland",
+  "status": "Closed",
+  "subject": "Street Cleaning/Sweeping"
+ },
+ {
+  "case_number": "26-00116178",
+  "case_owner": "DPW - Street Maintenance",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T08:20:12",
+  "last_modified_date_et": "2026-11-10T08:20:14",
+  "neighborhood": "Point Breeze",
+  "status": "Open",
+  "subject": "Potholes"
+ },
+ {
+  "case_number": "26-00116251",
+  "case_owner": "DOMI - Traffic Shop",
+  "closed_date_et": "2026-11-12T11:12:48",
+  "created_date_et": "2026-11-10T11:00:13",
+  "last_modified_date_et": "2026-11-12T11:12:55",
+  "neighborhood": "Friendship",
+  "status": "Closed",
+  "subject": "Traffic and Pedestrian Signal Repair"
+ },
+ {
+  "case_number": "26-00116173",
+  "case_owner": "DOMI - Traffic",
+  "closed_date_et": "2026-11-13T16:22:32",
+  "created_date_et": "2026-11-10T08:17:38",
+  "last_modified_date_et": "2026-11-13T16:22:41",
+  "neighborhood": "Squirrel Hill South",
+  "status": "Closed",
+  "subject": "Signage Requests"
+ },
+ {
+  "case_number": "26-00116259",
+  "case_owner": "DOMI - Permits",
+  "closed_date_et": "2026-11-18T12:04:49",
+  "created_date_et": "2026-11-10T11:20:42",
+  "last_modified_date_et": "2026-11-18T12:05:05",
+  "neighborhood": "Spring Garden",
+  "status": "Closed",
+  "subject": "Sidewalk/Curb/ADA Ramp Maintenance"
+ },
+ {
+  "case_number": "26-00116224",
+  "case_owner": "DPW - Forestry Division",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T09:48:01",
+  "last_modified_date_et": "2026-11-18T09:11:12",
+  "neighborhood": "West End",
+  "status": "In Progress",
+  "subject": "City Tree Maintenance"
+ },
+ {
+  "case_number": "26-00116237",
+  "case_owner": "DOMI - Traffic",
+  "closed_date_et": "2026-11-16T15:25:21",
+  "created_date_et": "2026-11-10T10:18:29",
+  "last_modified_date_et": "2026-11-16T15:25:28",
+  "neighborhood": "North Oakland",
+  "status": "Closed",
+  "subject": "Signage Requests"
+ },
+ {
+  "case_number": "26-00116312",
+  "case_owner": "Police Zones 1-6",
+  "closed_date_et": "2026-11-19T16:02:01",
+  "created_date_et": "2026-11-10T13:02:17",
+  "last_modified_date_et": "2026-11-19T16:02:07",
+  "neighborhood": "Marshall-Shadeland",
+  "status": "Closed",
+  "subject": "Abandoned Vehicle (Parked on Street)"
+ },
+ {
+  "case_number": "26-00116189",
+  "case_owner": "Animal Care and Control",
+  "closed_date_et": "2026-11-10T14:15:03",
+  "created_date_et": "2026-11-10T08:40:42",
+  "last_modified_date_et": "2026-11-10T14:15:09",
+  "neighborhood": "Central Business District",
+  "status": "Closed",
+  "subject": "Dead Animal"
+ },
+ {
+  "case_number": "26-00116191",
+  "case_owner": "PWSA",
+  "closed_date_et": "2026-11-11T21:23:25",
+  "created_date_et": "2026-11-10T08:42:48",
+  "last_modified_date_et": "2026-11-11T21:23:29",
+  "neighborhood": "Strip District",
+  "status": "Closed",
+  "subject": "Catch Basins, Grates, and Sewers"
+ },
+ {
+  "case_number": "26-00116163",
+  "case_owner": "PLI",
+  "closed_date_et": "2026-11-10T16:07:14",
+  "created_date_et": "2026-11-10T08:02:26",
+  "last_modified_date_et": "2026-11-10T16:07:21",
+  "neighborhood": "Central Business District",
+  "status": "Closed",
+  "subject": "Construction Site Concerns"
+ },
+ {
+  "case_number": "26-00116206",
+  "case_owner": "Allegheny City Electric",
+  "closed_date_et": "2026-11-11T00:41:01",
+  "created_date_et": "2026-11-10T09:16:44",
+  "last_modified_date_et": "2026-11-11T00:41:05",
+  "neighborhood": "Point Breeze",
+  "status": "Closed",
+  "subject": "Street Light Concerns"
+ },
+ {
+  "case_number": "26-00116166",
+  "case_owner": "Police Zones 1-6",
+  "closed_date_et": null,
+  "created_date_et": "2026-11-10T08:10:13",
+  "last_modified_date_et": "2026-11-10T08:10:19",
+  "neighborhood": "Central Business District",
+  "status": "Open",
+  "subject": "Illegal Parking"
+ },
+ {
+  "case_number": "26-00116250",
+  "case_owner": "DPW - Street Maintenance",
+  "closed_date_et": "2026-11-12T13:17:40",
+  "created_date_et": "2026-11-10T10:58:45",
+  "last_modified_date_et": "2026-11-12T13:17:44",
+  "neighborhood": "Lower Lawrenceville",
+  "status": "Closed",
+  "subject": "Street Cleaning/Sweeping"
+ },
+ {
+  "case_number": "26-00116194",
+  "case_owner": "Police Zones 1-6",
+  "closed_date_et": "2026-11-11T08:44:13",
+  "created_date_et": "2026-11-10T08:52:09",
+  "last_modified_date_et": "2026-11-11T08:44:18",
+  "neighborhood": "Squirrel Hill South",
+  "status": "Closed",
+  "subject": "Traffic and Speeding Enforcement"
+ }
+]

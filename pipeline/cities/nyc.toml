@@ -1,0 +1,259 @@
+# New York City. Source notes: docs/sources/nyc.md
+id = "nyc"
+name = "New York City"
+state = "NY"
+timezone = "America/New_York"
+# The 59 community districts, written here as "Brooklyn 5". Requests filed against a park, an
+# airport or "Unspecified" carry no district and count citywide only.
+area_kind = "neighborhood"
+area_strict = true
+
+[source]
+kind = "socrata"
+name = "NYC Open Data, 311 Service Requests from 2020 to Present"
+url = "https://data.cityofnewyork.us/d/erm2-nwe9"
+page_size = 50000
+since_days = 400
+chunk_days = 7
+# The agencies' phrases are mapped one by one in this file.
+outcome_file = "nyc-outcomes.toml"
+# Agencies add phrases over time. Up to this share of closures may carry one not yet mapped (counted as
+# "no record of what was done") before the city stops updating.
+max_unmapped_outcome_share = 0.02
+# About 3.7 million requests a year, most of them noise, parking and housing complaints handled by
+# the police and the housing agency. Only the five agencies that fix streets, water, trees, trash
+# and pests are downloaded.
+where = "agency in ('DSNY', 'DOT', 'DEP', 'DPR', 'DOHMH')"
+layers = ["https://data.cityofnewyork.us/resource/erm2-nwe9.json"]
+[source.computed]
+# The complaint type alone is too broad ("Street Condition"); the descriptor says what was asked for.
+kind_of_complaint = "complaint_type || ' | ' || descriptor"
+
+# District outlines, for the map and for "which district am I in?". Public lines, no request data.
+[boundaries]
+name = "NYC Open Data, Community Districts"
+url = "https://data.cityofnewyork.us/resource/5crt-au7u.geojson?$limit=100"
+kind = "geojson"
+name_field = "boro_cd"
+
+[report]
+phone = "311"
+url = "https://portal.311.nyc.gov/"
+checked = "2026-12-01"
+
+# Our name = the city's column. The address, street, cross street, landmark, zip code, lot number
+# and coordinates are deliberately absent. `due_date` exists but is filled on almost no rows, so no
+# deadline is scored.
+[fields]
+id = "unique_key"
+type = "kind_of_complaint"
+created = "created_date"
+closed = "closed_date"
+status = "status"
+status_date = "resolution_action_updated_date"
+# What the agency says it did, written by the agency from set phrases. Not resident text.
+outcome = "resolution_description"
+area = "community_board"
+agency = "agency"
+
+[status]
+"Closed" = "closed"
+"Open" = "open"
+"In Progress" = "open"
+"Assigned" = "open"
+"Pending" = "open"
+"Started" = "open"
+"Unspecified" = "open"
+
+# The feed writes a district as "05 BROOKLYN"; the boundary file writes it as 305.
+[area_aliases]
+"01 MANHATTAN" = "Manhattan 1"
+"101" = "Manhattan 1"
+"02 MANHATTAN" = "Manhattan 2"
+"102" = "Manhattan 2"
+"03 MANHATTAN" = "Manhattan 3"
+"103" = "Manhattan 3"
+"04 MANHATTAN" = "Manhattan 4"
+"104" = "Manhattan 4"
+"05 MANHATTAN" = "Manhattan 5"
+"105" = "Manhattan 5"
+"06 MANHATTAN" = "Manhattan 6"
+"106" = "Manhattan 6"
+"07 MANHATTAN" = "Manhattan 7"
+"107" = "Manhattan 7"
+"08 MANHATTAN" = "Manhattan 8"
+"108" = "Manhattan 8"
+"09 MANHATTAN" = "Manhattan 9"
+"109" = "Manhattan 9"
+"10 MANHATTAN" = "Manhattan 10"
+"110" = "Manhattan 10"
+"11 MANHATTAN" = "Manhattan 11"
+"111" = "Manhattan 11"
+"12 MANHATTAN" = "Manhattan 12"
+"112" = "Manhattan 12"
+"01 BRONX" = "Bronx 1"
+"201" = "Bronx 1"
+"02 BRONX" = "Bronx 2"
+"202" = "Bronx 2"
+"03 BRONX" = "Bronx 3"
+"203" = "Bronx 3"
+"04 BRONX" = "Bronx 4"
+"204" = "Bronx 4"
+"05 BRONX" = "Bronx 5"
+"205" = "Bronx 5"
+"06 BRONX" = "Bronx 6"
+"206" = "Bronx 6"
+"07 BRONX" = "Bronx 7"
+"207" = "Bronx 7"
+"08 BRONX" = "Bronx 8"
+"208" = "Bronx 8"
+"09 BRONX" = "Bronx 9"
+"209" = "Bronx 9"
+"10 BRONX" = "Bronx 10"
+"210" = "Bronx 10"
+"11 BRONX" = "Bronx 11"
+"211" = "Bronx 11"
+"12 BRONX" = "Bronx 12"
+"212" = "Bronx 12"
+"01 BROOKLYN" = "Brooklyn 1"
+"301" = "Brooklyn 1"
+"02 BROOKLYN" = "Brooklyn 2"
+"302" = "Brooklyn 2"
+"03 BROOKLYN" = "Brooklyn 3"
+"303" = "Brooklyn 3"
+"04 BROOKLYN" = "Brooklyn 4"
+"304" = "Brooklyn 4"
+"05 BROOKLYN" = "Brooklyn 5"
+"305" = "Brooklyn 5"
+"06 BROOKLYN" = "Brooklyn 6"
+"306" = "Brooklyn 6"
+"07 BROOKLYN" = "Brooklyn 7"
+"307" = "Brooklyn 7"
+"08 BROOKLYN" = "Brooklyn 8"
+"308" = "Brooklyn 8"
+"09 BROOKLYN" = "Brooklyn 9"
+"309" = "Brooklyn 9"
+"10 BROOKLYN" = "Brooklyn 10"
+"310" = "Brooklyn 10"
+"11 BROOKLYN" = "Brooklyn 11"
+"311" = "Brooklyn 11"
+"12 BROOKLYN" = "Brooklyn 12"
+"312" = "Brooklyn 12"
+"13 BROOKLYN" = "Brooklyn 13"
+"313" = "Brooklyn 13"
+"14 BROOKLYN" = "Brooklyn 14"
+"314" = "Brooklyn 14"
+"15 BROOKLYN" = "Brooklyn 15"
+"315" = "Brooklyn 15"
+"16 BROOKLYN" = "Brooklyn 16"
+"316" = "Brooklyn 16"
+"17 BROOKLYN" = "Brooklyn 17"
+"317" = "Brooklyn 17"
+"18 BROOKLYN" = "Brooklyn 18"
+"318" = "Brooklyn 18"
+"01 QUEENS" = "Queens 1"
+"401" = "Queens 1"
+"02 QUEENS" = "Queens 2"
+"402" = "Queens 2"
+"03 QUEENS" = "Queens 3"
+"403" = "Queens 3"
+"04 QUEENS" = "Queens 4"
+"404" = "Queens 4"
+"05 QUEENS" = "Queens 5"
+"405" = "Queens 5"
+"06 QUEENS" = "Queens 6"
+"406" = "Queens 6"
+"07 QUEENS" = "Queens 7"
+"407" = "Queens 7"
+"08 QUEENS" = "Queens 8"
+"408" = "Queens 8"
+"09 QUEENS" = "Queens 9"
+"409" = "Queens 9"
+"10 QUEENS" = "Queens 10"
+"410" = "Queens 10"
+"11 QUEENS" = "Queens 11"
+"411" = "Queens 11"
+"12 QUEENS" = "Queens 12"
+"412" = "Queens 12"
+"13 QUEENS" = "Queens 13"
+"413" = "Queens 13"
+"14 QUEENS" = "Queens 14"
+"414" = "Queens 14"
+"01 STATEN ISLAND" = "Staten Island 1"
+"501" = "Staten Island 1"
+"02 STATEN ISLAND" = "Staten Island 2"
+"502" = "Staten Island 2"
+"03 STATEN ISLAND" = "Staten Island 3"
+"503" = "Staten Island 3"
+
+# Shown beside the figures. Evidence is in docs/sources/nyc.md.
+[notes]
+city = "New York's agencies write a sentence when they close a request, and this site reads it. A request closed with a promise of later work (a work order, a repair expected within 30 days, a referral to another agency) is not counted as closed: the wait was not over. An inspection that found nothing counts as closed without the work."
+city_es = "Las agencias de Nueva York escriben una frase al cerrar cada solicitud, y este sitio la lee. Una solicitud cerrada con la promesa de un trabajo posterior (una orden de trabajo, una reparación prevista en 30 días, una remisión a otra agencia) no se cuenta como cerrada: la espera no había terminado. Una inspección que no encontró nada cuenta como cerrada sin hacer el trabajo."
+
+[notes.services.rats]
+en = "A rat complaint is closed when an inspector records what they found at the property, not when the rats are gone. More than half of closures here record violations and a follow-up inspection, which this site cannot follow."
+es = "Una queja por ratas se cierra cuando un inspector registra lo que encontró en la propiedad, no cuando las ratas desaparecen. Más de la mitad de los cierres registran infracciones y una inspección de seguimiento, que este sitio no puede seguir."
+[notes.services.street-repair]
+en = "Two in three of these are closed into the Transportation Department's own maintenance system with a promise of later repair, where this site cannot follow them. The wait shown covers only the remaining third, so it understates how long a street takes to be repaired."
+es = "Dos de cada tres se cierran al pasar al sistema de mantenimiento del Departamento de Transporte con la promesa de una reparación posterior, donde este sitio no puede seguirlas. La espera mostrada cubre solo el tercio restante, así que subestima cuánto tarda en repararse una calle."
+[notes.services.abandoned-vehicle]
+en = "The Sanitation Department only removes vehicles with no licence plates. Most reports here are passed to the police or closed because the owner claimed the vehicle, so few end with a vehicle removed."
+es = "El Departamento de Saneamiento solo retira vehículos sin placas. La mayoría de estos reportes se pasan a la policía o se cierran porque el dueño reclamó el vehículo, así que pocos terminan con un vehículo retirado."
+
+[services.pothole]
+types = ["Street Condition | Pothole"]
+[services.street-light]
+types = ["Street Light Condition | Street Light Out", "Street Light Condition | Multiple Street Lights Out"]
+[services.missed-trash]
+types = ["Missed Collection | Trash"]
+[services.missed-recycling]
+types = ["Missed Collection | Recycling - Paper/Metal/Glass/Rigid Plastic", "Missed Collection | Recycling - Paper"]
+[services.bulk-pickup]
+label = "Missed bulky trash pickup"
+label_es = "Objetos grandes no recogidos"
+what = ""
+what_es = ""
+types = ["Missed Collection | Bulky Trash"]
+[services.yard-waste]
+label = "Missed compost pickup"
+label_es = "Compost no recogido"
+what = ""
+what_es = ""
+types = ["Missed Collection | Compost"]
+[services.dirty-street]
+types = ["Dirty Condition | Trash", "Street Sweeping Complaint | Street Not Swept", "Street Sweeping Complaint | Inadequate Sweeping"]
+[services.illegal-dumping]
+types = ["Illegal Dumping | Removal Request", "Illegal Dumping | Chronic Dumping"]
+[services.rats]
+types = ["Rodent | Rat Sighting", "Rodent | Signs of Rodents", "Rodent | Condition Attracting Rodents"]
+[services.water-leak]
+types = ["Water Maintenance | Leak", "Water Maintenance | Water Main Break"]
+[services.no-water]
+types = ["Water Maintenance | No Water"]
+[services.sewer-backup]
+types = ["Sewer Maintenance | Backup"]
+[services.storm-drain]
+types = ["Sewer Maintenance | Catch Basin Clogged"]
+[services.abandoned-vehicle]
+label = "Derelict vehicle"
+label_es = "Vehículo en ruinas"
+what = ""
+what_es = ""
+types = ["Derelict Vehicles | Derelict Vehicles"]
+[services.traffic-signal]
+types = ["Traffic Signal Condition | Controller", "Traffic Signal Condition | Pedestrian Signal", "Traffic Signal Condition | Veh Signal Lamp"]
+[services.street-repair]
+types = ["Street Condition | Cave-in", "Street Condition | Rough, Pitted or Cracked Roads", "Street Condition | Failed Street Repair"]
+[services.sidewalk]
+types = ["Sidewalk Condition | Broken Sidewalk"]
+[services.tree-maintenance]
+label = "Dead or overgrown tree"
+label_es = "Árbol muerto o demasiado crecido"
+what = ""
+what_es = ""
+types = ["Dead/Dying Tree | Planted More Than 2 Years Ago", "Overgrown Tree/Branches | Hitting Building", "Overgrown Tree/Branches | Blocking Street"]
+[services.fallen-tree]
+types = ["Damaged Tree | Branch or Limb Has Fallen Down", "Damaged Tree | Entire Tree Has Fallen Down", "Damaged Tree | Branch Cracked and Will Fall", "Damaged Tree | Tree Leaning/Uprooted"]
+[services.graffiti]
+types = ["Graffiti | Graffiti"]

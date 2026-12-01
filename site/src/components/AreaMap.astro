@@ -1,31 +1,41 @@
 ---
 // A small map drawn from the city's own boundary file. Five shades from quick to slow.
 // The table below it carries every number; the map only shows where.
-import { type City, type Lang, days } from "../lib/data";
-interface Props { c: City; service: string; lang: Lang; base: string }
-const { c, service, lang, base } = Astro.props;
+import { type City, type Lang, days, areaWord } from "../lib/data";
+import { quantileBreaks, binOf } from "../lib/scale";
+// `plain` draws every area the same and names it: for a city with a handful of districts, where
+// shading five groups would say little and the names are what a visitor needs.
+interface Props { c: City; service: string; lang: Lang; base: string; plain?: boolean }
+const { c, service, lang, base, plain = false } = Astro.props;
 const es = lang === "es";
 const shapes = c.shapes!;
 const vals = c.areas.map((a) => ({ a, st: a.services[service] })).filter((x) => x.st && !x.st.suppressed);
-const meds = vals.map((x) => x.st.median_days).filter((v): v is number => v != null).sort((p, q) => p - q);
-const cut = (q: number) => meds[Math.min(meds.length - 1, Math.floor(q * meds.length))];
-const breaks = [cut(0.2), cut(0.4), cut(0.6), cut(0.8)];
-const bin = (d: number | null | undefined) => (d == null ? 4 : breaks.filter((b) => d > b).length);
+const breaks = quantileBreaks(vals.map((x) => x.st.median_days).filter((v): v is number => v != null));
+const bin = (d: number | null | undefined) => binOf(breaks, d);
+const word = areaWord(c.meta, lang).toLowerCase();
+// The middle of an outline's bounding box: close enough to hang a short label on.
+function middle(d: string): [number, number] {
+  const n = (d.match(/-?\d+(\.\d+)?/g) ?? []).map(Number);
+  const xs = n.filter((_, i) => i % 2 === 0), ys = n.filter((_, i) => i % 2 === 1);
+  return [(Math.min(...xs) + Math.max(...xs)) / 2, (Math.min(...ys) + Math.max(...ys)) / 2];
+}
+const short = (name: string) => name.replace(/^(Ward|District)\s+/i, "");
 const by = new Map(vals.map((x) => [x.a.slug, x]));
 ---
-<figure class="area-map">
-  <svg viewBox={`0 0 ${shapes.width} ${shapes.height}`} role="group" aria-label={es ? "Mapa: tiempo típico por vecindario. La tabla de abajo tiene las mismas cifras." : "Map: typical time by neighborhood. The table below has the same figures."}>
+<figure class:list={["area-map", { plain }]} style={`--ratio:${shapes.width / shapes.height}`}>
+  <svg viewBox={`0 0 ${shapes.width} ${shapes.height}`} role="group" aria-label={es ? `Mapa: tiempo típico por ${word}. Las mismas cifras están en las páginas enlazadas.` : `Map: typical time by ${word}. The linked pages carry the same figures.`}>
     {Object.entries(shapes.paths).map(([slug, d]) => {
       const hit = by.get(slug);
       return hit
-        ? <a href={`${base}${slug}/#${service}`}><path d={d} class={`m${bin(hit.st.median_days)}`}><title>{hit.a.name}: {hit.st.median_days != null ? days(hit.st.median_days, lang) : (es ? "la mayoría sigue abierta" : "most still open")}</title></path></a>
+        ? <a href={`${base}${slug}/${plain ? "" : "#" + service}`}><path d={d} class={plain ? "m-plain" : `m${bin(hit.st.median_days)}`}><title>{hit.a.name}: {hit.st.median_days != null ? days(hit.st.median_days, lang) : (es ? "la mayoría sigue abierta" : "most still open")}</title></path></a>
         : <path d={d} class="m-none" />;
     })}
+    {plain && Object.entries(shapes.paths).map(([slug, d]) => { const [x, y] = middle(d); return <text x={x} y={y} class="map-label" text-anchor="middle" dominant-baseline="central" aria-hidden="true">{short(shapes.names?.[slug] ?? slug)}</text>; })}
   </svg>
-  <figcaption class="map-key small">
+  {!plain && <figcaption class="map-key small">
     <span>{es ? "Más rápido" : "Quicker"}</span>
     {[0, 1, 2, 3, 4].map((i) => <i class={`m${i}`}></i>)}
     <span>{es ? "Más lento" : "Slower"}</span>
     <span class="muted"><i class="m-none"></i>{es ? "No alcanza para decir" : "Not enough to say"}</span>
-  </figcaption>
+  </figcaption>}
 </figure>

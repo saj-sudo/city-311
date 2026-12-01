@@ -1,0 +1,444 @@
+{
+ "features": [
+  {
+   "attributes": {
+    "closed_at": 1795047579000,
+    "created_at": 1794277018000,
+    "issue_id": 23210272,
+    "neighborhood": "Warren Ave Community",
+    "request_type": "Request Recycling Cart",
+    "status": "Closed",
+    "updated_at": 1795047580000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794871828000,
+    "created_at": 1794293042000,
+    "issue_id": 23210829,
+    "neighborhood": null,
+    "request_type": "Tall Grass and Weeds",
+    "status": "Closed",
+    "updated_at": 1795211344000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1795647319000,
+    "created_at": 1794273376000,
+    "issue_id": 23210073,
+    "neighborhood": "Warrendale",
+    "request_type": "Request Recycling Cart",
+    "status": "Closed",
+    "updated_at": 1795647320000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794688816000,
+    "created_at": 1794269493000,
+    "issue_id": 23209774,
+    "neighborhood": "Midtown",
+    "request_type": "Investigate Cave In (Sink Hole)",
+    "status": "Closed",
+    "updated_at": 1794688816000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794528640000,
+    "created_at": 1794269186000,
+    "issue_id": 23209742,
+    "neighborhood": null,
+    "request_type": "Tall Grass and Weeds",
+    "status": "Closed",
+    "updated_at": 1794528640000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794579770000,
+    "created_at": 1794272475000,
+    "issue_id": 23210013,
+    "neighborhood": "Midwest",
+    "request_type": "Potholes",
+    "status": "Closed",
+    "updated_at": 1794581492000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794493618000,
+    "created_at": 1794307171000,
+    "issue_id": 23210978,
+    "neighborhood": "Central Southwest",
+    "request_type": "Abandoned Vehicle - On Street",
+    "status": "Closed",
+    "updated_at": 1794493618000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794532225000,
+    "created_at": 1794270090000,
+    "issue_id": 23210032,
+    "neighborhood": null,
+    "request_type": "Investigate Missing Catch Basin Cover",
+    "status": "Closed",
+    "updated_at": 1794532226000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1795647221000,
+    "created_at": 1794272311000,
+    "issue_id": 23209999,
+    "neighborhood": "Warrendale",
+    "request_type": "Request Recycling Cart",
+    "status": "Closed",
+    "updated_at": 1795647221000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794493561000,
+    "created_at": 1794307405000,
+    "issue_id": 23210981,
+    "neighborhood": "Central Southwest",
+    "request_type": "Abandoned Vehicle - On Street",
+    "status": "Closed",
+    "updated_at": 1794493561000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1795648014000,
+    "created_at": 1794278266000,
+    "issue_id": 23210338,
+    "neighborhood": "Warrendale",
+    "request_type": "Request Recycling Cart",
+    "status": "Closed",
+    "updated_at": 1795648014000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794917900000,
+    "created_at": 1794271510000,
+    "issue_id": 23209936,
+    "neighborhood": "Mount Olivet",
+    "request_type": "Tree Issue",
+    "status": "Closed",
+    "updated_at": 1794917901000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1795648123000,
+    "created_at": 1794270361000,
+    "issue_id": 23209843,
+    "neighborhood": "Warrendale",
+    "request_type": "Request Recycling Cart",
+    "status": "Closed",
+    "updated_at": 1795648123000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1795647068000,
+    "created_at": 1794285433000,
+    "issue_id": 23210653,
+    "neighborhood": "Warrendale",
+    "request_type": "Request Recycling Cart",
+    "status": "Closed",
+    "updated_at": 1795647068000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794326672000,
+    "created_at": 1794289650000,
+    "issue_id": 23210771,
+    "neighborhood": "Oak Grove District 2",
+    "request_type": "Abandoned Vehicles \u2013 On private property",
+    "status": "Closed",
+    "updated_at": 1794326672000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794688221000,
+    "created_at": 1794269309000,
+    "issue_id": 23209761,
+    "neighborhood": "McDougall-Hunt",
+    "request_type": "Investigate Cave In (Sink Hole)",
+    "status": "Closed",
+    "updated_at": 1794688222000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794933027000,
+    "created_at": 1794279873000,
+    "issue_id": 23210411,
+    "neighborhood": "Midwest",
+    "request_type": "Potholes",
+    "status": "Closed",
+    "updated_at": 1794933027000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794321184000,
+    "created_at": 1794273378000,
+    "issue_id": 23210074,
+    "neighborhood": "Virginia Park Community",
+    "request_type": "Request Recycling Cart",
+    "status": "Closed",
+    "updated_at": 1794321184000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1795544697000,
+    "created_at": 1794291988000,
+    "issue_id": 23210812,
+    "neighborhood": "Berg-Lahser",
+    "request_type": "DPW - Debris Removal - DPW USE ONLY",
+    "status": "Closed",
+    "updated_at": 1795544697000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794329426000,
+    "created_at": 1794283012000,
+    "issue_id": 23210562,
+    "neighborhood": null,
+    "request_type": "Investigate Manhole Cover",
+    "status": "Closed",
+    "updated_at": 1794352883000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794861641000,
+    "created_at": 1794271754000,
+    "issue_id": 23209960,
+    "neighborhood": "Grant",
+    "request_type": "Rodent Extermination",
+    "status": "Closed",
+    "updated_at": 1794861641000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794876983000,
+    "created_at": 1794273204000,
+    "issue_id": 23210058,
+    "neighborhood": "Crary/St Marys",
+    "request_type": "Request Recycling Cart",
+    "status": "Closed",
+    "updated_at": 1794876984000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794354040000,
+    "created_at": 1794269690000,
+    "issue_id": 23209788,
+    "neighborhood": "LaSalle Gardens",
+    "request_type": "Investigate Service Leak",
+    "status": "Closed",
+    "updated_at": 1794354040000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1795278000000,
+    "created_at": 1794292572000,
+    "issue_id": 23210819,
+    "neighborhood": "Dexter-Linwood",
+    "request_type": "DPW - Debris Removal - DPW USE ONLY",
+    "status": "Closed",
+    "updated_at": 1795319172000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794324038000,
+    "created_at": 1794273557000,
+    "issue_id": 23210090,
+    "neighborhood": "Bethune Community",
+    "request_type": "Water In Basement Investigation",
+    "status": "Closed",
+    "updated_at": 1794324038000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1795647041000,
+    "created_at": 1794287387000,
+    "issue_id": 23210712,
+    "neighborhood": "Warrendale",
+    "request_type": "Request Recycling Cart",
+    "status": "Closed",
+    "updated_at": 1795647041000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794877162000,
+    "created_at": 1794295121000,
+    "issue_id": 23210869,
+    "neighborhood": "Bethune Community",
+    "request_type": "Request Recycling Cart",
+    "status": "Closed",
+    "updated_at": 1794877162000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794317657000,
+    "created_at": 1794276911000,
+    "issue_id": 23210266,
+    "neighborhood": "Pulaski",
+    "request_type": "Street Light Out",
+    "status": "Closed",
+    "updated_at": 1794317657000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794415828000,
+    "created_at": 1794357299000,
+    "issue_id": 23218752,
+    "neighborhood": "Midtown",
+    "request_type": "Abandoned Vehicles \u2013 On private property",
+    "status": "Closed",
+    "updated_at": 1794415828000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794764232000,
+    "created_at": 1794341763000,
+    "issue_id": 23216484,
+    "neighborhood": "Schulze",
+    "request_type": "Abandoned Vehicle - On Street",
+    "status": "Closed",
+    "updated_at": 1794764232000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": null,
+    "created_at": 1794328359000,
+    "issue_id": 23213732,
+    "neighborhood": "Grant",
+    "request_type": "Curbside - DPW ONLY",
+    "status": "Acknowledged",
+    "updated_at": 1794328373000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": null,
+    "created_at": 1794327814000,
+    "issue_id": 23213605,
+    "neighborhood": "Evergreen Lahser 7/8",
+    "request_type": "DPW DR Coordinator",
+    "status": "Acknowledged",
+    "updated_at": 1794487288000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1795048033000,
+    "created_at": 1794328297000,
+    "issue_id": 23213721,
+    "neighborhood": "Plymouth-Hubbell",
+    "request_type": "Request Recycling Cart",
+    "status": "Closed",
+    "updated_at": 1795048034000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": null,
+    "created_at": 1794326397000,
+    "issue_id": 23213276,
+    "neighborhood": "Warrendale",
+    "request_type": "Request Recycling Cart",
+    "status": "Acknowledged",
+    "updated_at": 1794936524000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794324643000,
+    "created_at": 1794320423000,
+    "issue_id": 23212045,
+    "neighborhood": null,
+    "request_type": "Street Light Pole Down",
+    "status": "Closed",
+    "updated_at": 1794324643000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1795286061000,
+    "created_at": 1794337298000,
+    "issue_id": 23215555,
+    "neighborhood": "Conant Gardens",
+    "request_type": "DPW - Debris Removal - DPW USE ONLY",
+    "status": "Closed",
+    "updated_at": 1795286061000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794926436000,
+    "created_at": 1794317959000,
+    "issue_id": 23211639,
+    "neighborhood": "Martin Park",
+    "request_type": "Abandoned Vehicle - On Street",
+    "status": "Closed",
+    "updated_at": 1794926437000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1795048792000,
+    "created_at": 1794358661000,
+    "issue_id": 23218879,
+    "neighborhood": "Warrendale",
+    "request_type": "Request Recycling Cart",
+    "status": "Closed",
+    "updated_at": 1795048792000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794857427000,
+    "created_at": 1794370173000,
+    "issue_id": 23219512,
+    "neighborhood": "North End",
+    "request_type": "Curbside Solid Waste Issue",
+    "status": "Closed",
+    "updated_at": 1794857427000
+   }
+  },
+  {
+   "attributes": {
+    "closed_at": 1794363625000,
+    "created_at": 1794332655000,
+    "issue_id": 23214891,
+    "neighborhood": "Mexicantown",
+    "request_type": "Investigate Fire Hydrant Related Issues",
+    "status": "Closed",
+    "updated_at": 1794363626000
+   }
+  }
+ ]
+}
