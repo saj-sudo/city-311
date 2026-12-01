@@ -1,0 +1,11 @@
+# The working database holds row-level requests. Only aggregates are published.
+data/*.sqlite*
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+site/dist/
+site/.astro/
+.vercel/
+.env

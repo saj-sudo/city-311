@@ -1,0 +1,17 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+      - run: uv sync
+      - name: Tests (fails if none ran)
+        run: |
+          uv run pytest -q | tee out.txt
+          grep -Eq '^[1-9][0-9]* passed' out.txt
