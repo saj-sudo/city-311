@@ -48,6 +48,10 @@ Sources are the cities' official portals only. What comes next is in [`docs/road
 
 The pipeline never requests street addresses, coordinates or resident-entered text. The working database is gitignored. Only neighborhood-level aggregates with 30 or more requests are published.
 
+## License
+
+Code is MIT. Writing and computed figures are CC BY 4.0. Source data belongs to the cities. Details in [`NOTICE.md`](NOTICE.md). To report a wrong number or add a city, see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
 ## Not official
 
 An independent project. Not affiliated with Baltimore City or the District of Columbia.
