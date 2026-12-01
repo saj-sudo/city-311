@@ -103,6 +103,14 @@ phone_outside = "504-539-3266"
 url = "https://nola311.org/"
 checked = "2026-12-01"
 
+# Shown beside the figures. Evidence is in docs/sources/new-orleans.md.
+[notes.services.missed-trash]
+en = "Most of these are closed with the city's label \"Invalid Request\". We count that as closed without the work, because that is what the record says. The city does not publish why a request was judged invalid."
+es = "La mayoría se cierra con la etiqueta de la ciudad «Invalid Request» (solicitud no válida). La contamos como cerrada sin hacer el trabajo, porque eso dice el registro. La ciudad no publica por qué se consideró no válida."
+[notes.services.missed-recycling]
+en = "Most of these are closed with the city's label \"Invalid Request\". We count that as closed without the work, because that is what the record says. The city does not publish why a request was judged invalid."
+es = "La mayoría se cierra con la etiqueta de la ciudad «Invalid Request» (solicitud no válida). La contamos como cerrada sin hacer el trabajo, porque eso dice el registro. La ciudad no publica por qué se consideró no válida."
+
 [services.pothole]
 types = ["Pothole"]
 [services.street-light]

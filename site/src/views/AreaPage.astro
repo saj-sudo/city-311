@@ -3,7 +3,7 @@ import Base from "../layouts/Base.astro";
 import Answer from "../components/Answer.astro";
 import Locator from "../components/Locator.astro";
 import HowToReport from "../components/HowToReport.astro";
-import { city, t, href, label, num, type Lang } from "../lib/data";
+import { city, t, href, label, num, noteFor, type Lang } from "../lib/data";
 interface Props { lang: Lang; id: string; area: string }
 const { lang, id, area } = Astro.props;
 const es = lang === "es";
@@ -32,7 +32,7 @@ const thin = present.filter((x) => a.services[x.slug].suppressed);
   </div>
   {c.shapes?.paths[a.slug] && <Locator c={c} slug={a.slug} name={a.name} lang={lang} />}
   </div>
-  {shown.map((x) => <Answer st={a.services[x.slug]} lang={lang} meta={c.meta} id={x.slug} heading={label(x, lang)} headingHref={href(lang, `/${id}/service/${x.slug}/`)} />)}
+  {shown.map((x) => <Answer st={a.services[x.slug]} lang={lang} meta={c.meta} id={x.slug} heading={label(x, lang)} headingHref={href(lang, `/${id}/service/${x.slug}/`)} note={noteFor(c.meta, x.slug, lang)} />)}
   {shown.length === 0 && <p class="note">{es ? "Aquí no hay suficientes solicitudes de ningún servicio para dar una cifra fiable." : "No service has enough requests here to give a figure you could rely on."}</p>}
   {thin.length > 0 && (
     <section class="stack" style="--space:0.75rem; margin-top:3rem">

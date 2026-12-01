@@ -73,6 +73,9 @@ class CityConfig:
     boundaries: dict = field(default_factory=dict)
     # Optional: how a resident reports a problem (phone, web, app), checked by hand.
     report: dict = field(default_factory=dict)
+    # Optional: caveats a reader must see beside the figures, in both languages.
+    # {"city": ..., "city_es": ..., "services": {slug: {"en": ..., "es": ...}}}
+    notes: dict = field(default_factory=dict)
     # Socrata only: a [fields] name that stands for an expression over the city's columns.
     computed: dict[str, str] = field(default_factory=dict)
     # An outcome value that changes what the request counts as (a duplicate, a hand-off).
@@ -128,6 +131,12 @@ def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
         })
         for slug, s in raw["services"].items()
     )
+    notes = dict(raw.get("notes", {}))
+    if bool(notes.get("city")) != bool(notes.get("city_es")):
+        raise ConfigError(f"{path.name}: [notes] needs both city and city_es, or neither.")
+    for slug, note in notes.get("services", {}).items():
+        if slug not in raw["services"] or not note.get("en") or not note.get("es"):
+            raise ConfigError(f"{path.name}: [notes.services.{slug}] must name a service in this file and carry both en and es.")
     bad = {k: v for k, v in raw.get("outcome_state", {}).items() if v not in STATES}
     if bad:
         raise ConfigError(f"{path.name}: [outcome_state] values must be one of {sorted(STATES)}; got {bad}.")
@@ -166,6 +175,7 @@ def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
         stale_after_days=int(raw.get("stale_after_days", 3)),
         boundaries=dict(raw.get("boundaries", {})),
         report=dict(raw.get("report", {})),
+        notes=notes,
         computed=dict(src.get("computed", {})),
         outcome_state=dict(raw.get("outcome_state", {})),
     )

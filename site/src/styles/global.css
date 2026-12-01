@@ -312,3 +312,12 @@ main { padding-block: clamp(1.5rem, 1rem + 3vw, 3.5rem) 4rem; }
 .m-plain { fill: var(--surface); stroke: var(--ink) !important; stroke-width: 1.5 !important; }
 .area-map a:hover .m-plain, .area-map a:focus-visible .m-plain { fill: var(--paint); }
 .map-label { font-size: 44px; paint-order: stroke; stroke: var(--surface); stroke-width: 8px; font-weight: 800; fill: var(--ink); pointer-events: none; }
+
+/* How old the backlog is: three steps of one hue, lightest for the newest, with the same counts in words. */
+.backlog { display: grid; gap: 0.35rem; margin-top: 0.75rem; }
+.backlog-bar { display: flex; gap: 2px; height: 0.9rem; }
+.backlog-bar span { min-width: 2px; }
+.b-new { background: var(--m1); } .b-mid { background: var(--m3); } .b-old { background: var(--m4); }
+.backlog-key { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; }
+.backlog-key i { display: inline-block; width: 0.9em; height: 0.9em; margin-right: 0.35em; vertical-align: -0.08em; }
+.rows th.dept { color: var(--ink); font-weight: 700; font-size: var(--step-0); border-bottom: 1px solid var(--line); text-transform: none; }

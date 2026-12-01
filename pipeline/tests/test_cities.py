@@ -179,3 +179,50 @@ def test_outlines_carry_what_a_browser_needs_to_place_a_point(tmp_path):
     p = shapes["proj"]
     x, y = (-77.025 - p["min_lon"]) * p["kx"], (p["max_lat"] - 38.925) * p["ky"]   # the middle of Ward 1
     assert 0 < x < shapes["width"] / 2 and 0 < y < shapes["height"]
+
+
+def test_a_note_needs_both_languages_and_a_real_service(tmp_path):
+    text = (Path(metrics.__file__).parent.parent / "cities" / "san-antonio.toml").read_text()
+    assert load_city("san-antonio").notes["services"]["pothole"]["es"]
+    (tmp_path / "x.toml").write_text(text.replace("[notes.services.pothole]", "[notes.services.no-such-service]"))
+    with pytest.raises(ConfigError, match="notes.services"):
+        load_city("x", tmp_path)
+
+
+def backlog_city():
+    cfg = load_city("somerville")
+    con = store.connect(":memory:")
+    now = to_ms("2026-12-01T12:00:00", NY)
+    day = metrics.DAY_MS
+    row = lambda i, created, closed=None: {"city": "somerville", "id": str(i), "type": "Pothole", "area": "Ward 1", "created_ms": created,
+                                           "closed_ms": closed, "status": "Closed" if closed else "Open", "status_ms": closed or created}
+    rows = [row(i, now - 10 * day) for i in range(10)] + [row(100 + i, now - 45 * day) for i in range(12)] + [row(200 + i, now - 120 * day) for i in range(8)]
+    # Last month: fixed in 20 days. The same month a year earlier: fixed in 3.
+    rows += [row(1000 + i, to_ms("2026-11-08T09:00:00", NY), to_ms("2026-11-08T09:00:00", NY) + (18 + i % 5) * day) for i in range(40)]
+    rows += [row(2000 + i, to_ms("2025-11-10T09:00:00", NY), to_ms("2025-11-10T09:00:00", NY) + (2 + i % 3) * day) for i in range(40)]
+    rows += [row(3000, to_ms("2025-11-01T01:00:00", NY), to_ms("2025-11-04T01:00:00", NY))]   # we held that month from its first day
+    store.upsert(con, rows)
+    return cfg, con, now
+
+
+def test_the_backlog_is_reported_with_its_age():
+    cfg, con, now = backlog_city()
+    st = next(s for s in metrics.build(cfg, con, as_of_ms=now)["services"] if s["slug"] == "pothole")["city"]
+    assert st["open"] == 30 and st["open_30"] == 20 and st["open_90"] == 8
+
+
+def test_slower_than_a_year_ago_is_said_only_when_the_gap_is_clear():
+    cfg, con, now = backlog_city()
+    svc = next(s for s in metrics.build(cfg, con, as_of_ms=now)["services"] if s["slug"] == "pothole")
+    assert svc["year_on_year"] == {"month": "2026-11", "now_days": 20.0, "then_days": 3.0, "change": "slower"}, svc["year_on_year"]
+    con.execute("DELETE FROM requests WHERE created_ms < ?", (to_ms("2025-11-20T00:00:00", NY),))
+    assert next(s for s in metrics.build(cfg, con, as_of_ms=now)["services"] if s["slug"] == "pothole")["year_on_year"] is None
+
+
+def test_departments_are_summarized_only_when_there_is_more_than_one():
+    reqs = [metrics.Req("pothole", "A", 0, None, metrics.DAY_MS * (1 + i % 3), "closed", "fixed", "Streets") for i in range(40)]
+    assert metrics.by_agency(reqs, 10 * metrics.DAY_MS) == []
+    reqs += [metrics.Req("rats", "A", 0, None, 5 * metrics.DAY_MS, "closed", "fixed", "Health") for _ in range(31)]
+    reqs += [metrics.Req("rats", "A", 0, None, 5 * metrics.DAY_MS, "closed", "fixed", "Tiny") for _ in range(3)]
+    rows = metrics.by_agency(reqs, 10 * metrics.DAY_MS)
+    assert [(r["name"], r["n"], r["services"]) for r in rows] == [("Streets", 40, 1), ("Health", 31, 1)] and "done_by" not in rows[0]

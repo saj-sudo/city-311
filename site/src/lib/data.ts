@@ -9,21 +9,23 @@ export interface Stat {
   promised_days?: number | null; due_judged?: number; due_met?: number;
   on_time?: number | null; on_time_lo?: number | null; on_time_hi?: number | null;
   closed?: number; fixed?: number; no_action?: number; unspecified?: number;
-  transferred?: number; open?: number; open_past_due?: number;
+  transferred?: number; open?: number; open_past_due?: number; open_30?: number; open_90?: number;
   /** [day, share closed by that day], citywide figures only. */
   done_by?: [number, number][];
 }
-export interface Service { slug: string; label: string; label_es: string; types: string[]; what?: string; what_es?: string; funding?: string; city: Stat; trend: { month: string; n: number; median_days: number | null; on_time: number | null }[]; }
+export interface Service { slug: string; label: string; label_es: string; types: string[]; what?: string; what_es?: string; funding?: string; year_on_year?: { month: string; now_days: number; then_days: number; change: "slower" | "faster" | "same" } | null; city: Stat; trend: { month: string; n: number; median_days: number | null; on_time: number | null }[]; }
 export interface Area { slug: string; name: string; requests: number; services: Record<string, Stat>; people?: Record<string, number | null>; }
-export interface Meta { city: string; name: string; area_kind: AreaKind; timezone: string; state?: string; stale_after_days?: number; has_deadlines?: boolean; day_precision?: boolean; report?: Report | null; newest_request: string; as_of: string; window_days: number; min_n: number; rows_total: number; rows_in_window: number; rows_covered: number; rows_without_area: number; records_outcomes: boolean; source: { name: string; url: string }; unmapped_outcomes: Record<string, number>; last_run: null | { ran_at: string; rows_read: number; rows_rejected: number }; }
+export interface Meta { city: string; name: string; area_kind: AreaKind; timezone: string; state?: string; stale_after_days?: number; has_deadlines?: boolean; day_precision?: boolean; report?: Report | null; notes?: Notes | null; newest_request: string; as_of: string; window_days: number; min_n: number; rows_total: number; rows_in_window: number; rows_covered: number; rows_without_area: number; records_outcomes: boolean; source: { name: string; url: string }; unmapped_outcomes: Record<string, number>; last_run: null | { ran_at: string; rows_read: number; rows_rejected: number }; }
 export interface EquityGroup extends Stat { per_1000: number }
 export interface Equity { areas_used: number; measures: Record<string, { cuts: { areas: number; share_lo: number; share_hi: number; residents: number }[]; services: Record<string, { groups: EquityGroup[]; high_vs_low: "slower" | "faster" | "same" | null }> }>; }
 export interface Shapes { width: number; height: number; paths: Record<string, string>; names?: Record<string, string>; proj?: { min_lon: number; max_lat: number; kx: number; ky: number } }
+export interface Notes { city?: string; city_es?: string; services?: Record<string, { en: string; es: string }> }
+export interface Agency extends Stat { name: string; services: number }
 export type AreaKind = "neighborhood" | "ward" | "council_district";
 export interface Report { phone?: string; phone_outside?: string; url?: string; checked?: string }
 export interface Grant { title: string; agency: string | null; status: "open" | "forecasted"; closes: string | null; kind: string | null; url: string; atlas_url: string | null }
 export interface Funding { state: string; atlas_generated: string; read_at: string; source: { name: string; url: string; license: string }; by_category: Record<string, Grant[]> }
-export interface City { meta: Meta & { people_source?: { name: string; url: string } }; services: Service[]; areas: Area[]; equity: Equity | null; shapes: Shapes | null; funding: Funding | null; }
+export interface City { meta: Meta & { people_source?: { name: string; url: string } }; services: Service[]; areas: Area[]; equity: Equity | null; shapes: Shapes | null; funding: Funding | null; agencies: Agency[] | null; }
 
 const DATA = path.resolve("data");
 const read = (p: string) => JSON.parse(fs.readFileSync(p, "utf8"));
@@ -37,11 +39,13 @@ export function city(id: string): City {
     const dir = path.join(DATA, id);
     const opt = (f: string) => (fs.existsSync(path.join(dir, f)) ? read(path.join(dir, f)) : null);
     cache.set(id, { meta: read(path.join(dir, "meta.json")), services: read(path.join(dir, "services.json")), // "District 2" before "District 10": names are sorted the way a person reads them.
-      areas: (read(path.join(dir, "areas.json")) as Area[]).sort((a, b) => a.name.localeCompare(b.name, "en", { numeric: true })), equity: opt("equity.json"), shapes: opt("shapes.json"), funding: opt("funding.json") });
+      areas: (read(path.join(dir, "areas.json")) as Area[]).sort((a, b) => a.name.localeCompare(b.name, "en", { numeric: true })), equity: opt("equity.json"), shapes: opt("shapes.json"), funding: opt("funding.json"), agencies: opt("agencies.json") });
   }
   return cache.get(id)!;
 }
 export const cities = () => cityIds().map(city);
+/** The caveat a city file attaches to one service, if any. */
+export const noteFor = (meta: Meta, slug: string, lang: Lang) => meta.notes?.services?.[slug]?.[lang] ?? null;
 export const label = (s: Service, lang: Lang) => (lang === "es" ? s.label_es : s.label);
 export const href = (lang: Lang, p: string) => (lang === "es" ? "/es" : "") + p;
 
@@ -125,6 +129,15 @@ const T = {
     funding_open: "Open", funding_forecast: "Expected", funding_closes: (d: string) => `closes ${d}`, funding_rolling: "no closing date listed",
     where_heading: "Where this is", print: "Print this page",
     last_year: "Last 12 months",
+    backlog: (n: string, mid: string, old: string) => `Of the ${n} still open: ${mid} have waited more than 30 days, ${old} of those more than 90.`,
+    backlog_key: ["Under 30 days", "30 to 90 days", "Over 90 days"],
+    yoy_slower: (m: string, a: string, b: string) => `Slower than a year ago: requests filed in ${m} typically took ${a}, against ${b} the year before.`,
+    yoy_faster: (m: string, a: string, b: string) => `Faster than a year ago: requests filed in ${m} typically took ${a}, against ${b} the year before.`,
+    yoy_same: (m: string) => `About the same as a year ago, for requests filed in ${m}.`,
+    dept_heading: "By department", department: "Department",
+    dept_lede: "Each department's figures cover every service on this page that it handles, so a department with slow kinds of work will look slower. Compare a department with its own deadline, not with another department.",
+    expect: (d: string) => `Expect about ${d} here.`, expect_slow: (d: string) => `One in ten takes longer than ${d}.`,
+    note_label: "Read this figure with care.",
     dups: (n: string) => `${n} duplicate reports set aside.`,
     xfer: (n: string) => `${n} handed to another system, where we lose sight of them.`,
     strip_alt: "Days from report to close",
@@ -178,6 +191,15 @@ const T = {
     funding_open: "Abierto", funding_forecast: "Previsto", funding_closes: (d: string) => `cierra el ${d}`, funding_rolling: "sin fecha de cierre publicada",
     where_heading: "Dónde queda", print: "Imprimir esta página",
     last_year: "Últimos 12 meses",
+    backlog: (n: string, mid: string, old: string) => `De las ${n} que siguen abiertas: ${mid} llevan más de 30 días esperando, y ${old} de ellas más de 90.`,
+    backlog_key: ["Menos de 30 días", "De 30 a 90 días", "Más de 90 días"],
+    yoy_slower: (m: string, a: string, b: string) => `Más lento que hace un año: las solicitudes de ${m} tardaron normalmente ${a}, frente a ${b} el año anterior.`,
+    yoy_faster: (m: string, a: string, b: string) => `Más rápido que hace un año: las solicitudes de ${m} tardaron normalmente ${a}, frente a ${b} el año anterior.`,
+    yoy_same: (m: string) => `Más o menos igual que hace un año, para las solicitudes de ${m}.`,
+    dept_heading: "Por departamento", department: "Departamento",
+    dept_lede: "Las cifras de cada departamento abarcan todos los servicios de esta página que atiende, así que uno con trabajos lentos parecerá más lento. Compare cada departamento con su propio plazo, no con otro departamento.",
+    expect: (d: string) => `Calcule unos ${d} aquí.`, expect_slow: (d: string) => `Una de cada diez tarda más de ${d}.`,
+    note_label: "Lea esta cifra con cuidado.",
     dups: (n: string) => `${n} reportes duplicados apartados.`,
     xfer: (n: string) => `${n} pasaron a otro sistema, donde les perdemos el rastro.`,
     strip_alt: "Días desde el reporte hasta el cierre",

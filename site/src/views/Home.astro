@@ -9,7 +9,8 @@ const all = cities();
 const s = t(lang);
 // Three findings per city, recomputed from the data on every build.
 function findings(c: (typeof all)[number]) {
-  const big = c.services.filter((s) => !s.city.suppressed && s.city.n >= 500);
+  // A figure that carries a caution on its own page is never used as a headline here.
+  const big = c.services.filter((s) => !s.city.suppressed && s.city.n >= 500 && !c.meta.notes?.services?.[s.slug]);
   const out: { text: string; to: string }[] = [];
   const late = big.filter((s) => s.city.on_time != null).sort((a, b) => a.city.on_time! - b.city.on_time!)[0];
   if (late) out.push({ to: late.slug, text: es

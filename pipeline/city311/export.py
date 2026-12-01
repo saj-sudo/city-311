@@ -26,7 +26,7 @@ def write_city(result: dict, data_dir: Path, public_dir: Path) -> list[Path]:
     out_dir = data_dir / city
     out_dir.mkdir(parents=True, exist_ok=True)
     written = []
-    for name in ("meta", "services", "areas", "equity", "shapes", "funding"):
+    for name in ("meta", "services", "areas", "equity", "shapes", "agencies", "funding"):
         path = out_dir / f"{name}.json"
         if name == "funding" and "funding" not in result:
             continue  # not read this run: keep whatever was published last

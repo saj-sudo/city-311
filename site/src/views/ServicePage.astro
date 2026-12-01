@@ -6,7 +6,7 @@ import TrendChart from "../components/TrendChart.astro";
 import OfTen from "../components/OfTen.astro";
 import Grants from "../components/Grants.astro";
 import HowToReport from "../components/HowToReport.astro";
-import { city, t, href, label, days, pct, num, areaWord, type Lang } from "../lib/data";
+import { city, t, href, label, days, pct, num, areaWord, noteFor, type Lang } from "../lib/data";
 interface Props { lang: Lang; id: string; service: string }
 const { lang, id, service } = Astro.props;
 const es = lang === "es";
@@ -21,6 +21,9 @@ const scale = Math.max(...rows.map((r) => r.st.median_days ?? 0), 1);
 const months = svc.trend.filter((m) => m.n >= c.meta.min_n && m.median_days != null);
 const tmax = Math.max(...months.map((m) => m.median_days!), 1);
 const barWidth = (value: number, top: number) => `width:${(value / top) * 100}%`;
+const y = svc.year_on_year;
+const yMonth = y ? new Intl.DateTimeFormat(es ? "es-US" : "en-US", { month: "long", timeZone: "UTC" }).format(new Date(y.month + "-15")) : "";
+const yoy = !y ? null : y.change === "same" ? s.yoy_same(yMonth) : (y.change === "slower" ? s.yoy_slower : s.yoy_faster)(yMonth, days(y.now_days, lang), days(y.then_days, lang));
 const monthName = (m: string) => new Intl.DateTimeFormat(es ? "es-US" : "en-US", { month: "short", year: "2-digit", timeZone: "UTC" }).format(new Date(m + "-15"));
 ---
 <Base lang={lang} path={`/${id}/service/${service}/`} city={id} title={`${name}, ${c.meta.name}`}
@@ -30,7 +33,7 @@ const monthName = (m: string) => new Intl.DateTimeFormat(es ? "es-US" : "en-US",
     <h1>{name}</h1>
     {(es ? svc.what_es : svc.what) && <p class="lede">{es ? svc.what_es : svc.what}</p>}
   </div>
-  <Answer st={svc.city} lang={lang} meta={c.meta} id="citywide" heading={s.citywide} />
+  <Answer st={svc.city} lang={lang} meta={c.meta} id="citywide" heading={s.citywide} note={noteFor(c.meta, service, lang)} yoy={yoy} />
   {!svc.city.suppressed && <div style="margin-top:3.5rem"><OfTen st={svc.city} lang={lang} /></div>}
 
   {months.length > 2 && (
@@ -74,5 +77,5 @@ const monthName = (m: string) => new Intl.DateTimeFormat(es ? "es-US" : "en-US",
     <p class="small muted">{es ? "El registro de la ciudad agrupa estos tipos: " : "City request types counted here: "}{svc.types.join("; ")}.</p>
   </section>
   <Grants c={c} svc={svc} lang={lang} />
-  <div style="margin-top:3.5rem"><HowToReport meta={c.meta} lang={lang} /></div>
+  <div style="margin-top:3.5rem"><HowToReport meta={c.meta} lang={lang} st={svc.city} /></div>
 </Base>
