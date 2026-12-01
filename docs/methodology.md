@@ -31,6 +31,8 @@
 
 **By department.** Each responsible department's requests across every covered service, summarized like any other group. Departments do different work, so this compares a department with its own deadline, not with another department. Shown when a city names at least two departments with 30 or more requests.
 
+**The report card.** One page per area with its eight busiest services. "Slower" or "faster" than the city is said only when the area's and the city's 95% intervals do not overlap and the gap is at least a day and a fifth of the citywide wait. Up to three figures are singled out by rule: the deadline missed most (below 80% kept), or the slowest service where there are no deadlines; the largest backlog over 90 days (at least 10); and the clearest "slower than the city". A figure that carries a caution is never singled out.
+
 **Cautions.** Where a figure cannot be read at face value, the city file carries a note that is printed beside it, and that figure is kept off the home page.
 
 **Set aside.** Duplicates (counted, not timed). Information calls and city-initiated work (not covered). Rows with no id, no created date, or a close date before the created date (rejected and counted in `meta.json`).

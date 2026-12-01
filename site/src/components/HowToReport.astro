@@ -2,21 +2,22 @@
 // How to report a problem to this city: its own phone line and web portal, checked by hand.
 import { t, longDate, days, type Lang, type Meta, type Stat } from "../lib/data";
 // With `st`, the box also says what to expect after reporting: the wait a resident should plan for.
-interface Props { meta: Meta; lang: Lang; level?: "h2" | "h3"; st?: Stat }
-const { meta, lang, level = "h2", st } = Astro.props;
+// `print` keeps the box when the page is printed (the report card wants it on paper).
+interface Props { meta: Meta; lang: Lang; level?: "h2" | "h3"; st?: Stat; print?: boolean }
+const { meta, lang, level = "h2", st, print = false } = Astro.props;
 const s = t(lang);
 const r = meta.report;
 const H = level;
 ---
 {r && (r.phone || r.url) && (
-  <aside class="report stack no-print" style="--space:0.5rem">
+  <aside class:list={["report", "stack", { "no-print": !print }]} style="--space:0.5rem">
     <H>{s.report_heading}</H>
     {st && !st.suppressed && st.median_days != null && <p><b>{s.expect(days(st.median_days, lang))}</b>{st.p90_days != null && <> {s.expect_slow(days(st.p90_days, lang))}</>}</p>}
     <p>
       {r.phone && <>{s.report_call}{" "}<a href={`tel:${r.phone}`}><b>{r.phone}</b></a></>}
       {r.phone_outside && <>{" "}{s.report_or}{" "}<a href={`tel:${r.phone_outside.replace(/[^0-9]/g, "")}`}>{r.phone_outside}</a></>}{r.phone && "."}
     </p>
-    {r.url && <p><a href={r.url} rel="noopener">{s.report_online}</a>.</p>}
+    {r.url && <p><a href={r.url} rel="noopener">{s.report_online}</a>{print ? <span class="print-only-inline">: {r.url.replace(/^https?:\/\//, "").replace(/\/$/, "")}</span> : "."}</p>}
     {r.checked && <p class="small muted">{s.report_checked(longDate(r.checked + "T12:00:00Z", lang, "UTC"))}</p>}
   </aside>
 )}

@@ -14,7 +14,7 @@ for (const id of fs.readdirSync(DATA).sort()) {
   if (!fs.existsSync(new URL(`${id}/meta.json`, DATA))) continue;
   const load = (f) => JSON.parse(fs.readFileSync(new URL(`${id}/${f}`, DATA), "utf8"));
   const areas = load("areas.json").sort((a, b) => b.requests - a.requests), services = load("services.json").filter((s) => !s.city.suppressed);
-  PAGES.push(`/${id}/`, `/${id}/${areas[0].slug}/`, `/${id}/service/${services[0].slug}/`, `/es/${id}/${areas[0].slug}/`);
+  PAGES.push(`/${id}/`, `/${id}/${areas[0].slug}/`, `/${id}/${areas[0].slug}/card/`, `/${id}/service/${services[0].slug}/`, `/es/${id}/${areas[0].slug}/`);
   if (fs.existsSync(new URL(`${id}/equity.json`, DATA))) PAGES.push(`/${id}/equity/`);
 }
 const WIDTHS = [360, 768, 1280];

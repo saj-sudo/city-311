@@ -48,6 +48,7 @@ uv run python scripts/probe_city.py arcgis <layer URL> [same options]   # CKAN p
 cd site && npm ci && npm run check && npm run build && npx astro preview
 node scripts/a11y.mjs                # axe, sideways scroll, no off-origin request; all cities
 node scripts/find-area.mjs           # name, location and address lookup, geocoder stubbed
+node --test scripts/card.test.mjs    # the report card's picks and comparisons
 ```
 
 In the Claude Code cloud container the project's Playwright has no browser of its own: set
@@ -73,4 +74,5 @@ In the Claude Code cloud container the project's Playwright has no browser of it
   `funding.py` reads Funding Atlas. `export.py` writes the site's JSON and CSV.
 - `site/src/lib/data.ts` reads the JSON at build time and holds every string. Views are in
   `site/src/views/`, graphics in `site/src/components/`, shared scales in `site/src/lib/scale.ts`.
+  `site/src/lib/card.ts` holds the report card's judgments (what to single out, slower or faster than the city).
 - Each city has its own working database, `data/<city>.sqlite`. None is ever committed or uploaded.

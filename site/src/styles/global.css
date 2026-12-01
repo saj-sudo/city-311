@@ -321,3 +321,34 @@ main { padding-block: clamp(1.5rem, 1rem + 3vw, 3.5rem) 4rem; }
 .backlog-key { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; }
 .backlog-key i { display: inline-block; width: 0.9em; height: 0.9em; margin-right: 0.35em; vertical-align: -0.08em; }
 .rows th.dept { color: var(--ink); font-weight: 700; font-size: var(--step-0); border-bottom: 1px solid var(--line); text-transform: none; }
+
+/* The report card: one sheet of paper. */
+.card { max-width: 52rem; }
+.card-kicker { font-weight: 700; font-size: var(--step-0); }
+.card-raise { margin: 0; padding-left: 1.3rem; display: grid; gap: 0.35rem; max-width: var(--measure); font-size: var(--step-1); line-height: 1.35; }
+.card-table td, .card-table th { vertical-align: top; }
+.card-table .tag { font-size: 0.8rem; white-space: nowrap; }
+@page { size: letter; margin: 12mm; }
+@media print {
+  .card { max-width: none; }
+  .card h1 { font-size: 24pt; } .card h2 { font-size: 12pt; margin: 0; }
+  .card-raise { font-size: 10.5pt; } .card .rows { font-size: 8.5pt; }
+  .card .rows th, .card .rows td { padding: 3pt 6pt 3pt 0; }
+  .card .report { border: 1pt solid #000; padding: 6pt 9pt; background: none; break-inside: avoid; }
+  .card .report b { font-size: 11pt; }
+  .card .tag { border-width: 0.75pt; padding: 0 3pt; }
+  .card .scroll-x { overflow: visible; }
+  .site-head, .site-foot { display: none !important; }
+}
+.print-only-inline { display: none; }
+@media print {
+  .print-only-inline { display: inline; }
+  .card { --space: 0.55rem !important; }
+  .card .rows th, .card .rows td { padding: 2pt 6pt 2pt 0; line-height: 1.25; }
+  .card .rows th.dept { font-size: 9.5pt; }
+  .card .small { font-size: 8pt; }
+  .card .report { padding: 4pt 8pt; } .card .report > * + * { margin-top: 2pt; }
+  main { padding-block: 0 !important; }
+}
+/* On a phone the card keeps the columns a person needs first; the full table is on paper and on wide screens. */
+@media screen and (max-width: 40rem) { .card-table .wide-only { display: none; } .card-table th, .card-table td { padding-right: 0.4rem; } .card-table th.dept { font-size: var(--step--1); } }

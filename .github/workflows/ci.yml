@@ -28,6 +28,8 @@ jobs:
       - run: npm ci
       - name: Types and templates
         run: npm run check
+      - name: Report card judgments
+        run: node --test scripts/card.test.mjs
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - name: Accessibility and layout checks (phone, tablet, laptop; light and dark)

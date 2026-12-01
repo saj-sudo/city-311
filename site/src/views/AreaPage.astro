@@ -28,7 +28,7 @@ const thin = present.filter((x) => a.services[x.slug].suppressed);
         <ul class="linklist">{shown.map((x) => <li><a href={`#${x.slug}`}>{label(x, lang)}</a></li>)}</ul>
       </details>
     )}
-    <p class="no-print"><button type="button" class="btn quiet" onclick="window.print()">{s.print}</button></p>
+    {shown.length > 0 && <p class="no-print"><a class="btn quiet" href={href(lang, `/${id}/${area}/card/`)}>{es ? "Informe de una hoja para imprimir" : "One-page report card to print"}</a></p>}
   </div>
   {c.shapes?.paths[a.slug] && <Locator c={c} slug={a.slug} name={a.name} lang={lang} />}
   </div>

@@ -1,0 +1,102 @@
+---
+// A one-sheet report card for one neighborhood, ward or district: made to be printed and
+// carried into a community meeting. Everything on it is already on the area's own page;
+// this page chooses what matters most and fits it on one side of paper.
+import Base from "../layouts/Base.astro";
+import HowToReport from "../components/HowToReport.astro";
+import { city, t, href, label, days, pct, num, longDate, noteFor, type Lang } from "../lib/data";
+import { cardRows, picks } from "../lib/card";
+interface Props { lang: Lang; id: string; area: string }
+const { lang, id, area } = Astro.props;
+const es = lang === "es";
+const c = city(id), s = t(lang);
+const a = c.areas.find((x) => x.slug === area)!;
+const due = c.meta.has_deadlines !== false;
+const rows = cardRows(c, a);
+const raise = picks(rows, due);
+const name = (r: (typeof rows)[number]) => label(r.svc, lang);
+const W = es
+  ? { title: "Informe de servicios 311", raise: "Para plantear en una reunión", none: "Ninguna cifra de esta zona destaca lo suficiente como para señalarla aquí.",
+      wait: "Espera típica", slow: "Una de cada diez tarda más de", kept: "Cumplió el plazo", open: "Siguen abiertas", old: "más de 90 días", vs: "Frente a la ciudad",
+      slower: "Más lento", faster: "Más rápido", same: "Parecido", cautions: "Lea estas cifras con cuidado", print: "Imprimir este informe",
+      back: "Ver todos los servicios de esta zona", method: "Cómo se calcula", most: "la mayoría sigue abierta" }
+  : { title: "311 report card", raise: "Worth raising at a meeting", none: "No figure for this area stands out enough to single out here.",
+      wait: "Typical wait", slow: "One in ten takes longer than", kept: "Deadline kept", open: "Still open", old: "over 90 days", vs: "Against the city",
+      slower: "Slower", faster: "Faster", same: "About the same", cautions: "Read these figures with care", print: "Print this report card",
+      back: "See every service for this area", method: "How this is worked out", most: "most still open" };
+const wait = (d: number | null | undefined) => (d != null ? days(d, lang) : W.most);
+const sentence = (p: (typeof raise)[number]) => {
+  const st = p.row.st, n = name(p.row);
+  if (p.kind === "deadline") return es
+    ? `${n}: la ciudad cumplió su propio plazo en ${pct(st.on_time!)} de los casos aquí. La espera típica es de ${wait(st.median_days)}.`
+    : `${n}: the city met its own deadline ${pct(st.on_time!)} of the time here. The typical wait is ${wait(st.median_days)}.`;
+  if (p.kind === "slowest") return es
+    ? `${n}: la espera típica aquí es de ${wait(st.median_days)}, la más larga de los servicios de este informe.`
+    : `${n}: the typical wait here is ${wait(st.median_days)}, the longest of the services on this card.`;
+  if (p.kind === "backlog") return es
+    ? `${n}: ${num(st.open_90!, lang)} solicitudes llevan abiertas más de 90 días.`
+    : `${n}: ${num(st.open_90!, lang)} requests have been open for more than 90 days.`;
+  return es
+    ? `${n}: más lento aquí que en el conjunto de la ciudad (${wait(st.median_days)} frente a ${wait(p.row.city.median_days)}).`
+    : `${n}: slower here than in the city as a whole (${wait(st.median_days)} against ${wait(p.row.city.median_days)}).`;
+};
+// What "closed" meant, for the busiest service that carries no caution, where the city records it.
+const top = rows.find((r) => !r.noted && (r.st.closed ?? 0) >= c.meta.min_n);
+const noAction = c.meta.records_outcomes && top ? (top.st.no_action ?? 0) / top.st.closed! : null;
+const noted = rows.filter((r) => r.noted);
+---
+<Base lang={lang} path={`/${id}/${area}/card/`} city={id} title={`${a.name}: ${W.title}`}
+  description={es ? `Una hoja para imprimir con las cifras del 311 de ${a.name}, ${c.meta.name}.` : `A one-page printable summary of 311 figures for ${a.name}, ${c.meta.name}.`}>
+  <article class="card stack" style="--space:1.1rem">
+    <p class="crumbs no-print"><a href={href(lang, `/${id}/`)}>{c.meta.name}</a> / <a href={href(lang, `/${id}/${area}/`)}>{a.name}</a></p>
+    <header class="stack" style="--space:0.35rem">
+      <p class="card-kicker">{W.title}, {c.meta.name}</p>
+      <h1>{a.name}</h1>
+      <p class="muted">{es
+        ? `${num(a.requests, lang)} solicitudes presentadas en los 12 meses hasta el ${longDate(c.meta.as_of, lang, c.meta.timezone)}. Fuente: ${c.meta.source.name}.`
+        : `${num(a.requests, lang)} requests filed in the 12 months to ${longDate(c.meta.as_of, lang, c.meta.timezone)}. Source: ${c.meta.source.name}.`}</p>
+    </header>
+    <p class="no-print"><button type="button" class="btn" onclick="window.print()">{W.print}</button></p>
+
+    <section class="stack" style="--space:0.4rem">
+      <h2>{W.raise}</h2>
+      {raise.length > 0 ? <ol class="card-raise">{raise.map((p) => <li>{sentence(p)}</li>)}</ol> : <p>{W.none}</p>}
+      {noAction != null && noAction >= 0.1 && <p>{es
+        ? `${name(top!)}: ${pct(noAction)} de las solicitudes cerradas aquí se cerraron sin hacer el trabajo, según el registro de la ciudad.`
+        : `${name(top!)}: ${pct(noAction)} of closed requests here were closed without the work being done, by the city's own record.`}</p>}
+    </section>
+
+    <div class="scroll-x">
+      <table class="rows card-table">
+        <thead><tr>
+          <th scope="col">{s.service}</th><th scope="col" class="num">{W.wait}</th><th scope="col" class="num wide-only">{W.slow}</th>
+          {due && <th scope="col" class="num">{W.kept}</th>}
+          <th scope="col" class="num">{W.open}</th><th scope="col">{W.vs}</th>
+        </tr></thead>
+        <tbody>{rows.map((r) => (
+          <tr>
+            <th scope="row" class="dept">{name(r)}{r.noted && <sup aria-hidden="true">*</sup>}<br /><span class="muted small">{num(r.st.n, lang)} {s.requests.toLowerCase()}</span></th>
+            <td class="num">{wait(r.st.median_days)}</td>
+            <td class="num wide-only">{r.st.p90_days != null ? days(r.st.p90_days, lang) : "—"}</td>
+            {due && <td class="num">{r.st.on_time != null ? pct(r.st.on_time) : "—"}</td>}
+            <td class="num">{num(r.st.open ?? 0, lang)}{(r.st.open_90 ?? 0) > 0 && <><br /><span class="muted small">{num(r.st.open_90!, lang)} {W.old}</span></>}</td>
+            <td>{r.versus === "slower" || r.versus === "faster" ? <span class:list={["tag", r.versus === "slower" ? "missed" : "kept"]}>{W[r.versus]}</span> : r.versus === "same" ? W.same : "—"}<br /><span class="muted small">{es ? "ciudad: " : "city: "}{wait(r.city.median_days)}</span></td>
+          </tr>
+        ))}</tbody>
+      </table>
+    </div>
+
+    {noted.length > 0 && (
+      <section class="stack small" style="--space:0.3rem">
+        <p><strong>* {W.cautions}</strong></p>
+        {noted.map((r) => <p><strong>{name(r)}.</strong> {noteFor(c.meta, r.svc.slug, lang)}</p>)}
+      </section>
+    )}
+
+    <HowToReport meta={c.meta} lang={lang} level="h2" print />
+    <p class="small muted">{es
+      ? "La espera típica cuenta también las solicitudes que siguen abiertas. «Frente a la ciudad» solo dice más lento o más rápido cuando la diferencia es clara; debajo aparece la espera típica de toda la ciudad. Los servicios con menos de 30 solicitudes en un año no aparecen. Un proyecto independiente, no un documento oficial."
+      : "The typical wait counts requests that are still open. “Against the city” says slower or faster only when the difference is clear; the citywide typical wait is printed beneath. Services with fewer than 30 requests in a year are left out. An independent project, not an official record."}
+      {" "}<span class="no-print"><a href={href(lang, `/${id}/${area}/`)}>{W.back}</a>. <a href={href(lang, "/method/")}>{W.method}</a>.</span></p>
+  </article>
+</Base>
