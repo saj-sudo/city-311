@@ -11,7 +11,7 @@ Rules that keep the numbers honest:
   * Duplicates are set aside and counted separately. They are not a second fix.
   * A transfer to another system ends our view of the request without a fix, so
     it counts as "still waiting when last seen", not as closed.
-  * A request still open after its due date counts as a missed date.
+  * Only requests whose due date has passed are judged. Still open after it counts as missed.
   * Any group with fewer than MIN_N requests is reported as "not enough to say".
 """
 from __future__ import annotations
@@ -74,7 +74,7 @@ def load_requests(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int) -> tu
         if state is None:
             unknown_status[r["status"] or "(blank)"] += 1
             continue
-        outcome = "unspecified"
+        outcome = cfg.status_outcome.get(r["status"] or "", "unspecified")
         if state == "closed":
             closed_total += 1
             if r["outcome"]:
@@ -125,7 +125,9 @@ def summarize(reqs: list[Req], as_of_ms: int) -> dict:
     lo, hi = quantile_interval(curve, 0.5)
     p90 = quantile(curve, 0.9)
 
-    # Kept its date: only requests whose due date has passed, or that have closed, can be judged.
+    # Kept its date: judge only requests whose due date has already passed, closed or not.
+    # Judging every closed request instead would flatter long deadlines: with a one-year
+    # deadline, the only requests closed so far are the quick ones, and all of them "met" it.
     judged = met = 0
     promised = []
     for r in real:
@@ -133,11 +135,9 @@ def summarize(reqs: list[Req], as_of_ms: int) -> dict:
             continue
         if r.due_ms > r.created_ms:
             promised.append((r.due_ms - r.created_ms) / DAY_MS)
-        if r.state == "closed":
+        if r.due_ms <= as_of_ms:
             judged += 1
-            met += r.closed_ms <= r.due_ms
-        elif r.due_ms < as_of_ms:
-            judged += 1
+            met += r.state == "closed" and r.closed_ms <= r.due_ms
     closed = [r for r in real if r.state == "closed"]
     oc = Counter(r.outcome for r in closed)
     still_open = [r for r in real if r.state == "open"]
@@ -160,11 +160,69 @@ def summarize(reqs: list[Req], as_of_ms: int) -> dict:
     return out
 
 
+# Each measure is a share of an area's residents or households.
+MEASURES = {
+    "black": ("black", "residents"),
+    "hispanic": ("hispanic", "residents"),
+    "renters": ("renter_households", "households"),
+}
+MIN_RESIDENTS = 200   # areas smaller than this (parks, industrial land) are left out of the comparison
+MIN_GAP_DAYS = 1.0    # a difference under a day is not called a difference
+MIN_GAP_SHARE = 0.2   # nor is one under a fifth of the wait
+MIN_AREAS = 30        # a service needs this many usable areas before we split it three ways
+
+
+def equity(cfg: CityConfig, by_cell: dict, people: dict[str, dict], as_of_ms: int) -> dict | None:
+    """Compare thirds of the city, one service at a time.
+
+    Areas are ranked by a measure (say, share of residents who are Black) and cut into
+    three equal groups. All requests from each group are pooled and summarized exactly as
+    everywhere else. Only the same service is ever compared with itself: mixing services
+    would mostly measure what different neighborhoods ask for.
+    """
+    if not people:
+        return None
+    out = {"measures": {}, "areas_used": 0}
+    for key, (top, bottom) in MEASURES.items():
+        shares = {}
+        for area, c in people.items():
+            if (c.get("residents") or 0) >= MIN_RESIDENTS and c.get(bottom):
+                shares[area] = (c.get(top) or 0) / c[bottom]
+        ranked = sorted(shares, key=shares.get)
+        if len(ranked) < MIN_AREAS:
+            continue
+        third = len(ranked) // 3
+        groups = [ranked[:third], ranked[third:len(ranked) - third], ranked[len(ranked) - third:]]
+        out["areas_used"] = len(ranked)
+        cuts = [{"areas": len(g), "share_lo": round(shares[g[0]], 3), "share_hi": round(shares[g[-1]], 3),
+                 "residents": sum(people[a]["residents"] for a in g)} for g in groups]
+        services = {}
+        for s in cfg.services:
+            pooled = [[r for a in g for r in by_cell.get((s.slug, a), [])] for g in groups]
+            stats = [summarize(p, as_of_ms) for p in pooled]
+            if any(st["suppressed"] for st in stats):
+                continue
+            for st, cut in zip(stats, cuts):
+                st["per_1000"] = round(1000 * st["n"] / cut["residents"], 1)
+            lo, hi = stats[0], stats[2]
+            # "Differs" only when the two intervals do not overlap at all.
+            differs = None
+            if None not in (lo["median_lo"], lo["median_hi"], hi["median_lo"], hi["median_hi"]):
+                gap = hi["median_days"] - lo["median_days"]
+                # Big samples make tiny gaps "significant". Also require a gap a person would notice.
+                matters = abs(gap) >= MIN_GAP_DAYS and abs(gap) >= MIN_GAP_SHARE * max(lo["median_days"], 0.1)
+                separate = hi["median_lo"] > lo["median_hi"] or hi["median_hi"] < lo["median_lo"]
+                differs = ("slower" if gap > 0 else "faster") if (separate and matters) else "same"
+            services[s.slug] = {"groups": stats, "high_vs_low": differs}
+        out["measures"][key] = {"cuts": cuts, "services": services}
+    return out if out["measures"] else None
+
+
 def month_key(ms: int, tz: ZoneInfo) -> str:
     return datetime.fromtimestamp(ms / 1000, tz).strftime("%Y-%m")
 
 
-def build(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int | None = None) -> dict:
+def build(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int | None = None, people: dict | None = None, shapes: dict | None = None) -> dict:
     """Everything the site needs for one city."""
     tz = ZoneInfo(cfg.timezone)
     row = con.execute(
@@ -205,7 +263,10 @@ def build(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int | None = None)
     areas = []
     for name in area_names:
         cells = {s.slug: summarize(by_cell[(s.slug, name)], as_of_ms) for s in cfg.services if (s.slug, name) in by_cell}
-        areas.append({"slug": slugify(name), "name": name, "requests": sum(c["n"] for c in cells.values()), "services": cells})
+        area = {"slug": slugify(name), "name": name, "requests": sum(c["n"] for c in cells.values()), "services": cells}
+        if people and name in people:
+            area["people"] = people[name]
+        areas.append(area)
 
     last_run = con.execute(
         "SELECT ran_at, mode, rows_read, rows_rejected FROM runs WHERE city = ? ORDER BY ran_at DESC LIMIT 1", (cfg.id,)
@@ -218,5 +279,10 @@ def build(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int | None = None)
         "rows_total": rows_total, **coverage, "rows_without_area": no_area,
         "last_run": dict(last_run) if last_run else None,
         "source": {"name": cfg.source_name, "url": cfg.source_url},
+        # Some cities do not publish what happened when a request closed. The site says so.
+        "records_outcomes": "outcome" in cfg.fields,
     }
-    return {"meta": meta, "services": services, "areas": areas}
+    if cfg.people:
+        meta["people_source"] = {"name": cfg.people["name"], "url": cfg.people["url"]}
+    return {"meta": meta, "services": services, "areas": areas,
+            "equity": equity(cfg, by_cell, people or {}, as_of_ms), "shapes": shapes}

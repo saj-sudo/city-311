@@ -1,0 +1,6 @@
+---
+import CityPage from "../../views/CityPage.astro";
+import { cityIds } from "../../lib/data";
+export const getStaticPaths = () => cityIds().map((city) => ({ params: { city } }));
+---
+<CityPage lang="en" id={Astro.params.city!} />

@@ -1,0 +1,198 @@
+/* city-311 design tokens.
+   The palette comes from the street: concrete, asphalt, sign green, lane-marking
+   yellow, and the pink that surveyors spray on pavement. Type is Overpass, drawn
+   from the lettering on US road signs. */
+:root {
+  --paper: #edf0ee;
+  --surface: #f8faf9;
+  --ink: #10202b;
+  --muted: #4d5b66;
+  --line: #c6cfce;
+  --kept: #0a6847;       /* met the date */
+  --kept-soft: #d3e9df;
+  --missed: #b3144f;     /* missed the date */
+  --missed-soft: #f6d9e4;
+  --unknown: #55616b;    /* the record does not say */
+  --unknown-soft: #dde2e3;
+  --link: #1447b8;
+  --road: #1b2227;       /* the wait strip is asphalt in both themes */
+  --road-mark: #f8faf9;
+  --paint: #f2c200;      /* the city's own date */
+  --focus: #1447b8;
+  --step--1: 0.875rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.3125rem;
+  --step-2: 1.75rem;
+  --step-3: clamp(2.1rem, 1.4rem + 3.2vw, 3.6rem);
+  --measure: 62ch;
+  --gutter: clamp(1rem, 0.5rem + 2.5vw, 2.5rem);
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --paper: #14181b; --surface: #1d2327; --ink: #eef2f0; --muted: #a9b4ba; --line: #3a444c;
+  --kept: #55cfa1; --kept-soft: #173a30; --missed: #ff86b0; --missed-soft: #4a1c30;
+  --unknown: #a3adb4; --unknown-soft: #2b3339; --link: #9dbcff; --road: #0b0e10;
+  --road-mark: #eef2f0; --paint: #ffd21f; --focus: #9dbcff;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #14181b; --surface: #1d2327; --ink: #eef2f0; --muted: #a9b4ba; --line: #3a444c;
+    --kept: #55cfa1; --kept-soft: #173a30; --missed: #ff86b0; --missed-soft: #4a1c30;
+    --unknown: #a3adb4; --unknown-soft: #2b3339; --link: #9dbcff; --road: #0b0e10;
+    --road-mark: #eef2f0; --paint: #ffd21f; --focus: #9dbcff;
+    color-scheme: dark;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: "Overpass Variable", "Overpass", system-ui, sans-serif;
+  font-size: var(--step-0); line-height: 1.5; font-variant-numeric: tabular-nums;
+}
+h1, h2, h3 { line-height: 1.08; letter-spacing: -0.015em; margin: 0; text-wrap: balance; }
+h1 { font-size: var(--step-3); font-weight: 800; }
+h2 { font-size: var(--step-2); font-weight: 750; }
+h3 { font-size: var(--step-1); font-weight: 700; }
+p { margin: 0; max-width: var(--measure); text-wrap: pretty; }
+a { color: var(--link); text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
+a:hover { text-decoration-thickness: 0.16em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 2px; }
+.wrap { width: min(100% - 2 * var(--gutter), 72rem); margin-inline: auto; }
+.stack > * + * { margin-top: var(--space, 1rem); }
+.muted { color: var(--muted); }
+.small { font-size: var(--step--1); }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: var(--gutter); top: 0.5rem; background: var(--surface); padding: 0.75rem 1rem; z-index: 10; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Header: a street-sign blade. */
+.site-head { border-bottom: 2px solid var(--ink); background: var(--paper); }
+.site-head .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1.25rem; padding-block: 0.6rem; }
+.brand { font-weight: 800; font-size: var(--step-1); color: var(--ink); text-decoration: none; letter-spacing: -0.02em; margin-right: auto; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 0 0.25rem; align-items: center; }
+.site-nav a, .site-nav button {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.6rem; color: var(--ink);
+  font: inherit; font-size: var(--step--1); font-weight: 600; background: none; border: 0; cursor: pointer; text-decoration: none;
+}
+.site-nav a:hover, .site-nav button:hover, .site-nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+
+.jump summary { cursor: pointer; font-weight: 700; min-height: 44px; display: inline-flex; align-items: center; color: var(--link); }
+.jump[open] summary { margin-bottom: 0.25rem; }
+@media (max-width: 40rem) {
+  .site-head .wrap { padding-block: 0.35rem; }
+  .brand { flex-basis: 100%; }
+  .site-nav { margin-inline: -0.5rem; }
+  .site-nav a, .site-nav button { padding-inline: 0.5rem; }
+}
+
+/* Freshness: on every page, in words. */
+.fresh { background: var(--surface); border-bottom: 1px solid var(--line); font-size: var(--step--1); }
+.fresh .wrap { padding-block: 0.5rem; display: flex; flex-wrap: wrap; gap: 0.15rem 1.25rem; }
+.fresh.is-stale { background: var(--missed-soft); border-color: var(--missed); font-weight: 600; }
+
+main { padding-block: clamp(1.5rem, 1rem + 3vw, 3.5rem) 4rem; }
+.lede { font-size: var(--step-1); line-height: 1.35; }
+.crumbs { font-size: var(--step--1); margin-bottom: 0.75rem; }
+
+/* The question on the front page: the pickers sit inside the sentence. */
+.ask { font-size: var(--step-3); font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; }
+.ask select {
+  font: inherit; color: var(--ink); background: var(--surface); border: 0; border-bottom: 4px solid var(--paint);
+  padding: 0.05em 0.25em; margin: 0.08em 0; max-width: min(100%, 13em); min-height: 48px; border-radius: 0; cursor: pointer;
+}
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 1.4rem;
+  background: var(--ink); color: var(--paper); font: inherit; font-weight: 700; border: 0; cursor: pointer; text-decoration: none;
+}
+.btn:hover { background: var(--link); color: #fff; }
+
+/* One service's answer. */
+.answer { border-top: 2px solid var(--ink); padding-top: 1rem; display: grid; gap: 1rem 2.5rem; }
+.answer + .answer { margin-top: 2.5rem; }
+@media (min-width: 56rem) { .answer { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } .answer > .answer-head { grid-column: 1 / -1; } }
+.answer-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1rem; }
+.answer-head a { color: inherit; }
+.say { font-size: var(--step-1); line-height: 1.35; }
+.say strong { font-weight: 800; }
+.tag { display: inline-block; font-size: var(--step--1); font-weight: 700; padding: 0.1rem 0.5rem; border: 1.5px solid currentColor; }
+.tag.kept { color: var(--kept); } .tag.missed { color: var(--missed); } .tag.unknown { color: var(--unknown); }
+
+/* The wait strip: a stretch of road. Days run left to right. */
+.strip { margin: 0; }
+.strip svg { display: block; width: 100%; height: auto; overflow: visible; }
+.strip figcaption { font-size: var(--step--1); color: var(--muted); margin-top: 0.4rem; }
+.strip .key { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; margin-top: 0.5rem; font-size: var(--step--1); }
+.key i { display: inline-block; width: 0.9em; height: 0.9em; margin-right: 0.35em; vertical-align: -0.08em; }
+
+/* How it closed: a bar with words, never colour alone. */
+.outcome-bar { display: flex; height: 1.1rem; border: 1.5px solid var(--ink); }
+.outcome-bar span { display: block; min-width: 2px; }
+.o-fixed { background: var(--kept); }
+.o-no { background: var(--missed); background-image: repeating-linear-gradient(135deg, transparent 0 4px, rgb(255 255 255 / 0.45) 4px 6px); }
+.o-unk { background: var(--unknown-soft); }
+.outcome-list { list-style: none; padding: 0; margin: 0.5rem 0 0; font-size: var(--step--1); display: grid; gap: 0.15rem; }
+.outcome-list b { font-weight: 800; }
+
+/* Lists and tables that carry the same numbers as any picture. */
+.rows { width: 100%; border-collapse: collapse; font-size: var(--step--1); }
+.rows th, .rows td { text-align: left; padding: 0.6rem 0.75rem 0.6rem 0; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.rows th { font-weight: 700; color: var(--muted); border-bottom: 2px solid var(--ink); }
+.rows td.num, .rows th.num { text-align: right; white-space: nowrap; }
+.rows td a { font-weight: 700; font-size: var(--step-0); display: inline-block; padding-block: 0.35rem; }
+.scroll-x { overflow-x: auto; }
+.bar-cell { min-width: 6rem; width: 30%; }
+.bar { height: 0.7rem; background: var(--ink); min-width: 2px; }
+.bar.late { background: var(--missed); }
+.linklist { list-style: none; padding: 0; margin: 0; columns: 14rem auto; column-gap: 2rem; }
+.linklist a { display: inline-block; padding-block: 0.45rem; }
+.note { border-left: 6px solid var(--paint); background: var(--surface); padding: 0.9rem 1.1rem; }
+.note.warn { border-color: var(--missed); }
+.site-foot { border-top: 2px solid var(--ink); padding-block: 2rem 3rem; font-size: var(--step--1); }
+.site-foot .wrap { display: grid; gap: 0.75rem; }
+.prose h2 { margin-top: 2.5rem; } .prose h3 { margin-top: 1.75rem; }
+.prose ul { padding-left: 1.2rem; max-width: var(--measure); } .prose li + li { margin-top: 0.35rem; }
+
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media print {
+  .site-nav, .skip, .no-print { display: none !important; }
+  body { background: #fff; color: #000; font-size: 10.5pt; }
+  .answer { break-inside: avoid; } a { color: inherit; text-decoration: none; }
+}
+
+/* Map: one hue, light to dark, so it survives greyscale and colour blindness. */
+:root { --m0: #dfe8f7; --m1: #aec4ec; --m2: #7397dc; --m3: #3d66c2; --m4: #173a8c; --m-none: transparent; }
+:root[data-theme="dark"] { --m0: #1f2f52; --m1: #2f4a86; --m2: #4b6fc0; --m3: #86a6ea; --m4: #d5e2ff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --m0: #1f2f52; --m1: #2f4a86; --m2: #4b6fc0; --m3: #86a6ea; --m4: #d5e2ff; } }
+.area-map { margin: 0; max-width: 34rem; }
+.area-map svg { display: block; width: 100%; height: auto; }
+.area-map path { stroke: var(--paper); stroke-width: 0.8; vector-effect: non-scaling-stroke; }
+.area-map a:hover path, .area-map a:focus-visible path { stroke: var(--ink); stroke-width: 2.5; }
+.area-map a:focus-visible { outline: none; }
+.m0 { fill: var(--m0); background: var(--m0); } .m1 { fill: var(--m1); background: var(--m1); } .m2 { fill: var(--m2); background: var(--m2); }
+.m3 { fill: var(--m3); background: var(--m3); } .m4 { fill: var(--m4); background: var(--m4); }
+.m-none { fill: none; stroke: var(--line) !important; background: none; border: 1px solid var(--line); }
+.map-key { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.4rem; margin-top: 0.6rem; }
+.map-key i { display: inline-block; width: 1.5rem; height: 0.8rem; }
+.map-key .muted { margin-left: 0.8rem; } .map-key .muted i { margin-right: 0.35rem; vertical-align: -0.05em; }
+
+/* Equity: three groups side by side on a shared scale. */
+.thirds { display: grid; gap: 0.35rem; margin-top: 0.5rem; }
+.third { display: grid; grid-template-columns: minmax(8.5rem, 34%) 1fr auto; gap: 0.75rem; align-items: center; font-size: var(--step--1); }
+.third .track { height: 1.3rem; background: var(--road); position: relative; }
+.third .dot { position: absolute; top: 50%; width: 1rem; height: 1rem; margin: -0.5rem 0 0 -0.5rem; border-radius: 50%; background: var(--road-mark); border: 2px solid var(--road); }
+.third .rng { position: absolute; top: 35%; height: 30%; background: var(--road-mark); opacity: 0.5; min-width: 2px; }
+.eq { border-top: 2px solid var(--ink); padding-top: 0.9rem; margin-top: 2rem; }
+.tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.tabs a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.9rem; border: 2px solid var(--ink); color: var(--ink); font-weight: 700; text-decoration: none; }
+.tabs a[aria-current="true"] { background: var(--ink); color: var(--paper); }
+
+/* Tables on phones: the bars are a picture of numbers already in the row, so they go first. */
+.scroll-x { position: relative; }
+@media (max-width: 40rem) {
+  .rows .bar-cell { display: none; }
+  .rows th, .rows td { padding-right: 0.5rem; }
+  .rows td.num, .rows th.num { white-space: normal; }
+}

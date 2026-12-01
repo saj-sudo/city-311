@@ -1,0 +1,6 @@
+---
+import AreaPage from "../../../views/AreaPage.astro";
+import { cities } from "../../../lib/data";
+export const getStaticPaths = () => cities().flatMap((c) => c.areas.map((a) => ({ params: { city: c.meta.city, area: a.slug } })));
+---
+<AreaPage lang="es" id={Astro.params.city!} area={Astro.params.area!} />

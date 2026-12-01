@@ -1,0 +1,38 @@
+---
+import Base from "../layouts/Base.astro";
+import Answer from "../components/Answer.astro";
+import { city, t, href, label, num, type Lang } from "../lib/data";
+interface Props { lang: Lang; id: string; area: string }
+const { lang, id, area } = Astro.props;
+const es = lang === "es";
+const c = city(id), s = t(lang);
+const a = c.areas.find((x) => x.slug === area)!;
+const present = c.services.filter((x) => a.services[x.slug]).sort((x, y) => a.services[y.slug].n - a.services[x.slug].n);
+const shown = present.filter((x) => !a.services[x.slug].suppressed);
+const thin = present.filter((x) => a.services[x.slug].suppressed);
+---
+<Base lang={lang} path={`/${id}/${area}/`} title={`${a.name}, ${c.meta.name}`}
+  description={es ? `Cuánto tardan las solicitudes al 311 en ${a.name}, ${c.meta.name}.` : `How long 311 requests take in ${a.name}, ${c.meta.name}.`}>
+  <p class="crumbs"><a href={href(lang, `/${id}/`)}>{c.meta.name}</a></p>
+  <div class="stack" style="--space:1rem; margin-bottom:2.5rem">
+    <h1>{a.name}</h1>
+    <p class="lede">{es
+      ? `${num(a.requests, lang)} solicitudes en los últimos 12 meses. Las más frecuentes aparecen primero.`
+      : `${num(a.requests, lang)} requests in the last 12 months. The most common come first.`}</p>
+    {shown.length > 1 && (
+      <details class="jump no-print">
+        <summary>{s.jump} ({shown.length})</summary>
+        <ul class="linklist">{shown.map((x) => <li><a href={`#${x.slug}`}>{label(x, lang)}</a></li>)}</ul>
+      </details>
+    )}
+  </div>
+  {shown.map((x) => <Answer st={a.services[x.slug]} lang={lang} meta={c.meta} id={x.slug} heading={label(x, lang)} headingHref={href(lang, `/${id}/service/${x.slug}/`)} />)}
+  {shown.length === 0 && <p class="note">{es ? "Aquí no hay suficientes solicitudes de ningún servicio para dar una cifra fiable." : "No service has enough requests here to give a figure you could rely on."}</p>}
+  {thin.length > 0 && (
+    <section class="stack" style="--space:0.75rem; margin-top:3rem">
+      <h2>{es ? "No alcanza para decir" : "Not enough to say"}</h2>
+      <p class="muted">{es ? `Menos de ${c.meta.min_n} solicitudes en un año. Vea la cifra de toda la ciudad:` : `Fewer than ${c.meta.min_n} requests in a year. See the citywide figure instead:`}</p>
+      <ul class="linklist">{thin.map((x) => <li><a href={href(lang, `/${id}/service/${x.slug}/`)}>{label(x, lang)}</a> <span class="muted">({a.services[x.slug].n})</span></li>)}</ul>
+    </section>
+  )}
+</Base>

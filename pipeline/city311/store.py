@@ -27,6 +27,9 @@ CREATE TABLE IF NOT EXISTS requests (
     PRIMARY KEY (city, id)
 );
 CREATE INDEX IF NOT EXISTS requests_created ON requests (city, created_ms);
+CREATE TABLE IF NOT EXISTS layers_done (
+    city TEXT NOT NULL, layer TEXT NOT NULL, PRIMARY KEY (city, layer)
+);
 CREATE TABLE IF NOT EXISTS runs (
     city TEXT NOT NULL, ran_at TEXT NOT NULL, mode TEXT NOT NULL,
     rows_read INTEGER NOT NULL, rows_rejected INTEGER NOT NULL

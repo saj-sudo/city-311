@@ -1,0 +1,85 @@
+---
+import Base from "../layouts/Base.astro";
+import { cities, t, href, label, days, inTen, pct, num, areaWord, type Lang } from "../lib/data";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const es = lang === "es";
+const all = cities();
+// One list of services across cities, by slug.
+const services = new Map<string, string>();
+for (const c of all) for (const s of c.services) if (!s.city.suppressed) services.set(s.slug, label(s, lang));
+const sorted = [...services].sort((a, b) => a[1].localeCompare(b[1], lang));
+
+// Three findings per city, recomputed from the data on every build.
+function findings(c: (typeof all)[number]) {
+  const big = c.services.filter((s) => !s.city.suppressed && s.city.n >= 500);
+  const out: { text: string; to: string }[] = [];
+  const late = big.filter((s) => s.city.on_time != null).sort((a, b) => a.city.on_time! - b.city.on_time!)[0];
+  if (late) out.push({ to: late.slug, text: es
+    ? `${label(late, lang)}: la ciudad cumplió su propio plazo ${inTen(late.city.on_time!, lang)}.`
+    : `${label(late, lang)}: the city met its own deadline ${inTen(late.city.on_time!, lang)}.` });
+  const share = (s: (typeof big)[number], k: "no_action" | "unspecified") => (s.city.closed ? (s.city[k] ?? 0) / s.city.closed : 0);
+  if (c.meta.records_outcomes) {
+    const noact = [...big].sort((a, b) => share(b, "no_action") - share(a, "no_action"))[0];
+    if (noact && noact.slug !== late?.slug) out.push({ to: noact.slug, text: es
+      ? `${label(noact, lang)}: ${pct(share(noact, "no_action"))} de las solicitudes cerradas se cerraron sin hacer el trabajo.`
+      : `${label(noact, lang)}: ${pct(share(noact, "no_action"))} of closed requests were closed without the work being done.` });
+    const unk = [...big].filter((s) => s.slug !== noact?.slug && s.slug !== late?.slug).sort((a, b) => share(b, "unspecified") - share(a, "unspecified"))[0];
+    if (unk) out.push({ to: unk.slug, text: es
+      ? `${label(unk, lang)}: ${pct(share(unk, "unspecified"))} de los cierres no registran qué se hizo.`
+      : `${label(unk, lang)}: ${pct(share(unk, "unspecified"))} of closures carry no record of what was done.` });
+  } else {
+    const slow = big.filter((s) => s.city.median_days != null && s.slug !== late?.slug).sort((a, b) => b.city.median_days! - a.city.median_days!)[0];
+    if (slow) out.push({ to: slow.slug, text: es
+      ? `${label(slow, lang)}: normalmente tarda ${days(slow.city.median_days!, lang)} en cerrarse.`
+      : `${label(slow, lang)}: usually takes ${days(slow.city.median_days!, lang)} to close.` });
+  }
+  return out;
+}
+---
+<Base lang={lang} path="/" title={es ? "Cuánto tarda la ciudad en arreglarlo" : "How long the city takes to fix it"}
+  description={es ? "Cuánto tardan de verdad las solicitudes al 311 en su vecindario, comparado con el plazo de la propia ciudad." : "How long 311 requests really take in your neighborhood, measured against the city's own deadline."}>
+  <form id="ask" class="stack" style="--space:1.5rem" action={href(lang, `/${all[0].meta.city}/`)}>
+    <h1 class="ask">
+      <label for="svc">{es ? "¿Cuánto tarda la ciudad con" : "How long does the city take on"}</label>
+      <select id="svc" name="service">{sorted.map(([slug, name]) => <option value={slug} selected={slug === "pothole"}>{name.toLowerCase()}</option>)}</select>
+      <label for="place">{es ? "en" : "in"}</label>
+      <select id="place" name="place">
+        {all.map((c) => (
+          <optgroup label={c.meta.name}>
+            <option value={`/${c.meta.city}/`}>{es ? `todo ${c.meta.name}` : `all of ${c.meta.name}`}</option>
+            {c.areas.map((a) => <option value={`/${c.meta.city}/${a.slug}/`}>{a.name}</option>)}
+          </optgroup>
+        ))}
+      </select>?
+    </h1>
+    <p><button class="btn" type="submit">{es ? "Ver la respuesta" : "Show the answer"}</button></p>
+  </form>
+  <script is:inline define:vars={{ prefix: lang === "es" ? "/es" : "" }}>
+    // The two pickers pick a page. Without JavaScript, the lists below do the same job.
+    document.getElementById("ask").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const place = document.getElementById("place").value, svc = document.getElementById("svc").value;
+      const cityWide = place.split("/").filter(Boolean).length === 1;
+      location.href = prefix + (cityWide ? place + "service/" + svc + "/" : place + "#" + svc);
+    });
+  </script>
+
+  <div class="stack" style="--space:1.25rem; margin-top:3.5rem">
+    <p class="lede">{es
+      ? "Cuando usted reporta un bache o una farola apagada, la ciudad se pone un plazo. Este sitio muestra si lo cumple, cuánto tarda de verdad y qué dice el registro al cerrar su solicitud."
+      : "When you report a pothole or a dead street light, the city sets itself a deadline. This site shows whether it keeps it, how long the wait really is, and what the record says happened when your request was closed."}</p>
+  </div>
+
+  {all.map((c) => (
+    <section class="stack" style="--space:1rem; margin-top:3.5rem">
+      <h2><a href={href(lang, `/${c.meta.city}/`)}>{c.meta.name}</a></h2>
+      <ul class="stack" style="list-style:none;padding:0;--space:0.75rem">
+        {findings(c).map((f) => <li class="note"><a href={href(lang, `/${c.meta.city}/service/${f.to}/`)}>{f.text}</a></li>)}
+      </ul>
+      <p class="small muted">{es
+        ? `${num(c.meta.rows_covered, lang)} solicitudes de los últimos 12 meses, en ${c.areas.length} ${areaWord(c.meta, lang, true).toLowerCase()}.`
+        : `${num(c.meta.rows_covered, lang)} requests from the last 12 months, across ${c.areas.length} ${areaWord(c.meta, lang, true).toLowerCase()}.`}</p>
+    </section>
+  ))}
+</Base>

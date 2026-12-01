@@ -38,7 +38,6 @@ class CityConfig:
     area_kind: str  # "neighborhood" or "ward": what the city's own area field holds
     layers: tuple[str, ...]
     page_size: int
-    oid_field: str
     where: str
     fields: dict[str, str]
     status: dict[str, str]
@@ -47,6 +46,10 @@ class CityConfig:
     source_name: str
     source_url: str
     area_aliases: dict[str, str] = field(default_factory=dict)
+    # For cities with no outcome column: what a status itself tells us (e.g. "Canceled").
+    status_outcome: dict[str, str] = field(default_factory=dict)
+    # Optional: the city's boundary layer with resident counts. Empty means no equity view.
+    people: dict = field(default_factory=dict)
 
     @property
     def type_to_service(self) -> dict[str, str]:
@@ -74,6 +77,10 @@ def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
     if bad:
         raise ConfigError(f"{path.name}: [outcome] values must be one of {sorted(OUTCOMES)}; got {bad}.")
 
+    bad = {k: v for k, v in raw.get("status_outcome", {}).items() if v not in OUTCOMES or k not in raw["status"]}
+    if bad:
+        raise ConfigError(f"{path.name}: [status_outcome] must name statuses from [status] and outcomes from {sorted(OUTCOMES)}; got {bad}.")
+
     services = tuple(
         Service(slug=slug, label=s["label"], label_es=s["label_es"], types=tuple(s["types"]))
         for slug, s in raw["services"].items()
@@ -92,7 +99,6 @@ def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
         area_kind=raw["area_kind"],
         layers=tuple(src["layers"]),
         page_size=int(src["page_size"]),
-        oid_field=src["oid_field"],
         where=src.get("where", "1=1"),
         fields=dict(raw["fields"]),
         status=dict(raw["status"]),
@@ -101,6 +107,8 @@ def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
         source_name=src["name"],
         source_url=src["url"],
         area_aliases=dict(raw.get("area_aliases", {})),
+        status_outcome=dict(raw.get("status_outcome", {})),
+        people=dict(raw.get("people", {})),
     )
 
 

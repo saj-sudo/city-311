@@ -1,0 +1,46 @@
+name: Daily refresh
+# Re-reads each city's feed, recomputes the figures and commits them.
+# Only neighborhood-level aggregates are committed. The row-level database stays in the runner's cache.
+on:
+  schedule:
+    - cron: "17 10 * * *" # 5:17am Eastern, after both cities' nightly updates
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+      - name: Restore the working database (a miss means a full re-read, about 15 minutes)
+        uses: actions/cache@v4
+        with:
+          path: data/city311.sqlite
+          key: city311-db-${{ github.run_id }}
+          restore-keys: city311-db-
+      - run: uv sync
+      - run: uv run city311 run
+      - name: Commit the new figures
+        run: |
+          git config user.name "city311 refresh"
+          git config user.email "actions@users.noreply.github.com"
+          git add site/data site/public/data
+          git diff --cached --quiet || git commit -m "Data refresh $(date -u +%F)"
+          git push
+      - name: Is every city's feed current?
+        id: fresh
+        run: uv run city311 check | tee fresh.txt
+      - name: Open an issue if a feed has stalled or the run failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          body="$(cat fresh.txt 2>/dev/null || echo 'The refresh failed before the freshness check.') Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          gh issue list --state open --search "Data refresh needs attention in:title" --json number --jq 'length' | grep -q '^0$' \
+            && gh issue create --title "Data refresh needs attention" --body "$body" || echo "An issue is already open."

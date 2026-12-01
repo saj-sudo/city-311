@@ -67,6 +67,8 @@ def fake_layer(rows, page_size):
 
     def handler(request: httpx.Request) -> httpx.Response:
         q = dict(request.url.params)
+        if "where" not in q:
+            return httpx.Response(200, json={"objectIdField": "RowID"})
         calls.append(q)
         if "returnCountOnly" in q:
             return httpx.Response(200, json={"count": len(rows)})
@@ -84,6 +86,11 @@ def test_paging_reads_every_row_once():
     assert [r["RowID"] for r in got] == list(range(1, 8))
     assert len(calls) == 3
     assert all(c["returnGeometry"] == "false" for c in calls)
+
+
+def test_object_id_column_is_read_from_the_layer_not_assumed():
+    client = httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(200, json={"fields": [{"name": "ESRI_OID", "type": "esriFieldTypeOID"}]})))
+    assert arcgis.oid_field(client, "http://city/layer") == "ESRI_OID"
 
 
 def test_server_error_inside_a_200_is_reported(monkeypatch):
@@ -147,6 +154,14 @@ def test_metrics_for_one_neighborhood(cfg):
     area = next(a for a in result["areas"] if a["name"] == "Upton")
     assert area["slug"] == "upton" and area["services"]["pothole"]["n"] == 45
     assert result["meta"]["rows_covered"] == len(rows)
+
+
+def test_a_deadline_longer_than_we_have_watched_is_not_scored_as_always_met(cfg):
+    con = store.connect(":memory:")
+    # 40 requests filed 60 days ago with a 300-day deadline. 35 closed fast, 5 still open.
+    seed(con, [req(i, 3, due=300) for i in range(35)] + [req(100 + i, None, status="Open", due=300) for i in range(5)])
+    st = metrics.build(cfg, con, as_of_ms=NOW)["services"][0]["city"]
+    assert st["due_judged"] == 0 and st["on_time"] is None and st["promised_days"] == 300.0
 
 
 def test_small_groups_are_withheld_not_guessed(cfg):

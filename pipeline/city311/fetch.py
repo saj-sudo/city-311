@@ -77,24 +77,27 @@ def fetch_city(
     """Fetch and store. Returns a summary including why any rows were rejected."""
     own_client = client is None
     client = client or arcgis.make_client()
-    newest = None if full else store.newest_status_ms(con, cfg.id)
-    mode = "full" if newest is None else "incremental"
-    where = cfg.where
-    if newest is not None:
-        since = arcgis_timestamp(newest - OVERLAP_MS)
-        f = cfg.fields
-        where = f"({cfg.where}) AND ({f['status_date']} >= TIMESTAMP '{since}' OR {f['created']} >= TIMESTAMP '{since}')"
-
+    f = cfg.fields
     rejected: Counter[str] = Counter()
     read = 0
+    modes = set()
     try:
         for layer in cfg.layers:
+            # A layer is read in full the first time, then only for recent changes.
+            # Tracked per layer so an interrupted first run picks up where it stopped.
+            done = con.execute("SELECT 1 FROM layers_done WHERE city = ? AND layer = ?", (cfg.id, layer)).fetchone()
+            newest = store.newest_status_ms(con, cfg.id) if (done and not full) else None
+            where = cfg.where
+            if newest is not None:
+                since = arcgis_timestamp(newest - OVERLAP_MS)
+                where = f"({cfg.where}) AND ({f['status_date']} >= TIMESTAMP '{since}' OR {f['created']} >= TIMESTAMP '{since}')"
+            modes.add("incremental" if newest is not None else "full")
             batch: list[dict] = []
             for attrs in arcgis.iter_rows(
                 client,
                 layer,
-                oid_field=cfg.oid_field,
-                out_fields=list(cfg.fields.values()),
+                oid_field=arcgis.oid_field(client, layer),
+                out_fields=list(f.values()),
                 where=where,
                 page_size=cfg.page_size,
             ):
@@ -110,10 +113,12 @@ def fetch_city(
                     batch.clear()
                     log(f"  {cfg.id}: {read:,} rows read")
             store.upsert(con, batch)
+            con.execute("INSERT OR IGNORE INTO layers_done (city, layer) VALUES (?, ?)", (cfg.id, layer))
             con.commit()
     finally:
         if own_client:
             client.close()
+    mode = "+".join(sorted(modes))
 
     con.execute(
         "INSERT INTO runs (city, ran_at, mode, rows_read, rows_rejected) VALUES (?, ?, ?, ?, ?)",

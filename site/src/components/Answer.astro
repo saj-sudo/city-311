@@ -1,0 +1,61 @@
+---
+// One service in one place: the sentence, the wait strip, and how requests closed.
+import WaitStrip from "./WaitStrip.astro";
+import { t, days, inTen, num, pct, verdict, type Lang, type Stat, type Meta } from "../lib/data";
+interface Props { st?: Stat; lang: Lang; meta: Meta; heading: string; headingHref?: string; id: string; level?: "h2" | "h3"; }
+const { st, lang, meta, heading, headingHref, id, level = "h2" } = Astro.props;
+const s = t(lang);
+const H = level;
+const v = st && !st.suppressed ? verdict(st) : null;
+const closed = st?.closed ?? 0;
+const share = (k: number | undefined) => (closed ? (k ?? 0) / closed : 0);
+---
+<section class="answer" id={id}>
+  <div class="answer-head">
+    <H>{headingHref ? <a href={headingHref}>{heading}</a> : heading}</H>
+    {v && <span class:list={["tag", v === "mixed" ? "unknown" : v]}>{s[v]}</span>}
+  </div>
+  {!st || st.n === 0 ? <p class="muted">{s.none}</p>
+   : st.suppressed ? <p class="muted">{s.not_enough(st.n, meta.min_n)}</p>
+   : (
+    <>
+      <div class="stack">
+        <p class="say">
+          <strong>{st.median_days != null ? s.usually((st.median_days >= 1.5 ? s.about : "") + days(st.median_days, lang)) : s.no_median}</strong>
+          {" "}
+          {st.promised_days != null && (st.on_time != null
+            ? s.deadline(days(st.promised_days, lang), inTen(st.on_time, lang))
+            : s.deadline_only(days(st.promised_days, lang)))}
+        </p>
+        <p>{st.p90_days != null ? s.slow(days(st.p90_days, lang)) : s.slow_open}</p>
+        <WaitStrip st={st} lang={lang} id={`${id}-strip`} />
+        <p class="small muted">{s.based_on(num(st.n, lang))}</p>
+      </div>
+      <div class="stack" style="--space:0.6rem">
+        <p><strong>{s.how_closed}</strong></p>
+        {meta.records_outcomes && closed > 0 && share(st.unspecified) >= 0.95 ? (
+          <p class="note warn">{s.no_record}</p>
+        ) : meta.records_outcomes && closed > 0 ? (
+          <>
+            <div class="outcome-bar" aria-hidden="true">
+              <span class="o-fixed" style={`width:${share(st.fixed) * 100}%`}></span>
+              <span class="o-no" style={`width:${share(st.no_action) * 100}%`}></span>
+              <span class="o-unk" style={`width:${share(st.unspecified) * 100}%`}></span>
+            </div>
+            <p class="small">{s.of_closed(num(closed, lang))}</p>
+            <ul class="outcome-list">
+              <li><b>{pct(share(st.fixed))}</b> {s.o_fixed}</li>
+              <li><b>{pct(share(st.no_action))}</b> {s.o_no}</li>
+              <li><b>{pct(share(st.unspecified))}</b> {s.o_unk}</li>
+            </ul>
+          </>
+        ) : <p class="small">{s.no_outcomes}{(st.no_action ?? 0) > 0 && ` ${pct(share(st.no_action))} ${s.o_no}.`}</p>}
+        <ul class="outcome-list muted">
+          {(st.open ?? 0) > 0 && <li>{s.still_open(num(st.open!, lang), num(st.open_past_due ?? 0, lang))}</li>}
+          {(st.transferred ?? 0) > 0 && <li>{s.xfer(num(st.transferred!, lang))}</li>}
+          {st.duplicates > 0 && <li>{s.dups(num(st.duplicates, lang))}</li>}
+        </ul>
+      </div>
+    </>
+  )}
+</section>

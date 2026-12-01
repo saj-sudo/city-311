@@ -77,6 +77,17 @@ def iter_rows(
             return
 
 
+def oid_field(client: httpx.Client, layer_url: str) -> str:
+    """Ask the layer what its object-id column is called. It differs between a city's own layers."""
+    meta = _get(client, layer_url, {"f": "json"})
+    if meta.get("objectIdField"):
+        return meta["objectIdField"]
+    for f in meta.get("fields", []):
+        if f.get("type") == "esriFieldTypeOID":
+            return f["name"]
+    raise SourceError(f"{layer_url} does not name an object-id field, so it cannot be read page by page.")
+
+
 def count_rows(client: httpx.Client, layer_url: str, where: str = "1=1") -> int:
     body = _get(client, f"{layer_url}/query", {"where": where, "returnCountOnly": "true", "f": "json"})
     return int(body["count"])

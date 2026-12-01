@@ -8,13 +8,25 @@ area_kind = "neighborhood"
 name = "Open Baltimore, 311 Customer Service Requests"
 url = "https://data.baltimorecity.gov/"
 page_size = 2000
-oid_field = "RowID"
 where = "IsDeleted = 0"
 # The current-year layer plus last year's, which the city still edits as old requests close.
 layers = [
   "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_current/FeatureServer/0",
   "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_2025/FeatureServer/0",
 ]
+
+# The city's Neighborhood Statistical Areas, which carry 2020 Census counts.
+[people]
+name = "Baltimore City, Neighborhood Statistical Area boundaries (2020 Census counts)"
+url = "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/Neighborhood_Statistical_Area_(NSA)_Boundaries_(1)/FeatureServer/0"
+name_field = "Name"
+[people.counts]
+residents = "Population"
+black = "Blk_AfAm"
+hispanic = "Hisp_Lat"
+white = "White"
+households = "Occ_Occupi"
+renter_households = "Tenure_Ren"
 
 # Our name = the city's column. Address and free text are deliberately absent.
 [fields]
@@ -131,10 +143,9 @@ label = "Trash or junk on a property"
 label_es = "Basura o chatarra en una propiedad"
 types = ["HCD-Sanitation Property"]
 
-[services.high-grass]
-label = "High grass and weeds"
-label_es = "Hierba alta y maleza"
-types = ["SW-HGW"]
+# Left out: "SW-HGW" (high grass and weeds). All 25,493 of this year's records arrived by
+# "API" and none by phone, unlike every resident-facing type, so we cannot confirm that a
+# resident was waiting on them. Checked 2026-12-01.
 
 [services.rats]
 label = "Rats"
