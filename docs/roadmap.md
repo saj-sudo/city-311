@@ -35,12 +35,13 @@ Shipped after that:
 
 - **New York's outcomes.** The agencies' closing sentences are read and mapped by hand (115 phrases, 99.8% of closures). Duplicates and promises of later work are no longer counted as closures.
 - **A one-page report card** for every neighborhood, ward and district, at `/<city>/<area>/card/`, laid out to print.
+- **New York's heat and hot water**, from the housing department's closing sentences (23 phrases, all read). It carries a caution: the landlord restores heat, and the wait is until the department closed the complaint.
 - **What changed this month**, at `/<city>/changes/` and `/<city>/<area>/changes/`, each with an Atom feed (`feed.xml`). Three full months against the same three a year earlier, and moves in the backlog over 90 days. The feed history lives in `site/data/<city>/changes.json`.
 - **Year-on-year was silently empty for eight cities**: a 400-day history cannot hold "the same month a year ago" when that month starts up to 425 days back. Every Socrata and CKAN city now reads 500 days.
 
 ## Known gaps
 
-- **New York covers five agencies.** Heat and hot water, noise and parking complaints (the bulk of its 311 volume) are not covered and would need services of their own.
+- **New York covers five agencies and heat and hot water.** Noise and parking (the bulk of its 311 volume) are left out on purpose: they are police responses that close within a day, not repairs.
 - **What Chicago's and New York's own tools show is not established.** Their sites could not be read from the build environment, so nothing here claims to fill a gap in them. A person needs to look.
 - **Fast closes that may be crew-logged** are flagged, not resolved: San Antonio, Chicago and New York potholes among them. No feed says who opened a request.
 
@@ -74,6 +75,7 @@ NYC has several 311 tools already and about three million rows a year. The citie
 - **Cross-city rankings.** "Closed" means different things in different cities, and half have no deadline.
 - **SeeClickFix and Open311 cities.** One refuses automated requests; the other cannot be asked to leave out addresses and coordinates.
 - **Oakland.** One request in six is cancelled with no date of any kind.
+- **New York's noise and parking complaints.** Every closure is a police response within the day; nothing is repaired.
 - **Louisville.** Its close date is the filing date on nearly every street, light, signal and sidewalk request.
 - **Retrying a city web page that refused an automated request** under a different identity.
 - **Using the portal's point-in-region columns or request coordinates to assign areas.** Only an area the city itself wrote on the request is used.

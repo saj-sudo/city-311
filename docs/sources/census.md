@@ -31,7 +31,7 @@ show the wait and no deadline score.
 | Detroit, MI | ArcGIS `improve_detroit` (City of Detroit organisation) | 98,526 | neighborhood (205) | no | "Archived" only | **In** |
 | Pittsburgh, PA | CKAN (WPRDC) resource `5202679a…` | 107,559 | neighborhood (90) | no | no | **In** |
 | Chicago, IL | Socrata `v6vf-nfxy` | 2,265,450 (under half are requests for a fix) | community area (77) | no | cancelled only | **In** |
-| New York, NY | Socrata `erm2-nwe9` | about 3.7 million a year (five agencies read) | community district (59) | on almost no rows | yes, from the agencies' closing sentences | **In**, waits and outcomes |
+| New York, NY | Socrata `erm2-nwe9` | about 3.7 million a year (five agencies read, plus heat and hot water) | community district (59) | on almost no rows | yes, from the agencies' closing sentences | **In**, waits and outcomes. Heat and hot water added after the close-date check: 12% close the same day and 47% of closures say heat was restored. Noise and parking left out: 99.5% close within a day on a police response, nothing is repaired. |
 | Oakland, CA | Socrata `quth-gb8e` | 116,141 | council district | no | no | **Out.** 18,510 requests are marked CANCEL with no date of any kind, and no column records when a status changed, so one request in six cannot be timed or set aside honestly. |
 | Norfolk, VA | Socrata `nbyu-xjez` | not counted | none | no | no | **Out.** No area column and no close date. |
 | Honolulu, HI | Socrata `jdy7-ftwe` | not counted | none | no | no | **Out.** No licence stated, no close date, and the only place column is the street. |

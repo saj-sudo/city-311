@@ -226,3 +226,10 @@ label_es = "Recogida de animal muerto"
 what = "A dead animal on a street or sidewalk."
 what_es = "Un animal muerto en la calle o la acera."
 funding = ""
+
+[heat]
+label = "No heat or hot water"
+label_es = "Sin calefacción o agua caliente"
+what = "A rented home or building without heat or hot water. The landlord must restore it; the city inspects and can issue violations."
+what_es = "Una vivienda o edificio de alquiler sin calefacción o agua caliente. El dueño debe restablecerla; la ciudad inspecciona y puede imponer infracciones."
+funding = ""

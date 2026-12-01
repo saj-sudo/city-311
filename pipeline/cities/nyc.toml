@@ -13,7 +13,7 @@ kind = "socrata"
 name = "NYC Open Data, 311 Service Requests from 2020 to Present"
 url = "https://data.cityofnewyork.us/d/erm2-nwe9"
 page_size = 50000
-since_days = 400
+since_days = 500
 chunk_days = 7
 # The agencies' phrases are mapped one by one in this file.
 outcome_file = "nyc-outcomes.toml"
@@ -22,8 +22,9 @@ outcome_file = "nyc-outcomes.toml"
 max_unmapped_outcome_share = 0.02
 # About 3.7 million requests a year, most of them noise, parking and housing complaints handled by
 # the police and the housing agency. Only the five agencies that fix streets, water, trees, trash
-# and pests are downloaded.
-where = "agency in ('DSNY', 'DOT', 'DEP', 'DPR', 'DOHMH')"
+# and pests are downloaded, plus the housing agency's heat and hot water complaints. Noise and parking
+# are left out on purpose (docs/sources/nyc.md).
+where = "agency in ('DSNY', 'DOT', 'DEP', 'DPR', 'DOHMH') OR (agency = 'HPD' AND complaint_type = 'HEAT/HOT WATER')"
 layers = ["https://data.cityofnewyork.us/resource/erm2-nwe9.json"]
 [source.computed]
 # The complaint type alone is too broad ("Street Condition"); the descriptor says what was asked for.
@@ -201,6 +202,10 @@ es = "Dos de cada tres se cierran al pasar al sistema de mantenimiento del Depar
 en = "The Sanitation Department only removes vehicles with no licence plates. Most reports here are passed to the police or closed because the owner claimed the vehicle, so few end with a vehicle removed."
 es = "El Departamento de Saneamiento solo retira vehículos sin placas. La mayoría de estos reportes se pasan a la policía o se cierran porque el dueño reclamó el vehículo, así que pocos terminan con un vehículo retirado."
 
+[notes.services.heat]
+en = "The city does not restore heat; the landlord must. The housing department closes a complaint when a tenant tells it heat is back, when an inspector visits, or when no one lets the inspector in, so the wait shown is the time until the department closed the complaint. About a third of complaints repeat one another tenant already made about the whole building and are set aside as duplicates."
+es = "La ciudad no restablece la calefacción; debe hacerlo el dueño. El departamento de vivienda cierra una queja cuando un inquilino le dice que volvió la calefacción, cuando un inspector visita el edificio o cuando nadie deja entrar al inspector, así que la espera mostrada es el tiempo hasta que el departamento cerró la queja. Cerca de un tercio de las quejas repiten una que otro inquilino ya hizo sobre todo el edificio y se apartan como duplicadas."
+
 [services.pothole]
 types = ["Street Condition | Pothole"]
 [services.street-light]
@@ -257,3 +262,5 @@ types = ["Dead/Dying Tree | Planted More Than 2 Years Ago", "Overgrown Tree/Bran
 types = ["Damaged Tree | Branch or Limb Has Fallen Down", "Damaged Tree | Entire Tree Has Fallen Down", "Damaged Tree | Branch Cracked and Will Fall", "Damaged Tree | Tree Leaning/Uprooted"]
 [services.graffiti]
 types = ["Graffiti | Graffiti"]
+[services.heat]
+types = ["HEAT/HOT WATER | ENTIRE BUILDING", "HEAT/HOT WATER | APARTMENT ONLY"]
