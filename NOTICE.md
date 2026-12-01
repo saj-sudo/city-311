@@ -13,6 +13,7 @@
 | 311 City Service Requests | District of Columbia (OUC and OCTO), Open Data DC | CC BY 4.0 per the data.gov catalog entry. |
 | Wards from 2022 (outlines) | District of Columbia, Open Data DC | As above. |
 | Cincinnati 311 (Non-Emergency) Service Requests | City of Cincinnati, CincyInsights | Public Domain per the dataset metadata. |
+| Community Council Boundaries (outlines) | CAGIS (Cincinnati Area GIS, City of Cincinnati and Hamilton County) | No licence stated on the layer; public map service, used with attribution. |
 | 311 Call Center Reported Issues | City of Kansas City, Missouri, Open Data KC | Public Domain per the dataset metadata. |
 | City Council Districts, effective 2023 (outlines) | City of Kansas City, Missouri, Open Data KC | As published on the portal; used with attribution. |
 | 311 OPCD Calls (2012-Present) | Orleans Parish Communication District, City of New Orleans open data | CC0 1.0 per the dataset metadata. |

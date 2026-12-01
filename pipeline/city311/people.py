@@ -136,7 +136,8 @@ def fetch_boundaries(cfg: CityConfig, con: sqlite3.Connection, client: httpx.Cli
     finally:
         if own:
             client.close()
-    n = 0
+    # Some layers draw one area as several features (Cincinnati's East End is three). Their rings are joined.
+    by_name: dict[str, list] = {}
     for props, geom in feats:
         raw = props.get(b["name_field"])
         if raw is None or not geom.get("coordinates"):
@@ -145,11 +146,11 @@ def fetch_boundaries(cfg: CityConfig, con: sqlite3.Connection, client: httpx.Cli
         # A layer that names areas by number is matched to the feed through the same aliases.
         name = cfg.area_aliases.get(key) or b.get("name_format", "{}").format(key)
         polys = geom["coordinates"] if geom["type"] == "MultiPolygon" else [geom["coordinates"]]
-        rings = [[[round(x, 5), round(y, 5)] for x, y, *_ in _thin(ring)] for poly in polys for ring in poly]
+        by_name.setdefault(name, []).extend([[round(x, 5), round(y, 5)] for x, y, *_ in _thin(ring)] for poly in polys for ring in poly)
+    for name, rings in by_name.items():
         con.execute("INSERT OR REPLACE INTO area_shapes VALUES (?, ?, ?)", (cfg.id, name, json.dumps(rings)))
-        n += 1
     con.commit()
-    return n
+    return len(by_name)
 
 
 def load_people(cfg: CityConfig, con: sqlite3.Connection) -> dict[str, dict]:
