@@ -31,9 +31,13 @@ Shipped in the fourth batch:
 - **Chicago has a "who waits longer" view**, from the city's own census table by community area.
 - **Houston, Boston, Philadelphia, Sacramento and Minneapolis were probed and left out**; reasons are in the census.
 
+Shipped after that:
+
+- **New York's outcomes.** The agencies' closing sentences are read and mapped by hand (115 phrases, 99.8% of closures). Duplicates and promises of later work are no longer counted as closures.
+- **A one-page report card** for every neighborhood, ward and district, at `/<city>/<area>/card/`, laid out to print.
+
 ## Known gaps
 
-- **New York's outcomes are not read.** The feed says what each agency did (`resolution_description`); mapping those phrases is the most valuable next step for that city. Until then its pages carry a caution that "closed" often means a response, not a repair.
 - **New York covers five agencies.** Heat and hot water, noise and parking complaints (the bulk of its 311 volume) are not covered and would need services of their own.
 - **What Chicago's and New York's own tools show is not established.** Their sites could not be read from the build environment, so nothing here claims to fill a gap in them. A person needs to look.
 - **Fast closes that may be crew-logged** are flagged, not resolved: San Antonio, Chicago and New York potholes among them. No feed says who opened a request.
@@ -52,8 +56,7 @@ Shipped in the fourth batch:
 
 ## Next, in order
 
-1. **New York's outcomes**: read `resolution_description`, map its set phrases, and let the 0.5% guard decide.
-1. **A printable district report card and a monthly "what changed" feed per area**, the two big-city features not yet brought over.
+1. **A monthly "what changed" feed per area**, the one big-city feature not yet brought over. `site/src/lib/card.ts` already holds the judgments it would reuse.
 1. **Boston**, once its move to the new system is complete.
 2. **Boundaries for Cincinnati and Somerville.** Ask CAGIS and SomerStat for a service address, or add a small shapefile reader if that is the only route.
 3. **A bounding box per city in the city file**, so the location lookup can say "you are in Cincinnati, pick your neighborhood" without outlines.
@@ -89,5 +92,5 @@ NYC has several 311 tools already and about three million rows a year. The citie
 ## Sizes, 2026-12-01
 
 - `site/data`: 5.3 MB committed across fourteen cities. Baltimore's `areas.json` (1 MB) changes daily, and Chicago's and New York's are about half that; watch repository growth.
-- Site: 2,381 pages, built in about 14 seconds. The accessibility sweep makes 378 page checks.
+- Site: 3,925 pages (the report cards added about 1,500), built in about 16 seconds. The accessibility sweep makes 462 page checks.
 - First full fetch: Chicago and New York are about 1.1 million rows each and took roughly 20 to 25 minutes read a week at a time. Baltimore is the same order. The rest are minutes.

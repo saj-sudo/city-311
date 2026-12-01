@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: list
-        run: echo "ids=$(ls pipeline/cities/*.toml | xargs -n1 basename | sed 's/\.toml$//' | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+        run: echo "ids=$(ls pipeline/cities/*.toml | grep -v -- '-outcomes.toml' | xargs -n1 basename | sed 's/\.toml$//' | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
 
   city:
     needs: cities

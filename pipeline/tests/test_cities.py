@@ -24,6 +24,8 @@ HARMLESS = {"date_created", "date_closed", "date_modified", "date_status_change"
             "update_date", "overall_service_request_due_date", "OpenedDateTime", "ClosedDateTime", "SLADate",
             "Date_Time_Opened", "Date_Time_Closed", "created_at", "updated_at", "closed_at",
             "created_date_et", "closed_date_et", "last_modified_date_et", "last_modified_date", "resolution_action_updated_date", "descriptor",
+            # New York: what the AGENCY says it did, from set phrases. Allowed by name; see CLAUDE.md.
+            "resolution_description",
             # New Orleans's name for the council district letter (A to E) of the request, not an address.
             "address_councildis"}
 
@@ -240,3 +242,27 @@ def test_a_very_large_socrata_city_is_first_read_a_week_at_a_time():
     client, calls = fake_portal([])
     list(readers.iter_rows(client, cfg, cfg.layers[0], created_since_ms=now - 20 * metrics.DAY_MS, changed_since_ms=now - 3 * metrics.DAY_MS))
     assert len(calls) == 1   # the daily top-up is one small query
+
+
+def test_a_citys_outcome_phrases_can_live_in_their_own_file_and_are_not_a_city():
+    cfg = load_city("nyc")
+    assert "nyc-outcomes" not in list_cities()
+    assert cfg.outcome["The Department of Transportation inspected this complaint and repaired the problem."] == "fixed"
+    assert any(k.startswith("NYC Parks created a work order") and v == "transferred" for k, v in cfg.outcome_state.items())
+    assert cfg.max_unmapped_outcome_share == 0.02 and load_city("baltimore").max_unmapped_outcome_share == 0.005
+
+
+def test_unmapped_outcomes_are_tolerated_up_to_the_citys_own_limit():
+    cfg = load_city("nyc")
+    now = to_ms("2026-12-01T12:00:00", NY)
+    base = {"city": "nyc", "type": "Street Condition | Pothole", "area": "Brooklyn 5", "status": "Closed", "created_ms": now - 30 * metrics.DAY_MS,
+            "closed_ms": now - 28 * metrics.DAY_MS, "status_ms": now}
+    fixed = "The Department of Transportation inspected this complaint and repaired the problem."
+    def city(new_phrases):
+        con = store.connect(":memory:")
+        store.upsert(con, [{**base, "id": f"f{i}", "outcome": fixed} for i in range(100 - new_phrases)] + [{**base, "id": f"u{i}", "outcome": "A sentence the agency started using yesterday."} for i in range(new_phrases)])
+        return con
+    st = next(s for s in metrics.build(cfg, city(1), as_of_ms=now)["services"] if s["slug"] == "pothole")["city"]
+    assert st["fixed"] == 99 and st["unspecified"] == 1          # 1% unmapped: counted as "no record", run continues
+    with pytest.raises(metrics.UnmappedError, match="started using yesterday"):
+        metrics.build(cfg, city(5), as_of_ms=now)                # 5% unmapped: stop and ask a person

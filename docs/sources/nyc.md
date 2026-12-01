@@ -22,6 +22,7 @@ Checked live 2026-12-01.
 | status_date | `resolution_action_updated_date` | |
 | area | `community_board` | written "05 BROOKLYN"; the 59 community districts are kept |
 | agency | `agency` | |
+| outcome | `resolution_description` | what the agency says it did; 221 distinct phrases in the covered services, 115 mapped by hand in `pipeline/cities/nyc-outcomes.toml` |
 
 Never requested: `incident_address`, `street_name`, the cross streets, `landmark`, `incident_zip`, `bbl`, the coordinates, `location`.
 
@@ -29,8 +30,12 @@ Never requested: `incident_address`, `street_name`, the cross streets, `landmark
 
 - **Only five agencies are read**: Sanitation, Transportation, Environmental Protection, Parks, and Health. Most of the feed is noise, parking and housing complaints handled by the police and the housing agency, which are different kinds of request from the ones this site covers. Heat and hot water complaints are the obvious gap and would need their own service.
 - **No deadline score.** `due_date` is filled on 632 of 215,261 recent rows.
-- **No outcome split yet.** `resolution_description` holds what the agency says it did, written by the agency from set phrases, not by residents. It has not been read or mapped; until it is, the pages say the city does not publish what was done, which undersells what the city publishes.
-- **Some requests close within the hour.** 24% of closed pothole requests and 20% of closed rat sightings close less than an hour after they are opened. Both carry a caution on their pages. Street lights (1%) and broken sidewalks (0%) do not show the pattern.
+- **Outcomes come from the agencies' own closing sentences.** `resolution_description` is written by the agency from a fixed set of phrases, not by residents. In the covered services 473,809 closures carry 221 distinct phrases; the 115 most common were read one by one and mapped, leaving 0.18% of closures unmapped (counted as "no record of what was done"). Agencies add phrases over time, so New York tolerates up to 2% unmapped before it stops updating; `scripts/outcome_phrases.py nyc` lists what is new.
+- **A closure with a promise is not counted as closed.** Phrases such as "created a work order… can take up to a year or more" (10,973 tree requests) or "expected to be repaired in 30 days" close the ticket before the work. They are counted as handed on, so the wait keeps running instead of ending at a closure that fixed nothing. Referrals to another agency are treated the same way. This is why 19,028 of 28,880 street repair requests count as handed on.
+- **Street lights and traffic signals say nothing.** Every closure reads "status for this request is available on the Department of Transportation's website", so their pages say the record does not say what was done.
+- **Duplicates were hiding in the fast closures.** 16,846 pothole requests closed within an hour of being opened were closed as duplicates of an earlier report. With those set aside, potholes typically close in about 2 days and 83% of closures say the problem was repaired.
+- **Rat complaints close on inspection.** A closure records what the inspector found, not whether the rats are gone; more than half record violations and a follow-up. The page says so.
+- **Abandoned vehicles mostly end elsewhere.** Sanitation removes only vehicles with no plates; 13,844 reports were passed to the police and most of the rest closed because the owner claimed the vehicle or it had moved. The page says so.
 - **Districts that are not districts.** Codes above the 59 real districts (parks, airports, "Unspecified") are treated as no area.
 - **The first read is taken a week at a time**, as for Chicago.
 - **No "who waits longer" view.** The only city table of population by community district has totals and no breakdown.

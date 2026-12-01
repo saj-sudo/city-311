@@ -60,6 +60,8 @@ class CityConfig:
     # Socrata only: read the first full window this many days at a time. One huge result set gets
     # slower with every page; many small ones do not.
     chunk_days: int | None = None
+    # Closures with an outcome the city file does not explain are tolerated up to this share, then the run stops.
+    max_unmapped_outcome_share: float = 0.005
     # The city publishes dates without a time of day, so waits are whole days.
     day_precision: bool = False
     # What sits between date and time in a Socrata text date: "T", or " " for a few portals.
@@ -136,6 +138,15 @@ def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
         })
         for slug, s in raw["services"].items()
     )
+    # A city with hundreds of outcome phrases keeps them in a file of their own, beside the city file:
+    # [outcome] maps a phrase to an outcome, [outcome_state] maps a phrase to a state.
+    if src.get("outcome_file"):
+        extra = tomllib.loads((cities_dir / src["outcome_file"]).read_text(encoding="utf-8"))
+        raw["outcome"] = {**extra.get("outcome", {}), **raw.get("outcome", {})}
+        raw["outcome_state"] = {**extra.get("outcome_state", {}), **raw.get("outcome_state", {})}
+        bad = {k: v for k, v in raw["outcome"].items() if v not in OUTCOMES}
+        if bad:
+            raise ConfigError(f"{src['outcome_file']}: [outcome] values must be one of {sorted(OUTCOMES)}; got {bad}.")
     notes = dict(raw.get("notes", {}))
     if bool(notes.get("city")) != bool(notes.get("city_es")):
         raise ConfigError(f"{path.name}: [notes] needs both city and city_es, or neither.")
@@ -173,6 +184,7 @@ def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
         source_kind=kind,
         since_days=int(src["since_days"]) if src.get("since_days") else None,
         chunk_days=int(src["chunk_days"]) if src.get("chunk_days") else None,
+        max_unmapped_outcome_share=float(src.get("max_unmapped_outcome_share", 0.005)),
         day_precision=bool(src.get("day_precision", False)),
         date_sep=src.get("date_sep", "T"),
         closed_fallback=bool(src.get("closed_fallback", False)),
@@ -193,4 +205,5 @@ def shared_services(path: Path = CITIES_DIR.parent / "services.toml") -> dict[st
 
 
 def list_cities(cities_dir: Path = CITIES_DIR) -> list[str]:
-    return sorted(p.stem for p in cities_dir.glob("*.toml"))
+    # A file named "<city>-outcomes.toml" is a phrase list belonging to a city, not a city.
+    return sorted(p.stem for p in cities_dir.glob("*.toml") if not p.stem.endswith("-outcomes"))

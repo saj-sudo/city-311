@@ -1,0 +1,145 @@
+# New York City: what each agency's closing phrase is counted as.
+#
+# These are sentences the AGENCY writes from a fixed set, in `resolution_description`. Each was read and
+# mapped by hand on 2026-12-01. The rule:
+#   fixed        the words say the work was done ("repaired the problem", "cleaned the location")
+#   no_action    the words say nothing was done or nothing was found ("found no condition", "not within
+#                its jurisdiction", "the property owner is responsible")
+#   unspecified  the words do not say either way ("status is available on the website", "issued a Notice
+#                of Violation": a summons is not a fix)
+# and under [outcome_state]:
+#   duplicate    an earlier request covers it
+#   transferred  handed to another agency, OR closed with a promise of later work ("created a work order",
+#                "expected to be repaired in 30 days"). Those requests are not counted as closed: the wait
+#                was not over when the ticket was.
+# A phrase not listed here counts as "unspecified". `scripts/outcome_phrases.py nyc` lists what is unmapped.
+# Some phrases appear twice because the feed carries two spellings of the same quote marks.
+
+[outcome]
+
+# fixed
+"The Department of Transportation inspected this complaint and repaired the problem." = "fixed"
+"The Department of Sanitation cleaned the location." = "fixed"
+"The Department of Sanitation collected the requested items." = "fixed"
+"NYC Parks performed the work necessary to correct the condition." = "fixed"
+"The City has removed the graffiti from this property." = "fixed"
+"The Department of Sanitation removed the items." = "fixed"
+"The Department of Sanitation has investigated the complaint and addressed the issue. If the problem persists, call 311 to enter a new complaint. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675)." = "fixed"
+"The Department of Transportation inspected this complaint and found that the problem was fixed." = "fixed"
+"The vehicle you reported has been removed by the Department of Sanitation." = "fixed"
+"The Department of Environmental Protection inspected your complaint and cleaned the catch basin or inlet. If the condition returns, please call 311 (or 212-639-9675 if calling from a non-New York City area code) to submit a new complaint." = "fixed"
+"The Department of Transportation inspected the condition, sent notice to responsible party, and temporary repairs were made to make the area safe." = "fixed"
+"The Department of Environmental Protection has investigated this complaint. Surcharge conditions have been confirmed and attributed to grease. Work was performed to relieve the blockage." = "fixed"
+"The Department of Transportation has completed the request or corrected the condition." = "fixed"
+"The Department of Environmental Protection investigated this complaint and resolved the leak." = "fixed"
+"The Department of Environmental Protection investigated this complaint and made a repair." = "fixed"
+"The Department of Environmental Protection has investigated this complaint and has performed repair work." = "fixed"
+"The Department of Environmental Protection investigated this complaint and repaired or replaced the hydrant." = "fixed"
+"The Department of Environmental Protection investigated this complaint and shut the running hydrant." = "fixed"
+
+# no_action
+"The Department of Sanitation investigated this complaint and found no condition at the location." = "no_action"
+"NYC Parks visited the site and inspected the condition. No work is necessary at this time." = "no_action"
+"The Department of Sanitation investigated this complaint and found no violation at the location." = "no_action"
+"The Department of Sanitation (DSNY) couldn't find the condition. Please file a new Service Request with more details about the location." = "no_action"
+"The Department of Transportation inspected this complaint and did not find the reported problem." = "no_action"
+"The owner claimed the vehicle.Â Your request is now closed and no further action will be taken." = "no_action"
+"The Department of Transportation inspected the condition you reported and found that the condition meets its standards and/or there is a valid permit to conduct work." = "no_action"
+"The Department of Health and Mental Hygiene inspected the property you reported and did not find any violations at the time of the inspection. The property passed inspection." = "no_action"
+"NYC Parks visited the location but could not find the tree condition you reported." = "no_action"
+"The Department of Sanitation investigated and found this complaint to be out of jurisdiction. The Department of Sanitation reviewed this and found it not to be meeting the criteria for a complaint or service request." = "no_action"
+"The Department of Transportation will inspect the complaint location and notify the property owner within 180 days if a defective sidewalk condition exists. The property owner is responsible for maintaining, repairing and installing sidewalks adjoining their property, according to Section 19-152 of the New York City Administrative Code." = "no_action"
+"The Department of Sanitation (DSNY) investigated your report and found that the street was swept during the scheduled street sweeping hours. There wonât be any more updates through 311. Vehicles parked illegally during the posted street sweeping schedule should be reported to the New York City Police Department (NYPD). Visit NYC311 Online at nyc.gov/311 to file an Illegal parking complaint." = "no_action"
+"The Department of Transportation inspected the location more than six months ago and has notified the property owner of any defective sidewalk conditions. The property owner is responsible for maintaining, repairing and installing sidewalks adjoining their property, according to Section 19-152 of the New York City Administrative Code." = "no_action"
+"The City inspected the property for cleaning, but no graffiti was found." = "no_action"
+"The Department of Environment Protection inspected your complaint but could not find the problem you reported. If the condition persists, please call 311 (or 212-639-9675 if calling from a non-New York City area code) with more detailed information to submit a new complaint." = "no_action"
+"The Department of Transportation inspected the location for the condition you reported and could not find the problem. It you would like to pursue the complaint, please call 311 or (212) 639-9675 with additional information." = "no_action"
+"The Department of Sanitation (DSNY) investigated your report. DSNY uses a split body truck to collect your trash and composting on your recycling day. Large items cannot always fit in these types of trucks. Please set out large items on your non-recycling day." = "no_action"
+"The Department of Environmental Protection investigated this complaint and found there was no sewer back up in the city system at the time of the inspection." = "no_action"
+"The Department of Health and Mental Hygiene tried to inspect the property you reported but could not access the site. If you have information that will help the inspector access the site, please go online to nyc.gov/311 or call 311 and refile your complaint with contact information." = "no_action"
+"No action was taken because NYC Parks determined that the issue is out of its jurisdiction. The condition may be on private property or in an area serviced by another organization." = "no_action"
+"The Service Request submitted did not have sufficient location or complaint information for NYC Parks to respond. Please submit a new Service Request with adequate site details, including a full street address and descriptive location information." = "no_action"
+"Property owners must maintain, repair, and install the sidewalks next to their property. This rule is in Section 19-152 of the New York City Administrative Code. The Department of Transportation (DOT) will inspect the location you reported. If the sidewalk is defective, DOT will notify the property owner that they must fix it. This service request is closed. There won't be any more updates through 311." = "no_action"
+"The Department of Environmental Protection has investigated this complaint. Upon investigation, there was no indication of a city sewer issue and there is a suspected sewer backup due to an internal plumbing issue." = "no_action"
+"The Department of Transportation has determined that this issue is not within its jurisdiction." = "no_action"
+"The Department of Sanitation (DSNY) tagged the vehicle to confirm it was abandoned. When DSNY returned, the vehicle wasn't in the same exact location. This indicated that the vehicle wasn't abandoned. DSNY closed your Service Request. No further action will be taken." = "no_action"
+"The Department of Sanitation (DSNY) will only remove abandoned motor vehicles (no boats) without license plates from private property.Â If a motor vehicle is left abandoned on your property, you may ask the DSNY to remove it. Vehicles owned by the property owner are not eligible for this service. The property owner must complete a waiver and email it to customerservice@dsny.nyc.gov.Â Access to the property is required and there will be a fee for removal." = "no_action"
+"The Department of Environmental Protection investigated this complaint and found it to be a temporary condition." = "no_action"
+"The Department of Environmental Protection has investigated this complaint and a leak, not a city issue, has been resolved by homeowner." = "no_action"
+"The Department of Sanitation (DSNY) tagged the vehicle to confirm it was abandoned. The owner then claimed the vehicle. DSNY closed your Service Request. No further action will be taken." = "no_action"
+"The request submitted did not have sufficient information for the Department of Transportation to respond." = "no_action"
+"The Department of Sanitation periodically conducted surveillance at the location and during those times no violations were observed." = "no_action"
+"The Department of Environmental Protection investigated this complaint and determined it is an inside condition within the complainant's property." = "no_action"
+"The Department of Health and Mental Hygiene could not locate the address provided. Please go online to nyc.gov/311 or call 311 and file another request and provide the complete street address of the builiding. If your complaint was about a vacant lot, abandoned building ,street, or in a sewer, provide the nearest street address or intersection." = "no_action"
+"The Department of Transportation determined that this issue is not within its jurisdiction." = "no_action"
+"The Department of Transportation inspected the condition you reported and determined that this issue is not within its jurisdiction." = "no_action"
+"NYC Parks inspected and determined the issue was out of its jurisdiction. The condition may be on private property or in an area serviced by another organization." = "no_action"
+"NYC Parks attempted to inspect the reported condition but could not find the location. Please file a new Service Request with adequate site details, including a full street address and descriptive location information." = "no_action"
+"The cleaning crew was not able to access the graffiti." = "no_action"
+"The Department of Transportation has inspected the location within the last six months and has either notified or will notify the property owner of any defective sidewalk conditions. The property owner is responsible for maintaining, repairing and installing sidewalks adjoining their property, according to Section 19-152 of the New York City Administrative Code.Â" = "no_action"
+"The Department of Sanitation (DSNY) closed your Service Request. DSNY determined the vehicle isn't eligible for removal. DSNY doesn't have jurisdiction over vehicles showing signs of active ownership. They also can't remove vehicles that would cause DSNY to damage property to remove them." = "no_action"
+"NYC Parks determined that this issue is not within its jurisdiction. Please file a Service Request with the Department of Transportation." = "no_action"
+"The Department of Transportation inspected the condition and determined it was in compliance with their standards, not hazardous, or a valid permit exists." = "no_action"
+"The cleaning crew could not locate the property requiring graffiti removal." = "no_action"
+"The Department of Transportation's inspectors could not find the address you reported. If you would like to pursue the complaint, please check the address and call 311 or (212) 639-9675 with updated location information." = "no_action"
+"The cleaning crew was dispatched, but the owner refused to have the graffiti removed." = "no_action"
+"NYC Parks determined that this issue is not within its jurisdiction. Please file a Service Request with the Department of Environmental Protection." = "no_action"
+"NYC Parks determined that this issue is not within its jurisdiction. Please contact the Metropolitan Transportation Authority for assistance at www.mta.info." = "no_action"
+"The property owner is aware of the graffiti and ordered it not to be removed." = "no_action"
+
+# unspecified
+"Service Request status for this request is available on the Department of Transportationâs website. Please click the âLearn Moreâ link below." = "unspecified"
+"The Department of Sanitation investigated this complaint and issued a Notice of Violation." = "unspecified"
+"Service Request status for this request is available on the Department of Transportation's website. Please click the \"Learn More\" link below." = "unspecified"
+"The Department of Health and Mental Hygiene found violations on the property you reported. Follow-up inspections will be scheduled." = "unspecified"
+"The Department of Sanitation will address the situation at the location by providing educational outreach about proper sanitation procedures." = "unspecified"
+"The Department of Transportation inspected the condition you reported. You can find additional information in the \"Notes to Customer\" field." = "unspecified"
+"The Department of Environmental Protection has investigated this complaint and found that debris was obstructing the catch basin." = "unspecified"
+"An inspection of the property was conducted and it passed with minor violations found." = "unspecified"
+"The Department of Sanitation will note this location for periodic surveillance, which may take place at various times." = "unspecified"
+"The Department of Environmental Protection has investigated this complaint. Surcharge conditions have been confirmed due to rain intensity or volume." = "unspecified"
+"The Department of Environmental Protection resolved this complaint by speaking to the complainant on the phone." = "unspecified"
+"The Department of Transportation inspected the condition and issued a summons to the responsible party. A re-inspection will be done within 10 days. If the condition still exists, a second summons will be issued. In some cases, the Department of Transportation will make the repairs and charge the responsible party for the costs." = "unspecified"
+"The status of this Service Request is currently not available online. Please call 311 for further assistance. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675)." = "unspecified"
+"The Department of Environmental Protection inspected your complaint and determined that the catch basin is now functioning properly. If the condition returns, please call 311 (or 212-639-9675 if calling from a non-New York City area code) to submit a new complaint." = "unspecified"
+"N/A" = "unspecified"
+"The Department of Health and Mental Hygiene (DOHMH) actioned and closed your service request. No further updates will be available." = "unspecified"
+"The Department of Sanitation has noted this as a location of concern." = "unspecified"
+"The Department of Transportation contacted the customer and resolved the Service Request or provided the information requested." = "unspecified"
+
+[outcome_state]
+
+# duplicate
+"The Department of Transportation determined that this complaint is a duplicate of a previously filed complaint. The original complaint is being addressed." = "duplicate"
+"This service request was closed because the Department of Health and Mental Hygiene received an earlier complaint about the same location. You can find inspection results for this address by going to the online Rat Portal at www.nyc.gov/rats." = "duplicate"
+"DSNY already has a request to investigate this reportedly abandoned vehicle and cannot open multiple service requests for the same vehicle at once. Your request is being closed while we action the prior report." = "duplicate"
+"The Department of Sanitation found an open service request already exists for the same location." = "duplicate"
+"The Department of Environmental Protection determined that this complaint is a duplicate of a previously filed complaint. The original complaint is being addressed." = "duplicate"
+"The Department of Environmental Protection has determined that this issue was previously reported by another customer The original complaint is being addressed. If the condition persists, please call 311 (or 212-639-9675 if calling from a non-New York City area code) to submit a new complaint." = "duplicate"
+"The Department of Sanitation (DSNY) found an open Service Request already exists for the same location. DSNY's system can't accept more than one complaint per address at a time. Your Service Request has been closed. DSNY will address the Service Request that was filed previously. If you filed that Service Request, you can get the status with your Service Request number at nyc.gov/311 or by calling 311. If you didn't file it, you can get the status by calling DSNY at (212) 291-1220." = "duplicate"
+"The Department of Environmental Protection has determined that this issue was previously reported by another customer The original complaint is being addressed. If the condition persists, please call 311 (or 212-639-9675 if calling from a non-New York City area code) with more detailed information to submit a new complaint." = "duplicate"
+
+# transferred
+"The Department of Transportation inspected and has requested the Department of Environmental Protection address the issue. The condition will be re-inspected in 60 days." = "transferred"
+"NYC Parks created a work order for the tree condition. Please note that addressing this work can take up to a year or more depending on the higher priority work identified during this period and resources available to address this work. NYC Parks work priority categories range from Category A through D, with A being the most critical and time-sensitive. We will complete all work in Category A first and address work in lower priority categories in accordance with available resources. For more information about the Tree Risk Management Program, visit the NYC Urban Forest page on the NYC Parks website at nyc.gov/parks/trees. Alternatively, you may choose complete the work yourself by hiring an independent contractor. The contractor must complete a Tree Work Permit application on the NYC Parks website at nyc.gov/parks/trees." = "transferred"
+"The Department of Sanitation does NOT have jurisdiction over vehicles (abandoned or otherwise) that have license plates affixed to them. Your request will be referred to the NYPD for further action." = "transferred"
+"The vehicle you reported exceeds the monetary value eligible for collection as junk. The Department of Sanitation has forwarded the request to the NYPD for further action." = "transferred"
+"The Department of Sanitation investigated this complaint and no DSNY related conditions/violations were observed. Location will be referred to the appropriate agency for further action." = "transferred"
+"The Department of Transportation inspected the condition and made the determination that the street meets resurfacing standards and will be planned for either the next or future resurfacing seasons (2 - 3 years). The Department of Transportation works with Community Boards and elected officials to determine resurfacing priority. For specific scheduling information regarding your street, contact your Community Board." = "transferred"
+"The Department of Transportation inspected the condition and issued a Corrective Action Repair (CAR) to the contractor or utility company. The responsible party has a maximum of 30 days to correct the condition. If the condition still exists, a summons will be issued. In some cases, the Department of Transportation will make the repairs and charge the responsible party for the costs." = "transferred"
+"The Department of Transportation investigated this Service Request and determined this street requires general maintenance. This location has been processed into another system and is expected to be repaired in 30 days." = "transferred"
+"Under NYC Parksâ Tree Risk Management Program, work is prioritized to address the conditions with the highest risk first. NYC Parks determined that the issue will be addressed in the next pruning cycle through the routine block pruning program. For more information about the Tree Risk Management Program, visit the NYC Urban Forest page on the NYC Parks website at nyc.gov/parks/trees. To learn more about the trees in your neighborhood, visit the NYC Tree Map at nyc.gov/parks/treemap." = "transferred"
+"The condition was inspected and determined not to be under Department of Transportation's jurisdiction. The Department of Transportation notified the appropriate responsible party of the complaint." = "transferred"
+"The Department of Transportation inspected the condition you reported. It has been entered into the maintenance system. It will be repaired within 30 days." = "transferred"
+"The Department of Transportation investigated this request and determined this street requires a reconstruction project. This location is part of an existing project or may be included in a future project. These projects are long term and vary in length." = "transferred"
+"The Department of Health and Mental Hygiene closed this complaint and referred it to another agency because it was not within its jurisdiction." = "transferred"
+"The Department of Transportation inspected the condition and made the determination that the street meets resurfacing standards and will be scheduled for this current resurfacing season (April - November). For specific weekly scheduling information regarding your street, contact your Community Board or visit our website www.NYC.gov/dot." = "transferred"
+"The Department of Transportation inspected the condition you reported and determined that it requires general maintenance. The details have been processed into another system and it is expected to be repaired in a future project." = "transferred"
+"The Department of Transportation will inspect the condition to determine if the location can be added to a curb contract (3-5 years). The property owner will be notified if there are sidewalk defects. Property owners are responsible for repairing and installing sidewalks adjoining their property, according to Section 19-152 of the NYC Administrative Code. Community Boards and elected officials may contribute funding for curb, affecting timeframe for construction." = "transferred"
+"The Department of Sanitation (DSNY) closed your Service Request. After tagging the vehicle, DSNY found that the vehicle had license plates. DSNY doesn't have jurisdiction over vehicles with license plates on them. DSNY will refer your request to the NYPD for further action." = "transferred"
+"The Department of Transportation has determined that this issue is not within its jurisdiction. It has been referred to the Department of Parks and Recreation." = "transferred"
+"The City inspected the condition you reported and asked the Department of Environmental Protection to address the issue." = "transferred"
+"NYC Parks informed the responsible public utility who will correct the condition." = "transferred"
+"The Department of Transportation has determined that this issue is not within its jurisdiction. It has been referred to the Metropolitan Transportation Authority." = "transferred"
+"The Department of Environmental Protection inspected your complaint and referred it to the Department of Transportation for further action. If the problem persists, please call 311 (or 212-639-9675 if calling from a non-New York City area code) to submit a new complaint." = "transferred"
+"The Department of Sanitation (DSNY) closed your Service Request. DSNY referred the vehicle for removal. If it still meets the criteria for removal at the next inspection, DSNY will remove it." = "transferred"

@@ -43,6 +43,7 @@ uv run city311 run [city ...]        # fetch + build; a failed city keeps its la
 uv run city311 build                 # recompute from the local database, no downloads
 uv run python scripts/verify.py      # published figures against each city's server
 uv run python scripts/probe_city.py <domain> <dataset> [--created col --type col --check ... --values ...]
+uv run python scripts/outcome_phrases.py <city> [--all]   # outcome phrases not yet mapped (New York)
 uv run python scripts/probe_city.py arcgis <layer URL> [same options]   # CKAN portals: query datastore_search_sql by hand
 
 cd site && npm ci && npm run check && npm run build && npx astro preview

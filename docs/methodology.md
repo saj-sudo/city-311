@@ -19,7 +19,7 @@
 
 **Of every 10, how many are done.** The share closed by day 1, 7, 30, 90 and 180 from the same Kaplan-Meier curve, as a count out of ten. "10 of 10" is said only at 99.5% or more; below that the count stops at 9.
 
-**Outcomes read from words.** Where a city writes how a request ended in its own words (New Orleans), only wording that says the work was done counts as fixed. "Assigned", "inspected" or "scheduled" count as no record of what was done. A value that marks a duplicate or a hand-off moves the request to that group.
+**Outcomes read from words.** Where a city writes how a request ended in its own words (New Orleans, Dallas, New York), only wording that says the work was done counts as fixed. "Assigned", "inspected" or "scheduled" count as no record of what was done. A value that marks a duplicate or a hand-off moves the request to that group. In New York a closure that only promises later work ("created a work order", "expected to be repaired in 30 days") is treated as a hand-off, so the request is still waiting, not closed. New York's phrases are mapped one by one in `pipeline/cities/nyc-outcomes.toml`; up to 2% of closures may carry a phrase not yet mapped, counted as no record of what was done.
 
 **Missing close dates.** New Orleans leaves the close date blank on about a fifth of closed requests; the last-modified date stands in, which can only overstate the wait. Somerville has no close-date column, so a closed request's last status date is its close.
 

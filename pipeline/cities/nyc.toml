@@ -15,6 +15,11 @@ url = "https://data.cityofnewyork.us/d/erm2-nwe9"
 page_size = 50000
 since_days = 400
 chunk_days = 7
+# The agencies' phrases are mapped one by one in this file.
+outcome_file = "nyc-outcomes.toml"
+# Agencies add phrases over time. Up to this share of closures may carry one not yet mapped (counted as
+# "no record of what was done") before the city stops updating.
+max_unmapped_outcome_share = 0.02
 # About 3.7 million requests a year, most of them noise, parking and housing complaints handled by
 # the police and the housing agency. Only the five agencies that fix streets, water, trees, trash
 # and pests are downloaded.
@@ -38,7 +43,7 @@ checked = "2026-12-01"
 
 # Our name = the city's column. The address, street, cross street, landmark, zip code, lot number
 # and coordinates are deliberately absent. `due_date` exists but is filled on almost no rows, so no
-# deadline is scored. `resolution_description` (what the agency says it did) is not read yet.
+# deadline is scored.
 [fields]
 id = "unique_key"
 type = "kind_of_complaint"
@@ -46,6 +51,8 @@ created = "created_date"
 closed = "closed_date"
 status = "status"
 status_date = "resolution_action_updated_date"
+# What the agency says it did, written by the agency from set phrases. Not resident text.
+outcome = "resolution_description"
 area = "community_board"
 agency = "agency"
 
@@ -181,15 +188,18 @@ agency = "agency"
 
 # Shown beside the figures. Evidence is in docs/sources/nyc.md.
 [notes]
-city = "In New York's records a closed request means the agency recorded a response. That is often an inspection, a referral or a finding that nothing was wrong, not a repair. The city publishes what each agency says it did, but this site does not read that yet, so treat the fastest figures here as time to a response."
-city_es = "En los registros de Nueva York, una solicitud cerrada significa que la agencia registró una respuesta. A menudo es una inspección, una remisión o la conclusión de que no había problema, no una reparación. La ciudad publica lo que cada agencia dice que hizo, pero este sitio todavía no lo lee, así que tome las cifras más rápidas como tiempo hasta una respuesta."
+city = "New York's agencies write a sentence when they close a request, and this site reads it. A request closed with a promise of later work (a work order, a repair expected within 30 days, a referral to another agency) is not counted as closed: the wait was not over. An inspection that found nothing counts as closed without the work."
+city_es = "Las agencias de Nueva York escriben una frase al cerrar cada solicitud, y este sitio la lee. Una solicitud cerrada con la promesa de un trabajo posterior (una orden de trabajo, una reparación prevista en 30 días, una remisión a otra agencia) no se cuenta como cerrada: la espera no había terminado. Una inspección que no encontró nada cuenta como cerrada sin hacer el trabajo."
 
-[notes.services.pothole]
-en = "About a quarter of these close within an hour of being opened. Some may be work that crews logged themselves, or requests closed on review without a visit. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
-es = "Cerca de una cuarta parte se cierra en menos de una hora. Algunas pueden ser trabajos que las propias cuadrillas registraron, o solicitudes cerradas al revisarlas sin una visita. Los datos de la ciudad no permiten distinguirlas, así que la espera real de un reporte vecinal puede ser mayor que la mostrada."
 [notes.services.rats]
-en = "About a fifth of these close within an hour of being opened. Some may be work that crews logged themselves, or requests closed on review without a visit. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
-es = "Cerca de una quinta parte se cierra en menos de una hora. Algunas pueden ser trabajos que las propias cuadrillas registraron, o solicitudes cerradas al revisarlas sin una visita. Los datos de la ciudad no permiten distinguirlas, así que la espera real de un reporte vecinal puede ser mayor que la mostrada."
+en = "A rat complaint is closed when an inspector records what they found at the property, not when the rats are gone. More than half of closures here record violations and a follow-up inspection, which this site cannot follow."
+es = "Una queja por ratas se cierra cuando un inspector registra lo que encontró en la propiedad, no cuando las ratas desaparecen. Más de la mitad de los cierres registran infracciones y una inspección de seguimiento, que este sitio no puede seguir."
+[notes.services.street-repair]
+en = "Two in three of these are closed into the Transportation Department's own maintenance system with a promise of later repair, where this site cannot follow them. The wait shown covers only the remaining third, so it understates how long a street takes to be repaired."
+es = "Dos de cada tres se cierran al pasar al sistema de mantenimiento del Departamento de Transporte con la promesa de una reparación posterior, donde este sitio no puede seguirlas. La espera mostrada cubre solo el tercio restante, así que subestima cuánto tarda en repararse una calle."
+[notes.services.abandoned-vehicle]
+en = "The Sanitation Department only removes vehicles with no licence plates. Most reports here are passed to the police or closed because the owner claimed the vehicle, so few end with a vehicle removed."
+es = "El Departamento de Saneamiento solo retira vehículos sin placas. La mayoría de estos reportes se pasan a la policía o se cierran porque el dueño reclamó el vehículo, así que pocos terminan con un vehículo retirado."
 
 [services.pothole]
 types = ["Street Condition | Pothole"]

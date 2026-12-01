@@ -6,6 +6,7 @@
   "created_date": "2026-11-20T23:59:58.000",
   "kind_of_complaint": "Sewer Maintenance | Catch Basin Clogged",
   "resolution_action_updated_date": "2026-11-26T00:09:03.000",
+  "resolution_description": "The Department of Environmental Protection has investigated this complaint and found that debris was obstructing the catch basin.",
   "status": "Closed",
   "unique_key": "71199086"
  },
@@ -24,6 +25,7 @@
   "created_date": "2026-11-20T23:57:31.000",
   "kind_of_complaint": "Residential Disposal Complaint | Bin Not Used",
   "resolution_action_updated_date": "2026-11-21T12:11:26.000",
+  "resolution_description": "The Department of Sanitation (DSNY) inspected but didn't see a violation of their rules. Your Service Request has been closed.",
   "status": "Closed",
   "unique_key": "71200314"
  },
@@ -33,6 +35,7 @@
   "created_date": "2026-11-20T23:49:18.000",
   "kind_of_complaint": "Smoking or Vaping | Allowed in Smoke Free Area",
   "resolution_action_updated_date": "2026-11-20T23:49:24.000",
+  "resolution_description": "The Department of Health and Mental Hygiene has sent official written notification to the Owner/Landlord warning them of potential violations and instructing them to correct the situation. If the situation persists 21 days after your initial complaint, please make a new complaint.",
   "status": "In Progress",
   "unique_key": "71196468"
  },
@@ -43,6 +46,7 @@
   "created_date": "2026-11-20T23:48:07.000",
   "kind_of_complaint": "Noise | Construction",
   "resolution_action_updated_date": "2026-11-24T00:06:15.000",
+  "resolution_description": "The Department of Environmental Protection has inspected your complaint and determined that further investigation is required. More information will be available once the condition is resolved. Please visit nyc.gov/311 or call 311 at a later time to check the status of your complaint.",
   "status": "In Progress",
   "unique_key": "71200609"
  },
@@ -53,6 +57,7 @@
   "created_date": "2026-11-20T23:47:21.000",
   "kind_of_complaint": "Noise | Construction Equipment",
   "resolution_action_updated_date": "2026-11-28T00:07:56.000",
+  "resolution_description": "The Department of Environmental Protection has inspected your complaint and determined that further investigation is required. More information will be available once the condition is resolved. Please visit nyc.gov/311 or call 311 at a later time to check the status of your complaint.",
   "status": "In Progress",
   "unique_key": "71203613"
  },
@@ -70,6 +75,7 @@
   "created_date": "2026-11-20T23:44:57.000",
   "kind_of_complaint": "Smoking or Vaping | Allowed in Smoke Free Area",
   "resolution_action_updated_date": "2026-11-23T13:57:18.000",
+  "resolution_description": "The Department of Health and Mental Hygiene has sent official written notification to the Owner/Landlord warning them of potential violations and instructing them to correct the situation. If the situation persists 21 days after your initial complaint, please make a new complaint.",
   "status": "In Progress",
   "unique_key": "71201005"
  },
@@ -80,6 +86,7 @@
   "created_date": "2026-11-20T23:44:21.000",
   "kind_of_complaint": "Noise | Construction",
   "resolution_action_updated_date": "2026-11-26T00:08:18.000",
+  "resolution_description": "The Department of Environmental Protection determined that this complaint is a duplicate of a previously filed complaint. The original complaint is being addressed.",
   "status": "Closed",
   "unique_key": "71194580"
  },
@@ -90,6 +97,7 @@
   "created_date": "2026-11-20T23:43:50.000",
   "kind_of_complaint": "Indoor Air Quality | Ventilation",
   "resolution_action_updated_date": "2026-11-23T18:02:42.000",
+  "resolution_description": "This service request was closed because the Department of Health and Mental Hygiene received an earlier complaint about the same location.  For information about the resolution of that complaint, call (646) 632-6104.",
   "status": "Closed",
   "unique_key": "71204109"
  },
@@ -100,6 +108,7 @@
   "created_date": "2026-11-20T23:43:27.000",
   "kind_of_complaint": "Noise | Dog",
   "resolution_action_updated_date": "2026-11-25T00:10:41.000",
+  "resolution_description": "The Department of Environmental Protection (DEP) closed your Service Request because it didn't include your full name and address. DEP needs this information to respond to the complaint.  If the excessive dog barking continues, please file a new Service Request and include your full name and address.",
   "status": "Closed",
   "unique_key": "71199095"
  },
@@ -110,6 +119,7 @@
   "created_date": "2026-11-20T23:42:00.000",
   "kind_of_complaint": "Traffic Signal Condition | Controller",
   "resolution_action_updated_date": "2026-11-21T00:25:00.000",
+  "resolution_description": "Service Request status for this request is available on the Department of Transportationâs website. Please click the âLearn Moreâ link below.",
   "status": "Closed",
   "unique_key": "71194419"
  },
@@ -120,6 +130,7 @@
   "created_date": "2026-11-20T23:41:21.000",
   "kind_of_complaint": "Dirty Condition | Trash",
   "resolution_action_updated_date": "2026-11-21T13:34:22.000",
+  "resolution_description": "The Department of Sanitation cleaned the location.",
   "status": "Closed",
   "unique_key": "71197418"
  },
@@ -130,6 +141,7 @@
   "created_date": "2026-11-20T23:40:43.000",
   "kind_of_complaint": "Dirty Condition | Trash",
   "resolution_action_updated_date": "2026-11-23T12:33:58.000",
+  "resolution_description": "The Department of Sanitation investigated this complaint and no DSNY related conditions/violations were observed. Location will be referred to the appropriate agency for further action.",
   "status": "Closed",
   "unique_key": "71195763"
  },
@@ -140,6 +152,7 @@
   "created_date": "2026-11-20T23:40:12.000",
   "kind_of_complaint": "Rodent | Condition Attracting Rodents",
   "resolution_action_updated_date": "2026-11-24T19:01:31.000",
+  "resolution_description": "This service request was closed because the Department of Health and Mental Hygiene received an earlier complaint about the same location.  You can find inspection results for this address by going to the online Rat Portal at www.nyc.gov/rats.",
   "status": "Closed",
   "unique_key": "71198453"
  },
@@ -150,6 +163,7 @@
   "created_date": "2026-11-20T23:40:01.000",
   "kind_of_complaint": "Rodent | Rat Sighting",
   "resolution_action_updated_date": "2026-11-24T19:01:32.000",
+  "resolution_description": "This service request was closed because the Department of Health and Mental Hygiene received an earlier complaint about the same location.  You can find inspection results for this address by going to the online Rat Portal at www.nyc.gov/rats.",
   "status": "Closed",
   "unique_key": "71201466"
  },
@@ -160,6 +174,7 @@
   "created_date": "2026-11-20T23:38:51.000",
   "kind_of_complaint": "Obstruction | Cone",
   "resolution_action_updated_date": "2026-11-21T10:08:31.000",
+  "resolution_description": "The Department of Sanitation investigated this complaint and found no condition at the location.",
   "status": "Closed",
   "unique_key": "71200326"
  },
@@ -170,6 +185,7 @@
   "created_date": "2026-11-20T23:37:00.000",
   "kind_of_complaint": "Indoor Air Quality | Ventilation",
   "resolution_action_updated_date": "2026-11-23T18:02:43.000",
+  "resolution_description": "This service request was closed because the Department of Health and Mental Hygiene received an earlier complaint about the same location.  For information about the resolution of that complaint, call (646) 632-6104.",
   "status": "Closed",
   "unique_key": "71198089"
  },
@@ -180,6 +196,7 @@
   "created_date": "2026-11-20T23:30:03.000",
   "kind_of_complaint": "Highway Condition | Painted Line/Marking",
   "resolution_action_updated_date": "2026-11-25T16:51:11.000",
+  "resolution_description": "The condition has been inspected/investigated, see customer notes for more information.",
   "status": "Closed",
   "unique_key": "71197872"
  },
@@ -190,6 +207,7 @@
   "created_date": "2026-11-20T23:29:15.000",
   "kind_of_complaint": "Street Condition | Pothole",
   "resolution_action_updated_date": "2026-11-20T23:29:15.000",
+  "resolution_description": "The Department of Transportation determined that this complaint is a duplicate of a previously filed complaint. The original complaint is being addressed.",
   "status": "Closed",
   "unique_key": "71200431"
  },
@@ -216,6 +234,7 @@
   "created_date": "2026-11-20T23:22:45.000",
   "kind_of_complaint": "Street Condition | Pothole",
   "resolution_action_updated_date": "2026-11-23T21:45:00.000",
+  "resolution_description": "The Department of Transportation inspected this complaint and did not find the reported problem.",
   "status": "Closed",
   "unique_key": "71197457"
  },
@@ -225,6 +244,7 @@
   "created_date": "2026-11-20T23:20:29.000",
   "kind_of_complaint": "Mobile Food Vendor | Insects / Pests",
   "resolution_action_updated_date": "2026-11-23T10:34:45.000",
+  "resolution_description": "The Department of Health and Mental Hygiene has received and processed your complaint. All restaurants and mobile food vendors are inspected annually. Restaurant inspection results can be found on WWW.NYC.GOV or a copy of the inspection can be requested from 311.",
   "status": "In Progress",
   "unique_key": "71204024"
  },
@@ -243,6 +263,7 @@
   "created_date": "2026-11-20T23:16:43.000",
   "kind_of_complaint": "Street Condition | Pothole",
   "resolution_action_updated_date": "2026-11-21T22:35:00.000",
+  "resolution_description": "The Department of Transportation inspected this complaint and repaired the problem.",
   "status": "Closed",
   "unique_key": "71209236"
  },
@@ -253,6 +274,7 @@
   "created_date": "2026-11-20T23:16:03.000",
   "kind_of_complaint": "Street Condition | Pothole",
   "resolution_action_updated_date": "2026-11-21T21:45:00.000",
+  "resolution_description": "The Department of Transportation inspected this complaint and repaired the problem.",
   "status": "Closed",
   "unique_key": "71211882"
  },
@@ -262,6 +284,7 @@
   "created_date": "2026-11-20T23:16:00.000",
   "kind_of_complaint": "Food Establishment | Food Spoiled",
   "resolution_action_updated_date": "2026-11-23T12:09:34.000",
+  "resolution_description": "The Department of Health and Mental Hygiene has sent official written notification to the Owner/Landlord warning them of potential violations and instructing them to correct the situation. If the situation persists 21 days after your initial complaint, please make a new complaint.",
   "status": "In Progress",
   "unique_key": "71196477"
  },
@@ -271,6 +294,7 @@
   "created_date": "2026-11-20T23:15:50.000",
   "kind_of_complaint": "Graffiti | Graffiti",
   "resolution_action_updated_date": "2026-11-20T23:15:50.000",
+  "resolution_description": "The graffiti on this property has been scheduled to be removed by the City.",
   "status": "Open",
   "unique_key": "71200467"
  },
@@ -281,6 +305,7 @@
   "created_date": "2026-11-20T23:15:21.000",
   "kind_of_complaint": "Street Condition | Pothole",
   "resolution_action_updated_date": "2026-11-21T19:25:00.000",
+  "resolution_description": "The Department of Transportation inspected this complaint and repaired the problem.",
   "status": "Closed",
   "unique_key": "71211881"
  },
@@ -291,6 +316,7 @@
   "created_date": "2026-11-20T23:14:30.000",
   "kind_of_complaint": "Street Condition | Pothole",
   "resolution_action_updated_date": "2026-11-21T16:45:00.000",
+  "resolution_description": "The Department of Transportation inspected this complaint and repaired the problem.",
   "status": "Closed",
   "unique_key": "71207874"
  },
@@ -301,6 +327,7 @@
   "created_date": "2026-11-20T23:13:19.000",
   "kind_of_complaint": "Water Maintenance | Fire Hydrant Leaking",
   "resolution_action_updated_date": "2026-11-25T00:10:45.000",
+  "resolution_description": "The Department of Environmental Protection investigated this complaint and resolved the leak.",
   "status": "Closed",
   "unique_key": "71205140"
  },
@@ -318,6 +345,7 @@
   "created_date": "2026-11-20T23:12:25.000",
   "kind_of_complaint": "Street Sign - Damaged | Other/Unknown",
   "resolution_action_updated_date": "2026-11-21T06:03:52.000",
+  "resolution_description": "This request required re-assignment to a new DOT unit.",
   "status": "In Progress",
   "unique_key": "71205646"
  },
@@ -336,6 +364,7 @@
   "created_date": "2026-11-20T23:11:39.000",
   "kind_of_complaint": "Noise | Construction",
   "resolution_action_updated_date": "2026-11-25T00:10:05.000",
+  "resolution_description": "The Department of Environmental Protection (DEP) didn't observe a violation of the NYC Air or Noise Code at the time of inspection and couldn't issue a summons.  If the problem still exists, please go to nyc.gov/311 or call 311 to file a new Service Request. If you're outside of New York City, please call (212) NEW-YORK (212-639-9675).",
   "status": "Closed",
   "unique_key": "71203618"
  },
@@ -346,6 +375,7 @@
   "created_date": "2026-11-20T23:11:35.000",
   "kind_of_complaint": "Noise | Construction",
   "resolution_action_updated_date": "2026-11-24T00:06:08.000",
+  "resolution_description": "The Department of Environmental Protection determined that this complaint is a duplicate of a previously filed complaint. The original complaint is being addressed.",
   "status": "Closed",
   "unique_key": "71199101"
  },
@@ -372,6 +402,7 @@
   "created_date": "2026-11-20T23:11:00.000",
   "kind_of_complaint": "Traffic Signal Condition | Controller",
   "resolution_action_updated_date": "2026-11-20T23:11:00.000",
+  "resolution_description": "Service Request status for this request is available on the Department of Transportationâs website. Please click the âLearn Moreâ link below.",
   "status": "Closed",
   "unique_key": "71201939"
  }

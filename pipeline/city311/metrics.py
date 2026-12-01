@@ -101,7 +101,7 @@ def load_requests(cfg: CityConfig, con: sqlite3.Connection, as_of_ms: int, start
             f"{cfg.name} used statuses that pipeline/cities/{cfg.id}.toml does not explain: "
             f"{dict(unknown_status)}. Add each one to [status] and run again."
         )
-    if closed_total and sum(unknown_outcome.values()) / closed_total > MAX_UNMAPPED_OUTCOME_SHARE:
+    if closed_total and sum(unknown_outcome.values()) / closed_total > cfg.max_unmapped_outcome_share:
         raise UnmappedError(
             f"{cfg.name}: {sum(unknown_outcome.values()):,} closed requests carry outcomes missing from "
             f"[outcome] in pipeline/cities/{cfg.id}.toml: {dict(unknown_outcome.most_common(10))}."
