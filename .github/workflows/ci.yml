@@ -1,6 +1,9 @@
 name: CI
+# Pushes run CI only on main. A branch is checked through its pull request, so a commit on a
+# branch with an open pull request is not tested twice.
 on:
   push:
+    branches: [main]
   pull_request:
 jobs:
   pipeline:
