@@ -6,7 +6,7 @@ import fs from "node:fs";
 
 const axeSource = fs.readFileSync(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
 const BASE = process.env.BASE_URL ?? "http://localhost:4321";
-const PAGES = ["/", "/baltimore/", "/baltimore/upton/", "/baltimore/service/pothole/", "/baltimore/equity/", "/dc/", "/dc/ward-7/", "/dc/service/pothole/", "/method/", "/es/", "/es/baltimore/upton/", "/es/method/"];
+const PAGES = ["/", "/baltimore/", "/baltimore/upton/", "/baltimore/service/pothole/", "/baltimore/equity/", "/dc/", "/dc/ward-7/", "/dc/service/pothole/", "/method/", "/es/", "/es/baltimore/upton/", "/es/method/", "/404.html"];
 const WIDTHS = [360, 768, 1280];
 
 const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});

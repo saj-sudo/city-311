@@ -28,6 +28,12 @@ cd site && npm ci && npm run build && npx astro preview
 node scripts/a11y.mjs       # axe + sideways-scroll check at 360, 768 and 1280px, light and dark
 ```
 
+Measured 2026-12-01 with Lighthouse's default throttled-phone profile, on the home, neighborhood and service pages: performance 100, accessibility 100, best practices 100, SEO 90 (it wants full addresses, which need `SITE_URL` set at build time). Pages weigh 49 to 67 KB.
+
+```
+uv run python scripts/verify.py   # checks published figures against each city's server by a second path
+```
+
 `.github/workflows/refresh.yml` runs the pipeline daily and commits the new figures. It opens an issue if a feed stalls or the run fails.
 
 ## Add a city
@@ -38,7 +44,7 @@ Two things DC needed that became general features, not DC code: a status that ca
 
 ## Data and privacy
 
-Sources are the cities' official portals only. See [`docs/sources/`](docs/sources/), the [methodology card](docs/methodology.md) and the [data dictionary](docs/data-dictionary.md).
+Sources are the cities' official portals only. What comes next is in [`docs/roadmap.md`](docs/roadmap.md). See [`docs/sources/`](docs/sources/), the [methodology card](docs/methodology.md) and the [data dictionary](docs/data-dictionary.md).
 
 The pipeline never requests street addresses, coordinates or resident-entered text. The working database is gitignored. Only neighborhood-level aggregates with 30 or more requests are published.
 

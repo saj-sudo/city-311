@@ -30,6 +30,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "check":
             return check(cities)
         con = store.connect(args.db)
+        results = []
         for cfg in cities:
             if args.command in ("fetch", "run"):
                 print(f"Fetching {cfg.name}...")
@@ -38,11 +39,14 @@ def main(argv: list[str] | None = None) -> int:
                 if cfg.people:
                     print(f"  {people.fetch_people(cfg, con)} areas with resident counts and outlines")
             if args.command in ("build", "run"):
-                result = metrics.build(cfg, con, people=people.load_people(cfg, con), shapes=people.shapes_svg(cfg, con))
-                for path in export.write_city(result, DATA_DIR, PUBLIC_DIR):
-                    print(f"  wrote {path.relative_to(ROOT)}")
-                m = result["meta"]
-                print(f"  {cfg.name}: newest request {m['newest_request']}, {m['rows_covered']:,} of {m['rows_in_window']:,} recent requests are in a covered service")
+                results.append(metrics.build(cfg, con, people=people.load_people(cfg, con), shapes=people.shapes_svg(cfg, con)))
+        # Nothing is written until every city has computed cleanly. One city's
+        # unexplained status must not leave the site half old and half new.
+        for cfg, result in zip(cities, results):
+            for path in export.write_city(result, DATA_DIR, PUBLIC_DIR):
+                print(f"  wrote {path.relative_to(ROOT)}")
+            m = result["meta"]
+            print(f"  {cfg.name}: newest request {m['newest_request']}, {m['rows_covered']:,} of {m['rows_in_window']:,} recent requests are in a covered service")
     except (ConfigError, SourceError, metrics.UnmappedError, RuntimeError) as e:
         print(f"\nStopped: {e}", file=sys.stderr)
         return 1

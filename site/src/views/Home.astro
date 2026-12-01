@@ -9,6 +9,8 @@ const all = cities();
 const services = new Map<string, string>();
 for (const c of all) for (const s of c.services) if (!s.city.suppressed) services.set(s.slug, label(s, lang));
 const sorted = [...services].sort((a, b) => a[1].localeCompare(b[1], lang));
+// Which cities offer each service, so the picker never points at a page section that does not exist.
+const offeredIn = (slug: string) => all.filter((c) => c.services.some((s) => s.slug === slug && !s.city.suppressed)).map((c) => c.meta.city).join(" ");
 
 // Three findings per city, recomputed from the data on every build.
 function findings(c: (typeof all)[number]) {
@@ -42,7 +44,7 @@ function findings(c: (typeof all)[number]) {
   <form id="ask" class="stack" style="--space:1.5rem" action={href(lang, `/${all[0].meta.city}/`)}>
     <h1 class="ask">
       <label for="svc">{es ? "¿Cuánto tarda la ciudad con" : "How long does the city take on"}</label>
-      <select id="svc" name="service">{sorted.map(([slug, name]) => <option value={slug} selected={slug === "pothole"}>{name.toLowerCase()}</option>)}</select>
+      <select id="svc" name="service">{sorted.map(([slug, name]) => <option value={slug} data-cities={offeredIn(slug)} selected={slug === "pothole"}>{name.toLowerCase()}</option>)}</select>
       <label for="place">{es ? "en" : "in"}</label>
       <select id="place" name="place">
         {all.map((c) => (
@@ -57,11 +59,20 @@ function findings(c: (typeof all)[number]) {
   </form>
   <script is:inline define:vars={{ prefix: lang === "es" ? "/es" : "" }}>
     // The two pickers pick a page. Without JavaScript, the lists below do the same job.
-    document.getElementById("ask").addEventListener("submit", (e) => {
+    const form = document.getElementById("ask"), place = document.getElementById("place"), svc = document.getElementById("svc");
+    const cityOf = () => place.value.split("/").filter(Boolean)[0];
+    // Only offer services the chosen city has. If the current pick is not one of them, fall back to the first that is.
+    function sync() {
+      const city = cityOf();
+      for (const o of svc.options) o.hidden = o.disabled = !o.dataset.cities.split(" ").includes(city);
+      if (svc.selectedOptions[0].disabled) svc.value = [...svc.options].find((o) => !o.disabled).value;
+    }
+    place.addEventListener("change", sync);
+    sync();
+    form.addEventListener("submit", (e) => {
       e.preventDefault();
-      const place = document.getElementById("place").value, svc = document.getElementById("svc").value;
-      const cityWide = place.split("/").filter(Boolean).length === 1;
-      location.href = prefix + (cityWide ? place + "service/" + svc + "/" : place + "#" + svc);
+      const cityWide = place.value.split("/").filter(Boolean).length === 1;
+      location.href = prefix + (cityWide ? place.value + "service/" + svc.value + "/" : place.value + "#" + svc.value);
     });
   </script>
 

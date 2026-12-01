@@ -15,7 +15,15 @@ const all = cities();
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title} | {s.site}</title>
     <meta name="description" content={description} />
-    <link rel="alternate" hreflang={other} href={href(other, path)} />
+    <link rel="alternate" hreflang="en" href={href("en", path)} />
+    <link rel="alternate" hreflang="es" href={href("es", path)} />
+    <link rel="alternate" hreflang="x-default" href={href("en", path)} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={s.site} />
+    <meta property="og:locale" content={lang === "es" ? "es_US" : "en_US" } />
+    <meta name="twitter:card" content="summary" />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script is:inline>
