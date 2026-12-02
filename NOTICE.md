@@ -16,6 +16,8 @@
 | Neighborhood Boundaries (outlines) | City of Buffalo GIS | No licence stated on the layer; the city's own public map service, used with attribution. |
 | Sacramento 311 Calls View (Current) | City of Sacramento | City of Sacramento Open Data Terms of Use (data provided "as is" for any use, derivative works included). |
 | Council Districts (outlines) | City of Sacramento | As above. |
+| Go Long Beach Service Requests | City of Long Beach | CC BY per the dataset metadata. |
+| Council Districts (outlines) | City of Long Beach (`arcgis_clb`) | No licence stated on the layer; the city's own public map service, used with attribution. |
 | Cincinnati 311 (Non-Emergency) Service Requests | City of Cincinnati, CincyInsights | Public Domain per the dataset metadata. |
 | Community Council Boundaries (outlines) | CAGIS (Cincinnati Area GIS, City of Cincinnati and Hamilton County) | No licence stated on the layer; public map service, used with attribution. |
 | 311 Call Center Reported Issues | City of Kansas City, Missouri, Open Data KC | Public Domain per the dataset metadata. |

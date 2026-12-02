@@ -45,6 +45,7 @@ uv run python scripts/verify.py      # published figures against each city's ser
 uv run python scripts/probe_city.py <domain> <dataset> [--created col --type col --check ... --values ...]
 uv run python scripts/outcome_phrases.py <city> [--all]   # outcome phrases not yet mapped (New York)
 uv run python scripts/probe_city.py arcgis <layer URL> [same options]   # CKAN portals: query datastore_search_sql by hand
+uv run python scripts/probe_city.py opendatasoft <dataset API URL> [same options]
 
 cd site && npm ci && npm run check && npm run build && npx astro preview
 node scripts/a11y.mjs                # axe, sideways scroll, no off-origin request; all cities
@@ -58,7 +59,7 @@ In the Claude Code cloud container the project's Playwright has no browser of it
 ## Adding a city
 
 1. Probe it and add a row to `docs/sources/census.md`, pass or fail, with the reason.
-2. `pipeline/cities/<id>.toml`: source (`kind = "arcgis"`, `"socrata"` or `"ckan"`), `[fields]`, `[status]`, optional
+2. `pipeline/cities/<id>.toml`: source (`kind = "arcgis"`, `"socrata"`, `"ckan"` or `"opendatasoft"`), `[fields]`, `[status]`, optional
    `[outcome]`, `[outcome_state]`, `[status_outcome]`, `[area_aliases]`, `[boundaries]`, `[people]`, `[report]`, `[notes]`, and
    `[services.<slug>]` listing the city's request types. Labels come from `pipeline/services.toml`.
 3. `docs/sources/<id>.md` (fields used, never requested, caveats found), a recorded real page in

@@ -4,7 +4,7 @@ Rewritten 2026-12-01 after the second build-out, and updated the same day after 
 
 ## What exists
 
-Sixteen cities: Baltimore, Buffalo, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Nashville, New Orleans, New York City, Pittsburgh, Sacramento, San Antonio, Somerville (MA), Washington DC. A Python pipeline with three readers (ArcGIS, Socrata, CKAN), a bilingual static site, an equity page for Baltimore, and a join to Funding Atlas.
+Seventeen cities: Baltimore, Buffalo, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Long Beach (CA), Nashville, New Orleans, New York City, Pittsburgh, Sacramento, San Antonio, Somerville (MA), Washington DC. A Python pipeline with four readers (ArcGIS, Socrata, CKAN, OpenDataSoft), a bilingual static site, an equity page for Baltimore, and a join to Funding Atlas.
 
 Shipped in the second build-out:
 
@@ -37,6 +37,7 @@ Shipped after that:
 - **Chicago leaves out the city's own entries**: bulk "Mass Entry" and "Generated In House" rows, and requests opened by the department that does the work. Its two fast-close cautions are gone.
 - **Buffalo**, by planning neighborhood, with the city's own outlines. Potholes and illegal dumping carry a fast-close caution; street paving is left out.
 - **Sacramento**, by council district. Calls about places outside city limits are not read; parking (no close dates) and the catch-all types are left out; illegal dumping carries a caution.
+- **Long Beach**, by council district, through a new OpenDataSoft reader (and probe support). E-scooter hand-offs are left out; four repair services carry a fast-close caution.
 - **A map for Cincinnati**, from CAGIS's community council layer, which draws the joint councils the feed uses.
 - **A one-page report card** for every neighborhood, ward and district, at `/<city>/<area>/card/`, laid out to print.
 - **New York's heat and hot water**, from the housing department's closing sentences (23 phrases, all read). It carries a caution: the landlord restores heat, and the wait is until the department closed the complaint.
