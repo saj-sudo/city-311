@@ -1,0 +1,521 @@
+{
+ "objectIdFieldName": "OBJECTID",
+ "uniqueIdField": {
+  "name": "OBJECTID",
+  "isSystemMaintained": true
+ },
+ "globalIdFieldName": "GlobalID",
+ "geometryType": "esriGeometryPoint",
+ "spatialReference": {
+  "wkid": 102100,
+  "latestWkid": 3857
+ },
+ "fields": [
+  {
+   "name": "ReferenceNumber",
+   "type": "esriFieldTypeString",
+   "alias": "Reference number",
+   "sqlType": "sqlTypeOther",
+   "length": 50,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "CategoryName",
+   "type": "esriFieldTypeString",
+   "alias": "Category Name",
+   "sqlType": "sqlTypeOther",
+   "length": 255,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "DateCreated",
+   "type": "esriFieldTypeDate",
+   "alias": "Date Created",
+   "sqlType": "sqlTypeOther",
+   "length": 8,
+   "domain": null,
+   "defaultValue": "-2209161600000"
+  },
+  {
+   "name": "DateClosed",
+   "type": "esriFieldTypeDate",
+   "alias": "Date Solved",
+   "sqlType": "sqlTypeOther",
+   "length": 8,
+   "domain": null,
+   "defaultValue": "-2209161600000"
+  },
+  {
+   "name": "PublicStatus",
+   "type": "esriFieldTypeString",
+   "alias": "Public Status",
+   "sqlType": "sqlTypeOther",
+   "length": 20,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "DateUpdated",
+   "type": "esriFieldTypeDate",
+   "alias": "Last Updated",
+   "sqlType": "sqlTypeOther",
+   "length": 8,
+   "domain": null,
+   "defaultValue": "-2209161600000"
+  },
+  {
+   "name": "CouncilDistrictNumber",
+   "type": "esriFieldTypeString",
+   "alias": "Council District",
+   "sqlType": "sqlTypeOther",
+   "length": 50,
+   "domain": null,
+   "defaultValue": null
+  }
+ ],
+ "exceededTransferLimit": true,
+ "features": [
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125630",
+    "CategoryName": "Solid Waste Illegal Dumping",
+    "DateCreated": 1795132800000,
+    "DateClosed": 1795442040000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795442040000,
+    "CouncilDistrictNumber": "District 2"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125631",
+    "CategoryName": "Solid Waste General",
+    "DateCreated": 1795132800000,
+    "DateClosed": 1795219680000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795219680000,
+    "CouncilDistrictNumber": "District 5"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125634",
+    "CategoryName": "Code Enforcement Vehicle On Street",
+    "DateCreated": 1795132800000,
+    "DateClosed": null,
+    "PublicStatus": "IN PROGRESS",
+    "DateUpdated": 1795132860000,
+    "CouncilDistrictNumber": "District 6"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125636",
+    "CategoryName": "Solid Waste Escalations",
+    "DateCreated": 1795132860000,
+    "DateClosed": 1795210800000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795210800000,
+    "CouncilDistrictNumber": "District 6"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125639",
+    "CategoryName": "Code Enforcement Vehicle On Street",
+    "DateCreated": 1795132860000,
+    "DateClosed": null,
+    "PublicStatus": "IN PROGRESS",
+    "DateUpdated": 1795132980000,
+    "CouncilDistrictNumber": "District 8"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125640",
+    "CategoryName": "Solid Waste Missed Service",
+    "DateCreated": 1795132860000,
+    "DateClosed": 1795211640000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795211640000,
+    "CouncilDistrictNumber": "District 6"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125641",
+    "CategoryName": "Code Enforcement Vehicle On Street",
+    "DateCreated": 1795132980000,
+    "DateClosed": null,
+    "PublicStatus": "IN PROGRESS",
+    "DateUpdated": 1795132980000,
+    "CouncilDistrictNumber": "District 8"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125642",
+    "CategoryName": "Solid Waste General",
+    "DateCreated": 1795132980000,
+    "DateClosed": 1795219440000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795219440000,
+    "CouncilDistrictNumber": "District 1"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125645",
+    "CategoryName": "Drains Rain Patrol",
+    "DateCreated": 1795133100000,
+    "DateClosed": 1795156860000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795156860000,
+    "CouncilDistrictNumber": "District 2"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125646",
+    "CategoryName": "Urban Forestry Inspection",
+    "DateCreated": 1795133100000,
+    "DateClosed": null,
+    "PublicStatus": "IN PROGRESS",
+    "DateUpdated": 1795214520000,
+    "CouncilDistrictNumber": "District 4"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125647",
+    "CategoryName": "Drains Rain Patrol",
+    "DateCreated": 1795133160000,
+    "DateClosed": 1795156800000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795156800000,
+    "CouncilDistrictNumber": "District 2"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125650",
+    "CategoryName": "Homeless Camp - Primary Homeless Camp-Trash",
+    "DateCreated": 1795133220000,
+    "DateClosed": 1795214640000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795214640000,
+    "CouncilDistrictNumber": "District 2"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125651",
+    "CategoryName": "Water Water Conservation \u2013 Leak Letter Investigation",
+    "DateCreated": 1795133220000,
+    "DateClosed": null,
+    "PublicStatus": "IN PROGRESS",
+    "DateUpdated": 1795133640000,
+    "CouncilDistrictNumber": "District 4"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125652",
+    "CategoryName": "Parking Enforcement",
+    "DateCreated": 1795133220000,
+    "DateClosed": null,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795136940000,
+    "CouncilDistrictNumber": "District 1"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125654",
+    "CategoryName": "Solid Waste Bin Maintenance",
+    "DateCreated": 1795133280000,
+    "DateClosed": 1796060100000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1796060100000,
+    "CouncilDistrictNumber": "District 7"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125656",
+    "CategoryName": "Urban Forestry Inspection",
+    "DateCreated": 1795133280000,
+    "DateClosed": null,
+    "PublicStatus": "IN PROGRESS",
+    "DateUpdated": 1795136820000,
+    "CouncilDistrictNumber": "District 4"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125658",
+    "CategoryName": "Solid Waste General",
+    "DateCreated": 1795133280000,
+    "DateClosed": 1795219860000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795219860000,
+    "CouncilDistrictNumber": "District 6"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125660",
+    "CategoryName": "Animal Control Wildlife - Dead - Public Right of Way",
+    "DateCreated": 1795133400000,
+    "DateClosed": 1795205460000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795205460000,
+    "CouncilDistrictNumber": "District 8"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125663",
+    "CategoryName": "Solid Waste Escalations",
+    "DateCreated": 1795133460000,
+    "DateClosed": 1795208880000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795208880000,
+    "CouncilDistrictNumber": "District 8"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125661",
+    "CategoryName": "Code Enforcement General",
+    "DateCreated": 1795133460000,
+    "DateClosed": 1795133760000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795133760000,
+    "CouncilDistrictNumber": "District 3"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125666",
+    "CategoryName": "Parking Enforcement",
+    "DateCreated": 1795133520000,
+    "DateClosed": null,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795136880000,
+    "CouncilDistrictNumber": "District 7"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125667",
+    "CategoryName": "Animal Control General - Other",
+    "DateCreated": 1795133520000,
+    "DateClosed": 1795133520000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795133520000,
+    "CouncilDistrictNumber": "District 4"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125668",
+    "CategoryName": "Solid Waste General",
+    "DateCreated": 1795133520000,
+    "DateClosed": 1795338000000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795338000000,
+    "CouncilDistrictNumber": "District 5"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125671",
+    "CategoryName": "Parking Enforcement",
+    "DateCreated": 1795133580000,
+    "DateClosed": null,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795137180000,
+    "CouncilDistrictNumber": "District 4"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125672",
+    "CategoryName": "Solid Waste General",
+    "DateCreated": 1795133580000,
+    "DateClosed": 1795251600000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795251600000,
+    "CouncilDistrictNumber": "District 1"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125675",
+    "CategoryName": "Code Enforcement Vehicle On Street",
+    "DateCreated": 1795133640000,
+    "DateClosed": 1795628640000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795628640000,
+    "CouncilDistrictNumber": "District 6"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125665",
+    "CategoryName": "Solid Waste General",
+    "DateCreated": 1795133460000,
+    "DateClosed": 1795338000000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795387320000,
+    "CouncilDistrictNumber": "District 1"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125649",
+    "CategoryName": "Solid Waste Bin Maintenance",
+    "DateCreated": 1795133160000,
+    "DateClosed": null,
+    "PublicStatus": "IN PROGRESS",
+    "DateUpdated": 1795134000000,
+    "CouncilDistrictNumber": "District 4"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125676",
+    "CategoryName": "Solid Waste Missed Service",
+    "DateCreated": 1795133700000,
+    "DateClosed": 1795471920000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795471920000,
+    "CouncilDistrictNumber": "District 2"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125677",
+    "CategoryName": "Drains Rain Patrol",
+    "DateCreated": 1795133700000,
+    "DateClosed": 1795156800000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795156800000,
+    "CouncilDistrictNumber": "District 2"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125678",
+    "CategoryName": "Animal Control Stray Animal - Injured",
+    "DateCreated": 1795133700000,
+    "DateClosed": 1795135080000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795135140000,
+    "CouncilDistrictNumber": "District 6"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125679",
+    "CategoryName": "Parking Enforcement",
+    "DateCreated": 1795133760000,
+    "DateClosed": null,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795137120000,
+    "CouncilDistrictNumber": "District 7"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125680",
+    "CategoryName": "Solid Waste Missed Service",
+    "DateCreated": 1795133760000,
+    "DateClosed": 1795471920000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795471920000,
+    "CouncilDistrictNumber": "District 2"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125682",
+    "CategoryName": "Solid Waste Bin Maintenance",
+    "DateCreated": 1795133820000,
+    "DateClosed": null,
+    "PublicStatus": "IN PROGRESS",
+    "DateUpdated": 1795134000000,
+    "CouncilDistrictNumber": "District 8"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125684",
+    "CategoryName": "Drains Rain Patrol",
+    "DateCreated": 1795133820000,
+    "DateClosed": 1795156800000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795156800000,
+    "CouncilDistrictNumber": "District 6"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125687",
+    "CategoryName": "Animal Control Assist Other - Abandoned",
+    "DateCreated": 1795133880000,
+    "DateClosed": 1795136640000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795136700000,
+    "CouncilDistrictNumber": "District 4"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125688",
+    "CategoryName": "Sewer General",
+    "DateCreated": 1795133880000,
+    "DateClosed": 1795220460000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795220460000,
+    "CouncilDistrictNumber": "District 6"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125689",
+    "CategoryName": "Parks Other Work Order",
+    "DateCreated": 1795133880000,
+    "DateClosed": null,
+    "PublicStatus": "IN PROGRESS",
+    "DateUpdated": 1795134660000,
+    "CouncilDistrictNumber": "District 3"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125690",
+    "CategoryName": "Code Enforcement Vehicle On Street",
+    "DateCreated": 1795133880000,
+    "DateClosed": 1796076180000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1796076180000,
+    "CouncilDistrictNumber": "District 8"
+   }
+  },
+  {
+   "attributes": {
+    "ReferenceNumber": "261120-4125691",
+    "CategoryName": "Animal Control Stray Animal - Aggressive",
+    "DateCreated": 1795133940000,
+    "DateClosed": 1795213620000,
+    "PublicStatus": "CLOSED",
+    "DateUpdated": 1795213680000,
+    "CouncilDistrictNumber": "District 5"
+   }
+  }
+ ]
+}

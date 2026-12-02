@@ -14,6 +14,8 @@
 | Wards from 2022 (outlines) | District of Columbia, Open Data DC | As above. |
 | 311 Service Requests (May 2024 - Present) | City of Buffalo, Division of Citizen Services | Public Domain U.S. Government per the dataset metadata. |
 | Neighborhood Boundaries (outlines) | City of Buffalo GIS | No licence stated on the layer; the city's own public map service, used with attribution. |
+| Sacramento 311 Calls View (Current) | City of Sacramento | City of Sacramento Open Data Terms of Use (data provided "as is" for any use, derivative works included). |
+| Council Districts (outlines) | City of Sacramento | As above. |
 | Cincinnati 311 (Non-Emergency) Service Requests | City of Cincinnati, CincyInsights | Public Domain per the dataset metadata. |
 | Community Council Boundaries (outlines) | CAGIS (Cincinnati Area GIS, City of Cincinnati and Hamilton County) | No licence stated on the layer; public map service, used with attribution. |
 | 311 Call Center Reported Issues | City of Kansas City, Missouri, Open Data KC | Public Domain per the dataset metadata. |

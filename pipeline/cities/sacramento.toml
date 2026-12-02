@@ -1,0 +1,95 @@
+# Sacramento, California. Source notes: docs/sources/sacramento.md
+id = "sacramento"
+name = "Sacramento"
+state = "CA"
+timezone = "America/Los_Angeles"
+area_kind = "council_district"
+
+[source]
+kind = "arcgis"
+name = "City of Sacramento Open Data, Sacramento 311 Calls View (Current)"
+url = "https://data.cityofsacramento.org/datasets/5b9a9448663f41b1898643b6d91201c4"
+page_size = 2000
+since_days = 500
+# A fifth of the calls are about places outside city limits ("Non City"). They are not the city's
+# work to time, so they are not downloaded at all, not even for the citywide figures.
+where = "CouncilDistrictNumber <> 'Non City'"
+layers = ["https://services5.arcgis.com/54falWtcpty3V47Z/arcgis/rest/services/SalesForce311_View/FeatureServer/0"]
+
+# District outlines, for the map and for "which district am I in?". The city's own layer; public
+# lines, no request data.
+[boundaries]
+name = "City of Sacramento Open Data, Council Districts"
+url = "https://services5.arcgis.com/54falWtcpty3V47Z/arcgis/rest/services/Council_Districts/FeatureServer/0"
+name_field = "DISTNUM"
+name_format = "District {}"
+
+# Seen on the city's 311 Service Center page on 2026-12-01.
+[report]
+phone = "311"
+phone_outside = "(916) 808-5011"
+url = "https://www.cityofsacramento.gov/information-technology/311"
+checked = "2026-12-01"
+
+# Our name = the city's column. Address, cross street, ZIP and the neighborhood (filled on only 78% of
+# rows) are deliberately absent. No due date, no outcome.
+[fields]
+id = "ReferenceNumber"
+type = "CategoryName"
+created = "DateCreated"
+closed = "DateClosed"
+status = "PublicStatus"
+status_date = "DateUpdated"
+area = "CouncilDistrictNumber"
+
+[status]
+"CLOSED" = "closed"
+# A dozen older rows spell it this way.
+"Closed" = "closed"
+"NEW" = "open"
+"IN PROGRESS" = "open"
+
+# Shown beside the figures. Evidence is in docs/sources/sacramento.md.
+[notes.services.illegal-dumping]
+en = "About one in four of these close within an hour of being opened. Some may be pickups crews logged themselves, or requests closed on review without a visit. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
+es = "Cerca de una de cada cuatro se cierra en menos de una hora. Algunas pueden ser recogidas que las cuadrillas registraron por su cuenta, o solicitudes cerradas tras revisarlas sin visitar el lugar. Los datos de la ciudad no permiten distinguirlas, así que la espera real de un reporte vecinal puede ser más larga que la mostrada."
+
+# Left out: parking enforcement, marked closed with no close date 98% of the time, so it cannot be
+# timed; every "General" catch-all (Streets General and Urban Forestry General close the same day
+# 96 to 97% of the time), information calls, hand-offs and homeless camp reports, which are a
+# different kind of request from a repair.
+
+[services.missed-trash]
+label = "Missed trash, recycling or yard pickup"
+label_es = "Basura, reciclaje o jardín no recogidos"
+what = "A scheduled collection of garbage, recycling or yard waste that the crew missed."
+what_es = "Una recolección programada de basura, reciclaje o restos de jardín que la cuadrilla no hizo."
+types = ["Solid Waste Missed Service"]
+[services.trash-cart]
+types = ["Solid Waste Bin Maintenance"]
+[services.illegal-dumping]
+types = ["Solid Waste Illegal Dumping"]
+[services.pothole]
+types = ["Streets Pothole"]
+[services.street-repair]
+types = ["Streets Street Maintenance"]
+[services.street-light]
+types = ["Streets Relamp", "Streets Street Lighting"]
+[services.traffic-signal]
+types = ["Streets Traffic Signals"]
+[services.damaged-sign]
+types = ["Streets Signs and Markings"]
+[services.sidewalk]
+types = ["Streets Sidewalk"]
+[services.tree-maintenance]
+types = ["Urban Forestry Inspection"]
+[services.graffiti]
+types = ["Code Enforcement Graffiti"]
+[services.dead-animal]
+types = ["Animal Control Dead - Right of Way"]
+[services.water-leak]
+types = ["Water Leak"]
+[services.abandoned-vehicle]
+types = ["Code Enforcement Vehicle On Street"]
+[services.property-condition]
+types = ["Code Enforcement Housing - Complaint"]
