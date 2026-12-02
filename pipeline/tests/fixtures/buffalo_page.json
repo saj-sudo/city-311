@@ -1,0 +1,344 @@
+[
+ {
+  "casenumber": "01453037",
+  "type": "Damaged or Missing Street Light Pole",
+  "createddate": "2026-11-20T00:21:00.000",
+  "status_or_duplicate": "New",
+  "planningneighborhood": "MLK Park",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453039",
+  "type": "Sign Maintenance",
+  "createddate": "2026-11-20T00:51:00.000",
+  "status_or_duplicate": "New",
+  "planningneighborhood": "Fruit Belt",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453041",
+  "type": "Excessive Noise",
+  "createddate": "2026-11-20T01:22:00.000",
+  "status_or_duplicate": "New",
+  "planningneighborhood": "Riverside",
+  "department": "Buffalo Police Department"
+ },
+ {
+  "casenumber": "01453043",
+  "type": "Shoreline Trail, North Buffalo Rails to Trails, Jesse Kregal Pathway Issue",
+  "createddate": "2026-11-20T01:24:00.000",
+  "status_or_duplicate": "In Progress",
+  "planningneighborhood": "Black Rock",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453045",
+  "type": "Dog Animal Control Issue",
+  "createddate": "2026-11-20T01:46:00.000",
+  "status_or_duplicate": "New",
+  "planningneighborhood": "Seneca Babcock",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453047",
+  "type": "Quality of Life Issue (Other)",
+  "createddate": "2026-11-20T01:47:00.000",
+  "closeddate": "2026-11-20T20:45:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Seneca Babcock",
+  "department": "Buffalo Police Department"
+ },
+ {
+  "casenumber": "01453049",
+  "type": "Speeding Issue(s)",
+  "createddate": "2026-11-20T01:48:00.000",
+  "closeddate": "2026-11-20T21:17:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Seneca Babcock",
+  "department": "Buffalo Police Department"
+ },
+ {
+  "casenumber": "01453051",
+  "type": "Chicken Issue",
+  "createddate": "2026-11-20T01:50:00.000",
+  "closeddate": "2026-11-23T14:17:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Seneca Babcock",
+  "department": "Permit & Inspection Services"
+ },
+ {
+  "casenumber": "01453053",
+  "type": "Rodent Control Issue",
+  "createddate": "2026-11-20T01:51:00.000",
+  "status_or_duplicate": "New",
+  "planningneighborhood": "Riverside",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453055",
+  "type": "Garbage Missed Pick Up",
+  "createddate": "2026-11-20T02:57:00.000",
+  "closeddate": "2026-11-20T15:59:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Upper West Side",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453057",
+  "type": "Garbage Missed Pick Up",
+  "createddate": "2026-11-20T03:59:00.000",
+  "closeddate": "2026-11-21T14:16:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "South Park",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453059",
+  "type": "Neighborhood Traffic Calming",
+  "createddate": "2026-11-20T04:30:00.000",
+  "status_or_duplicate": "New",
+  "planningneighborhood": "Allentown",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453061",
+  "type": "General Parking Issue(s)",
+  "createddate": "2026-11-20T06:45:00.000",
+  "closeddate": "2026-11-20T12:05:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "South Park",
+  "department": "Parking"
+ },
+ {
+  "casenumber": "01453063",
+  "type": "Streetlight(s) Issues",
+  "createddate": "2026-11-20T08:42:00.000",
+  "status_or_duplicate": "New",
+  "planningneighborhood": "Fillmore-Leroy",
+  "department": "National Grid"
+ },
+ {
+  "casenumber": "01453065",
+  "type": "Police Issue (Other)",
+  "createddate": "2026-11-20T11:36:00.000",
+  "status_or_duplicate": "New",
+  "planningneighborhood": "Schiller Park",
+  "department": "Buffalo Police Department"
+ },
+ {
+  "casenumber": "01453067",
+  "type": "Housing or Building Violations(Interior)",
+  "createddate": "2026-11-20T11:38:00.000",
+  "status_or_duplicate": "In Progress",
+  "planningneighborhood": "Elmwood Bryant",
+  "department": "Permit & Inspection Services"
+ },
+ {
+  "casenumber": "01453069",
+  "type": "Leaves / Lawn Debris",
+  "createddate": "2026-11-20T12:44:00.000",
+  "closeddate": "2026-11-20T17:12:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Elmwood Bryant",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453071",
+  "type": "Leaves / Lawn Debris",
+  "createddate": "2026-11-20T13:07:00.000",
+  "closeddate": "2026-11-20T17:12:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Kensington-Bailey",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453073",
+  "type": "Leaves / Lawn Debris",
+  "createddate": "2026-11-20T13:20:00.000",
+  "closeddate": "2026-11-20T17:12:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Broadway Fillmore",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453075",
+  "type": "General Parking Issue(s)",
+  "createddate": "2026-11-20T13:30:00.000",
+  "closeddate": "2026-11-20T15:02:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "MLK Park",
+  "department": "Parking"
+ },
+ {
+  "casenumber": "01453077",
+  "type": "Streetlight(s) Issues",
+  "createddate": "2026-11-20T13:31:00.000",
+  "status_or_duplicate": "New",
+  "planningneighborhood": "Riverside",
+  "department": "National Grid"
+ },
+ {
+  "casenumber": "01453081",
+  "type": "Replacement Garbage Totes Request",
+  "createddate": "2026-11-20T13:35:00.000",
+  "closeddate": "2026-11-25T15:50:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Fruit Belt",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453083",
+  "type": "Leaves / Lawn Debris",
+  "createddate": "2026-11-20T13:36:00.000",
+  "closeddate": "2026-11-20T17:12:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Hopkins-Tifft",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453085",
+  "type": "Garbage Missed Pick Up",
+  "createddate": "2026-11-20T13:37:00.000",
+  "closeddate": "2026-11-21T14:12:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "South Park",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453087",
+  "type": "Abandoned Vehicles (Parking Dept)",
+  "createddate": "2026-11-20T13:39:00.000",
+  "status_or_duplicate": "In Progress",
+  "planningneighborhood": "Genesee-Moselle",
+  "department": "Parking"
+ },
+ {
+  "casenumber": "01453092",
+  "type": "Housing or Building Violations(Interior)",
+  "createddate": "2026-11-20T13:43:00.000",
+  "status_or_duplicate": "In Progress",
+  "planningneighborhood": "South Park",
+  "department": "Permit & Inspection Services"
+ },
+ {
+  "casenumber": "01453094",
+  "type": "General Parking Issue(s)",
+  "createddate": "2026-11-20T13:44:00.000",
+  "closeddate": "2026-11-20T14:29:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Elmwood Bidwell",
+  "department": "Parking"
+ },
+ {
+  "casenumber": "01453096",
+  "type": "Streetlight(s) Issues",
+  "createddate": "2026-11-20T13:44:00.000",
+  "status_or_duplicate": "New",
+  "planningneighborhood": "South Park",
+  "department": "National Grid"
+ },
+ {
+  "casenumber": "01453099",
+  "type": "General Parking Issue(s)",
+  "createddate": "2026-11-20T13:47:00.000",
+  "closeddate": "2026-11-30T18:21:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "West Hertel",
+  "department": "Parking"
+ },
+ {
+  "casenumber": "01453101",
+  "type": "Privately Owned Property, Abandoned Vehicle",
+  "createddate": "2026-11-20T13:49:00.000",
+  "closeddate": "2026-11-20T17:17:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Central",
+  "department": "Permit & Inspection Services"
+ },
+ {
+  "casenumber": "01453103",
+  "type": "Housing or Building Violations(Exterior)",
+  "createddate": "2026-11-20T13:50:00.000",
+  "closeddate": "2026-11-20T13:57:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Parkside",
+  "department": "Permit & Inspection Services"
+ },
+ {
+  "casenumber": "01453105",
+  "type": "Leaves / Lawn Debris",
+  "createddate": "2026-11-20T13:52:00.000",
+  "closeddate": "2026-11-20T17:12:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Central Park",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453108",
+  "type": "Recycling Missed Pick Up",
+  "createddate": "2026-11-20T13:55:00.000",
+  "closeddate": "2026-11-20T21:49:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Parkside",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453110",
+  "type": "Chicken Issue",
+  "createddate": "2026-11-20T13:56:00.000",
+  "status_or_duplicate": "In Progress",
+  "planningneighborhood": "University Heights",
+  "department": "Permit & Inspection Services"
+ },
+ {
+  "casenumber": "01453112",
+  "type": "Garbage Missed Pick Up",
+  "createddate": "2026-11-20T13:57:00.000",
+  "closeddate": "2026-11-20T20:50:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Riverside",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453114",
+  "type": "Recycling Missed Pick Up",
+  "createddate": "2026-11-20T13:58:00.000",
+  "closeddate": "2026-11-20T21:48:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Lower West Side",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453116",
+  "type": "Streetlight(s) Issues",
+  "createddate": "2026-11-20T13:58:00.000",
+  "status_or_duplicate": "New",
+  "planningneighborhood": "Lovejoy",
+  "department": "National Grid"
+ },
+ {
+  "casenumber": "01453118",
+  "type": "Dead Animal Removal Request",
+  "createddate": "2026-11-20T13:59:00.000",
+  "status_or_duplicate": "New",
+  "planningneighborhood": "Riverside",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453120",
+  "type": "Garbage Missed Pick Up",
+  "createddate": "2026-11-20T13:59:00.000",
+  "closeddate": "2026-11-20T20:50:00.000",
+  "status_or_duplicate": "Closed",
+  "planningneighborhood": "Hamlin Park",
+  "department": "Public Works, Parks & Streets"
+ },
+ {
+  "casenumber": "01453122",
+  "type": "Sign Issue",
+  "createddate": "2026-11-20T14:05:00.000",
+  "status_or_duplicate": "New",
+  "planningneighborhood": "Genesee-Moselle",
+  "department": "Public Works, Parks & Streets"
+ }
+]

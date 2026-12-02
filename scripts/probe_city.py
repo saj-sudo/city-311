@@ -2,6 +2,7 @@
 
     uv run python scripts/probe_city.py data.cincinnati-oh.gov gcej-gmiw --created date_created --type sr_type_desc
     uv run python scripts/probe_city.py arcgis https://services3.arcgis.com/.../FeatureServer/0 --created requested_datetime --type service_name
+    uv run python scripts/probe_city.py opendatasoft https://data.longbeach.gov/api/explore/v2.1/catalog/datasets/service-requests --created createddate --type type
 
 Asks the portal only for metadata, counts and group-bys. No request rows, addresses
 or coordinates are downloaded. Prints what docs/sources/census.md records: publisher,
@@ -61,10 +62,44 @@ def arcgis(client: httpx.Client, args) -> int:
     return 0
 
 
+def opendatasoft(client: httpx.Client, args) -> int:
+    """The same questions asked of an OpenDataSoft dataset: metadata, counts and grouped counts only."""
+    base = args.dataset.rstrip("/")
+    meta = get(client, base)
+    m = meta.get("metas", {}).get("default", {})
+    print(f"{m.get('title')}\n  publisher: {m.get('publisher')}\n  licence: {m.get('license') or 'NOT STATED'}\n  modified: {m.get('modified')}")
+    print("  columns: " + ", ".join(f"{f['name']}({f['type']})" for f in meta.get("fields", [])))
+    if not args.created:
+        return 0
+
+    def ask(select: str, where: str = "", group: str = "") -> list[dict]:
+        params = {"select": select, "limit": 100}
+        if where:
+            params["where"] = where
+        if group:
+            params.update(group_by=group, order_by="n desc")
+        return get(client, f"{base}/records", **params)["results"]
+
+    since = (datetime.now(timezone.utc) - timedelta(days=396)).strftime("%Y-%m-%dT00:00:00Z")
+    recent = f"{args.created} >= date'{since}'"
+    top = ask(f"max({args.created}) as newest, min({args.created}) as oldest, count(*) as n")[0]
+    n13 = ask("count(*) as n", recent)[0]["n"]
+    print(f"\n  all rows: {top['n']:,}; oldest {str(top['oldest'])[:10]}, newest {str(top['newest'])[:19]}\n  last 13 months: {n13:,} rows")
+    for col in args.check:
+        filled = ask("count(*) as n", f"({recent}) AND {col} IS NOT NULL")[0]["n"]
+        print(f"  {col}: {filled / max(n13, 1):.1%} filled")
+    for col in [*args.values, *([args.type] if args.type else [])]:
+        rows = ask(f"{col} as v, count(*) as n", recent, col)
+        print(f"\n  {col} ({len(rows)} values{', busiest first' if col == args.type else ''}):")
+        for r in rows:
+            print(f"    {r['n']:>8,}  {r.get('v')}")
+    return 0
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    p.add_argument("domain", help="a Socrata domain, or the word arcgis")
-    p.add_argument("dataset", help="a Socrata dataset id, or an ArcGIS layer URL")
+    p.add_argument("domain", help="a Socrata domain, or the word arcgis or opendatasoft")
+    p.add_argument("dataset", help="a Socrata dataset id, an ArcGIS layer URL, or an OpenDataSoft dataset API URL")
     p.add_argument("--created", help="created-date column; without it only the columns are listed")
     p.add_argument("--type", help="request-type column")
     p.add_argument("--check", nargs="*", default=[], help="columns to report fill and distinct values for")
@@ -74,6 +109,8 @@ def main() -> int:
     with httpx.Client(timeout=90, headers={"User-Agent": UA}, follow_redirects=True) as client:
         if args.domain == "arcgis":
             return arcgis(client, args)
+        if args.domain == "opendatasoft":
+            return opendatasoft(client, args)
         meta = get(client, f"https://{args.domain}/api/views/{args.dataset}.json")
         print(f"{meta['name']}\n  publisher: {meta.get('attribution')}\n  licence: {(meta.get('license') or {}).get('name') or meta.get('licenseId') or 'NOT STATED'}")
         print(f"  rows last updated: {datetime.fromtimestamp(meta.get('rowsUpdatedAt', 0), tz=timezone.utc):%Y-%m-%d}")

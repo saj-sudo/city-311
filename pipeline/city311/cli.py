@@ -52,6 +52,9 @@ def main(argv: list[str] | None = None) -> int:
                     for path in export.write_city(result, DATA_DIR, PUBLIC_DIR):
                         print(f"  wrote {path.relative_to(ROOT)}")
                     m = result["meta"]
+                    for slug, share in metrics.handed_on(result):
+                        note = "has a written caution" if slug in (cfg.notes or {}).get("services", {}) else "gets a caution by rule"
+                        print(f"  {slug}: {share:.0%} of requests handed on; {note}")
                     print(f"  {cfg.name}: newest request {m['newest_request']}, {m['rows_covered']:,} of {m['rows_in_window']:,} recent requests are in a covered service")
             except (SourceError, metrics.UnmappedError, RuntimeError, httpx.HTTPError) as e:
                 failed.append(cfg.name)

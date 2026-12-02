@@ -36,6 +36,9 @@ def write_city(result: dict, data_dir: Path, public_dir: Path) -> list[Path]:
         path.write_text(json.dumps(result[name], ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
         written.append(path)
 
+    if result.get("changes"):
+        written.append(write_changes(result["changes"], out_dir / "changes.json"))
+
     # The download carries the same figures as the pages, suppressed groups left out.
     public_dir.mkdir(parents=True, exist_ok=True)
     csv_path = public_dir / f"{city}-fix-times.csv"
@@ -51,3 +54,16 @@ def write_city(result: dict, data_dir: Path, public_dir: Path) -> list[Path]:
                     w.writerow(_csv_row(city, a["name"], slug, st))
     written.append(csv_path)
     return written
+
+
+# The feed's history. Working databases are never committed, so past months live only here.
+CHANGE_MONTHS_KEPT = 12
+
+
+def write_changes(month: dict, path: Path) -> Path:
+    """Add this month to the published list, replacing an earlier run's copy of the same month."""
+    months = json.loads(path.read_text(encoding="utf-8"))["months"] if path.exists() else []
+    months = [m for m in months if m["month"] != month["month"]] + [month]
+    months = sorted(months, key=lambda m: m["month"], reverse=True)[:CHANGE_MONTHS_KEPT]
+    path.write_text(json.dumps({"months": months}, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
+    return path

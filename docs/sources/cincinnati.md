@@ -32,5 +32,5 @@ Never requested: `address`, `location`, `zipcode`, `nearest_parcel_no`, `street_
 - **Open or closed follows the city's own flag.** Each `sr_status` was checked against `sr_status_flag` in the same feed: CLOSED, CLOS-NO, CLOS-RI and ABAT-OWN are closed, DUPLICAT is a duplicate, everything else is open. What CLOS-NO and ABAT-OWN mean for whether work was done is not documented in the feed, so no outcome is claimed.
 - **No outcome column.** The pages say the city does not publish what was done.
 - **Joint neighborhood names.** About 3% of requests carry two names, such as "Hyde Park - Oakley". They are kept as the city wrote them and mostly fall under the 30-request floor.
-- **No map.** See `census.md`: no boundary layer could be confirmed as the city's own.
+- **Map** (from 2026-12-01): community council outlines from CAGIS, the Cincinnati Area GIS the city runs with Hamilton County (`cagisonline.hamilton-co.org`, `Cincinnati/CommunityCouncilEdits`). The layer draws the joint councils the feed uses ("Hyde Park - Oakley") as single areas. Outlines only; no request data is involved.
 - Code-enforcement types ("Building, residential") run for months by design; their deadline is a year and has not come due for most of the window.

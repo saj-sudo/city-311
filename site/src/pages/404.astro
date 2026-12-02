@@ -7,9 +7,9 @@ import { cities, href } from "../lib/data";
     <h1>That page is not here</h1>
     <p class="lede">The address may be mistyped, or the neighborhood may have had too few requests to get a page. / Puede que la dirección esté mal escrita.</p>
     <ul class="linklist">
-      <li><a href="/">Start from the question</a></li>
+      <li><a href={href("en", "/")}>Start from the question</a></li>
       {cities().map((c) => <li><a href={href("en", `/${c.meta.city}/`)}>{c.meta.name}</a></li>)}
-      <li><a href="/es/" lang="es">Español</a></li>
+      <li><a href={href("es", "/")} lang="es">Español</a></li>
     </ul>
   </div>
 </Base>

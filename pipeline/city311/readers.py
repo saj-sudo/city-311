@@ -11,7 +11,7 @@ from typing import Any
 
 import httpx
 
-from . import arcgis, ckan, socrata
+from . import arcgis, ckan, opendatasoft, socrata
 from .config import CityConfig
 import time
 
@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 
 
 def make_client(cfg: CityConfig) -> httpx.Client:
-    return {"socrata": socrata.make_client, "ckan": ckan.make_client}.get(cfg.source_kind, arcgis.make_client)()
+    return {"socrata": socrata.make_client, "ckan": ckan.make_client, "opendatasoft": opendatasoft.make_client}.get(cfg.source_kind, arcgis.make_client)()
 
 
 def _col(cfg: CityConfig, name: str) -> str:
@@ -38,6 +38,8 @@ def _since(cfg: CityConfig, column: str, ms: int) -> str:
         return f"\"{column}\" >= '{local_text(ms, ZoneInfo(cfg.timezone), cfg.date_sep)}'"
     if cfg.source_kind == "socrata":
         return f"{column} >= '{local_text(ms, ZoneInfo(cfg.timezone), cfg.date_sep)}'"
+    if cfg.source_kind == "opendatasoft":
+        return f"{column} >= date'{utc_text(ms).replace(' ', 'T')}Z'"
     return f"{column} >= TIMESTAMP '{utc_text(ms)}'"
 
 
@@ -74,6 +76,8 @@ def iter_rows(
                 start = stop
             return
         yield from socrata.iter_rows(client, layer, out_fields=fields, where=_all(parts), page_size=cfg.page_size)
+    elif cfg.source_kind == "opendatasoft":
+        yield from opendatasoft.iter_rows(client, layer, out_fields=fields, where=_all(parts))
     elif cfg.source_kind == "ckan":
         yield from ckan.iter_rows(client, layer, out_fields=fields, where=_all(parts), page_size=cfg.page_size)
     else:
@@ -93,4 +97,6 @@ def count_rows(client: httpx.Client, cfg: CityConfig, layer: str, *, type_value:
         return socrata.count_rows(client, layer, where)
     if cfg.source_kind == "ckan":
         return ckan.count_rows(client, layer, where)
+    if cfg.source_kind == "opendatasoft":
+        return opendatasoft.count_rows(client, layer, where)
     return arcgis.count_rows(client, layer, where)

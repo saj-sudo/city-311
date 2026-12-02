@@ -10,7 +10,7 @@ kind = "socrata"
 name = "Somerville Open Data, 311 Service, Information, and Feedback Requests"
 url = "https://data.somervillema.gov/d/4pyi-uqq6"
 page_size = 50000
-since_days = 400
+since_days = 500
 # Dates are text written "2026-11-01 08:18:00".
 date_sep = " "
 # More than half the rows are questions answered on the phone; only service requests are read.

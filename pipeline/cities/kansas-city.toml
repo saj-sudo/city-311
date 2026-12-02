@@ -11,7 +11,7 @@ kind = "socrata"
 name = "Open Data KC, 311 Call Center Reported Issues"
 url = "https://data.kcmo.org/d/d4px-6rwg"
 page_size = 50000
-since_days = 400
+since_days = 500
 # The resolved date has no time of day, so waits are counted in whole days.
 day_precision = true
 layers = ["https://data.kcmo.org/resource/d4px-6rwg.json"]

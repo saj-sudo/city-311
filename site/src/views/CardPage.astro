@@ -4,8 +4,8 @@
 // this page chooses what matters most and fits it on one side of paper.
 import Base from "../layouts/Base.astro";
 import HowToReport from "../components/HowToReport.astro";
-import { city, t, href, label, days, pct, num, longDate, noteFor, type Lang } from "../lib/data";
-import { cardRows, picks } from "../lib/card";
+import { city, t, href, label, days, pct, num, longDate, type Lang } from "../lib/data";
+import { cardRows, picks, noteFor } from "../lib/card";
 interface Props { lang: Lang; id: string; area: string }
 const { lang, id, area } = Astro.props;
 const es = lang === "es";
@@ -89,7 +89,7 @@ const noted = rows.filter((r) => r.noted);
     {noted.length > 0 && (
       <section class="stack small" style="--space:0.3rem">
         <p><strong>* {W.cautions}</strong></p>
-        {noted.map((r) => <p><strong>{name(r)}.</strong> {noteFor(c.meta, r.svc.slug, lang)}</p>)}
+        {noted.map((r) => <p><strong>{name(r)}.</strong> {noteFor(c, r.svc.slug, lang, r.st)}</p>)}
       </section>
     )}
 
@@ -97,6 +97,6 @@ const noted = rows.filter((r) => r.noted);
     <p class="small muted">{es
       ? "La espera típica cuenta también las solicitudes que siguen abiertas. «Frente a la ciudad» solo dice más lento o más rápido cuando la diferencia es clara; debajo aparece la espera típica de toda la ciudad. Los servicios con menos de 30 solicitudes en un año no aparecen. Un proyecto independiente, no un documento oficial."
       : "The typical wait counts requests that are still open. “Against the city” says slower or faster only when the difference is clear; the citywide typical wait is printed beneath. Services with fewer than 30 requests in a year are left out. An independent project, not an official record."}
-      {" "}<span class="no-print"><a href={href(lang, `/${id}/${area}/`)}>{W.back}</a>. <a href={href(lang, "/method/")}>{W.method}</a>.</span></p>
+      {" "}<span class="no-print"><a href={href(lang, `/${id}/${area}/`)}>{W.back}</a>. <a href={href(lang, `/${id}/${area}/changes/`)}>{es ? "Qué cambió este mes" : "What changed this month"}</a>. <a href={href(lang, "/method/")}>{W.method}</a>.</span></p>
   </article>
 </Base>

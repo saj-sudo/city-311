@@ -1,6 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
-import { cities, href, num, longDate, type Lang } from "../lib/data";
+import { cities, href, num, longDate, asset, type Lang } from "../lib/data";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const es = lang === "es";
@@ -79,6 +79,16 @@ const min = all[0].meta.min_n;
       ? `Si un lugar tiene menos de ${min} solicitudes de un servicio en un año, no damos cifra. Con tan pocas, un solo caso lento cambiaría el resultado.`
       : `If a place has fewer than ${min} requests for a service in a year, we give no figure. With so few, a single slow case would swing the result.`}</p>
 
+    <h2 id="handed-on">{es ? "Cuando la mayoría pasa a otro sistema" : "When most requests are handed on"}</h2>
+    <p>{es
+      ? "Algunas ciudades cierran una solicitud al pasarla a otro departamento, a una empresa de servicios o a su propio sistema de mantenimiento. Desde ahí no podemos seguirla, así que la espera se calcula con las demás. Cuando más de la mitad de las solicitudes de un servicio pasan a otro sistema, en toda la ciudad o en una zona, la cifra lleva una advertencia automática y nunca encabeza una página."
+      : "Some cities close a request by passing it to another department, a utility or their own maintenance system. We cannot follow it there, so the wait is worked out from the rest. Where more than half of a service's requests are handed on, citywide or in one area, the figure carries a caution by rule and is never a headline."}</p>
+
+    <h2 id="changes">{es ? "Qué cambió este mes" : "What changed this month"}</h2>
+    <p>{es
+      ? `Cada mes comparamos las solicitudes presentadas en los últimos tres meses completos con las de los mismos tres meses un año antes, en toda la ciudad y en cada zona. Decimos «más lento» o «más rápido» solo con la misma regla que en el resto del sitio: los dos márgenes no se tocan y la diferencia es de al menos un día y una quinta parte de la espera. Ambos lados necesitan al menos ${min} solicitudes. Los casos viejos cuentan las solicitudes que cumplieron 90 días abiertas durante el mes y las antiguas que se cerraron o pasaron a otro sistema; se mencionan solo cuando se movieron al menos cinco. Una cifra con advertencia nunca encabeza la lista.`
+      : `Each month we compare requests filed in the last three full months with those filed in the same three months a year earlier, citywide and in each area. We say "slower" or "faster" only by the rule used everywhere else on this site: the two ranges do not touch, and the gap is at least a day and a fifth of the wait. Both sides need at least ${min} requests. The old backlog counts requests that passed 90 days open during the month, and older ones that were closed or handed on; it is mentioned only when at least five moved. A figure that carries a caution is never a headline.`}</p>
+
     <h2 id="equity">{es ? "Quién espera más" : "Who waits longer"}</h2>
     <p>{es
       ? "Ordenamos los vecindarios según una medida (por ejemplo, el porcentaje de hogares alquilados), los dividimos en tres grupos iguales y juntamos todas las solicitudes de cada grupo. Siempre comparamos el mismo servicio consigo mismo."
@@ -102,7 +112,7 @@ const min = all[0].meta.min_n;
 
     <h2>{es ? "Descargas y código" : "Downloads and code"}</h2>
     <ul>
-      {all.map((c) => <li><a href={`/data/${c.meta.city}-fix-times.csv`}>{c.meta.name} (CSV)</a></li>)}
+      {all.map((c) => <li><a href={asset(`/data/${c.meta.city}-fix-times.csv`)}>{c.meta.name} (CSV)</a></li>)}
       <li><a href="https://github.com/saj-sudo/city-311">{es ? "Código y documentación de fuentes" : "Code and source notes"}</a></li>
     </ul>
   </div>

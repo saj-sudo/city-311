@@ -12,7 +12,14 @@
 | Neighborhood Statistical Area boundaries, with 2020 Census counts | Baltimore City | As above. Census counts are US government work in the public domain. |
 | 311 City Service Requests | District of Columbia (OUC and OCTO), Open Data DC | CC BY 4.0 per the data.gov catalog entry. |
 | Wards from 2022 (outlines) | District of Columbia, Open Data DC | As above. |
+| 311 Service Requests (May 2024 - Present) | City of Buffalo, Division of Citizen Services | Public Domain U.S. Government per the dataset metadata. |
+| Neighborhood Boundaries (outlines) | City of Buffalo GIS | No licence stated on the layer; the city's own public map service, used with attribution. |
+| Sacramento 311 Calls View (Current) | City of Sacramento | City of Sacramento Open Data Terms of Use (data provided "as is" for any use, derivative works included). |
+| Council Districts (outlines) | City of Sacramento | As above. |
+| Go Long Beach Service Requests | City of Long Beach | CC BY per the dataset metadata. |
+| Council Districts (outlines) | City of Long Beach (`arcgis_clb`) | No licence stated on the layer; the city's own public map service, used with attribution. |
 | Cincinnati 311 (Non-Emergency) Service Requests | City of Cincinnati, CincyInsights | Public Domain per the dataset metadata. |
+| Community Council Boundaries (outlines) | CAGIS (Cincinnati Area GIS, City of Cincinnati and Hamilton County) | No licence stated on the layer; public map service, used with attribution. |
 | 311 Call Center Reported Issues | City of Kansas City, Missouri, Open Data KC | Public Domain per the dataset metadata. |
 | City Council Districts, effective 2023 (outlines) | City of Kansas City, Missouri, Open Data KC | As published on the portal; used with attribution. |
 | 311 OPCD Calls (2012-Present) | Orleans Parish Communication District, City of New Orleans open data | CC0 1.0 per the dataset metadata. |

@@ -13,7 +13,7 @@ kind = "socrata"
 name = "CincyInsights, Cincinnati 311 (Non-Emergency) Service Requests"
 url = "https://data.cincinnati-oh.gov/d/gcej-gmiw"
 page_size = 50000
-since_days = 400
+since_days = 500
 day_precision = true
 layers = ["https://data.cincinnati-oh.gov/resource/gcej-gmiw.json"]
 
@@ -58,6 +58,17 @@ agency = "dept_name"
 "CUF" = "CUF"
 "OTR" = "OTR"
 "CUF - HEIGHTS" = "CUF - Heights"
+# The boundary layer writes this one with a small "at"; the feed, title-cased, with a capital.
+"Villages at Roll Hill" = "Villages At Roll Hill"
+
+# Community council outlines, for the map and for "which neighborhood am I in?". Public lines, no
+# request data. CAGIS is the Cincinnati Area GIS, run by the city with Hamilton County; this layer is in
+# the Cincinnati folder of its own server. It draws the joint councils ("Hyde Park - Oakley") as single
+# areas, as the feed names them, and East End as three pieces.
+[boundaries]
+name = "CAGIS, Community Council Boundaries"
+url = "https://cagisonline.hamilton-co.org/arcgis/rest/services/Cincinnati/CommunityCouncilEdits/MapServer/0"
+name_field = "NEIGH"
 
 [report]
 phone = "311"

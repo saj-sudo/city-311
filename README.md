@@ -1,6 +1,6 @@
 # city-311
 
-How long 311 fixes really take, measured against the city's own deadlines where it publishes them. Fourteen cities: Baltimore, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Nashville, New Orleans, New York City, Pittsburgh, San Antonio, Somerville (MA) and Washington, DC. Which cities were considered and why each is in or out: [`docs/sources/census.md`](docs/sources/census.md).
+How long 311 fixes really take, measured against the city's own deadlines where it publishes them. Seventeen cities: Baltimore, Buffalo, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Long Beach (CA), Nashville, New Orleans, New York City, Pittsburgh, Sacramento, San Antonio, Somerville (MA) and Washington, DC. Which cities were considered and why each is in or out: [`docs/sources/census.md`](docs/sources/census.md).
 
 Two parts:
 
@@ -17,6 +17,7 @@ Two parts:
 5. **How old the backlog is, and whether things are getting slower.** Open requests split by how long they have waited, and a plain sentence where a service is clearly slower or faster than the same month a year ago.
 6. **Which department.** The same figures per responsible department on each city page.
 7. **A one-page report card** for every neighborhood, ward or district, laid out to print and bring to a meeting.
+   **What changed this month**, for every area and city, with an Atom feed: services clearly slower or faster than a year earlier, and what entered or left the backlog of requests open over 90 days. No accounts and no email addresses; a feed reader does the checking.
 8. **How to find your part of town and how to report a problem.** Name search, your location or an address finds your neighborhood, ward or district; every page links to the city's own 311 line and site.
 9. **What could pay for a fix.** Where [Funding Atlas](https://saj-sudo.github.io/funding-atlas/) covers the state, a service page lists open state programs a city government could apply for.
 
@@ -42,6 +43,10 @@ uv run python scripts/verify.py [city ...]   # checks published figures against 
 ```
 
 `.github/workflows/refresh.yml` runs the pipeline daily, one job per city with its own working database (`data/<city>.sqlite`), and commits the new figures. A city that fails keeps its last published figures while the others update, and an issue is opened.
+
+## Where it is published
+
+GitHub Pages, from `.github/workflows/pages.yml`: the daily refresh calls it after committing, and it also runs when site code changes on `main`. `SITE_URL` (a repository variable) is the site's full address; without it the project address `https://<owner>.github.io/<repo>/` is used, and every link, download and data file is built under that folder. To try a sub-folder build locally: `SITE_URL=https://example.org/city-311/ npm run build && npx astro preview`, then `BASE_URL=http://localhost:4321/city-311 node scripts/a11y.mjs`.
 
 ## Add a city
 

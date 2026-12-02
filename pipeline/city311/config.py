@@ -96,7 +96,7 @@ class CityConfig:
 # status_date is optional: without it every run re-reads the whole window.
 REQUIRED_FIELDS = ("id", "type", "created", "closed", "status", "area")
 AREA_KINDS = {"neighborhood", "ward", "council_district"}
-SOURCE_KINDS = {"arcgis", "socrata", "ckan"}
+SOURCE_KINDS = {"arcgis", "socrata", "ckan", "opendatasoft"}
 
 
 def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
@@ -115,7 +115,7 @@ def load_city(city_id: str, cities_dir: Path = CITIES_DIR) -> CityConfig:
     kind = src.get("kind", "arcgis")
     if kind not in SOURCE_KINDS:
         raise ConfigError(f"{path.name}: [source] kind must be one of {sorted(SOURCE_KINDS)}; got {kind!r}.")
-    if kind in ("socrata", "ckan") and not src.get("since_days"):
+    if kind in ("socrata", "ckan", "opendatasoft") and not src.get("since_days"):
         raise ConfigError(f"{path.name}: a Socrata or CKAN source needs since_days, or the first run downloads every year the city has.")
     bad = {k: v for k, v in raw["status"].items() if v not in STATES}
     if bad:

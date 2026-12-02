@@ -10,7 +10,7 @@ name = "City of Detroit Open Data, Improve Detroit Issues"
 url = "https://data.detroitmi.gov/"
 page_size = 1000
 # One layer holds every request since 2014; only the window is read.
-since_days = 400
+since_days = 500
 # "Archived" requests mostly carry no close date; their last update stands in.
 closed_fallback = true
 layers = ["https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/improve_detroit/FeatureServer/0"]

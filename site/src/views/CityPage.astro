@@ -3,7 +3,8 @@ import Base from "../layouts/Base.astro";
 import HowToReport from "../components/HowToReport.astro";
 import Spark from "../components/Spark.astro";
 import AreaMap from "../components/AreaMap.astro";
-import { city, t, href, label, days, pct, num, areaWord, type Lang } from "../lib/data";
+import { city, t, href, label, days, pct, num, areaWord, asset, type Lang } from "../lib/data";
+import { isNoted } from "../lib/card";
 interface Props { lang: Lang; id: string }
 const { lang, id } = Astro.props;
 const es = lang === "es";
@@ -11,10 +12,10 @@ const c = city(id), s = t(lang);
 const due = c.meta.has_deadlines !== false && c.services.some((x) => x.city.promised_days != null);
 // With deadlines: the one missed most comes first. Without: the slowest comes first.
 const rows = c.services.filter((x) => !x.city.suppressed).sort((a, b) => due ? (a.city.on_time ?? 2) - (b.city.on_time ?? 2) : (b.city.median_days ?? Infinity) - (a.city.median_days ?? Infinity));
-const noted = rows.filter((x) => c.meta.notes?.services?.[x.slug]);
+const noted = rows.filter((x) => isNoted(c, x.slug));
 const barWidth = (share: number) => `width:${share * 100}%`;
 // The map never leads with a figure that carries a caution.
-const busiest = [...c.services].filter((x) => !x.city.suppressed && !c.meta.notes?.services?.[x.slug]).sort((a, b) => b.city.n - a.city.n)[0];
+const busiest = [...c.services].filter((x) => !x.city.suppressed && !isNoted(c, x.slug)).sort((a, b) => b.city.n - a.city.n)[0];
 ---
 <Base lang={lang} path={`/${id}/`} city={id} title={c.meta.name}
   description={es ? `Cuánto tarda ${c.meta.name} en atender cada tipo de solicitud al 311, y si cumple su propio plazo.` : `How long ${c.meta.name} takes on each kind of 311 request, and whether it meets its own deadline.`}>
@@ -51,7 +52,7 @@ const busiest = [...c.services].filter((x) => !x.city.suppressed && !c.meta.note
       </tbody>
     </table>
   </div>
-  <p class="small" style="margin-top:1rem"><a href={`/data/${id}-fix-times.csv`}>{s.download}</a></p>
+  <p class="small" style="margin-top:1rem"><a href={asset(`/data/${id}-fix-times.csv`)}>{s.download}</a></p>
   {noted.length > 0 && <p class="note warn small" style="margin-top:1rem"><strong>{s.note_label}</strong> {es ? "Tienen una advertencia en su página: " : "These carry a caution on their own page: "}{noted.map((x, i) => <>{i > 0 && ", "}<a href={href(lang, `/${id}/service/${x.slug}/`)}>{label(x, lang).toLowerCase()}</a></>)}.</p>}
 
   {c.agencies && (
@@ -72,7 +73,7 @@ const busiest = [...c.services].filter((x) => !x.city.suppressed && !c.meta.note
       </div>
     </section>
   )}
-  {c.equity && <p style="margin-top:2rem"><a class="btn" href={href(lang, `/${id}/equity/`)}>{s.nav_equity}</a></p>}
+  <p style="margin-top:2rem"><a class="btn" href={href(lang, `/${id}/changes/`)}>{es ? "Qué cambió este mes" : "What changed this month"}</a>{c.equity && <> <a class="btn" href={href(lang, `/${id}/equity/`)}>{s.nav_equity}</a></>}</p>
 
   <section class="stack" style="--space:1rem; margin-top:3.5rem">
     <h2>{areaWord(c.meta, lang, true)}</h2>

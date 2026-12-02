@@ -12,7 +12,7 @@ kind = "ckan"
 name = "Western Pennsylvania Regional Data Center, City of Pittsburgh 311 Data"
 url = "https://data.wprdc.org/dataset/pittsburgh-311-data"
 page_size = 20000
-since_days = 400
+since_days = 500
 layers = ["https://data.wprdc.org#5202679a-d243-402e-b82a-63189995a942"]
 
 # Neighborhood outlines, for the map and for "which neighborhood am I in?". Public lines, no request data.

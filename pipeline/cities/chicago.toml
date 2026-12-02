@@ -11,11 +11,14 @@ kind = "socrata"
 name = "Chicago Data Portal, 311 Service Requests"
 url = "https://data.cityofchicago.org/d/v6vf-nfxy"
 page_size = 50000
-since_days = 400
+since_days = 500
 chunk_days = 7
 # More than half the feed is information-only calls and aircraft noise complaints. Neither is a
-# request waiting on a fix, so they are not downloaded.
-where = "owner_department not in ('311 City Services', 'Aviation')"
+# request waiting on a fix, so they are not downloaded. Nor is work the city logged for itself:
+# entries made in bulk ("Mass Entry", "Generated In House") or opened by the department that does the
+# work. Those close within an hour 37% to 100% of the time, against 10% for residents' reports; they are
+# a crew's record, not a resident's wait (docs/sources/chicago.md).
+where = "owner_department not in ('311 City Services', 'Aviation') AND origin not in ('Mass Entry', 'Generated In House') AND (created_department IS NULL OR created_department != owner_department)"
 layers = ["https://data.cityofchicago.org/resource/v6vf-nfxy.json"]
 
 # Community area outlines, for the map and for "which area am I in?". Public lines, no request data.
@@ -148,13 +151,7 @@ duplicate = "duplicate"
 "76" = "O'Hare"
 "77" = "Edgewater"
 
-# Shown beside the figures. Evidence is in docs/sources/chicago.md.
-[notes.services.graffiti]
-en = "Nearly half of these close within an hour of being opened. Some may be work that crews logged themselves, or requests closed on review without a visit. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
-es = "Casi la mitad se cierra en menos de una hora. Algunas pueden ser trabajos que las propias cuadrillas registraron, o solicitudes cerradas al revisarlas sin una visita. Los datos de la ciudad no permiten distinguirlas, así que la espera real de un reporte vecinal puede ser mayor que la mostrada."
-[notes.services.pothole]
-en = "Nearly a fifth of these close within an hour of being opened. Some may be work that crews logged themselves, or requests closed on review without a visit. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
-es = "Casi una quinta parte se cierra en menos de una hora. Algunas pueden ser trabajos que las propias cuadrillas registraron, o solicitudes cerradas al revisarlas sin una visita. Los datos de la ciudad no permiten distinguirlas, así que la espera real de un reporte vecinal puede ser mayor que la mostrada."
+# No cautions: the fast closes that needed them were crews' own entries, no longer downloaded (see `where`).
 
 [services.pothole]
 types = ["Pothole in Street Complaint"]

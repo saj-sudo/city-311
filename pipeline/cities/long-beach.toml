@@ -1,0 +1,103 @@
+# Long Beach, California. Source notes: docs/sources/long-beach.md
+id = "long-beach"
+name = "Long Beach"
+state = "CA"
+timezone = "America/Los_Angeles"
+area_kind = "council_district"
+
+[source]
+kind = "opendatasoft"
+name = "City of Long Beach Open Data, Go Long Beach Service Requests"
+url = "https://data.longbeach.gov/explore/dataset/service-requests/"
+# The export endpoint returns every row in one answer; this is not used for paging.
+page_size = 50000
+since_days = 500
+layers = ["https://data.longbeach.gov/api/explore/v2.1/catalog/datasets/service-requests"]
+
+# District outlines, for the map and for "which district am I in?". The city's own layer; public
+# lines, no request data.
+[boundaries]
+name = "City of Long Beach, Council Districts"
+url = "https://services6.arcgis.com/yCArG7wGXGyWLqav/arcgis/rest/services/City_of_Long_Beach_Council_Districts/FeatureServer/0"
+name_field = "COUNCIL_NUMBER"
+name_format = "District {}"
+
+# Seen on the city's Go Long Beach page on 2026-12-02. The page names no 311 phone line.
+[report]
+url = "https://golongbeach.my.site.com/s/?language=en_US"
+checked = "2026-12-02"
+
+# Our name = the city's column. The ZIP code, coordinates and e-scooter details are deliberately
+# absent. No due date and no outcome; `days_to_close` is the city's own sum and is not needed.
+[fields]
+id = "casenumber"
+type = "type"
+created = "createddate"
+closed = "closeddate"
+status = "status"
+area = "citydistrict_c"
+
+[status]
+"Closed" = "closed"
+"Cancelled" = "closed"
+"Closed Referred" = "transferred"
+"Duplicate" = "duplicate"
+"New" = "open"
+"In Progress" = "open"
+
+[status_outcome]
+"Cancelled" = "no_action"
+
+# The feed writes "CD 1"; the site writes "District 1", as the outlines do.
+[area_aliases]
+"CD 1" = "District 1"
+"CD 2" = "District 2"
+"CD 3" = "District 3"
+"CD 4" = "District 4"
+"CD 5" = "District 5"
+"CD 6" = "District 6"
+"CD 7" = "District 7"
+"CD 8" = "District 8"
+"CD 9" = "District 9"
+
+# Shown beside the figures. Evidence is in docs/sources/long-beach.md.
+[notes.services.sidewalk]
+en = "One in ten of these close within an hour of being opened. Some may be repairs crews logged themselves, or requests closed on review without a visit. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
+es = "Una de cada diez se cierra en menos de una hora. Algunas pueden ser reparaciones que las cuadrillas registraron por su cuenta, o solicitudes cerradas tras revisarlas sin visitar el lugar. Los datos de la ciudad no permiten distinguirlas, así que la espera real de un reporte vecinal puede ser más larga que la mostrada."
+[notes.services.street-repair]
+en = "One in ten of these close within an hour of being opened. Some may be repairs crews logged themselves, or requests closed on review without a visit. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
+es = "Una de cada diez se cierra en menos de una hora. Algunas pueden ser reparaciones que las cuadrillas registraron por su cuenta, o solicitudes cerradas tras revisarlas sin visitar el lugar. Los datos de la ciudad no permiten distinguirlas, así que la espera real de un reporte vecinal puede ser más larga que la mostrada."
+[notes.services.tree-maintenance]
+en = "About one in eight of these close within an hour of being opened. Some may be jobs crews logged themselves, or requests closed on review without a visit. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
+es = "Cerca de una de cada ocho se cierra en menos de una hora. Algunas pueden ser trabajos que las cuadrillas registraron por su cuenta, o solicitudes cerradas tras revisarlas sin visitar el lugar. Los datos de la ciudad no permiten distinguirlas, así que la espera real de un reporte vecinal puede ser más larga que la mostrada."
+[notes.services.high-grass]
+en = "About one in five of these close within an hour of being opened. Some may be jobs crews logged themselves, or requests closed on review without a visit. The city's data cannot tell those apart, so the real wait for a resident's report may be longer than shown."
+es = "Cerca de una de cada cinco se cierra en menos de una hora. Algunas pueden ser trabajos que las cuadrillas registraron por su cuenta, o solicitudes cerradas tras revisarlas sin visitar el lugar. Los datos de la ciudad no permiten distinguirlas, así que la espera real de un reporte vecinal puede ser más larga que la mostrada."
+
+# Left out: e-scooter reports (every one is handed to the scooter company, "Closed Referred"),
+# fireworks, business licence and food truck reports, which are enforcement, not repairs.
+
+[services.illegal-dumping]
+types = ["Dumped Items"]
+[services.graffiti]
+types = ["Graffiti"]
+[services.tree-maintenance]
+types = ["Tree Maintenance"]
+[services.street-light]
+types = ["Light"]
+[services.street-repair]
+types = ["Street Repair"]
+[services.dead-animal]
+types = ["Dead Animal Pickup"]
+[services.sidewalk]
+types = ["Sidewalk Repair"]
+[services.high-grass]
+label = "Overgrown vegetation"
+label_es = "Vegetación crecida"
+what = "Weeds, brush or plants grown over a sidewalk, street or lot."
+what_es = "Maleza, arbustos o plantas que invaden una acera, calle o terreno."
+types = ["Vegetation"]
+[services.dirty-street]
+types = ["Trash & Debris"]
+[services.traffic-signal]
+types = ["Traffic Signal"]

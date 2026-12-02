@@ -12,7 +12,7 @@ name = "Nashville Open Data, hubNashville (311) Service Requests"
 url = "https://data.nashville.gov/"
 page_size = 2000
 # One layer holds every request since 2017; only the window is read.
-since_days = 400
+since_days = 500
 layers = ["https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/hubNashville_(311)_Service_Requests_1/FeatureServer/0"]
 
 # District outlines, for the map and for "which district am I in?". Public lines, no request data.

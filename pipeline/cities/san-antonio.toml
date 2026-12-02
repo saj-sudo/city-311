@@ -13,7 +13,7 @@ stale_after_days = 7
 name = "City of San Antonio Open Data, 311 All Service Calls"
 url = "https://data.sanantonio.gov/dataset/311-all-service-calls"
 page_size = 2000
-since_days = 400
+since_days = 500
 layers = ["https://services.arcgis.com/g1fRTDLeMgspWrYp/arcgis/rest/services/311_All_Service_Calls/FeatureServer/0"]
 
 # District outlines, for the map and for "which district am I in?". Public lines, no request data.

@@ -6,7 +6,8 @@ import TrendChart from "../components/TrendChart.astro";
 import OfTen from "../components/OfTen.astro";
 import Grants from "../components/Grants.astro";
 import HowToReport from "../components/HowToReport.astro";
-import { city, t, href, label, days, pct, num, areaWord, noteFor, type Lang } from "../lib/data";
+import { city, t, href, label, days, pct, num, areaWord, type Lang } from "../lib/data";
+import { noteFor } from "../lib/card";
 interface Props { lang: Lang; id: string; service: string }
 const { lang, id, service } = Astro.props;
 const es = lang === "es";
@@ -33,7 +34,7 @@ const monthName = (m: string) => new Intl.DateTimeFormat(es ? "es-US" : "en-US",
     <h1>{name}</h1>
     {(es ? svc.what_es : svc.what) && <p class="lede">{es ? svc.what_es : svc.what}</p>}
   </div>
-  <Answer st={svc.city} lang={lang} meta={c.meta} id="citywide" heading={s.citywide} note={noteFor(c.meta, service, lang)} yoy={yoy} />
+  <Answer st={svc.city} lang={lang} meta={c.meta} id="citywide" heading={s.citywide} note={noteFor(c, service, lang)} yoy={yoy} />
   {!svc.city.suppressed && <div style="margin-top:3.5rem"><OfTen st={svc.city} lang={lang} /></div>}
 
   {months.length > 2 && (

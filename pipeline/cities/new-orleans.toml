@@ -11,7 +11,7 @@ kind = "socrata"
 name = "City of New Orleans Open Data, 311 OPCD Calls (2012-Present)"
 url = "https://data.nola.gov/d/2jgv-pqrq"
 page_size = 50000
-since_days = 400
+since_days = 500
 # The close time is published five to six hours earlier than the same event's modified time
 # (see the source notes), so a same-morning fix can look closed before it was filed.
 # Whole days sidestep that without us correcting the city's clock for it.

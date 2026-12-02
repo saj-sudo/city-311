@@ -12,7 +12,7 @@ kind = "socrata"
 name = "Dallas OpenData, 311 Service Requests October 1, 2020 to Present"
 url = "https://www.dallasopendata.com/d/d7e7-envw"
 page_size = 50000
-since_days = 400
+since_days = 500
 layers = ["https://www.dallasopendata.com/resource/d7e7-envw.json"]
 
 # District outlines, for the map and for "which district am I in?". Public lines, no request data.

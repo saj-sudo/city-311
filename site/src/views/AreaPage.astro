@@ -3,7 +3,8 @@ import Base from "../layouts/Base.astro";
 import Answer from "../components/Answer.astro";
 import Locator from "../components/Locator.astro";
 import HowToReport from "../components/HowToReport.astro";
-import { city, t, href, label, num, noteFor, type Lang } from "../lib/data";
+import { city, t, href, label, num, type Lang } from "../lib/data";
+import { noteFor } from "../lib/card";
 interface Props { lang: Lang; id: string; area: string }
 const { lang, id, area } = Astro.props;
 const es = lang === "es";
@@ -28,11 +29,11 @@ const thin = present.filter((x) => a.services[x.slug].suppressed);
         <ul class="linklist">{shown.map((x) => <li><a href={`#${x.slug}`}>{label(x, lang)}</a></li>)}</ul>
       </details>
     )}
-    {shown.length > 0 && <p class="no-print"><a class="btn quiet" href={href(lang, `/${id}/${area}/card/`)}>{es ? "Informe de una hoja para imprimir" : "One-page report card to print"}</a></p>}
+    {shown.length > 0 && <p class="no-print"><a class="btn quiet" href={href(lang, `/${id}/${area}/card/`)}>{es ? "Informe de una hoja para imprimir" : "One-page report card to print"}</a> <a class="btn quiet" href={href(lang, `/${id}/${area}/changes/`)}>{es ? "Qué cambió este mes" : "What changed this month"}</a></p>}
   </div>
   {c.shapes?.paths[a.slug] && <Locator c={c} slug={a.slug} name={a.name} lang={lang} />}
   </div>
-  {shown.map((x) => <Answer st={a.services[x.slug]} lang={lang} meta={c.meta} id={x.slug} heading={label(x, lang)} headingHref={href(lang, `/${id}/service/${x.slug}/`)} note={noteFor(c.meta, x.slug, lang)} />)}
+  {shown.map((x) => <Answer st={a.services[x.slug]} lang={lang} meta={c.meta} id={x.slug} heading={label(x, lang)} headingHref={href(lang, `/${id}/service/${x.slug}/`)} note={noteFor(c, x.slug, lang, a.services[x.slug])} />)}
   {shown.length === 0 && <p class="note">{es ? "Aquí no hay suficientes solicitudes de ningún servicio para dar una cifra fiable." : "No service has enough requests here to give a figure you could rely on."}</p>}
   {thin.length > 0 && (
     <section class="stack" style="--space:0.75rem; margin-top:3rem">

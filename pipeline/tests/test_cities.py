@@ -156,7 +156,7 @@ def test_an_outcome_can_mark_a_closure_as_a_duplicate_or_a_hand_off():
 
 def test_a_socrata_city_must_say_how_far_back_to_read(tmp_path):
     text = (Path(metrics.__file__).parent.parent / "cities" / "somerville.toml").read_text()
-    (tmp_path / "x.toml").write_text(text.replace("since_days = 400\n", ""))
+    (tmp_path / "x.toml").write_text(text.replace("since_days = 500\n", ""))
     with pytest.raises(ConfigError, match="since_days"):
         load_city("x", tmp_path)
 
@@ -266,3 +266,26 @@ def test_unmapped_outcomes_are_tolerated_up_to_the_citys_own_limit():
     assert st["fixed"] == 99 and st["unspecified"] == 1          # 1% unmapped: counted as "no record", run continues
     with pytest.raises(metrics.UnmappedError, match="started using yesterday"):
         metrics.build(cfg, city(5), as_of_ms=now)                # 5% unmapped: stop and ask a person
+
+
+def test_an_opendatasoft_city_is_read_from_the_export_with_named_columns_only():
+    from city311 import opendatasoft
+    cfg = load_city("long-beach")
+    con = store.connect(":memory:")
+    page = json.loads((FIXTURES / "long-beach_page.json").read_text())
+    calls = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        calls.append((request.url.path, dict(request.url.params)))
+        if request.url.path.endswith("/records"):
+            return httpx.Response(200, json={"total_count": 1, "results": [{"n": len(page)}]})
+        return httpx.Response(200, json=page)
+
+    client = httpx.Client(transport=httpx.MockTransport(handler))
+    summary = fetch.fetch_city(cfg, con, client=client, log=lambda m: None)
+    path, q = calls[0]
+    assert path.endswith("/service-requests/exports/json") and summary["rows_read"] == len(page)
+    assert set(q["select"].split(",")) == set(cfg.fields.values()) and not PRIVATE.search(q["select"].replace("createddate", "").replace("closeddate", ""))
+    assert "createddate >= date'" in q["where"] and q["where"].endswith("Z')")
+    assert {r["area"] for r in con.execute("SELECT area FROM requests")} <= {f"District {i}" for i in range(1, 10)}
+    assert opendatasoft.count_rows(client, cfg.layers[0], "type = 'Graffiti'") == len(page)

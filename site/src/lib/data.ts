@@ -20,12 +20,18 @@ export interface EquityGroup extends Stat { per_1000: number }
 export interface Equity { areas_used: number; measures: Record<string, { cuts: { areas: number; share_lo: number; share_hi: number; residents: number }[]; services: Record<string, { groups: EquityGroup[]; high_vs_low: "slower" | "faster" | "same" | null }> }>; }
 export interface Shapes { width: number; height: number; paths: Record<string, string>; names?: Record<string, string>; proj?: { min_lon: number; max_lat: number; kx: number; ky: number } }
 export interface Notes { city?: string; city_es?: string; services?: Record<string, { en: string; es: string }> }
+/** One clear change against a year earlier, over CHANGE_MONTHS full months. */
+export interface Speed { now_days: number; then_days: number; now_n: number; then_n: number; change: "slower" | "faster" }
+/** Requests that passed 90 days open in the month, old ones that closed or were handed on, and what was left over 90 days. */
+export interface Backlog { entered: number; left: number; open_90: number }
+export interface ChangeSet { speed: Record<string, Speed>; backlog: Record<string, Backlog> }
+export interface ChangeMonth { month: string; window?: [string, string]; city: ChangeSet; areas: Record<string, ChangeSet> }
 export interface Agency extends Stat { name: string; services: number }
 export type AreaKind = "neighborhood" | "ward" | "council_district";
 export interface Report { phone?: string; phone_outside?: string; url?: string; checked?: string }
 export interface Grant { title: string; agency: string | null; status: "open" | "forecasted"; closes: string | null; kind: string | null; url: string; atlas_url: string | null }
 export interface Funding { state: string; atlas_generated: string; read_at: string; source: { name: string; url: string; license: string }; by_category: Record<string, Grant[]> }
-export interface City { meta: Meta & { people_source?: { name: string; url: string } }; services: Service[]; areas: Area[]; equity: Equity | null; shapes: Shapes | null; funding: Funding | null; agencies: Agency[] | null; }
+export interface City { meta: Meta & { people_source?: { name: string; url: string } }; services: Service[]; areas: Area[]; equity: Equity | null; shapes: Shapes | null; funding: Funding | null; agencies: Agency[] | null; changes: ChangeMonth[]; }
 
 const DATA = path.resolve("data");
 const read = (p: string) => JSON.parse(fs.readFileSync(p, "utf8"));
@@ -39,15 +45,19 @@ export function city(id: string): City {
     const dir = path.join(DATA, id);
     const opt = (f: string) => (fs.existsSync(path.join(dir, f)) ? read(path.join(dir, f)) : null);
     cache.set(id, { meta: read(path.join(dir, "meta.json")), services: read(path.join(dir, "services.json")), // "District 2" before "District 10": names are sorted the way a person reads them.
-      areas: (read(path.join(dir, "areas.json")) as Area[]).sort((a, b) => a.name.localeCompare(b.name, "en", { numeric: true })), equity: opt("equity.json"), shapes: opt("shapes.json"), funding: opt("funding.json"), agencies: opt("agencies.json") });
+      areas: (read(path.join(dir, "areas.json")) as Area[]).sort((a, b) => a.name.localeCompare(b.name, "en", { numeric: true })), equity: opt("equity.json"), shapes: opt("shapes.json"), funding: opt("funding.json"), agencies: opt("agencies.json"), changes: opt("changes.json")?.months ?? [] });
   }
   return cache.get(id)!;
 }
 export const cities = () => cityIds().map(city);
-/** The caveat a city file attaches to one service, if any. */
-export const noteFor = (meta: Meta, slug: string, lang: Lang) => meta.notes?.services?.[slug]?.[lang] ?? null;
 export const label = (s: Service, lang: Lang) => (lang === "es" ? s.label_es : s.label);
-export const href = (lang: Lang, p: string) => (lang === "es" ? "/es" : "") + p;
+/** Where the site lives under its host: "" at a domain's root, "/city-311" on a project page. */
+export const BASE = ((import.meta.env?.BASE_URL as string | undefined) ?? "/").replace(/\/$/, "");
+export const href = (lang: Lang, p: string) => BASE + (lang === "es" ? "/es" : "") + p;
+/** A file at the site's root (a download, the icon), under the same base. */
+export const asset = (p: string) => BASE + p;
+/** The site's scheme and host, for the few places that need full addresses; "" until SITE_URL is set. */
+export const ORIGIN = process.env.SITE_URL ? new URL(process.env.SITE_URL).origin : "";
 
 /** Data older than this is called out as stale. A city whose feed always runs behind sets its own limit. */
 export const STALE_AFTER_DAYS = 3;

@@ -189,7 +189,7 @@ def test_export_publishes_aggregates_only(cfg, tmp_path):
     con = store.connect(":memory:")
     seed(con, [req(i, 2) for i in range(40)] + [req(1000 + i, 2, area="Tiny Place") for i in range(3)])
     paths = export.write_city(metrics.build(cfg, con, as_of_ms=NOW), tmp_path / "data", tmp_path / "public")
-    assert {p.name for p in paths} == {"meta.json", "services.json", "areas.json", "baltimore-fix-times.csv"}
+    assert {p.name for p in paths} == {"meta.json", "services.json", "areas.json", "changes.json", "baltimore-fix-times.csv"}
     rows = list(csv.DictReader((tmp_path / "public" / "baltimore-fix-times.csv").open()))
     assert [r["area"] for r in rows] == ["(citywide)", "Upton"]  # the 3-request neighborhood is withheld
     blob = "".join(p.read_text() for p in paths)
