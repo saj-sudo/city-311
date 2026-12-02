@@ -1,6 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
-import { cities, href, num, longDate, type Lang } from "../lib/data";
+import { cities, href, num, longDate, asset, type Lang } from "../lib/data";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const es = lang === "es";
@@ -112,7 +112,7 @@ const min = all[0].meta.min_n;
 
     <h2>{es ? "Descargas y código" : "Downloads and code"}</h2>
     <ul>
-      {all.map((c) => <li><a href={`/data/${c.meta.city}-fix-times.csv`}>{c.meta.name} (CSV)</a></li>)}
+      {all.map((c) => <li><a href={asset(`/data/${c.meta.city}-fix-times.csv`)}>{c.meta.name} (CSV)</a></li>)}
       <li><a href="https://github.com/saj-sudo/city-311">{es ? "Código y documentación de fuentes" : "Code and source notes"}</a></li>
     </ul>
   </div>

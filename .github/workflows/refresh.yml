@@ -91,3 +91,13 @@ jobs:
           body="$(cat fresh.txt 2>/dev/null || echo 'The refresh failed before the freshness check.') City jobs: ${{ needs.city.result }}. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           gh issue list --state open --search "Data refresh needs attention in:title" --json number --jq 'length' | grep -q '^0$' \
             && gh issue create --title "Data refresh needs attention" --body "$body" || echo "An issue is already open."
+
+  site:
+    # Publish whatever was committed, even when a city failed: the others are new.
+    needs: publish
+    if: always() && needs.publish.result != 'cancelled'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

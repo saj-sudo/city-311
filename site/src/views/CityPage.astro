@@ -3,7 +3,7 @@ import Base from "../layouts/Base.astro";
 import HowToReport from "../components/HowToReport.astro";
 import Spark from "../components/Spark.astro";
 import AreaMap from "../components/AreaMap.astro";
-import { city, t, href, label, days, pct, num, areaWord, type Lang } from "../lib/data";
+import { city, t, href, label, days, pct, num, areaWord, asset, type Lang } from "../lib/data";
 import { isNoted } from "../lib/card";
 interface Props { lang: Lang; id: string }
 const { lang, id } = Astro.props;
@@ -52,7 +52,7 @@ const busiest = [...c.services].filter((x) => !x.city.suppressed && !isNoted(c, 
       </tbody>
     </table>
   </div>
-  <p class="small" style="margin-top:1rem"><a href={`/data/${id}-fix-times.csv`}>{s.download}</a></p>
+  <p class="small" style="margin-top:1rem"><a href={asset(`/data/${id}-fix-times.csv`)}>{s.download}</a></p>
   {noted.length > 0 && <p class="note warn small" style="margin-top:1rem"><strong>{s.note_label}</strong> {es ? "Tienen una advertencia en su página: " : "These carry a caution on their own page: "}{noted.map((x, i) => <>{i > 0 && ", "}<a href={href(lang, `/${id}/service/${x.slug}/`)}>{label(x, lang).toLowerCase()}</a></>)}.</p>}
 
   {c.agencies && (

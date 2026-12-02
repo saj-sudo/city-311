@@ -48,6 +48,8 @@ uv run python scripts/probe_city.py arcgis <layer URL> [same options]   # CKAN p
 uv run python scripts/probe_city.py opendatasoft <dataset API URL> [same options]
 
 cd site && npm ci && npm run check && npm run build && npx astro preview
+# Published to GitHub Pages by .github/workflows/pages.yml. SITE_URL sets the address and the
+# sub-folder; links go through href()/asset() in data.ts, never a bare "/path".
 node scripts/a11y.mjs                # axe, sideways scroll, no off-origin request; all cities
 node scripts/find-area.mjs           # name, location and address lookup, geocoder stubbed
 node --test scripts/card.test.mjs    # the report card's picks and comparisons

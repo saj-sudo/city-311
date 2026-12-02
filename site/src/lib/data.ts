@@ -51,7 +51,13 @@ export function city(id: string): City {
 }
 export const cities = () => cityIds().map(city);
 export const label = (s: Service, lang: Lang) => (lang === "es" ? s.label_es : s.label);
-export const href = (lang: Lang, p: string) => (lang === "es" ? "/es" : "") + p;
+/** Where the site lives under its host: "" at a domain's root, "/city-311" on a project page. */
+export const BASE = ((import.meta.env?.BASE_URL as string | undefined) ?? "/").replace(/\/$/, "");
+export const href = (lang: Lang, p: string) => BASE + (lang === "es" ? "/es" : "") + p;
+/** A file at the site's root (a download, the icon), under the same base. */
+export const asset = (p: string) => BASE + p;
+/** The site's scheme and host, for the few places that need full addresses; "" until SITE_URL is set. */
+export const ORIGIN = process.env.SITE_URL ? new URL(process.env.SITE_URL).origin : "";
 
 /** Data older than this is called out as stale. A city whose feed always runs behind sets its own limit. */
 export const STALE_AFTER_DAYS = 3;

@@ -38,6 +38,7 @@ Shipped after that:
 - **Buffalo**, by planning neighborhood, with the city's own outlines. Potholes and illegal dumping carry a fast-close caution; street paving is left out.
 - **Sacramento**, by council district. Calls about places outside city limits are not read; parking (no close dates) and the catch-all types are left out; illegal dumping carries a caution.
 - **Long Beach**, by council district, through a new OpenDataSoft reader (and probe support). E-scooter hand-offs are left out; four repair services carry a fast-close caution.
+- **Publishing to GitHub Pages**, built inside the daily refresh, with every link working under a project sub-folder. `vercel.json` is gone.
 - **A map for Cincinnati**, from CAGIS's community council layer, which draws the joint councils the feed uses.
 - **A one-page report card** for every neighborhood, ward and district, at `/<city>/<area>/card/`, laid out to print.
 - **New York's heat and hot water**, from the housing department's closing sentences (23 phrases, all read). It carries a caution: the landlord restores heat, and the wait is until the department closed the complaint.
@@ -88,7 +89,7 @@ NYC has several 311 tools already and about three million rows a year. The citie
 
 ## Needs a person
 
-- **Hosting**: Vercel (the existing `vercel.json`) or GitHub Pages. "Use my location" needs HTTPS. Set `SITE_URL` for canonical links and the sitemap.
+- **Turn on GitHub Pages**: Settings → Pages → Source: "GitHub Actions". Optionally set the repository variable `SITE_URL` (a custom domain; otherwise the site lives at `https://saj-sudo.github.io/city-311/`). The deploy runs from `main`, so it starts once this branch is merged.
 - **A fluent Spanish review.**
 - **January 2027**: Baltimore and DC publish one layer per year (the other eight cities do not). `pipeline/cities/baltimore.toml` and `dc.toml` need the 2027 layer added by hand (DC's layer ids are arbitrary).
 - A Socrata app token as the `SOCRATA_APP_TOKEN` Actions secret (optional; the refresh works without it but is throttled sooner).

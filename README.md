@@ -44,6 +44,10 @@ uv run python scripts/verify.py [city ...]   # checks published figures against 
 
 `.github/workflows/refresh.yml` runs the pipeline daily, one job per city with its own working database (`data/<city>.sqlite`), and commits the new figures. A city that fails keeps its last published figures while the others update, and an issue is opened.
 
+## Where it is published
+
+GitHub Pages, from `.github/workflows/pages.yml`: the daily refresh calls it after committing, and it also runs when site code changes on `main`. `SITE_URL` (a repository variable) is the site's full address; without it the project address `https://<owner>.github.io/<repo>/` is used, and every link, download and data file is built under that folder. To try a sub-folder build locally: `SITE_URL=https://example.org/city-311/ npm run build && npx astro preview`, then `BASE_URL=http://localhost:4321/city-311 node scripts/a11y.mjs`.
+
 ## Add a city
 
 Probe the feed first (`scripts/probe_city.py`) and record the result in `docs/sources/census.md`. Then add `pipeline/cities/<id>.toml`: the layer URLs, which column is which, what each status and outcome means, and which request types make up each service. DC was added this way. The loader refuses a file with an unexplained status, and a run stops if the city starts using one.
