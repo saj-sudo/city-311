@@ -1,136 +1,136 @@
 city,area,service,requests,duplicates,median_days,median_low,median_high,p90_days,city_due_days,judged_against_due_date,met_due_date,share_on_time,closed,fixed,closed_without_work,closed_no_detail,transferred,still_open,open_past_due
-sacramento,(citywide),missed-trash,16526,0,0.9,0.9,0.9,14.7,,0,0,,16292,0,0,16292,0,234,0
-sacramento,(citywide),trash-cart,19639,0,7.0,6.9,7.0,16.8,,0,0,,18708,0,0,18708,0,931,0
-sacramento,(citywide),illegal-dumping,10325,0,17.0,13.9,18.9,,,0,0,,8099,0,0,8099,0,2226,0
-sacramento,(citywide),pothole,1887,0,2.1,2.0,2.2,9.1,,0,0,,1845,0,0,1845,0,42,0
-sacramento,(citywide),street-repair,3388,0,3.0,2.9,3.0,28.0,,0,0,,3275,0,0,3275,0,113,0
-sacramento,(citywide),street-light,4007,0,29.8,28.7,31.4,126.9,,0,0,,3315,0,0,3315,0,692,0
-sacramento,(citywide),traffic-signal,2407,0,16.8,15.2,18.7,157.7,,0,0,,1940,0,0,1940,0,467,0
-sacramento,(citywide),damaged-sign,2154,0,5.9,5.6,6.5,139.6,,0,0,,1819,0,0,1819,0,335,0
-sacramento,(citywide),sidewalk,973,0,231.8,193.7,240.1,,,0,0,,455,0,0,455,0,518,0
-sacramento,(citywide),tree-maintenance,4996,0,3.0,2.8,3.3,,,0,0,,4213,0,0,4213,0,783,0
-sacramento,(citywide),graffiti,1625,0,4.1,4.0,4.2,29.2,,0,0,,1585,0,0,1585,0,40,0
-sacramento,(citywide),dead-animal,1670,0,1.7,1.3,1.9,11.1,,0,0,,1665,0,0,1665,0,5,0
-sacramento,(citywide),water-leak,1314,0,1.2,1.0,1.4,11.5,,0,0,,1295,0,0,1295,0,19,0
-sacramento,(citywide),abandoned-vehicle,17288,0,11.2,11.0,11.3,28.1,,0,0,,16897,0,0,16897,0,391,0
-sacramento,(citywide),property-condition,2140,0,16.9,13.2,20.9,205.0,,0,0,,1776,0,0,1776,0,364,0
-sacramento,District 1,missed-trash,1786,0,1.8,1.2,3.6,14.9,,0,0,,1745,0,0,1745,0,41,0
-sacramento,District 1,trash-cart,2209,0,7.6,6.9,7.8,17.0,,0,0,,2082,0,0,2082,0,127,0
-sacramento,District 1,illegal-dumping,551,0,33.7,23.0,39.7,127.8,,0,0,,526,0,0,526,0,25,0
-sacramento,District 1,pothole,100,0,2.1,1.8,3.7,7.1,,0,0,,96,0,0,96,0,4,0
+sacramento,(citywide),missed-trash,16518,0,0.9,0.9,0.9,14.7,,0,0,,16291,0,0,16291,0,227,0
+sacramento,(citywide),trash-cart,19678,0,7.0,6.9,7.0,16.8,,0,0,,18770,0,0,18770,0,908,0
+sacramento,(citywide),illegal-dumping,10317,0,16.8,13.7,18.8,,,0,0,,8118,0,0,8118,0,2199,0
+sacramento,(citywide),pothole,1886,0,2.0,2.0,2.2,9.1,,0,0,,1851,0,0,1851,0,35,0
+sacramento,(citywide),street-repair,3387,0,3.0,2.9,3.0,27.2,,0,0,,3281,0,0,3281,0,106,0
+sacramento,(citywide),street-light,4008,0,29.7,28.7,31.1,127.9,,0,0,,3312,0,0,3312,0,696,0
+sacramento,(citywide),traffic-signal,2405,0,16.6,15.2,18.1,158.6,,0,0,,1933,0,0,1933,0,472,0
+sacramento,(citywide),damaged-sign,2152,0,5.9,5.6,6.4,139.6,,0,0,,1815,0,0,1815,0,337,0
+sacramento,(citywide),sidewalk,975,0,231.8,192.3,239.7,,,0,0,,460,0,0,460,0,515,0
+sacramento,(citywide),tree-maintenance,4997,0,3.0,2.8,3.2,,,0,0,,4243,0,0,4243,0,754,0
+sacramento,(citywide),graffiti,1624,0,4.1,4.0,4.2,29.2,,0,0,,1587,0,0,1587,0,37,0
+sacramento,(citywide),dead-animal,1671,0,1.7,1.2,1.9,11.1,,0,0,,1664,0,0,1664,0,7,0
+sacramento,(citywide),water-leak,1317,0,1.2,1.0,1.4,11.5,,0,0,,1300,0,0,1300,0,17,0
+sacramento,(citywide),abandoned-vehicle,17297,0,11.2,11.0,11.3,28.1,,0,0,,16908,0,0,16908,0,389,0
+sacramento,(citywide),property-condition,2140,0,16.9,13.2,20.9,205.0,,0,0,,1775,0,0,1775,0,365,0
+sacramento,District 1,missed-trash,1769,0,1.8,1.2,3.1,14.9,,0,0,,1738,0,0,1738,0,31,0
+sacramento,District 1,trash-cart,2208,0,7.6,7.0,7.8,17.0,,0,0,,2081,0,0,2081,0,127,0
+sacramento,District 1,illegal-dumping,552,0,32.8,22.6,39.0,127.3,,0,0,,530,0,0,530,0,22,0
+sacramento,District 1,pothole,100,0,2.1,1.8,3.7,6.9,,0,0,,97,0,0,97,0,3,0
 sacramento,District 1,street-repair,179,0,3.0,2.2,3.8,18.2,,0,0,,170,0,0,170,0,9,0
-sacramento,District 1,street-light,699,0,29.6,27.0,31.7,101.4,,0,0,,626,0,0,626,0,73,0
-sacramento,District 1,traffic-signal,235,0,14.7,10.1,19.1,82.9,,0,0,,195,0,0,195,0,40,0
+sacramento,District 1,street-light,698,0,29.6,27.0,31.7,101.4,,0,0,,624,0,0,624,0,74,0
+sacramento,District 1,traffic-signal,233,0,14.7,10.1,19.1,82.9,,0,0,,193,0,0,193,0,40,0
 sacramento,District 1,damaged-sign,128,0,3.1,2.7,3.9,167.0,,0,0,,114,0,0,114,0,14,0
-sacramento,District 1,sidewalk,66,0,132.1,27.9,180.2,331.9,,0,0,,40,0,0,40,0,26,0
-sacramento,District 1,tree-maintenance,236,0,3.9,2.9,8.1,,,0,0,,176,0,0,176,0,60,0
-sacramento,District 1,graffiti,87,0,3.3,3.1,4.1,9.1,,0,0,,84,0,0,84,0,3,0
+sacramento,District 1,sidewalk,68,0,132.1,27.9,180.2,331.9,,0,0,,40,0,0,40,0,28,0
+sacramento,District 1,tree-maintenance,236,0,3.9,2.9,8.1,,,0,0,,179,0,0,179,0,57,0
+sacramento,District 1,graffiti,88,0,3.3,3.1,4.2,9.1,,0,0,,84,0,0,84,0,4,0
 sacramento,District 1,dead-animal,140,0,2.9,2.0,5.1,19.6,,0,0,,140,0,0,140,0,0,0
-sacramento,District 1,water-leak,161,0,1.5,1.0,2.0,14.6,,0,0,,159,0,0,159,0,2,0
-sacramento,District 1,abandoned-vehicle,1838,0,10.9,10.2,11.7,26.1,,0,0,,1785,0,0,1785,0,53,0
-sacramento,District 1,property-condition,110,0,25.9,9.0,33.0,101.2,,0,0,,98,0,0,98,0,12,0
-sacramento,District 2,missed-trash,2300,0,0.8,0.8,0.8,14.7,,0,0,,2281,0,0,2281,0,19,0
-sacramento,District 2,trash-cart,2389,0,5.8,5.7,5.9,15.1,,0,0,,2319,0,0,2319,0,70,0
-sacramento,District 2,illegal-dumping,2458,0,27.8,24.1,30.9,127.0,,0,0,,2411,0,0,2411,0,47,0
+sacramento,District 1,water-leak,162,0,1.5,1.0,2.0,14.6,,0,0,,159,0,0,159,0,3,0
+sacramento,District 1,abandoned-vehicle,1841,0,10.9,10.2,11.6,26.1,,0,0,,1789,0,0,1789,0,52,0
+sacramento,District 1,property-condition,111,0,24.2,9.0,33.0,101.2,,0,0,,98,0,0,98,0,13,0
+sacramento,District 2,missed-trash,2300,0,0.8,0.8,0.8,14.7,,0,0,,2282,0,0,2282,0,18,0
+sacramento,District 2,trash-cart,2391,0,5.8,5.7,5.9,15.1,,0,0,,2315,0,0,2315,0,76,0
+sacramento,District 2,illegal-dumping,2458,0,27.0,23.2,29.8,126.9,,0,0,,2430,0,0,2430,0,28,0
 sacramento,District 2,pothole,238,0,1.9,1.9,2.6,7.2,,0,0,,233,0,0,233,0,5,0
-sacramento,District 2,street-repair,577,0,2.8,2.1,2.9,25.0,,0,0,,564,0,0,564,0,13,0
-sacramento,District 2,street-light,706,0,35.8,32.3,41.4,170.0,,0,0,,539,0,0,539,0,167,0
-sacramento,District 2,traffic-signal,265,0,14.5,11.8,19.9,97.9,,0,0,,222,0,0,222,0,43,0
-sacramento,District 2,damaged-sign,181,0,3.8,2.9,4.5,,,0,0,,159,0,0,159,0,22,0
+sacramento,District 2,street-repair,576,0,2.8,2.1,2.9,24.7,,0,0,,567,0,0,567,0,9,0
+sacramento,District 2,street-light,707,0,35.9,32.8,41.7,174.1,,0,0,,537,0,0,537,0,170,0
+sacramento,District 2,traffic-signal,265,0,14.5,11.8,19.7,97.9,,0,0,,221,0,0,221,0,44,0
+sacramento,District 2,damaged-sign,181,0,3.8,2.9,4.5,108.9,,0,0,,160,0,0,160,0,21,0
 sacramento,District 2,sidewalk,46,0,46.8,2.9,259.9,,,0,0,,28,0,0,28,0,18,0
-sacramento,District 2,tree-maintenance,272,0,4.1,2.7,5.8,,,0,0,,231,0,0,231,0,41,0
+sacramento,District 2,tree-maintenance,272,0,4.1,2.7,5.8,,,0,0,,232,0,0,232,0,40,0
 sacramento,District 2,graffiti,123,0,4.2,3.9,5.0,31.0,,0,0,,120,0,0,120,0,3,0
-sacramento,District 2,dead-animal,302,0,2.7,2.1,3.0,15.8,,0,0,,302,0,0,302,0,0,0
+sacramento,District 2,dead-animal,303,0,2.7,2.1,3.0,14.9,,0,0,,303,0,0,303,0,0,0
 sacramento,District 2,water-leak,165,0,1.1,0.8,1.4,12.3,,0,0,,163,0,0,163,0,2,0
-sacramento,District 2,abandoned-vehicle,2827,0,12.1,11.8,12.9,27.1,,0,0,,2772,0,0,2772,0,55,0
-sacramento,District 2,property-condition,478,0,18.9,8.1,26.0,172.0,,0,0,,401,0,0,401,0,77,0
-sacramento,District 3,missed-trash,1574,0,14.5,14.4,14.5,14.9,,0,0,,1554,0,0,1554,0,20,0
-sacramento,District 3,trash-cart,1855,0,7.0,6.9,7.7,15.9,,0,0,,1786,0,0,1786,0,69,0
-sacramento,District 3,illegal-dumping,649,0,32.6,27.1,38.9,134.1,,0,0,,626,0,0,626,0,23,0
-sacramento,District 3,pothole,136,0,2.0,1.6,2.8,7.9,,0,0,,130,0,0,130,0,6,0
-sacramento,District 3,street-repair,221,0,3.0,2.7,3.8,27.1,,0,0,,204,0,0,204,0,17,0
-sacramento,District 3,street-light,389,0,26.9,21.7,33.8,183.6,,0,0,,313,0,0,313,0,76,0
-sacramento,District 3,traffic-signal,206,0,20.1,14.9,22.1,185.6,,0,0,,157,0,0,157,0,49,0
-sacramento,District 3,damaged-sign,134,0,3.5,2.7,3.9,26.6,,0,0,,128,0,0,128,0,6,0
+sacramento,District 2,abandoned-vehicle,2829,0,12.1,11.8,12.9,27.1,,0,0,,2768,0,0,2768,0,61,0
+sacramento,District 2,property-condition,478,0,19.1,8.2,26.0,172.0,,0,0,,401,0,0,401,0,77,0
+sacramento,District 3,missed-trash,1582,0,14.5,14.4,14.5,14.9,,0,0,,1556,0,0,1556,0,26,0
+sacramento,District 3,trash-cart,1862,0,7.0,6.9,7.7,15.9,,0,0,,1797,0,0,1797,0,65,0
+sacramento,District 3,illegal-dumping,647,0,32.0,26.9,37.1,134.1,,0,0,,630,0,0,630,0,17,0
+sacramento,District 3,pothole,137,0,2.0,1.6,2.8,7.9,,0,0,,130,0,0,130,0,7,0
+sacramento,District 3,street-repair,223,0,3.0,2.7,3.8,27.1,,0,0,,204,0,0,204,0,19,0
+sacramento,District 3,street-light,388,0,27.3,22.2,34.6,191.8,,0,0,,310,0,0,310,0,78,0
+sacramento,District 3,traffic-signal,202,0,19.1,14.1,22.1,185.6,,0,0,,155,0,0,155,0,47,0
+sacramento,District 3,damaged-sign,135,0,3.5,2.7,3.9,26.6,,0,0,,129,0,0,129,0,6,0
 sacramento,District 3,sidewalk,118,0,236.8,236.8,299.8,314.9,,0,0,,43,0,0,43,0,75,0
 sacramento,District 3,tree-maintenance,141,0,1.7,1.3,2.7,69.8,,0,0,,129,0,0,129,0,12,0
 sacramento,District 3,graffiti,174,0,3.9,3.1,4.1,10.9,,0,0,,172,0,0,172,0,2,0
-sacramento,District 3,dead-animal,170,0,3.0,2.2,4.0,15.4,,0,0,,170,0,0,170,0,0,0
-sacramento,District 3,water-leak,158,0,1.0,0.7,1.4,12.5,,0,0,,156,0,0,156,0,2,0
-sacramento,District 3,abandoned-vehicle,2578,0,10.0,9.3,10.3,22.2,,0,0,,2516,0,0,2516,0,62,0
-sacramento,District 3,property-condition,226,0,5.7,3.0,21.6,205.9,,0,0,,192,0,0,192,0,34,0
-sacramento,District 4,missed-trash,1961,0,0.8,0.8,0.9,14.7,,0,0,,1938,0,0,1938,0,23,0
-sacramento,District 4,trash-cart,2624,0,5.9,5.7,6.0,16.7,,0,0,,2522,0,0,2522,0,102,0
-sacramento,District 4,illegal-dumping,1959,0,3.2,2.9,3.9,59.1,,0,0,,1715,0,0,1715,0,244,0
-sacramento,District 4,pothole,357,0,2.2,2.0,2.8,11.6,,0,0,,352,0,0,352,0,5,0
-sacramento,District 4,street-repair,983,0,2.7,2.2,2.9,16.0,,0,0,,955,0,0,955,0,28,0
-sacramento,District 4,street-light,540,0,33.6,28.8,38.2,151.0,,0,0,,428,0,0,428,0,112,0
-sacramento,District 4,traffic-signal,765,0,15.2,12.2,17.1,183.9,,0,0,,629,0,0,629,0,136,0
-sacramento,District 4,damaged-sign,1017,0,11.1,9.2,12.8,101.0,,0,0,,866,0,0,866,0,151,0
-sacramento,District 4,sidewalk,269,0,268.7,163.1,322.8,,,0,0,,119,0,0,119,0,150,0
-sacramento,District 4,tree-maintenance,2343,0,3.2,2.9,3.9,,,0,0,,1991,0,0,1991,0,352,0
-sacramento,District 4,graffiti,537,0,4.9,4.3,5.2,39.8,,0,0,,518,0,0,518,0,19,0
-sacramento,District 4,dead-animal,192,0,2.0,1.2,2.7,11.1,,0,0,,189,0,0,189,0,3,0
-sacramento,District 4,water-leak,238,0,0.9,0.7,1.4,11.3,,0,0,,235,0,0,235,0,3,0
-sacramento,District 4,abandoned-vehicle,1944,0,8.9,8.2,9.1,19.7,,0,0,,1892,0,0,1892,0,52,0
-sacramento,District 4,property-condition,520,0,5.9,4.0,14.7,203.0,,0,0,,434,0,0,434,0,86,0
-sacramento,District 5,missed-trash,2056,0,0.9,0.9,0.9,14.7,,0,0,,2030,0,0,2030,0,26,0
-sacramento,District 5,trash-cart,2667,0,6.8,6.0,6.9,16.6,,0,0,,2588,0,0,2588,0,79,0
-sacramento,District 5,illegal-dumping,1855,0,24.0,18.9,28.6,,,0,0,,1126,0,0,1126,0,729,0
-sacramento,District 5,pothole,242,0,2.4,2.0,2.9,15.8,,0,0,,236,0,0,236,0,6,0
+sacramento,District 3,dead-animal,168,0,3.0,2.2,4.0,15.0,,0,0,,168,0,0,168,0,0,0
+sacramento,District 3,water-leak,160,0,0.9,0.7,1.4,10.6,,0,0,,159,0,0,159,0,1,0
+sacramento,District 3,abandoned-vehicle,2585,0,10.0,9.4,10.6,22.2,,0,0,,2513,0,0,2513,0,72,0
+sacramento,District 3,property-condition,227,0,5.1,3.0,21.6,205.9,,0,0,,193,0,0,193,0,34,0
+sacramento,District 4,missed-trash,1963,0,0.8,0.8,0.9,14.7,,0,0,,1940,0,0,1940,0,23,0
+sacramento,District 4,trash-cart,2625,0,5.9,5.7,6.0,16.7,,0,0,,2530,0,0,2530,0,95,0
+sacramento,District 4,illegal-dumping,1950,0,3.2,2.9,3.9,59.1,,0,0,,1720,0,0,1720,0,230,0
+sacramento,District 4,pothole,356,0,2.2,2.0,2.8,11.6,,0,0,,351,0,0,351,0,5,0
+sacramento,District 4,street-repair,982,0,2.7,2.2,2.9,16.0,,0,0,,953,0,0,953,0,29,0
+sacramento,District 4,street-light,541,0,33.6,28.1,38.2,150.0,,0,0,,430,0,0,430,0,111,0
+sacramento,District 4,traffic-signal,769,0,14.3,12.1,16.9,183.9,,0,0,,632,0,0,632,0,137,0
+sacramento,District 4,damaged-sign,1015,0,11.1,9.0,12.8,101.0,,0,0,,860,0,0,860,0,155,0
+sacramento,District 4,sidewalk,268,0,252.0,161.0,322.8,,,0,0,,121,0,0,121,0,147,0
+sacramento,District 4,tree-maintenance,2342,0,3.2,2.8,3.8,,,0,0,,2006,0,0,2006,0,336,0
+sacramento,District 4,graffiti,536,0,4.9,4.3,5.2,39.8,,0,0,,519,0,0,519,0,17,0
+sacramento,District 4,dead-animal,193,0,2.0,1.2,2.7,11.1,,0,0,,189,0,0,189,0,4,0
+sacramento,District 4,water-leak,238,0,0.9,0.7,1.4,11.3,,0,0,,237,0,0,237,0,1,0
+sacramento,District 4,abandoned-vehicle,1942,0,8.9,8.2,9.2,19.8,,0,0,,1886,0,0,1886,0,56,0
+sacramento,District 4,property-condition,517,0,6.1,4.0,14.7,203.0,,0,0,,433,0,0,433,0,84,0
+sacramento,District 5,missed-trash,2062,0,0.9,0.9,0.9,14.7,,0,0,,2036,0,0,2036,0,26,0
+sacramento,District 5,trash-cart,2676,0,6.8,6.1,6.9,16.6,,0,0,,2591,0,0,2591,0,85,0
+sacramento,District 5,illegal-dumping,1853,0,24.6,19.3,30.8,,,0,0,,1118,0,0,1118,0,735,0
+sacramento,District 5,pothole,240,0,2.2,2.0,2.8,15.8,,0,0,,238,0,0,238,0,2,0
 sacramento,District 5,street-repair,442,0,3.9,3.2,4.5,34.8,,0,0,,429,0,0,429,0,13,0
-sacramento,District 5,street-light,385,0,24.1,19.8,31.0,135.7,,0,0,,315,0,0,315,0,70,0
-sacramento,District 5,traffic-signal,156,0,14.2,9.1,20.1,100.7,,0,0,,131,0,0,131,0,25,0
+sacramento,District 5,street-light,385,0,24.1,19.8,31.0,135.7,,0,0,,314,0,0,314,0,71,0
+sacramento,District 5,traffic-signal,158,0,14.2,9.1,20.1,100.7,,0,0,,130,0,0,130,0,28,0
 sacramento,District 5,damaged-sign,167,0,4.9,3.2,6.9,,,0,0,,134,0,0,134,0,33,0
-sacramento,District 5,sidewalk,128,0,216.7,121.0,,,,0,0,,56,0,0,56,0,72,0
+sacramento,District 5,sidewalk,128,0,216.7,121.0,,,,0,0,,57,0,0,57,0,71,0
 sacramento,District 5,tree-maintenance,420,0,3.2,2.7,4.6,,,0,0,,347,0,0,347,0,73,0
-sacramento,District 5,graffiti,162,0,4.7,4.0,5.1,34.3,,0,0,,156,0,0,156,0,6,0
-sacramento,District 5,dead-animal,230,0,1.0,0.9,1.1,4.1,,0,0,,230,0,0,230,0,0,0
+sacramento,District 5,graffiti,163,0,4.7,4.0,5.1,34.3,,0,0,,156,0,0,156,0,7,0
+sacramento,District 5,dead-animal,231,0,1.0,0.9,1.1,4.2,,0,0,,230,0,0,230,0,1,0
 sacramento,District 5,water-leak,141,0,1.8,0.8,2.4,48.6,,0,0,,136,0,0,136,0,5,0
-sacramento,District 5,abandoned-vehicle,2504,0,11.8,11.1,12.2,30.6,,0,0,,2452,0,0,2452,0,52,0
+sacramento,District 5,abandoned-vehicle,2504,0,11.8,11.1,12.1,30.6,,0,0,,2465,0,0,2465,0,39,0
 sacramento,District 5,property-condition,273,0,18.9,12.9,34.0,262.0,,0,0,,221,0,0,221,0,52,0
-sacramento,District 6,missed-trash,2434,0,0.9,0.9,0.9,14.6,,0,0,,2411,0,0,2411,0,23,0
-sacramento,District 6,trash-cart,2828,0,7.2,7.0,7.8,16.8,,0,0,,2752,0,0,2752,0,76,0
-sacramento,District 6,illegal-dumping,1401,0,27.1,23.7,40.0,,,0,0,,820,0,0,820,0,581,0
-sacramento,District 6,pothole,308,0,2.0,1.9,2.6,8.9,,0,0,,300,0,0,300,0,8,0
-sacramento,District 6,street-repair,456,0,3.0,2.8,3.5,28.2,,0,0,,445,0,0,445,0,11,0
-sacramento,District 6,street-light,395,0,32.9,27.9,37.9,126.2,,0,0,,319,0,0,319,0,76,0
-sacramento,District 6,traffic-signal,339,0,19.4,15.3,22.9,172.7,,0,0,,261,0,0,261,0,78,0
-sacramento,District 6,damaged-sign,241,0,4.7,3.6,6.1,,,0,0,,189,0,0,189,0,52,0
-sacramento,District 6,sidewalk,120,0,184.0,78.2,291.0,,,0,0,,61,0,0,61,0,59,0
-sacramento,District 6,tree-maintenance,474,0,2.8,1.9,3.7,,,0,0,,403,0,0,403,0,71,0
+sacramento,District 6,missed-trash,2434,0,0.9,0.9,0.9,14.6,,0,0,,2415,0,0,2415,0,19,0
+sacramento,District 6,trash-cart,2832,0,7.5,7.0,7.8,16.9,,0,0,,2748,0,0,2748,0,84,0
+sacramento,District 6,illegal-dumping,1402,0,28.1,23.9,40.7,,,0,0,,816,0,0,816,0,586,0
+sacramento,District 6,pothole,308,0,2.0,1.8,2.6,8.9,,0,0,,303,0,0,303,0,5,0
+sacramento,District 6,street-repair,456,0,3.0,2.9,3.5,28.1,,0,0,,448,0,0,448,0,8,0
+sacramento,District 6,street-light,397,0,33.0,28.0,37.9,126.2,,0,0,,318,0,0,318,0,79,0
+sacramento,District 6,traffic-signal,338,0,19.2,15.1,22.9,172.7,,0,0,,260,0,0,260,0,78,0
+sacramento,District 6,damaged-sign,240,0,4.7,3.8,6.1,,,0,0,,188,0,0,188,0,52,0
+sacramento,District 6,sidewalk,120,0,184.0,78.2,285.9,322.5,,0,0,,62,0,0,62,0,58,0
+sacramento,District 6,tree-maintenance,473,0,2.8,1.9,3.7,,,0,0,,405,0,0,405,0,68,0
 sacramento,District 6,graffiti,119,0,4.0,3.2,4.8,18.3,,0,0,,118,0,0,118,0,1,0
-sacramento,District 6,dead-animal,259,0,2.4,2.0,2.9,11.1,,0,0,,258,0,0,258,0,1,0
-sacramento,District 6,water-leak,150,0,1.2,0.8,1.4,8.6,,0,0,,149,0,0,149,0,1,0
-sacramento,District 6,abandoned-vehicle,2010,0,10.1,9.3,10.9,30.8,,0,0,,1971,0,0,1971,0,39,0
-sacramento,District 6,property-condition,223,0,25.8,13.9,39.0,159.1,,0,0,,186,0,0,186,0,37,0
-sacramento,District 7,missed-trash,2679,0,1.1,1.0,1.1,14.8,,0,0,,2629,0,0,2629,0,50,0
-sacramento,District 7,trash-cart,2953,0,8.0,7.9,8.1,18.0,,0,0,,2694,0,0,2694,0,259,0
-sacramento,District 7,illegal-dumping,558,0,28.0,21.8,38.8,,,0,0,,329,0,0,329,0,229,0
-sacramento,District 7,pothole,283,0,2.2,1.9,2.9,9.9,,0,0,,279,0,0,279,0,4,0
-sacramento,District 7,street-repair,326,0,4.0,3.7,5.0,48.1,,0,0,,316,0,0,316,0,10,0
-sacramento,District 7,street-light,583,0,28.0,25.7,30.8,80.5,,0,0,,495,0,0,495,0,88,0
-sacramento,District 7,traffic-signal,224,0,20.6,14.0,25.4,,,0,0,,174,0,0,174,0,50,0
-sacramento,District 7,damaged-sign,181,0,4.0,2.7,5.1,,,0,0,,148,0,0,148,0,33,0
-sacramento,District 7,sidewalk,115,0,160.1,103.9,200.1,,,0,0,,66,0,0,66,0,49,0
-sacramento,District 7,tree-maintenance,942,0,2.8,2.3,3.1,,,0,0,,800,0,0,800,0,142,0
-sacramento,District 7,graffiti,242,0,3.8,3.5,4.0,11.1,,0,0,,238,0,0,238,0,4,0
-sacramento,District 7,dead-animal,158,0,0.8,0.3,1.0,3.0,,0,0,,157,0,0,157,0,1,0
-sacramento,District 7,water-leak,154,0,1.4,1.0,1.7,11.3,,0,0,,152,0,0,152,0,2,0
-sacramento,District 7,abandoned-vehicle,1478,0,12.1,11.1,13.0,28.1,,0,0,,1448,0,0,1448,0,30,0
-sacramento,District 7,property-condition,146,0,22.1,13.0,35.0,236.7,,0,0,,117,0,0,117,0,29,0
-sacramento,District 8,missed-trash,1736,0,1.0,0.9,1.0,14.7,,0,0,,1704,0,0,1704,0,32,0
-sacramento,District 8,trash-cart,2114,0,7.8,7.8,7.9,17.1,,0,0,,1965,0,0,1965,0,149,0
-sacramento,District 8,illegal-dumping,894,0,24.6,19.1,33.6,,,0,0,,546,0,0,546,0,348,0
+sacramento,District 6,dead-animal,259,0,2.3,2.0,2.9,11.1,,0,0,,258,0,0,258,0,1,0
+sacramento,District 6,water-leak,152,0,1.2,0.9,1.4,8.9,,0,0,,149,0,0,149,0,3,0
+sacramento,District 6,abandoned-vehicle,2008,0,10.1,9.3,10.9,30.8,,0,0,,1972,0,0,1972,0,36,0
+sacramento,District 6,property-condition,225,0,25.8,13.9,39.0,159.1,,0,0,,186,0,0,186,0,39,0
+sacramento,District 7,missed-trash,2680,0,1.1,1.0,1.1,14.8,,0,0,,2621,0,0,2621,0,59,0
+sacramento,District 7,trash-cart,2970,0,8.0,7.9,8.2,18.6,,0,0,,2694,0,0,2694,0,276,0
+sacramento,District 7,illegal-dumping,561,0,28.8,21.9,39.0,,,0,0,,329,0,0,329,0,232,0
+sacramento,District 7,pothole,284,0,2.2,1.9,2.8,9.9,,0,0,,280,0,0,280,0,4,0
+sacramento,District 7,street-repair,325,0,4.0,3.7,5.0,48.1,,0,0,,316,0,0,316,0,9,0
+sacramento,District 7,street-light,584,0,27.1,24.8,29.7,80.5,,0,0,,502,0,0,502,0,82,0
+sacramento,District 7,traffic-signal,222,0,20.4,13.8,25.4,,,0,0,,172,0,0,172,0,50,0
+sacramento,District 7,damaged-sign,181,0,4.0,2.7,5.1,,,0,0,,149,0,0,149,0,32,0
+sacramento,District 7,sidewalk,116,0,158.9,103.9,200.1,,,0,0,,66,0,0,66,0,50,0
+sacramento,District 7,tree-maintenance,945,0,2.8,2.3,3.1,,,0,0,,808,0,0,808,0,137,0
+sacramento,District 7,graffiti,241,0,3.8,3.5,4.0,10.8,,0,0,,240,0,0,240,0,1,0
+sacramento,District 7,dead-animal,159,0,0.8,0.3,1.0,3.0,,0,0,,158,0,0,158,0,1,0
+sacramento,District 7,water-leak,153,0,1.5,1.0,1.7,11.3,,0,0,,152,0,0,152,0,1,0
+sacramento,District 7,abandoned-vehicle,1478,0,12.1,11.1,13.0,28.1,,0,0,,1453,0,0,1453,0,25,0
+sacramento,District 7,property-condition,145,0,21.7,12.7,32.9,236.7,,0,0,,116,0,0,116,0,29,0
+sacramento,District 8,missed-trash,1728,0,1.0,0.9,1.0,14.7,,0,0,,1703,0,0,1703,0,25,0
+sacramento,District 8,trash-cart,2114,0,7.8,7.8,7.9,16.7,,0,0,,2014,0,0,2014,0,100,0
+sacramento,District 8,illegal-dumping,894,0,24.6,19.7,33.6,,,0,0,,545,0,0,545,0,349,0
 sacramento,District 8,pothole,223,0,2.0,1.8,2.6,10.9,,0,0,,219,0,0,219,0,4,0
-sacramento,District 8,street-repair,204,0,3.0,2.1,3.9,47.8,,0,0,,192,0,0,192,0,12,0
-sacramento,District 8,street-light,310,0,26.1,22.9,29.1,78.2,,0,0,,280,0,0,280,0,30,0
-sacramento,District 8,traffic-signal,217,0,23.0,16.8,29.1,140.8,,0,0,,171,0,0,171,0,46,0
+sacramento,District 8,street-repair,204,0,3.0,2.1,3.9,47.1,,0,0,,194,0,0,194,0,10,0
+sacramento,District 8,street-light,308,0,26.1,22.2,29.0,78.2,,0,0,,277,0,0,277,0,31,0
+sacramento,District 8,traffic-signal,218,0,23.3,16.9,29.1,140.8,,0,0,,170,0,0,170,0,48,0
 sacramento,District 8,damaged-sign,105,0,4.6,2.8,6.4,,,0,0,,81,0,0,81,0,24,0
-sacramento,District 8,sidewalk,111,0,241.2,194.0,,,,0,0,,42,0,0,42,0,69,0
-sacramento,District 8,tree-maintenance,168,0,2.8,1.8,4.9,,,0,0,,136,0,0,136,0,32,0
-sacramento,District 8,graffiti,181,0,4.0,3.2,4.2,9.8,,0,0,,179,0,0,179,0,2,0
-sacramento,District 8,dead-animal,219,0,0.7,0.4,0.9,3.0,,0,0,,219,0,0,219,0,0,0
-sacramento,District 8,water-leak,147,0,1.1,0.9,1.4,5.2,,0,0,,145,0,0,145,0,2,0
-sacramento,District 8,abandoned-vehicle,2109,0,14.9,14.1,15.1,33.1,,0,0,,2061,0,0,2061,0,48,0
+sacramento,District 8,sidewalk,111,0,241.2,194.0,,,,0,0,,43,0,0,43,0,68,0
+sacramento,District 8,tree-maintenance,168,0,2.8,1.8,4.9,,,0,0,,137,0,0,137,0,31,0
+sacramento,District 8,graffiti,180,0,4.0,3.6,4.2,9.8,,0,0,,178,0,0,178,0,2,0
+sacramento,District 8,dead-animal,218,0,0.7,0.4,0.9,3.0,,0,0,,218,0,0,218,0,0,0
+sacramento,District 8,water-leak,146,0,1.1,0.9,1.4,5.2,,0,0,,145,0,0,145,0,1,0
+sacramento,District 8,abandoned-vehicle,2110,0,14.9,14.0,15.1,33.1,,0,0,,2062,0,0,2062,0,48,0
 sacramento,District 8,property-condition,164,0,24.8,8.0,39.1,308.2,,0,0,,127,0,0,127,0,37,0
