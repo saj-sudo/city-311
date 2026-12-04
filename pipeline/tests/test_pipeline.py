@@ -194,3 +194,24 @@ def test_export_publishes_aggregates_only(cfg, tmp_path):
     assert [r["area"] for r in rows] == ["(citywide)", "Upton"]  # the 3-request neighborhood is withheld
     blob = "".join(p.read_text() for p in paths)
     assert "r1" not in json.loads((tmp_path / "data/baltimore/areas.json").read_text())[0] and "ServiceRequestNum" not in blob
+
+
+def _req(i, created):
+    return {"city": "x", "id": i, "type": "Pothole", "created_ms": created}
+
+
+def test_prune_unseen_drops_requests_the_city_removed():
+    con = store.connect(":memory:")
+    store.upsert(con, [_req(str(i), 1000 + i) for i in range(10)] + [_req("old", 1)])
+    # The city still returns 0..8; request 9 was removed. The old row is outside the window.
+    dropped = store.prune_unseen(con, "x", 1000, {str(i) for i in range(9)})
+    assert dropped == 1
+    ids = {r[0] for r in con.execute("SELECT id FROM requests")}
+    assert "9" not in ids and "old" in ids
+
+
+def test_prune_unseen_refuses_when_the_reread_came_back_mostly_empty():
+    con = store.connect(":memory:")
+    store.upsert(con, [_req(str(i), 1000 + i) for i in range(10)])
+    assert store.prune_unseen(con, "x", 1000, {"0", "1"}) == 0
+    assert con.execute("SELECT COUNT(*) FROM requests").fetchone()[0] == 10
