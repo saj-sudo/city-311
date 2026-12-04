@@ -59,3 +59,25 @@ def upsert(con: sqlite3.Connection, rows: Iterable[dict]) -> int:
 def newest_status_ms(con: sqlite3.Connection, city: str) -> int | None:
     row = con.execute("SELECT MAX(status_ms) FROM requests WHERE city = ?", (city,)).fetchone()
     return row[0]
+
+
+def prune_unseen(con: sqlite3.Connection, city: str, since_ms: int, seen_ids: set, *, min_ratio: float = 0.5) -> int:
+    """Delete stored requests created since `since_ms` that the city no longer returns.
+
+    The incremental read only sees rows whose status changed, so a request the city
+    later removed or re-typed stays in our copy and the counts drift above the city's
+    (DC +9, New York +125 on 2026-12-03). A full re-read of the recent window names
+    what the city still has; the rest go.
+
+    Refuses to delete anything (returns 0) when the re-read returned fewer than
+    `min_ratio` of what we hold for the window, so a half-answered portal can never
+    empty the table.
+    """
+    held = {r[0] for r in con.execute("SELECT id FROM requests WHERE city = ? AND created_ms >= ?", (city, since_ms))}
+    if not held:
+        return 0
+    stale = held - seen_ids
+    if len(held - stale) < len(held) * min_ratio:
+        return 0
+    con.executemany("DELETE FROM requests WHERE city = ? AND id = ?", [(city, i) for i in stale])
+    return len(stale)

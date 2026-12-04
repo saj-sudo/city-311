@@ -24,6 +24,8 @@ DUPLICATE_STATUS = "(flagged duplicate)"
 
 # Re-read this much before our newest status change, in case edits landed late.
 OVERLAP_MS = 3 * 24 * 3600 * 1000
+# The recent window a reconcile re-reads in full (verify.py checks the last 30 days).
+RECONCILE_DAYS = 35
 
 
 def clean(value: Any) -> str | None:
@@ -92,6 +94,7 @@ def fetch_city(
     *,
     client: httpx.Client | None = None,
     full: bool = False,
+    reconcile: bool = False,
     log=print,
 ) -> dict:
     """Fetch and store. Returns a summary including why any rows were rejected."""
@@ -99,6 +102,10 @@ def fetch_city(
     client = client or readers.make_client(cfg)
     now_ms = int(datetime.now(timezone.utc).timestamp() * 1000)
     created_since = now_ms - cfg.since_days * DAY_MS if cfg.since_days else None
+    # A reconcile re-reads the last RECONCILE_DAYS in full and drops stored rows the city
+    # no longer returns; without it, requests the city later removes or re-types linger.
+    reconcile_since = now_ms - RECONCILE_DAYS * DAY_MS if reconcile else None
+    seen_ids: set = set()
     rejected: Counter[str] = Counter()
     read = 0
     modes = set()
@@ -109,15 +116,26 @@ def fetch_city(
             done = con.execute("SELECT 1 FROM layers_done WHERE city = ? AND layer = ?", (cfg.id, layer)).fetchone()
             newest = store.newest_status_ms(con, cfg.id) if (done and not full and "status_date" in cfg.fields) else None
             changed_since = newest - OVERLAP_MS if newest is not None else None
-            modes.add("incremental" if newest is not None else "full")
+            layer_created_since = created_since
+            if reconcile_since is not None and newest is not None:
+                changed_since = None
+                layer_created_since = max(created_since or 0, reconcile_since)
+                modes.add("reconcile")
+            elif reconcile_since is not None and changed_since is None and (created_since is None or created_since <= reconcile_since):
+                # This layer is being read in full anyway (no status date to follow), which covers the window.
+                modes.add("reconcile")
+                modes.add("full")
+            else:
+                modes.add("incremental" if newest is not None else "full")
             batch: list[dict] = []
-            for attrs in readers.iter_rows(client, cfg, layer, changed_since_ms=changed_since, created_since_ms=created_since):
+            for attrs in readers.iter_rows(client, cfg, layer, changed_since_ms=changed_since, created_since_ms=layer_created_since):
                 read += 1
                 row, why = normalize(cfg, attrs)
                 if row is None:
                     rejected[why] += 1
                     continue
                 batch.append(row)
+                seen_ids.add(row["id"])
                 if len(batch) >= 20000:
                     store.upsert(con, batch)
                     con.commit()
@@ -130,6 +148,10 @@ def fetch_city(
         if own_client:
             client.close()
     mode = "+".join(sorted(modes))
+    if reconcile_since is not None and "reconcile" in modes:
+        dropped = store.prune_unseen(con, cfg.id, reconcile_since, seen_ids)
+        if dropped:
+            log(f"  {cfg.id}: dropped {dropped:,} stored requests the city no longer returns")
     if cfg.since_days:
         # The window moved on; rows that fell out of it are no longer needed.
         con.execute("DELETE FROM requests WHERE city = ? AND created_ms < ?", (cfg.id, created_since - 30 * DAY_MS))

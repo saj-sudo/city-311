@@ -25,6 +25,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("cities", nargs="*", help="city ids (default: every city in pipeline/cities)")
     p.add_argument("--db", type=Path, default=None, help="one database for every city named (default: data/<city>.sqlite each)")
     p.add_argument("--full", action="store_true", help="re-read every row instead of only recent changes")
+    p.add_argument("--reconcile", action="store_true", help="re-read the last 35 days and drop stored rows the city no longer returns (also runs on Sundays)")
     args = p.parse_args(argv)
 
     try:
@@ -38,7 +39,7 @@ def main(argv: list[str] | None = None) -> int:
             try:
                 if args.command in ("fetch", "run"):
                     print(f"Fetching {cfg.name}...")
-                    summary = fetch.fetch_city(cfg, con, full=args.full)
+                    summary = fetch.fetch_city(cfg, con, full=args.full, reconcile=args.reconcile or datetime.now(timezone.utc).weekday() == 6)
                     print(f"  {summary['mode']} fetch: {summary['rows_read']:,} rows read, rejected {summary['rejected'] or 'none'}")
                     if cfg.people:
                         print(f"  {people.fetch_people(cfg, con)} areas with resident counts and outlines")

@@ -52,7 +52,9 @@ def main() -> int:
             (city_id, req_type, since, until),
         ).fetchone()[0]
         theirs = sum(readers.count_rows(client, cfg, layer, type_value=req_type, created_from_ms=since, created_to_ms=until) for layer in cfg.layers)
-        ok = theirs > 0 and ours <= theirs and ours >= theirs * 0.98
+        # Ours may run a hair above the city's: a request the city removes between our read
+        # and this check. Beyond 1% (+2) it is drift, which the weekly reconcile should have cleared.
+        ok = theirs > 0 and ours <= theirs * 1.01 + 2 and ours >= theirs * 0.98
         failures += not ok
         print(f"{cfg.name}: '{req_type}' in the last 30 days: ours {ours:,}, city {theirs:,}. {'OK' if ok else 'MISMATCH'}")
 
