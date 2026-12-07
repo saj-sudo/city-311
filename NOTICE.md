@@ -28,6 +28,7 @@
 | 311 Service Requests; Neighborhood Profiles (outlines) | City of Cleveland, Cleveland Open Data | Open Database License (ODbL) 1.0 per the ArcGIS item. The totals published here are a produced work from that database. |
 | 311 All Service Calls; Redistricted Council Districts 2022 (outlines) | City of San Antonio, Open Data SA | No named licence; published with the city's "as is" disclaimer. Used with attribution as public open data. |
 | 311 Service Requests October 1, 2020 to Present; Council Districts (outlines) | City of Dallas, Dallas OpenData | Open Data Commons Public Domain Dedication and License (PDDL). |
+| Austin 311 Public Data; City of Austin Council District Boundaries (outlines) | City of Austin, Texas, Open Data Portal | Requests: public domain, per the dataset. Outlines: the portal's terms of use. Used with attribution. |
 | hubNashville (311) Service Requests; Council Districts (outlines) | Metropolitan Government of Nashville and Davidson County, Nashville Open Data | Published under Metro's Open Data Executive Order. |
 | Improve Detroit Issues; Current City of Detroit Neighborhoods (outlines) | City of Detroit | No licence stated. Used with attribution as public open data. |
 | City of Pittsburgh 311 Data | City of Pittsburgh, via the Western Pennsylvania Regional Data Center | Creative Commons Attribution. |

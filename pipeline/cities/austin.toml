@@ -1,0 +1,120 @@
+# Austin, Texas. Source notes: docs/sources/austin.md
+id = "austin"
+name = "Austin"
+state = "TX"
+timezone = "America/Chicago"
+# The ten council districts the city writes on 97% of requests. The rest count citywide only.
+area_kind = "council_district"
+
+[source]
+kind = "socrata"
+name = "City of Austin Open Data, Austin 311 Public Data"
+url = "https://datahub.austintexas.gov/d/xwdj-i9he"
+page_size = 50000
+since_days = 500
+layers = ["https://datahub.austintexas.gov/resource/xwdj-i9he.json"]
+
+# District outlines, for the map and for "which district am I in?". The city's own layer; public
+# lines, no request data.
+[boundaries]
+name = "City of Austin Open Data, Council District Boundaries"
+url = "https://datahub.austintexas.gov/resource/w3v2-cj58.geojson?$limit=20"
+kind = "geojson"
+name_field = "district_name"
+
+# Seen on the city's Austin 3-1-1 page on 2026-12-07.
+[report]
+phone = "311"
+phone_outside = "512-974-2000"
+url = "https://www.austintexas.gov/3-1-1"
+checked = "2026-12-07"
+
+# Our name = the city's column. The location, street number and name, city, zip code, county,
+# coordinates and map page are deliberately absent. `sr_location_council_district` is the district
+# number only, allowed by name in the privacy test. No due date and no outcome column.
+[fields]
+id = "sr_number"
+type = "sr_type_desc"
+created = "sr_created_date"
+closed = "sr_closed_date"
+status = "sr_status_desc"
+status_date = "sr_status_date"
+area = "sr_location_council_district"
+agency = "sr_department_desc"
+
+[status]
+"Closed" = "closed"
+"Closed -Incomplete" = "closed"
+"Duplicate (closed)" = "duplicate"
+"Duplicate (open)" = "duplicate"
+"New" = "open"
+"Open" = "open"
+"Pending" = "open"
+"Work In Progress" = "open"
+# Four test entries, set aside with the duplicates.
+"CancelledTesting" = "duplicate"
+
+# "Closed -Incomplete" is closed without the work.
+[status_outcome]
+"Closed -Incomplete" = "no_action"
+
+[area_aliases]
+"1" = "District 1"
+"2" = "District 2"
+"3" = "District 3"
+"4" = "District 4"
+"5" = "District 5"
+"6" = "District 6"
+"7" = "District 7"
+"8" = "District 8"
+"9" = "District 9"
+"10" = "District 10"
+
+# Shown beside the figures. Evidence is in docs/sources/austin.md.
+[notes.services.tree-maintenance]
+en = "About one in four of these close on the day they are filed. A tree in the street cannot usually be trimmed or removed that fast, so some are likely closed once inspected or put on a work list. The real wait for the work may be longer than shown."
+es = "Cerca de una de cada cuatro se cierra el mismo día en que se presenta. Un árbol en la vía pública rara vez se poda o se retira tan rápido, así que es probable que algunas se cierren al inspeccionarlas o al ponerlas en una lista de trabajo. La espera real del trabajo puede ser más larga que la mostrada."
+
+[notes.services.storm-drain]
+en = "About two in five of these close on the day they are filed. Some drains can be cleared that fast, but some are likely closed once inspected or scheduled. The real wait for the work may be longer than shown."
+es = "Cerca de dos de cada cinco se cierran el mismo día en que se presentan. Algunos desagües se pueden limpiar así de rápido, pero es probable que otros se cierren al inspeccionarlos o al programar el trabajo. La espera real del trabajo puede ser más larga que la mostrada."
+
+# Left out because a close date may not mean the work was done (the same-day check, docs/sources/austin.md):
+# potholes (41% closed the day they were filed), sidewalk repair (26%), pavement failure (24%), utility cut
+# repair (58%), street resurfacing (28%), curb and gutter (29%), traffic signal maintenance (81%) and
+# modification (55%). Parking enforcement (92% same day) is a patrol visit, not a repair.
+
+[services.street-light]
+types = ["AE Street Light Issue - Address", "AE Street Light Issue - No Address"]
+[services.missed-trash]
+types = ["ARR - Garbage"]
+[services.missed-recycling]
+types = ["ARR - Recycling"]
+[services.bulk-pickup]
+label = "Missed bulk item pickup"
+label_es = "Objetos grandes no recogidos"
+what = "Large items set out for the city's bulk collection that were not picked up."
+what_es = "Objetos grandes que se dejaron para la recogida de la ciudad y no se recogieron."
+types = ["ARR - Bulk"]
+[services.yard-waste]
+label = "Missed compost or brush pickup"
+label_es = "Compost o ramas no recogidos"
+what = "Compost carts and brush set out for collection that were not picked up."
+what_es = "Contenedores de compost y ramas que se dejaron para recoger y no se recogieron."
+types = ["ARR - Compost", "ARR - Brush"]
+[services.dirty-street]
+types = ["ARR - Street Sweeping", "TPW - Debris in Street"]
+[services.dead-animal]
+types = ["ARR - Dead Animal Collection"]
+[services.property-condition]
+types = ["DSD - Request Code Officer"]
+[services.abandoned-vehicle]
+types = ["APD - Vehicle Abatement Report"]
+[services.graffiti]
+types = ["APH - Graffiti Abatement - Public Property", "DSD - Graffiti Abatement - Private Property"]
+[services.damaged-sign]
+types = ["TPW - Traffic Sign Maintenance", "TPW - Street Name Sign Maintenance", "TPW - Parking Sign Maintenance"]
+[services.storm-drain]
+types = ["WPD - Storm Drain Services"]
+[services.tree-maintenance]
+types = ["TPW - Tree Issue Right of Way"]

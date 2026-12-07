@@ -27,7 +27,9 @@ HARMLESS = {"date_created", "date_closed", "date_modified", "date_status_change"
             # New York: what the AGENCY says it did, from set phrases. Allowed by name; see CLAUDE.md.
             "resolution_description",
             # New Orleans's name for the council district letter (A to E) of the request, not an address.
-            "address_councildis"}
+            "address_councildis",
+            # Austin's council district number (1 to 10) of the request, not an address.
+            "sr_location_council_district"}
 
 
 @pytest.mark.parametrize("city", list_cities())
