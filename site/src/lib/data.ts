@@ -68,6 +68,8 @@ export function byState(): [string, City[]][] {
   for (const c of cities()) groups.set(c.meta.state ?? "", [...(groups.get(c.meta.state ?? "") ?? []), c]);
   return [...groups].sort((a, b) => a[0].localeCompare(b[0]));
 }
+/** True when our own read has not succeeded for two days: the figures are old because of us, not the city. */
+export const readFailing = (meta: Meta) => !!meta.last_run && Date.now() - new Date(meta.last_run.ran_at).getTime() > 2 * 86_400_000;
 export function ageDays(meta: Meta): number {
   return Math.floor((Date.now() - new Date(meta.newest_request).getTime()) / 86_400_000);
 }
@@ -100,6 +102,7 @@ const T = {
     skip: "Skip to content",
     fresh: (c: string, d: string) => `${c}: newest request ${d}`,
     stale: (c: string, n: number) => `${c}'s data is ${n} days old. The city's feed may have stalled.`,
+    stale_ours: (c: string, n: number, d: string) => `${c}'s data is ${n} days old: our daily read of the city's feed has not worked since ${d}.`,
     usually: (d: string) => `Usually closed in ${d}.`,
     about: "about ",
     no_median: "More than half of these requests are still open, so there is no typical time yet.",
@@ -126,6 +129,7 @@ const T = {
     find_address: "Street address, city and state", find_address_btn: "Look up address",
     find_address_note: "Looking up an address sends what you type from your browser to the US Census Bureau's address service. This site never receives it and nothing is saved. “Use my location” is worked out on your own device.",
     find_you_are: "That is in", find_wrong: "Not right? Type the name instead.",
+    find_near: "That is in or near", find_near_tail: ", but not inside one of its mapped areas (a park, river or edge, perhaps). Type the name of yours instead.",
     find_outside: "That spot is not inside an area we have a map for. Type the name of your neighborhood, ward or district instead.",
     find_failed: "The lookup did not answer. Type the name of your neighborhood, ward or district instead.",
     find_denied: "Your browser did not share a location. Type the name of your neighborhood, ward or district instead.",
@@ -162,6 +166,7 @@ const T = {
     skip: "Saltar al contenido",
     fresh: (c: string, d: string) => `${c}: solicitud más reciente, ${d}`,
     stale: (c: string, n: number) => `Los datos de ${c} tienen ${n} días. Puede que la ciudad haya dejado de publicarlos.`,
+    stale_ours: (c: string, n: number, d: string) => `Los datos de ${c} tienen ${n} días: nuestra lectura diaria del portal de la ciudad no funciona desde el ${d}.`,
     usually: (d: string) => `Normalmente se cierra en ${d}.`,
     about: "unos ",
     no_median: "Más de la mitad de estas solicitudes siguen abiertas, así que todavía no hay un tiempo típico.",
@@ -188,6 +193,7 @@ const T = {
     find_address: "Dirección, ciudad y estado", find_address_btn: "Buscar dirección",
     find_address_note: "Al buscar una dirección, su navegador envía lo que usted escribe al servicio de direcciones de la Oficina del Censo de EE. UU. Este sitio nunca la recibe y no se guarda nada. «Usar mi ubicación» se calcula en su propio dispositivo.",
     find_you_are: "Eso queda en", find_wrong: "¿No es correcto? Escriba el nombre.",
+    find_near: "Eso queda en o cerca de", find_near_tail: ", pero no dentro de una de sus zonas del mapa (quizá un parque, un río o el borde). Escriba el nombre de la suya.",
     find_outside: "Ese punto no está dentro de una zona de la que tengamos mapa. Escriba el nombre de su vecindario o distrito.",
     find_failed: "La búsqueda no respondió. Escriba el nombre de su vecindario o distrito.",
     find_denied: "Su navegador no compartió una ubicación. Escriba el nombre de su vecindario o distrito.",

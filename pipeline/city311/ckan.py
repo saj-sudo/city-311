@@ -6,12 +6,12 @@ coordinates and free text are never selected.
 """
 from __future__ import annotations
 
-import time
 from collections.abc import Iterator
 from typing import Any
 
 import httpx
 
+from . import net
 from .arcgis import USER_AGENT, SourceError
 
 
@@ -22,21 +22,14 @@ def split(layer: str) -> tuple[str, str]:
     return base.rstrip("/"), resource
 
 
-def _sql(client: httpx.Client, base: str, sql: str, tries: int = 4) -> list[dict]:
-    last = ""
-    for attempt in range(tries):
-        try:
-            r = client.get(f"{base}/api/3/action/datastore_search_sql", params={"sql": sql})
-            body = r.json()
-            if r.status_code == 200 and body.get("success"):
-                return body["result"]["records"]
-            last = f"HTTP {r.status_code}: {str(body.get('error'))[:200]}"
-            if r.status_code in (400, 409):
-                break  # a query the portal rejects will be rejected again
-        except (httpx.HTTPError, ValueError) as e:
-            last = f"{type(e).__name__}: {e}"
-        time.sleep(2 * (attempt + 1))
-    raise SourceError(f"Could not read {base} ({last}).")
+def _sql(client: httpx.Client, base: str, sql: str, tries: int = net.TRIES) -> list[dict]:
+    def check(r: httpx.Response) -> list[dict]:
+        net.give_up_on(r, base)
+        body = r.json()
+        if r.status_code == 200 and body.get("success"):
+            return body["result"]["records"]
+        raise net.Retry(f"HTTP {r.status_code}: {str(body.get('error'))[:200]}")
+    return net.call(client, f"{base}/api/3/action/datastore_search_sql", {"sql": sql}, check, tries=tries)
 
 
 def iter_rows(client: httpx.Client, layer: str, *, out_fields: list[str], where: str = "", page_size: int = 20000) -> Iterator[dict[str, Any]]:

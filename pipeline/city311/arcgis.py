@@ -9,36 +9,31 @@ resident-entered details are never downloaded.
 """
 from __future__ import annotations
 
-import time
 from collections.abc import Iterator
 from typing import Any
 
 import httpx
 
+from . import net
+from .net import SourceError
+
 USER_AGENT = "city311 (public-interest 311 analysis; github.com/saj-sudo/city-311)"
 
 
-class SourceError(RuntimeError):
-    """The city's server did not give us usable data."""
-
-
-def _get(client: httpx.Client, url: str, params: dict[str, Any], tries: int = 4) -> dict:
-    """GET with a few patient retries. ArcGIS reports errors inside a 200 body."""
-    last = ""
-    for attempt in range(tries):
-        try:
-            r = client.get(url, params=params)
-            if r.status_code == 200:
-                body = r.json()
-                if "error" not in body:
-                    return body
-                last = f"server error: {body['error']}"
-            else:
-                last = f"HTTP {r.status_code}"
-        except (httpx.HTTPError, ValueError) as e:
-            last = f"{type(e).__name__}: {e}"
-        time.sleep(2 * (attempt + 1))
-    raise SourceError(f"Could not read {url} after {tries} tries ({last}).")
+def _get(client: httpx.Client, url: str, params: dict[str, Any], tries: int = net.TRIES) -> dict:
+    """GET with patient retries. ArcGIS reports errors, throttling included, inside a 200 body."""
+    def check(r: httpx.Response) -> dict:
+        net.give_up_on(r, url)
+        if r.status_code != 200:
+            raise net.Retry(f"HTTP {r.status_code}")
+        body = r.json()
+        if "error" not in body:
+            return body
+        code = (body["error"] or {}).get("code") if isinstance(body["error"], dict) else None
+        if code in (400, 401, 403, 498, 499):
+            raise SourceError(f"Could not read {url} (server error: {body['error']}).")
+        raise net.Retry(f"server error: {body['error']}")
+    return net.call(client, url, params, check, tries=tries)
 
 
 def iter_rows(

@@ -32,6 +32,17 @@ await page.click("#find-locate");
 await page.waitForSelector(".find-hit");
 check((await page.textContent(".find-hit")).startsWith("Ward 2"), `a location inside DC is placed in its ward (${await page.textContent(".find-hit")})`);
 
+page = await open({ latitude: 42.3876, longitude: -71.0995 });
+await page.click("#find-locate");
+await page.waitForSelector(".find-hit");
+check(/^Ward \d, Somerville/.test(await page.textContent(".find-hit")), `a location in Somerville is placed in its ward, from the city's shapefile (${await page.textContent(".find-hit")})`);
+
+// Weehawken, New Jersey: inside New York's box but in none of its districts.
+page = await open({ latitude: 40.7687, longitude: -74.0201 });
+await page.click("#find-locate");
+await page.waitForSelector(".find-hit");
+check((await page.textContent("#find-status")).includes(" or near ") && (await page.textContent(".find-hit")) === "New York City", "a spot inside a city's box but between its areas names the city and asks for the area");
+
 page = await open({ latitude: 44.0, longitude: -100.0 });
 await page.click("#find-locate");
 await page.waitForFunction(() => document.getElementById("find-status").textContent.length > 20 && !document.querySelector(".find-hit"));

@@ -9,7 +9,7 @@ const { lang } = Astro.props;
 const s = t(lang);
 const words = {
   none: s.find_none, locating: s.find_locating, youAre: s.find_you_are, wrong: s.find_wrong,
-  outside: s.find_outside, failed: s.find_failed, denied: s.find_denied, prefix: href(lang, ""), data: asset("/data/"),
+  outside: s.find_outside, near: s.find_near, nearTail: s.find_near_tail, failed: s.find_failed, denied: s.find_denied, prefix: href(lang, ""), data: asset("/data/"),
 };
 ---
 <section class="find" aria-labelledby="find-h">
@@ -75,8 +75,10 @@ const words = {
   // Which area holds this point? Each city's outlines are tested in the browser; the point goes nowhere.
   async function place(lon, lat) {
     const ctx = document.createElement("canvas").getContext("2d");
+    let near = null; // the first city whose box holds the point, for a spot between its areas
     for (const c of await load()) {
       if (!c.box || lon < c.box[0] || lon > c.box[2] || lat < c.box[1] || lat > c.box[3]) continue;
+      near ??= c;
       const { paths, proj } = await fetch(`${words.data}${c.id}-shapes.json`).then((r) => r.json());
       const x = (lon - proj.min_lon) * proj.kx, y = (proj.max_lat - lat) * proj.ky;
       for (const [slug, d] of Object.entries(paths)) {
@@ -86,13 +88,20 @@ const words = {
         }
       }
     }
-    return null;
+    return near ? { c: near, slug: "", name: near.name, near: true } : null;
   }
   function show(hit) {
     status.replaceChildren();
     if (!hit) { status.textContent = words.outside; input.focus(); return; }
     const a = document.createElement("a");
     a.href = `${words.prefix}/${hit.c.id}/${hit.slug ? hit.slug + "/" : ""}`;
+    if (hit.near) {
+      a.textContent = hit.c.name;
+      a.className = "find-hit";
+      status.append(words.near + " ", a, words.nearTail);
+      input.focus();
+      return;
+    }
     a.textContent = `${hit.name}, ${hit.c.name}`;
     a.className = "find-hit";
     status.append(words.youAre + " ", a, ". " + words.wrong);

@@ -88,7 +88,7 @@ Area outlines (for the maps and for "which area am I in?") come from each city's
 | Buffalo | Neighborhood Boundaries on the city's own GIS server (`gis.buffalony.gov`, `BaseFiles/Neighborhood_Boundaries`) | in use. All 35 names match the feed. |
 | Sacramento | Council Districts (`Publisher_SacCity`, the city's own layer) | in use. |
 | Long Beach | Council Districts (`arcgis_clb`, the city's own layer) | in use. |
-| Somerville | Wards (a zipped shapefile from 2017, `ym5n-phxd`) | **not in use.** Checked again 2026-12-01: wards, precincts and neighborhoods are all zipped shapefiles, the city's ArcGIS organisation has no ward layer, and the only ArcGIS ward layer found is a 2020 copy credited to the Secretary of the Commonwealth and MassGIS, not the city. A small shapefile reader is the only route. |
+| Somerville | Wards (a zipped shapefile from 2017, `ym5n-phxd`, public domain) | in use from 2026-12-07, read by a small pure-Python shapefile reader (`shapefile.py`). All 7 wards match the feed. |
 
-Cities without outlines still have name search; the location and address lookups say they could
-not place the point and ask for the name.
+Every city has outlines since 2026-12-07. A point inside a city's outline box but in none of its
+areas (a park, a river, a neighbouring town) is told it is "in or near" that city and asked for the name.

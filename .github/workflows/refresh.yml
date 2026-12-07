@@ -35,16 +35,32 @@ jobs:
         with:
           python-version: "3.12"
       - name: Restore this city's working database (a miss means a full re-read)
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: data/${{ matrix.city }}.sqlite
           key: city311-db-${{ matrix.city }}-${{ github.run_id }}
           restore-keys: city311-db-${{ matrix.city }}-
       - run: uv sync
-      - run: uv run city311 run ${{ matrix.city }}
+      # A city whose server is busy today keeps its last published figures and the run carries on.
+      # That is a warning, not a failure: the publish job's freshness check fails the run once a
+      # city has been behind for longer than its city file allows.
+      - id: run
+        continue-on-error: true
+        run: uv run city311 run ${{ matrix.city }}
         env:
           SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
+      - if: steps.run.outcome == 'failure'
+        run: echo "::warning title=${{ matrix.city }} not updated::The city's server did not answer; its last published figures are kept. See the step above."
+      # Saved even when the read stopped part way, so a long first read (New York's) picks up
+      # where it left off tomorrow instead of starting again.
+      - name: Save this city's working database
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/${{ matrix.city }}.sqlite
+          key: city311-db-${{ matrix.city }}-${{ github.run_id }}
       - name: Check the figures against the city's server by a second path
+        if: steps.run.outcome == 'success'
         run: uv run python scripts/verify.py ${{ matrix.city }}
       - name: Hand the aggregates to the publish job
         uses: actions/upload-artifact@v4
@@ -79,8 +95,10 @@ jobs:
           git push
       - run: uv sync
       - name: Is every city's feed current?
-        run: uv run city311 check | tee fresh.txt
-      - name: Fail the run if any city was not updated
+        run: |
+          set -o pipefail
+          uv run city311 check | tee fresh.txt
+      - name: Fail the run if a city's figures disagree with its server
         if: needs.city.result != 'success'
         run: exit 1
       - name: Open an issue if a feed has stalled or a city failed
