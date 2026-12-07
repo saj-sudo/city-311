@@ -42,3 +42,7 @@ jobs:
           node scripts/a11y.mjs
       - name: Find-your-area box (name, location, address with the geocoder stubbed)
         run: node scripts/find-area.mjs
+      - name: Report cards print on one page (every city, US Letter)
+        run: node scripts/print-card.mjs
+      - name: Lighthouse, one page of each kind (throttled phone; fails below the floors in the script)
+        run: node scripts/lighthouse.mjs

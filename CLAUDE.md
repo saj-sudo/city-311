@@ -53,6 +53,8 @@ cd site && npm ci && npm run check && npm run build && npx astro preview
 node scripts/a11y.mjs                # axe, sideways scroll, no off-origin request; all cities
 node scripts/find-area.mjs           # name, location and address lookup, geocoder stubbed
 node --test scripts/card.test.mjs    # the report card's picks and comparisons
+node scripts/print-card.mjs          # every city's busiest report card prints on one Letter page
+node scripts/lighthouse.mjs          # Lighthouse floors on six pages (fetches lighthouse with npx)
 ```
 
 In the Claude Code cloud container the project's Playwright has no browser of its own: set
