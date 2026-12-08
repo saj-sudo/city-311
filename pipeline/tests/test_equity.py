@@ -97,3 +97,37 @@ def test_resident_counts_are_read_by_the_citys_column_names(cfg, monkeypatch):
     assert people.fetch_people(cfg, con, client=object()) == 1
     assert people.load_people(cfg, con) == {"Upton": {"residents": 9000, "black": 8000, "hispanic": 100, "white": 300,
                                                        "households": 3000, "renter_households": 2400}}
+
+
+def test_outlines_are_read_weekly_and_kept_when_a_read_fails(cfg):
+    from city311.net import SourceError
+    con = store.connect(":memory:")
+    calls = []
+    def ok(cfg, con):
+        calls.append(1)
+        return 5
+    def down(cfg, con):
+        calls.append(1)
+        raise SourceError("busy")
+    day = 86_400_000
+    assert people.refresh(cfg, con, "boundaries", ok, now_ms=10 * day) == "boundaries: 5 areas read"
+    assert "kept from" in people.refresh(cfg, con, "boundaries", down, now_ms=12 * day) and len(calls) == 1
+    assert "could not be read" in people.refresh(cfg, con, "boundaries", down, now_ms=18 * day) and len(calls) == 2
+    with pytest.raises(SourceError):
+        people.refresh(cfg, con, "people", down, now_ms=18 * day)
+
+
+def test_somerville_wards_are_read_from_the_citys_zipped_shapefile():
+    """A recorded copy of the city's 2017 ward file, in Massachusetts state-plane feet."""
+    from pathlib import Path
+    import httpx
+    blob = (Path(__file__).parent / "fixtures" / "somerville_wards.zip").read_bytes()
+    cfg = load_city("somerville")
+    client = httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(200, content=blob)))
+    con = store.connect(":memory:")
+    assert people.fetch_boundaries(cfg, con, client) == 7
+    shapes = people.shapes_svg(cfg, con)
+    assert sorted(shapes["names"].values()) == [f"Ward {i}" for i in range(1, 8)]
+    # The city's own extent, about -71.135 to -71.073 and 42.373 to 42.418.
+    p = shapes["proj"]
+    assert -71.136 < p["min_lon"] < -71.133 and 42.417 < p["max_lat"] < 42.42

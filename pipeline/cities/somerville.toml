@@ -17,6 +17,14 @@ date_sep = " "
 where = "classification = 'Service'"
 layers = ["https://data.somervillema.gov/resource/4pyi-uqq6.json"]
 
+# Ward outlines, for the map and for "which ward am I in?". The city publishes them only as a zipped
+# shapefile (2017, public domain), read by pipeline/city311/shapefile.py. Public lines, no request data.
+[boundaries]
+name = "Somerville Open Data, Wards"
+url = "https://data.somervillema.gov/api/views/ym5n-phxd/files/73395843-c093-4a7f-aab2-6deb4e452b63?filename=Wards.zip"
+kind = "shapefile_zip"
+name_field = "WARD"
+
 # No close-date column exists: a closed request's most recent status date is when it closed.
 # No due-date column and no outcome column exist.
 [fields]

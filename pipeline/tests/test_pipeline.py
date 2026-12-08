@@ -5,7 +5,7 @@ from pathlib import Path
 import httpx
 import pytest
 
-from city311 import arcgis, export, fetch, metrics, store
+from city311 import arcgis, export, fetch, metrics, net, store
 from city311.config import ConfigError, list_cities, load_city
 
 FIXTURES = Path(__file__).parent / "fixtures"
@@ -94,7 +94,7 @@ def test_object_id_column_is_read_from_the_layer_not_assumed():
 
 
 def test_server_error_inside_a_200_is_reported(monkeypatch):
-    monkeypatch.setattr(arcgis.time, "sleep", lambda s: None)
+    monkeypatch.setattr(net.time, "sleep", lambda s: None)
     client = httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(200, json={"error": {"code": 400}})))
     with pytest.raises(arcgis.SourceError, match="Could not read"):
         list(arcgis.iter_rows(client, "http://city/layer", oid_field="RowID", out_fields=[]))
@@ -215,3 +215,64 @@ def test_prune_unseen_refuses_when_the_reread_came_back_mostly_empty():
     store.upsert(con, [_req(str(i), 1000 + i) for i in range(10)])
     assert store.prune_unseen(con, "x", 1000, {"0", "1"}) == 0
     assert con.execute("SELECT COUNT(*) FROM requests").fetchone()[0] == 10
+
+
+def _flaky(answers):
+    """A server that gives each answer in turn, then keeps giving the last."""
+    seen = []
+    def handler(request):
+        seen.append(request)
+        status, headers = answers[min(len(seen) - 1, len(answers) - 1)]
+        return httpx.Response(status, json=[{"n": "1"}] if status == 200 else {"message": "busy"}, headers=headers)
+    return httpx.Client(transport=httpx.MockTransport(handler)), seen
+
+
+def test_a_busy_server_is_asked_again_with_growing_waits():
+    from city311 import socrata
+    client, seen = _flaky([(503, {}), (429, {"Retry-After": "30"}), (503, {}), (200, {})])
+    waits = []
+    assert net.call(client, "http://city/x", {}, lambda r: r.json(), sleep=waits.append) == [{"n": "1"}]
+    assert len(seen) == 4
+    assert waits[1] >= 30  # Retry-After is honoured
+    assert 2 <= waits[0] < 3 and 8 <= waits[2] < 9
+    client, _ = _flaky([(503, {}), (200, {})])
+    import city311.net as n
+    old = n.time.sleep
+    n.time.sleep = lambda s: None
+    try:
+        assert socrata.count_rows(client, "http://city/x") == 1
+    finally:
+        n.time.sleep = old
+
+
+def test_a_refusal_or_a_bad_query_is_not_retried():
+    for status in (400, 403):
+        client, seen = _flaky([(status, {})])
+        with pytest.raises(net.SourceError):
+            net.call(client, "http://city/x", {}, net.json_ok("http://city/x"), sleep=lambda s: None)
+        assert len(seen) == 1
+
+
+def test_a_server_that_stays_down_is_given_up_on():
+    client, seen = _flaky([(503, {})])
+    with pytest.raises(net.SourceError, match="after 7 tries"):
+        net.call(client, "http://city/x", {}, net.json_ok("http://city/x"), sleep=lambda s: None)
+    assert len(seen) == net.TRIES
+
+
+def test_an_interrupted_first_read_resumes_one_slice_before_the_newest_request_held():
+    from datetime import datetime, timezone
+    from urllib.parse import parse_qs, urlparse
+    cfg = load_city("nyc")
+    con = store.connect(":memory:")
+    now = int(datetime.now(timezone.utc).timestamp() * 1000)
+    store.upsert(con, [{"city": "nyc", "id": "1", "type": "x", "created_ms": now - 100 * DAY, "due_ms": None, "closed_ms": None,
+                        "status": "Open", "status_ms": None, "outcome": None, "area": None, "agency": None}])
+    wheres = []
+    def handler(request):
+        wheres.append(parse_qs(urlparse(str(request.url)).query)["$where"][0])
+        return httpx.Response(200, json=[])
+    client = httpx.Client(transport=httpx.MockTransport(handler))
+    out = fetch.fetch_city(cfg, con, client=client, log=lambda m: None)
+    assert "resumed" in out["mode"]
+    assert 15 <= len(wheres) <= 17  # about 107 days in weekly slices, not 500

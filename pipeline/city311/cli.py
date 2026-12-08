@@ -42,9 +42,9 @@ def main(argv: list[str] | None = None) -> int:
                     summary = fetch.fetch_city(cfg, con, full=args.full, reconcile=args.reconcile or datetime.now(timezone.utc).weekday() == 6)
                     print(f"  {summary['mode']} fetch: {summary['rows_read']:,} rows read, rejected {summary['rejected'] or 'none'}")
                     if cfg.people:
-                        print(f"  {people.fetch_people(cfg, con)} areas with resident counts and outlines")
+                        print(f"  {people.refresh(cfg, con, 'people', people.fetch_people)}")
                     if cfg.boundaries:
-                        print(f"  {people.fetch_boundaries(cfg, con)} area outlines")
+                        print(f"  {people.refresh(cfg, con, 'boundaries', people.fetch_boundaries)}")
                 if args.command in ("build", "run"):
                     result = metrics.build(cfg, con, people=people.load_people(cfg, con), shapes=people.shapes_svg(cfg, con))
                     grants = funding.fetch_funding(cfg)

@@ -1,10 +1,10 @@
 # Roadmap
 
-Rewritten 2026-12-01 after the second build-out, and updated the same day after a third and a fourth batch of cities. The first version of this file planned NYC next; that changed (see "Why not NYC yet").
+Rewritten 2026-12-01 after the second build-out, updated the same day after a third and a fourth batch of cities, and on 2026-12-07 after a reliability pass. The first version of this file planned NYC next; that changed (see "Why not NYC yet").
 
 ## What exists
 
-Seventeen cities: Baltimore, Buffalo, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Long Beach (CA), Nashville, New Orleans, New York City, Pittsburgh, Sacramento, San Antonio, Somerville (MA), Washington DC. A Python pipeline with four readers (ArcGIS, Socrata, CKAN, OpenDataSoft), a bilingual static site, an equity page for Baltimore, and a join to Funding Atlas.
+Nineteen cities: Austin, Baltimore, Buffalo, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Long Beach (CA), Nashville, New Orleans, New York City, Pittsburgh, Sacramento, San Antonio, San Francisco, Somerville (MA), Washington DC. A Python pipeline with four readers (ArcGIS, Socrata, CKAN, OpenDataSoft), a bilingual static site, an equity page for Baltimore, and a join to Funding Atlas.
 
 Shipped in the second build-out:
 
@@ -46,6 +46,16 @@ Shipped after that:
 - **What changed this month**, at `/<city>/changes/` and `/<city>/<area>/changes/`, each with an Atom feed (`feed.xml`). Three full months against the same three a year earlier, and moves in the backlog over 90 days. The feed history lives in `site/data/<city>/changes.json`.
 - **Year-on-year was silently empty for eight cities**: a 400-day history cannot hold "the same month a year ago" when that month starts up to 425 days back. Every Socrata and CKAN city now reads 500 days.
 
+Shipped 2026-12-07:
+
+- **A refresh that survives busy servers.** The daily refresh had failed every day since it reached `main`. New York's portal sheds load (about one call in three gets an instant 503), four quick tries were not enough over a 20-minute first read, and the job's cache was saved only on success, so New York restarted from nothing each day. Now: one retry policy for every reader (`net.py`: seven tries, waits up to 90 seconds, Retry-After honoured, no retry on a 400 or a refusal); a first read taken a week at a time resumes where it stopped; the database is saved even when a job stops part way; a city whose server is busy today is a warning, and the run fails only when a city is behind longer than its file allows or `verify.py` disagrees with the city.
+- **Outlines and census tables are read weekly**, and a failed read keeps the copy held. Long Beach's outline layer (429) and Chicago's census table (503) each failed a whole city this week.
+- **The site says whose fault old figures are.** If our own read has not worked for two days, the banner says so instead of suggesting the city's feed stalled.
+- **Somerville has a map**, from the city's zipped 2017 ward shapefile, through a small pure-Python reader (`shapefile.py`, Lambert conic inverse). Every city now has outlines, so the planned bounding box is not needed. A spot inside a city's box but in none of its areas (a park, a river, the next town) is told "in or near" that city.
+- **Lighthouse and a print check in CI.** Floors on six pages; every city's busiest report card must print on one Letter page.
+- **Austin**, by council district, without its street services (potholes, sidewalks and traffic signals close the same day too often). **San Francisco**, by analysis neighborhood, with only the services that fix or clean something.
+- **Boston rechecked**: its old system stopped in November 2026, but the new one has a full year only from about July 2027. **Charlotte, Rochester, San Jose, Los Angeles, Tulsa and Cape Coral** probed and left out; seven more cities have no 311 feed listed. Reasons are in the census.
+
 ## Known gaps
 
 - **New York covers five agencies and heat and hot water.** Noise and parking (the bulk of its 311 volume) are left out on purpose: they are police responses that close within a day, not repairs.
@@ -56,22 +66,19 @@ Shipped after that:
 - **Nashville has no pothole or street light service.** No request type with those names is mapped; they may sit under a type not yet identified.
 - **San Antonio's fastest figures may include crew-logged work** (see its source note). Its `SourceID` column says only web or phone, which does not tell them apart.
 - **Detroit and Pittsburgh list no phone number or link**: Detroit's reporting page refused an automated check and Pittsburgh's was not found.
-- **Somerville has no map**, so location and address lookup cannot place a point there: its wards exist only as a zipped shapefile this pipeline cannot read.
-- **Location lookup needs an outline to find a city.** A visitor standing in Somerville is told to type a name.
+- **Somerville's ward outlines are from 2017.** Whether the wards were redrawn after the 2020 Census has not been checked.
 - **Kansas City's 311 link** could not be checked by machine (its site answered 403). **San Antonio and Somerville** list only "311".
 - **Funding** shows for Baltimore, Kansas City and New Orleans only, and four kinds of work. Ohio and DC have no Funding Atlas file; Massachusetts had no matching open program; Texas and Tennessee produced no funding section either, and the reason has not been checked.
-- **The per-city refresh workflow has not run yet.** It was rewritten here and can only be proven on the default branch.
-- **Lighthouse is still not in CI**; the numbers in the README predate this build-out. **No print screenshot test**, though the print layout exists.
+- **The refresh has never published the site**: GitHub Pages is not switched on (see "Needs a person").
 - **Spanish strings added in this build-out have not had a fluent review.**
 
 ## Next, in order
 
-1. **Boston**, once its move to the new system is complete.
-2. **Boundaries for Somerville.** Ask SomerStat for a service address, or add a small shapefile reader.
-3. **A bounding box per city in the city file**, so the location lookup can say "you are in Somerville, pick your ward" without outlines.
-4. **Watch the first per-city refresh run** after this branch reaches `main`, and fix what it shows.
-5. **Income in the equity view** (ACS 5-year, block-group population centroids, pure Python). Needs a Census API key.
-6. **Tree cover against tree requests**, once livability-map publishes its hex layers. Nothing from that project is usable yet.
+1. **Watch the first refresh after this branch reaches `main`.** New York may take two or three days to finish its first read in CI now that it resumes; it should show as a warning, not a failure, until then.
+2. **Boston, around July 2027**, when its new system holds a full year. Or sooner, if mapping its old request types onto the new ones is judged worth it.
+3. **Income in the equity view** (ACS 5-year, block-group population centroids, pure Python). Needs a Census API key.
+4. **Tree cover against tree requests**, once livability-map publishes its hex layers. Nothing from that project is usable yet.
+5. **Look again for big-city feeds that moved**: Los Angeles's MyLA311 data was not found on either portal.
 
 ## Why not NYC yet
 
@@ -89,11 +96,11 @@ NYC has several 311 tools already and about three million rows a year. The citie
 
 ## Needs a person
 
-- **Turn on GitHub Pages**: Settings → Pages → Source: "GitHub Actions". Optionally set the repository variable `SITE_URL` (a custom domain; otherwise the site lives at `https://saj-sudo.github.io/city-311/`). The deploy runs from `main`, so it starts once this branch is merged.
+- **Turn on GitHub Pages** (the daily `publish` step fails until this is done, and the site has never been public): Settings → Pages → Source: "GitHub Actions". Optionally set the repository variable `SITE_URL` (a custom domain; otherwise the site lives at `https://saj-sudo.github.io/city-311/`). The deploy runs from `main`, so it starts once this branch is merged.
 - **A fluent Spanish review.**
 - **January 2027**: Baltimore and DC publish one layer per year (the other eight cities do not). `pipeline/cities/baltimore.toml` and `dc.toml` need the 2027 layer added by hand (DC's layer ids are arbitrary).
 - A Socrata app token as the `SOCRATA_APP_TOKEN` Actions secret (optional; the refresh works without it but is throttled sooner).
-- Check by hand: Kansas City's 311 link, San Antonio's 311 web page, Somerville's outside-the-city number, Detroit's and Pittsburgh's reporting pages.
+- Check by hand: San Francisco's 311 "reports and visualizations", Kansas City's 311 link, San Antonio's 311 web page, Somerville's outside-the-city number, Detroit's and Pittsburgh's reporting pages.
 - Look at Chicago's and New York's own 311 tools and write down what they show, in `docs/sources/chicago.md` and `nyc.md`.
 - Confirm Baltimore's data licence; resident conversations.
 - Boston is still the best later addition once its move to a new system finishes (expected early 2027).

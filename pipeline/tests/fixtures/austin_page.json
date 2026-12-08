@@ -1,0 +1,396 @@
+[
+{
+"sr_number": "26-00372674",
+"sr_type_desc": "AE Street Light Issue - Address",
+"sr_created_date": "2026-11-20T01:35:37.000",
+"sr_closed_date": "2026-11-20T08:18:58.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T08:18:58.000",
+"sr_location_council_district": "1",
+"sr_department_desc": "Austin Energy"
+},
+{
+"sr_number": "26-00372675",
+"sr_type_desc": "Animal Protection - Loose Dog",
+"sr_created_date": "2026-11-20T01:37:37.000",
+"sr_closed_date": "2026-11-21T07:43:01.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-21T07:43:01.000",
+"sr_location_council_district": "10",
+"sr_department_desc": "Austin Animal Services"
+},
+{
+"sr_number": "26-00372676",
+"sr_type_desc": "ARR - Street Sweeping",
+"sr_created_date": "2026-11-20T01:41:38.000",
+"sr_closed_date": "2026-11-24T00:56:47.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-24T00:56:47.000",
+"sr_location_council_district": "7",
+"sr_department_desc": "Austin Resource Recovery"
+},
+{
+"sr_number": "26-00372682",
+"sr_type_desc": "ACE - Community Voices",
+"sr_created_date": "2026-11-20T02:45:39.000",
+"sr_closed_date": "2026-11-23T09:49:52.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-23T09:49:52.000",
+"sr_location_council_district": "2",
+"sr_department_desc": "Austin Communications and Engagement"
+},
+{
+"sr_number": "26-00372687",
+"sr_type_desc": "DSD - Request Code Officer",
+"sr_created_date": "2026-11-20T05:53:48.000",
+"sr_status_desc": "Open",
+"sr_status_date": "2026-11-20T05:53:48.000",
+"sr_location_council_district": "3",
+"sr_department_desc": "Austin Development Services"
+},
+{
+"sr_number": "26-00372688",
+"sr_type_desc": "Park Maintenance - Grounds",
+"sr_created_date": "2026-11-20T06:01:48.000",
+"sr_status_desc": "Open",
+"sr_status_date": "2026-11-20T06:01:48.000",
+"sr_location_council_district": "6",
+"sr_department_desc": "Austin Parks and Recreation"
+},
+{
+"sr_number": "26-00372690",
+"sr_type_desc": "DSD - Request Code Officer",
+"sr_created_date": "2026-11-20T06:15:50.000",
+"sr_closed_date": "2026-11-23T17:08:51.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-23T17:08:51.000",
+"sr_location_council_district": "10",
+"sr_department_desc": "Austin Development Services"
+},
+{
+"sr_number": "26-00372691",
+"sr_type_desc": "AE Street Light Issue - Address",
+"sr_created_date": "2026-11-20T06:15:48.000",
+"sr_closed_date": "2026-11-20T09:47:16.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T09:47:16.000",
+"sr_location_council_district": "9",
+"sr_department_desc": "Austin Energy"
+},
+{
+"sr_number": "26-00372696",
+"sr_type_desc": "TPW - School Issues - Crossing Guards",
+"sr_created_date": "2026-11-20T06:47:51.000",
+"sr_closed_date": "2026-12-02T08:51:06.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-12-02T08:51:06.000",
+"sr_location_council_district": "8",
+"sr_department_desc": "Austin Transportation and Public Works"
+},
+{
+"sr_number": "26-00372699",
+"sr_type_desc": "Animal Protection - Vicious Dog Complaint",
+"sr_created_date": "2026-11-20T06:55:50.000",
+"sr_closed_date": "2026-12-02T14:34:31.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-12-02T14:34:31.000",
+"sr_location_council_district": "2",
+"sr_department_desc": "Austin Animal Services"
+},
+{
+"sr_number": "26-00372700",
+"sr_type_desc": "311 E-Comm - Other",
+"sr_created_date": "2026-11-20T07:01:50.000",
+"sr_closed_date": "2026-11-20T08:21:43.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T08:21:43.000",
+"sr_location_council_district": "1",
+"sr_department_desc": "311-E-Comm"
+},
+{
+"sr_number": "26-00372702",
+"sr_type_desc": "ARR - Dead Animal Collection",
+"sr_created_date": "2026-11-20T07:08:53.000",
+"sr_closed_date": "2026-11-20T10:48:16.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T10:48:16.000",
+"sr_location_council_district": "6",
+"sr_department_desc": "Austin Resource Recovery"
+},
+{
+"sr_number": "26-00372704",
+"sr_type_desc": "TPW - Construction Concerns in Right of Way",
+"sr_created_date": "2026-11-20T07:13:30.000",
+"sr_closed_date": "2026-11-20T08:00:16.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T08:00:16.000",
+"sr_location_council_district": "1",
+"sr_department_desc": "Austin Transportation and Public Works"
+},
+{
+"sr_number": "26-00372705",
+"sr_type_desc": "Animal Protection - Loose Dog",
+"sr_created_date": "2026-11-20T07:13:55.000",
+"sr_closed_date": "2026-11-21T07:45:01.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-21T07:45:01.000",
+"sr_department_desc": "Austin Animal Services"
+},
+{
+"sr_number": "26-00372707",
+"sr_type_desc": "TPW - Parking Violation Enforcement",
+"sr_created_date": "2026-11-20T07:15:51.000",
+"sr_closed_date": "2026-11-20T08:15:20.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T08:15:20.000",
+"sr_location_council_district": "9",
+"sr_department_desc": "Austin Transportation and Public Works"
+},
+{
+"sr_number": "26-00372712",
+"sr_type_desc": "Animal Protection - Wildlife Exposure",
+"sr_created_date": "2026-11-20T07:19:33.000",
+"sr_closed_date": "2026-11-20T07:41:52.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T07:41:52.000",
+"sr_location_council_district": "5",
+"sr_department_desc": "Austin Animal Services"
+},
+{
+"sr_number": "26-00372713",
+"sr_type_desc": "TPW - Traffic Signal - Maintenance",
+"sr_created_date": "2026-11-20T07:19:58.000",
+"sr_closed_date": "2026-11-20T07:43:58.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T07:43:58.000",
+"sr_location_council_district": "1",
+"sr_department_desc": "Austin Transportation and Public Works"
+},
+{
+"sr_number": "26-00372714",
+"sr_type_desc": "APH - Environmental Health Services - City",
+"sr_created_date": "2026-11-20T07:20:27.000",
+"sr_status_desc": "Open",
+"sr_status_date": "2026-11-20T07:20:27.000",
+"sr_location_council_district": "9",
+"sr_department_desc": "Austin Public Health"
+},
+{
+"sr_number": "26-00372718",
+"sr_type_desc": "Pet Resource Center - Stray Assistance",
+"sr_created_date": "2026-11-20T07:26:37.000",
+"sr_closed_date": "2026-11-20T19:12:49.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T19:12:49.000",
+"sr_location_council_district": "9",
+"sr_department_desc": "Austin Animal Services"
+},
+{
+"sr_number": "26-00372719",
+"sr_type_desc": "TPW - Parking Violation Enforcement",
+"sr_created_date": "2026-11-20T07:27:52.000",
+"sr_closed_date": "2026-11-20T08:17:00.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T08:17:00.000",
+"sr_location_council_district": "3",
+"sr_department_desc": "Austin Transportation and Public Works"
+},
+{
+"sr_number": "26-00372720",
+"sr_type_desc": "TPW - Traffic Sign Maintenance",
+"sr_created_date": "2026-11-20T07:29:52.000",
+"sr_closed_date": "2026-11-23T09:37:26.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-23T09:37:26.000",
+"sr_location_council_district": "3",
+"sr_department_desc": "Austin Transportation and Public Works"
+},
+{
+"sr_number": "26-00372721",
+"sr_type_desc": "APD - Vehicle Abatement Report",
+"sr_created_date": "2026-11-20T07:29:54.000",
+"sr_status_desc": "Open",
+"sr_status_date": "2026-11-20T07:29:54.000",
+"sr_location_council_district": "3",
+"sr_department_desc": "Austin Police"
+},
+{
+"sr_number": "26-00372723",
+"sr_type_desc": "TPW - Parking Violation Enforcement",
+"sr_created_date": "2026-11-20T07:31:54.000",
+"sr_closed_date": "2026-11-20T09:22:29.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T09:22:29.000",
+"sr_location_council_district": "8",
+"sr_department_desc": "Austin Transportation and Public Works"
+},
+{
+"sr_number": "26-00372724",
+"sr_type_desc": "TPW - Parking Violation Enforcement",
+"sr_created_date": "2026-11-20T07:33:52.000",
+"sr_closed_date": "2026-11-20T10:25:09.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T10:25:09.000",
+"sr_location_council_district": "2",
+"sr_department_desc": "Austin Transportation and Public Works"
+},
+{
+"sr_number": "26-00372725",
+"sr_type_desc": "311 E-Comm - Other",
+"sr_created_date": "2026-11-20T07:33:54.000",
+"sr_closed_date": "2026-11-20T08:55:48.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T08:55:48.000",
+"sr_location_council_district": "9",
+"sr_department_desc": "311-E-Comm"
+},
+{
+"sr_number": "26-00372726",
+"sr_type_desc": "ARR - Garbage",
+"sr_created_date": "2026-11-20T07:34:17.000",
+"sr_closed_date": "2026-11-21T09:47:06.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-21T09:47:06.000",
+"sr_location_council_district": "1",
+"sr_department_desc": "Austin Resource Recovery"
+},
+{
+"sr_number": "26-00372727",
+"sr_type_desc": "TPW - Parking Violation Enforcement",
+"sr_created_date": "2026-11-20T07:35:54.000",
+"sr_closed_date": "2026-11-20T13:44:53.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T13:44:53.000",
+"sr_location_council_district": "6",
+"sr_department_desc": "Austin Transportation and Public Works"
+},
+{
+"sr_number": "26-00372728",
+"sr_type_desc": "TPW - Construction Concerns in Right of Way",
+"sr_created_date": "2026-11-20T07:35:17.000",
+"sr_closed_date": "2026-11-20T08:02:24.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T08:02:24.000",
+"sr_location_council_district": "8",
+"sr_department_desc": "Austin Transportation and Public Works"
+},
+{
+"sr_number": "26-00372729",
+"sr_type_desc": "TPW - Parking Violation Enforcement",
+"sr_created_date": "2026-11-20T07:35:57.000",
+"sr_closed_date": "2026-11-20T10:09:13.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T10:09:13.000",
+"sr_location_council_district": "2",
+"sr_department_desc": "Austin Transportation and Public Works"
+},
+{
+"sr_number": "26-00372730",
+"sr_type_desc": "TPW - Tree Issue Right of Way",
+"sr_created_date": "2026-11-20T07:39:58.000",
+"sr_closed_date": "2026-11-24T07:30:23.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-24T07:30:23.000",
+"sr_location_council_district": "2",
+"sr_department_desc": "Austin Transportation and Public Works"
+},
+{
+"sr_number": "26-00372731",
+"sr_type_desc": "ARR - Compost",
+"sr_created_date": "2026-11-20T07:40:27.000",
+"sr_closed_date": "2026-11-22T14:09:23.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-22T14:09:23.000",
+"sr_location_council_district": "1",
+"sr_department_desc": "Austin Resource Recovery"
+},
+{
+"sr_number": "26-00372732",
+"sr_type_desc": "AW - Water Conservation Violation",
+"sr_created_date": "2026-11-20T07:43:54.000",
+"sr_status_desc": "Pending",
+"sr_status_date": "2026-11-24T16:04:01.000",
+"sr_location_council_district": "8",
+"sr_department_desc": "Austin Water"
+},
+{
+"sr_number": "26-00372733",
+"sr_type_desc": "AW - Water Related Issues",
+"sr_created_date": "2026-11-20T07:44:42.000",
+"sr_closed_date": "2026-11-21T15:35:23.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-21T15:35:23.000",
+"sr_location_council_district": "9",
+"sr_department_desc": "Austin Water"
+},
+{
+"sr_number": "26-00372734",
+"sr_type_desc": "TPW - Parking Violation Enforcement",
+"sr_created_date": "2026-11-20T07:45:52.000",
+"sr_closed_date": "2026-11-20T11:07:56.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T11:07:56.000",
+"sr_location_council_district": "5",
+"sr_department_desc": "Austin Transportation and Public Works"
+},
+{
+"sr_number": "26-00372735",
+"sr_type_desc": "Animal Protection - Animal Bite",
+"sr_created_date": "2026-11-20T07:48:16.000",
+"sr_closed_date": "2026-11-22T14:58:33.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-22T14:58:33.000",
+"sr_location_council_district": "1",
+"sr_department_desc": "Austin Animal Services"
+},
+{
+"sr_number": "26-00372736",
+"sr_type_desc": "ARR - Recycling",
+"sr_created_date": "2026-11-20T07:48:23.000",
+"sr_closed_date": "2026-11-21T12:09:50.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-21T12:09:50.000",
+"sr_location_council_district": "10",
+"sr_department_desc": "Austin Resource Recovery"
+},
+{
+"sr_number": "26-00372739",
+"sr_type_desc": "ARR - Compost",
+"sr_created_date": "2026-11-20T07:51:54.000",
+"sr_closed_date": "2026-11-25T09:45:06.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-25T09:45:06.000",
+"sr_location_council_district": "4",
+"sr_department_desc": "Austin Resource Recovery"
+},
+{
+"sr_number": "26-00372741",
+"sr_type_desc": "TPW - Parking Violation Enforcement",
+"sr_created_date": "2026-11-20T07:53:58.000",
+"sr_closed_date": "2026-11-20T09:20:13.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-20T09:20:13.000",
+"sr_location_council_district": "9",
+"sr_department_desc": "Austin Transportation and Public Works"
+},
+{
+"sr_number": "26-00372743",
+"sr_type_desc": "Park Maintenance - Grounds",
+"sr_created_date": "2026-11-20T07:55:57.000",
+"sr_closed_date": "2026-11-30T08:57:17.000",
+"sr_status_desc": "Closed",
+"sr_status_date": "2026-11-30T08:57:17.000",
+"sr_location_council_district": "9",
+"sr_department_desc": "Austin Parks and Recreation"
+},
+{
+"sr_number": "26-00372744",
+"sr_type_desc": "ARR - Street Sweeping",
+"sr_created_date": "2026-11-20T07:59:21.000",
+"sr_closed_date": "2026-11-20T07:59:21.000",
+"sr_status_desc": "Duplicate (closed)",
+"sr_status_date": "2026-11-20T07:59:21.000",
+"sr_location_council_district": "2",
+"sr_department_desc": "Austin Resource Recovery"
+}
+]

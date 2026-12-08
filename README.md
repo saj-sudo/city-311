@@ -1,6 +1,6 @@
 # city-311
 
-How long 311 fixes really take, measured against the city's own deadlines where it publishes them. Seventeen cities: Baltimore, Buffalo, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Long Beach (CA), Nashville, New Orleans, New York City, Pittsburgh, Sacramento, San Antonio, Somerville (MA) and Washington, DC. Which cities were considered and why each is in or out: [`docs/sources/census.md`](docs/sources/census.md).
+How long 311 fixes really take, measured against the city's own deadlines where it publishes them. Nineteen cities: Austin, Baltimore, Buffalo, Chicago, Cincinnati, Cleveland, Dallas, Detroit, Kansas City (MO), Long Beach (CA), Nashville, New Orleans, New York City, Pittsburgh, Sacramento, San Antonio, San Francisco, Somerville (MA) and Washington, DC. Which cities were considered and why each is in or out: [`docs/sources/census.md`](docs/sources/census.md).
 
 Two parts:
 
@@ -36,7 +36,7 @@ node scripts/a11y.mjs       # axe + sideways-scroll check at 360, 768 and 1280px
 node scripts/find-area.mjs  # the find-your-area box: name, location, address (geocoder stubbed)
 ```
 
-Measured 2026-12-01 with Lighthouse's default throttled-phone profile, on the home, neighborhood and service pages: performance 100, accessibility 100, best practices 100, SEO 90 (it wants full addresses, which need `SITE_URL` set at build time). Pages weigh 49 to 67 KB.
+Measured 2026-12-07 with Lighthouse 13's default throttled-phone profile on the home, city, neighborhood, report card and service pages: performance 91 to 100 (the city page is the slowest), accessibility 100, best practices 100, SEO 90 (it wants full addresses, which need `SITE_URL` set at build time). Pages weigh 48 to 73 KB. CI runs the same check on every pull request (`site/scripts/lighthouse.mjs`) and fails below performance 85, accessibility 100, best practices 100 or SEO 90. It also prints every city's busiest report card to PDF and fails if one runs past a single Letter page (`site/scripts/print-card.mjs`).
 
 ```
 uv run python scripts/verify.py [city ...]   # checks published figures against each city's server by a second path

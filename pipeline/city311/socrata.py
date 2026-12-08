@@ -8,33 +8,25 @@ An app token is optional: set SOCRATA_APP_TOKEN to be throttled less.
 from __future__ import annotations
 
 import os
-import time
 from collections.abc import Iterator
 from typing import Any
 
 import httpx
 
+from . import net
 from .arcgis import USER_AGENT, SourceError
 
 
-def _get(client: httpx.Client, url: str, params: dict[str, Any], tries: int = 4) -> list[dict]:
-    last = ""
-    for attempt in range(tries):
-        try:
-            r = client.get(url, params=params)
-            if r.status_code == 200:
-                body = r.json()
-                if isinstance(body, list):
-                    return body
-                last = f"unexpected answer: {str(body)[:200]}"
-            else:
-                last = f"HTTP {r.status_code}: {r.text[:200]}"
-                if r.status_code == 400:
-                    break  # a query the portal rejects will be rejected again
-        except (httpx.HTTPError, ValueError) as e:
-            last = f"{type(e).__name__}: {e}"
-        time.sleep(2 * (attempt + 1))
-    raise SourceError(f"Could not read {url} ({last}).")
+def _get(client: httpx.Client, url: str, params: dict[str, Any], tries: int = net.TRIES) -> list[dict]:
+    def check(r: httpx.Response) -> list[dict]:
+        net.give_up_on(r, url)
+        if r.status_code != 200:
+            raise net.Retry(f"HTTP {r.status_code}: {r.text[:200]}")
+        body = r.json()
+        if not isinstance(body, list):
+            raise net.Retry(f"unexpected answer: {str(body)[:200]}")
+        return body
+    return net.call(client, url, params, check, tries=tries)
 
 
 def iter_rows(

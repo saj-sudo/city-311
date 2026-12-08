@@ -27,7 +27,9 @@ HARMLESS = {"date_created", "date_closed", "date_modified", "date_status_change"
             # New York: what the AGENCY says it did, from set phrases. Allowed by name; see CLAUDE.md.
             "resolution_description",
             # New Orleans's name for the council district letter (A to E) of the request, not an address.
-            "address_councildis"}
+            "address_councildis",
+            # Austin's council district number (1 to 10) of the request, not an address.
+            "sr_location_council_district"}
 
 
 @pytest.mark.parametrize("city", list_cities())
@@ -237,7 +239,8 @@ def test_a_very_large_socrata_city_is_first_read_a_week_at_a_time():
     cfg = load_city("chicago")
     client, calls = fake_portal([])
     now = int(__import__("time").time() * 1000)
-    list(readers.iter_rows(client, cfg, cfg.layers[0], created_since_ms=now - 20 * metrics.DAY_MS))
+    # Twenty days back plus a day ahead is three weeks; an hour less keeps a moving clock from adding a sliver of a fourth.
+    list(readers.iter_rows(client, cfg, cfg.layers[0], created_since_ms=now - 20 * metrics.DAY_MS + 3_600_000))
     assert len(calls) == 3 and all("created_date >= '" in c["$where"] and "created_date < '" in c["$where"] and "owner_department" in c["$where"] for c in calls)
     client, calls = fake_portal([])
     list(readers.iter_rows(client, cfg, cfg.layers[0], created_since_ms=now - 20 * metrics.DAY_MS, changed_since_ms=now - 3 * metrics.DAY_MS))

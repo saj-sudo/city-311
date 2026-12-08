@@ -10,17 +10,43 @@ from __future__ import annotations
 import json
 import math
 import sqlite3
+import time
+from datetime import datetime, timezone
 
 import httpx
 
-from . import arcgis
+from . import arcgis, net, shapefile
+from .net import SourceError
 from .config import CityConfig
 from .metrics import slugify
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS area_people (city TEXT NOT NULL, area TEXT NOT NULL, counts TEXT NOT NULL, PRIMARY KEY (city, area));
 CREATE TABLE IF NOT EXISTS area_shapes (city TEXT NOT NULL, area TEXT NOT NULL, rings TEXT NOT NULL, PRIMARY KEY (city, area));
+CREATE TABLE IF NOT EXISTS extras_read (city TEXT NOT NULL, what TEXT NOT NULL, read_ms INTEGER NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (city, what));
 """
+
+# Outlines and census tables change once a decade, not daily. Reading them every day only adds
+# chances for a busy server to fail the whole city (Long Beach's outline layer answered 429).
+REREAD_AFTER_MS = 7 * 24 * 3600 * 1000
+
+
+def refresh(cfg: CityConfig, con: sqlite3.Connection, what: str, fetcher, *, now_ms: int | None = None) -> str:
+    """Re-read outlines or resident counts once a week, keeping the stored copy if a read fails."""
+    con.executescript(SCHEMA)
+    now_ms = now_ms if now_ms is not None else int(time.time() * 1000)
+    held = con.execute("SELECT read_ms, n FROM extras_read WHERE city = ? AND what = ?", (cfg.id, what)).fetchone()
+    if held and held[1] and now_ms - held[0] < REREAD_AFTER_MS:
+        return f"{what}: {held[1]} areas, kept from {datetime.fromtimestamp(held[0] / 1000, timezone.utc):%Y-%m-%d}"
+    try:
+        n = fetcher(cfg, con)
+    except (SourceError, httpx.HTTPError, ValueError) as e:
+        if held and held[1]:
+            return f"{what}: could not be read, so the copy from {datetime.fromtimestamp(held[0] / 1000, timezone.utc):%Y-%m-%d} is kept ({e})"
+        raise
+    con.execute("INSERT OR REPLACE INTO extras_read VALUES (?, ?, ?, ?)", (cfg.id, what, now_ms, n))
+    con.commit()
+    return f"{what}: {n} areas read"
 
 
 def fetch_people(cfg: CityConfig, con: sqlite3.Connection, client: httpx.Client | None = None) -> int:
@@ -73,9 +99,7 @@ def fetch_people_table(cfg: CityConfig, con: sqlite3.Connection, client: httpx.C
     own = client is None
     client = client or arcgis.make_client()
     try:
-        r = client.get(p["url"], params=p.get("params", {}))
-        r.raise_for_status()
-        rows = r.json()
+        rows = net.call(client, p["url"], p.get("params", {}), net.json_ok(p["url"]))
     finally:
         if own:
             client.close()
@@ -123,10 +147,16 @@ def fetch_boundaries(cfg: CityConfig, con: sqlite3.Connection, client: httpx.Cli
     own = client is None
     client = client or arcgis.make_client()
     try:
-        if b.get("kind", "arcgis") == "geojson":
-            r = client.get(b["url"])
-            r.raise_for_status()
-            feats = [(f.get("properties") or {}, f.get("geometry") or {}) for f in r.json().get("features", [])]
+        if b.get("kind") == "shapefile_zip":
+            def blob(r: httpx.Response) -> bytes:
+                net.give_up_on(r, b["url"])
+                if r.status_code != 200 or not r.content.startswith(b"PK"):
+                    raise net.Retry(f"HTTP {r.status_code}, not a zip")
+                return r.content
+            feats = shapefile.read_zip(net.call(client, b["url"], None, blob), b["name_field"])
+        elif b.get("kind", "arcgis") == "geojson":
+            body = net.call(client, b["url"], None, net.json_ok(b["url"]))
+            feats = [(f.get("properties") or {}, f.get("geometry") or {}) for f in body.get("features", [])]
         else:
             body = arcgis._get(client, f"{b['url']}/query", {
                 "where": b.get("where", "1=1"), "outFields": b["name_field"], "returnGeometry": "true", "outSR": 4326,

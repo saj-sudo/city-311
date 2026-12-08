@@ -1,0 +1,91 @@
+# San Francisco, California. Source notes: docs/sources/san-francisco.md
+id = "san-francisco"
+name = "San Francisco"
+state = "CA"
+timezone = "America/Los_Angeles"
+# The 41 analysis neighborhoods the city writes on 99% of requests. The rest count citywide only.
+area_kind = "neighborhood"
+
+[source]
+kind = "socrata"
+name = "DataSF, 311 Cases"
+url = "https://data.sf.gov/d/vw6y-z8j6"
+page_size = 50000
+since_days = 500
+# Almost a million requests a year: the first read takes a week at a time.
+chunk_days = 7
+# Only the services that fix or clean something are downloaded (docs/sources/san-francisco.md).
+# Parking enforcement (except abandoned vehicles), encampments, noise, Muni feedback and general
+# requests are not. The city's own test entries are left out.
+where = "(service_name in ('Street and Sidewalk Cleaning', 'Graffiti Public', 'Graffiti Private', 'Street Defect', 'Sidewalk and Curb', 'Streetlights', 'Tree Maintenance', 'Sewer', 'Damage Property', 'MTA Parking Traffic Signs Normal Priority', 'MTA Parking Traffic Signs High Priority') OR (service_name = 'Parking Enforcement' AND service_subtype = 'abandoned_vehicle')) AND (source IS NULL OR source != 'Test')"
+layers = ["https://data.sf.gov/resource/vw6y-z8j6.json"]
+[source.computed]
+# The service name alone is too broad ("Sewer"); the subtype says what was asked for.
+kind_of_request = "service_name || ' | ' || service_subtype"
+
+# Neighborhood outlines, for the map and for "which neighborhood am I in?". DataSF's own layer
+# (PDDL); public lines, no request data. All 41 names match the feed.
+[boundaries]
+name = "DataSF, Analysis Neighborhoods"
+url = "https://data.sf.gov/resource/j2bu-swwd.geojson?$limit=100"
+kind = "geojson"
+name_field = "nhood"
+
+# Seen on the city's 311 Customer Service Center page on 2026-12-07.
+[report]
+phone = "311"
+phone_outside = "415-701-2311"
+url = "https://www.sf.gov/departments--311-customer-service-center"
+checked = "2026-12-07"
+
+# Our name = the city's column. The address, street, coordinates, police and supervisor districts,
+# photo link and `status_notes` (free text written per request) are deliberately absent. No due
+# date and no outcome column.
+[fields]
+id = "service_request_id"
+type = "kind_of_request"
+created = "requested_datetime"
+closed = "closed_date"
+status = "status_description"
+status_date = "updated_datetime"
+area = "analysis_neighborhood"
+agency = "agency_responsible"
+
+[status]
+"Open" = "open"
+"Closed" = "closed"
+
+# Shown beside the figures. Evidence is in docs/sources/san-francisco.md.
+[notes.services.sewer-backup]
+en = "About two in three of these close on the day they are filed. A crew can often stop a backup that day, but the city's data does not say whether the cause was fixed or the call was handed to the property owner, so treat this as the time to a first response."
+es = "Cerca de dos de cada tres se cierran el mismo día en que se presentan. Una cuadrilla a menudo puede detener un desborde ese día, pero los datos de la ciudad no dicen si se reparó la causa o si el caso se pasó al dueño de la propiedad, así que tómelo como el tiempo hasta una primera respuesta."
+[notes.services.dirty-street]
+en = "About half of these close on the day they are filed. Picking up dumped items or debris the same day is common in San Francisco; the city's Controller reports the share answered within 48 hours."
+es = "Cerca de la mitad se cierran el mismo día en que se presentan. En San Francisco es habitual recoger objetos tirados o escombros el mismo día; la Contraloría de la ciudad publica la proporción atendida en 48 horas."
+
+[services.dirty-street]
+label = "Dumped items and street debris"
+label_es = "Objetos tirados y escombros en la calle"
+what = "Garbage, dumped items or debris on a street or sidewalk, for the city's cleaning crews."
+what_es = "Basura, objetos tirados o escombros en una calle o acera, para las cuadrillas de limpieza de la ciudad."
+types = ["Street and Sidewalk Cleaning | garbage_and_debris"]
+[services.graffiti]
+types = ["Graffiti Public | not_offensive", "Graffiti Public | offensive", "Graffiti Private | not_offensive", "Graffiti Private | offensive"]
+[services.pothole]
+types = ["Street Defect | pavement_defect"]
+[services.sidewalk]
+types = ["Sidewalk and Curb | sidewalk_defect", "Street Defect | sidewalk_defect", "Sidewalk and Curb | curb_or_curb_ramp_defect", "Street Defect | curb_or_curb_ramp_defect"]
+[services.street-light]
+types = ["Streetlights | light", "Streetlights | pole"]
+[services.tree-maintenance]
+types = ["Tree Maintenance | overgrown_tree", "Tree Maintenance | damaged_tree", "Tree Maintenance | damaging_property"]
+[services.sewer-backup]
+types = ["Sewer | sewage_back-up_discharge"]
+[services.storm-drain]
+types = ["Sewer | catch_basin"]
+[services.traffic-signal]
+types = ["Damage Property | traffic_signal"]
+[services.damaged-sign]
+types = ["MTA Parking Traffic Signs Normal Priority | stop", "MTA Parking Traffic Signs Normal Priority | warning", "MTA Parking Traffic Signs Normal Priority | street_name", "MTA Parking Traffic Signs Normal Priority | no_parking", "MTA Parking Traffic Signs High Priority | other", "MTA Parking Traffic Signs Normal Priority | other"]
+[services.abandoned-vehicle]
+types = ["Parking Enforcement | abandoned_vehicle"]

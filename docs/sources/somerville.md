@@ -31,6 +31,6 @@ Never requested: `block_code` and the survey-answer columns.
 - **No due date and no outcome column.** The pages show the wait, no deadline score, and say the city does not publish what was done.
 - **A third of all rows have no ward**, mostly information calls. Among service requests it is 3% (1,948 of 60,413); those count citywide and in no ward.
 - Area is the ward only. Seven wards are too few for a "who waits longer" comparison.
-- **No map.** See `census.md`.
+- **Map from a 2017 shapefile.** The city publishes its wards only as a zipped shapefile (`ym5n-phxd`, public domain, Massachusetts state-plane feet). `pipeline/city311/shapefile.py` reads it in pure Python and turns it back into longitude and latitude; the outline's extent matches the city's (-71.135 to -71.073, 42.373 to 42.418). The file is from 2017. Whether the wards were redrawn after the 2020 Census has not been checked; if they were, a street near a changed line could be drawn on the wrong side. The feed's own `ward` column decides every figure; the outline is used only for the map and for "which ward am I in?".
 - The figures are computed from an ODbL database. Our published totals are a produced work; the attribution is in `NOTICE.md`.
 - The city's outside-the-city phone number could not be found on its 311 page on the check date, so only "311" is listed.

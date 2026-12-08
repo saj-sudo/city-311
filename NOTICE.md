@@ -24,10 +24,12 @@
 | City Council Districts, effective 2023 (outlines) | City of Kansas City, Missouri, Open Data KC | As published on the portal; used with attribution. |
 | 311 OPCD Calls (2012-Present) | Orleans Parish Communication District, City of New Orleans open data | CC0 1.0 per the dataset metadata. |
 | City Council Districts (outlines) | City of New Orleans open data | As published on the portal; used with attribution. |
-| 311 Service, Information, and Feedback Requests | City of Somerville, SomerStat | Open Database License (ODbL) 1.0. The totals published here are a produced work from that database. |
+| 311 Service, Information, and Feedback Requests; Wards (outlines) | City of Somerville, SomerStat | Requests: Open Database License (ODbL) 1.0; the totals published here are a produced work from that database. Wards: public domain, per the dataset. |
 | 311 Service Requests; Neighborhood Profiles (outlines) | City of Cleveland, Cleveland Open Data | Open Database License (ODbL) 1.0 per the ArcGIS item. The totals published here are a produced work from that database. |
 | 311 All Service Calls; Redistricted Council Districts 2022 (outlines) | City of San Antonio, Open Data SA | No named licence; published with the city's "as is" disclaimer. Used with attribution as public open data. |
 | 311 Service Requests October 1, 2020 to Present; Council Districts (outlines) | City of Dallas, Dallas OpenData | Open Data Commons Public Domain Dedication and License (PDDL). |
+| Austin 311 Public Data; City of Austin Council District Boundaries (outlines) | City of Austin, Texas, Open Data Portal | Requests: public domain, per the dataset. Outlines: the portal's terms of use. Used with attribution. |
+| 311 Cases; Analysis Neighborhoods (outlines) | San Francisco 311 and DataSF, City and County of San Francisco | Open Data Commons Public Domain Dedication and License (PDDL). |
 | hubNashville (311) Service Requests; Council Districts (outlines) | Metropolitan Government of Nashville and Davidson County, Nashville Open Data | Published under Metro's Open Data Executive Order. |
 | Improve Detroit Issues; Current City of Detroit Neighborhoods (outlines) | City of Detroit | No licence stated. Used with attribution as public open data. |
 | City of Pittsburgh 311 Data | City of Pittsburgh, via the Western Pennsylvania Regional Data Center | Creative Commons Attribution. |

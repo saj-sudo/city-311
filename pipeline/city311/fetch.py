@@ -127,6 +127,15 @@ def fetch_city(
                 modes.add("full")
             else:
                 modes.add("incremental" if newest is not None else "full")
+            if not done and not full and cfg.chunk_days and layer_created_since is not None:
+                # A first read taken a slice at a time, cut short last time (NYC's takes 20 minutes or
+                # more against a server that sheds load). Slices run oldest first, so everything
+                # before the newest stored request's slice is already here: start one slice back.
+                held = con.execute("SELECT max(created_ms) FROM requests WHERE city = ?", (cfg.id,)).fetchone()[0]
+                if held is not None and held - cfg.chunk_days * DAY_MS > layer_created_since:
+                    layer_created_since = held - cfg.chunk_days * DAY_MS
+                    modes.add("resumed")
+                    log(f"  {cfg.id}: resuming the first read from {datetime.fromtimestamp(layer_created_since / 1000, timezone.utc):%Y-%m-%d}")
             batch: list[dict] = []
             for attrs in readers.iter_rows(client, cfg, layer, changed_since_ms=changed_since, created_since_ms=layer_created_since):
                 read += 1
