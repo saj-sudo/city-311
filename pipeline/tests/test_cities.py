@@ -239,7 +239,8 @@ def test_a_very_large_socrata_city_is_first_read_a_week_at_a_time():
     cfg = load_city("chicago")
     client, calls = fake_portal([])
     now = int(__import__("time").time() * 1000)
-    list(readers.iter_rows(client, cfg, cfg.layers[0], created_since_ms=now - 20 * metrics.DAY_MS))
+    # Twenty days back plus a day ahead is three weeks; an hour less keeps a moving clock from adding a sliver of a fourth.
+    list(readers.iter_rows(client, cfg, cfg.layers[0], created_since_ms=now - 20 * metrics.DAY_MS + 3_600_000))
     assert len(calls) == 3 and all("created_date >= '" in c["$where"] and "created_date < '" in c["$where"] and "owner_department" in c["$where"] for c in calls)
     client, calls = fake_portal([])
     list(readers.iter_rows(client, cfg, cfg.layers[0], created_since_ms=now - 20 * metrics.DAY_MS, changed_since_ms=now - 3 * metrics.DAY_MS))
