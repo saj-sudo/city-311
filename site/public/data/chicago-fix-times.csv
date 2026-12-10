@@ -1,28 +1,28 @@
 city,area,service,requests,duplicates,median_days,median_low,median_high,p90_days,city_due_days,judged_against_due_date,met_due_date,share_on_time,closed,fixed,closed_without_work,closed_no_detail,transferred,still_open,open_past_due
-chicago,(citywide),pothole,30159,22924,13.9,13.8,14.1,124.1,,0,0,,27266,0,6,27260,0,2893,0
-chicago,(citywide),street-light,27169,5289,2.6,2.6,2.6,24.4,,0,0,,26106,0,60,26046,0,1063,0
-chicago,(citywide),missed-trash,9968,237,2.3,2.2,2.5,10.9,,0,0,,9884,0,19,9865,0,84,0
-chicago,(citywide),yard-waste,19328,434,1.9,1.8,1.9,8.7,,0,0,,18944,0,8,18936,0,384,0
+chicago,(citywide),pothole,30165,22918,13.9,13.8,14.1,124.1,,0,0,,27266,0,6,27260,0,2899,0
+chicago,(citywide),street-light,27169,5289,2.6,2.6,2.7,24.5,,0,0,,26068,0,60,26008,0,1101,0
+chicago,(citywide),missed-trash,9968,237,2.3,2.2,2.5,10.9,,0,0,,9880,0,19,9861,0,88,0
+chicago,(citywide),yard-waste,19328,434,1.9,1.8,1.9,8.7,,0,0,,18902,0,8,18894,0,426,0
 chicago,(citywide),trash-cart,72885,2830,37.8,37.6,38.0,65.9,,0,0,,63640,0,949,62691,0,9245,0
 chicago,(citywide),dirty-alley,7433,4338,34.1,32.8,36.2,182.0,,0,0,,5882,0,4,5878,0,1551,0
-chicago,(citywide),dirty-street,4508,193,2.1,2.0,2.3,18.2,,0,0,,4387,0,64,4323,0,121,0
-chicago,(citywide),illegal-dumping,18378,1022,5.0,4.9,5.2,47.8,,0,0,,17619,0,48,17571,0,759,0
+chicago,(citywide),dirty-street,4508,193,2.1,2.0,2.3,18.4,,0,0,,4375,0,64,4311,0,133,0
+chicago,(citywide),illegal-dumping,18378,1022,5.0,4.9,5.2,47.8,,0,0,,17608,0,48,17560,0,770,0
 chicago,(citywide),high-grass,7624,674,2.8,2.7,2.9,22.9,,0,0,,7616,0,185,7431,0,8,0
-chicago,(citywide),rats,41645,1206,5.1,5.0,5.1,13.7,,0,0,,41261,0,41,41220,0,384,0
-chicago,(citywide),water-leak,20026,7700,1.1,1.1,1.2,67.9,,0,0,,18950,0,2057,16893,0,1076,0
+chicago,(citywide),rats,41645,1206,5.1,5.0,5.2,13.7,,0,0,,41236,0,41,41195,0,409,0
+chicago,(citywide),water-leak,20026,7700,1.1,1.1,1.2,68.7,,0,0,,18914,0,2056,16858,0,1112,0
 chicago,(citywide),no-water,4143,385,0.1,0.1,0.1,1.1,,0,0,,4132,0,1062,3070,0,11,0
-chicago,(citywide),sewer-in-basement,7264,572,0.4,0.4,0.4,2.4,,0,0,,7199,0,627,6572,0,65,0
-chicago,(citywide),storm-drain,10004,1952,18.3,16.9,20.0,257.9,,0,0,,8119,0,711,7408,0,1885,0
+chicago,(citywide),sewer-in-basement,7264,572,0.4,0.4,0.4,2.4,,0,0,,7175,0,627,6548,0,89,0
+chicago,(citywide),storm-drain,10004,1952,18.4,17.0,20.1,261.8,,0,0,,8111,0,710,7401,0,1893,0
 chicago,(citywide),vacant-building,4536,295,28.9,28.1,29.8,83.0,,0,0,,4005,0,0,4005,0,531,0
-chicago,(citywide),property-condition,21204,2402,22.1,21.5,23.0,187.8,,0,0,,16859,0,0,16859,0,4345,0
-chicago,(citywide),abandoned-vehicle,52636,0,11.8,11.7,11.9,41.2,,0,0,,50620,0,0,50620,0,2016,0
-chicago,(citywide),traffic-signal,14625,4268,0.1,0.1,0.1,10.0,,0,0,,14162,0,145,14017,0,463,0
-chicago,(citywide),damaged-sign,14096,2730,119.1,113.9,123.9,330.9,,0,0,,9310,0,29,9281,0,4786,0
-chicago,(citywide),sidewalk,7600,1702,284.2,280.0,287.0,,,0,0,,1247,0,4,1243,0,6353,0
+chicago,(citywide),property-condition,21204,2402,22.1,21.6,23.0,187.8,,0,0,,16844,0,0,16844,0,4360,0
+chicago,(citywide),abandoned-vehicle,52636,0,11.8,11.7,11.9,41.2,,0,0,,50613,0,0,50613,0,2023,0
+chicago,(citywide),traffic-signal,14625,4268,0.1,0.1,0.1,10.0,,0,0,,14148,0,145,14003,0,477,0
+chicago,(citywide),damaged-sign,14096,2730,119.1,114.0,123.9,330.9,,0,0,,9306,0,29,9277,0,4790,0
+chicago,(citywide),sidewalk,7602,1700,284.2,280.0,287.0,,,0,0,,1247,0,4,1243,0,6355,0
 chicago,(citywide),tree-maintenance,18044,2230,,,,,,0,0,,2580,0,1859,721,0,15464,0
-chicago,(citywide),fallen-tree,71687,3445,3.9,3.9,4.0,34.1,,0,0,,68808,0,4982,63826,0,2879,0
-chicago,(citywide),graffiti,48834,3334,1.0,1.0,1.0,3.0,,0,0,,47809,0,144,47665,0,1025,0
-chicago,(citywide),dead-animal,15141,2412,2.1,2.1,2.2,6.6,,0,0,,15058,0,86,14972,0,83,0
+chicago,(citywide),fallen-tree,71687,3445,3.9,3.9,4.0,34.1,,0,0,,68785,0,4978,63807,0,2902,0
+chicago,(citywide),graffiti,48834,3334,1.0,1.0,1.0,3.1,,0,0,,47641,0,144,47497,0,1193,0
+chicago,(citywide),dead-animal,15141,2412,2.1,2.1,2.2,6.7,,0,0,,15035,0,86,14949,0,106,0
 chicago,Albany Park,pothole,529,870,22.6,17.7,27.9,114.6,,0,0,,477,0,0,477,0,52,0
 chicago,Albany Park,street-light,269,53,2.4,1.7,2.7,17.0,,0,0,,253,0,0,253,0,16,0
 chicago,Albany Park,missed-trash,156,4,2.7,1.9,3.0,6.9,,0,0,,156,0,0,156,0,0,0
@@ -35,8 +35,8 @@ chicago,Albany Park,high-grass,40,7,1.8,1.6,2.9,8.5,,0,0,,40,0,0,40,0,0,0
 chicago,Albany Park,rats,866,31,5.7,4.9,6.9,13.7,,0,0,,857,0,0,857,0,9,0
 chicago,Albany Park,water-leak,323,111,1.0,0.8,1.2,48.0,,0,0,,302,0,39,263,0,21,0
 chicago,Albany Park,no-water,50,1,0.0,0.0,0.0,0.8,,0,0,,50,0,29,21,0,0,0
-chicago,Albany Park,sewer-in-basement,91,7,0.3,0.2,0.4,2.5,,0,0,,89,0,7,82,0,2,0
-chicago,Albany Park,storm-drain,121,17,14.1,5.5,26.7,89.9,,0,0,,114,0,15,99,0,7,0
+chicago,Albany Park,sewer-in-basement,91,7,0.3,0.2,0.5,4.0,,0,0,,88,0,7,81,0,3,0
+chicago,Albany Park,storm-drain,121,17,14.1,5.5,26.7,89.9,,0,0,,113,0,15,98,0,8,0
 chicago,Albany Park,vacant-building,33,6,37.0,26.8,41.6,50.0,,0,0,,30,0,0,30,0,3,0
 chicago,Albany Park,property-condition,203,12,35.4,12.0,93.9,224.6,,0,0,,138,0,0,138,0,65,0
 chicago,Albany Park,abandoned-vehicle,822,0,13.9,13.0,14.7,30.8,,0,0,,783,0,0,783,0,39,0
@@ -45,7 +45,7 @@ chicago,Albany Park,damaged-sign,202,84,155.2,117.8,200.0,,,0,0,,106,0,1,105,0,9
 chicago,Albany Park,sidewalk,53,12,284.1,250.0,,,,0,0,,8,0,1,7,0,45,0
 chicago,Albany Park,tree-maintenance,251,44,,,,,,0,0,,16,0,9,7,0,235,0
 chicago,Albany Park,fallen-tree,979,60,3.1,2.8,3.7,38.1,,0,0,,968,0,64,904,0,11,0
-chicago,Albany Park,graffiti,639,36,1.2,1.2,1.3,3.9,,0,0,,618,0,0,618,0,21,0
+chicago,Albany Park,graffiti,639,36,1.2,1.2,1.3,3.9,,0,0,,617,0,0,617,0,22,0
 chicago,Albany Park,dead-animal,242,46,2.9,2.6,3.5,7.8,,0,0,,239,0,2,237,0,3,0
 chicago,Archer Heights,pothole,234,187,10.1,7.7,13.0,91.8,,0,0,,227,0,0,227,0,7,0
 chicago,Archer Heights,street-light,145,10,3.7,1.8,4.6,52.5,,0,0,,133,0,0,133,0,12,0
@@ -61,8 +61,8 @@ chicago,Archer Heights,traffic-signal,141,31,0.0,0.0,0.1,1.9,,0,0,,137,0,0,137,0
 chicago,Archer Heights,damaged-sign,86,13,99.6,46.1,166.3,289.1,,0,0,,58,0,0,58,0,28,0
 chicago,Archer Heights,tree-maintenance,84,15,,270.8,,,,0,0,,11,0,9,2,0,73,0
 chicago,Archer Heights,fallen-tree,374,7,4.4,4.0,5.0,26.3,,0,0,,366,0,25,341,0,8,0
-chicago,Archer Heights,graffiti,828,45,0.9,0.9,0.9,2.7,,0,0,,827,0,15,812,0,1,0
-chicago,Archer Heights,dead-animal,53,15,2.4,1.9,3.1,4.7,,0,0,,53,0,0,53,0,0,0
+chicago,Archer Heights,graffiti,828,45,0.9,0.9,0.9,2.7,,0,0,,820,0,15,805,0,8,0
+chicago,Archer Heights,dead-animal,53,15,2.7,2.0,3.4,5.1,,0,0,,51,0,0,51,0,2,0
 chicago,Armour Square,pothole,168,66,10.2,7.9,15.2,128.7,,0,0,,146,0,1,145,0,22,0
 chicago,Armour Square,street-light,183,61,2.2,1.6,2.8,36.1,,0,0,,170,0,0,170,0,13,0
 chicago,Armour Square,trash-cart,225,12,30.8,25.5,38.2,61.9,,0,0,,204,0,6,198,0,21,0
@@ -85,11 +85,11 @@ chicago,Ashburn,missed-trash,167,1,0.9,0.8,1.0,4.0,,0,0,,167,0,0,167,0,0,0
 chicago,Ashburn,yard-waste,95,0,1.9,1.1,2.5,9.7,,0,0,,93,0,0,93,0,2,0
 chicago,Ashburn,trash-cart,2060,66,34.3,32.9,35.1,59.0,,0,0,,1837,0,31,1806,0,223,0
 chicago,Ashburn,dirty-alley,79,37,24.0,14.7,34.9,,,0,0,,57,0,0,57,0,22,0
-chicago,Ashburn,dirty-street,54,1,1.7,0.8,2.1,6.8,,0,0,,54,0,0,54,0,0,0
+chicago,Ashburn,dirty-street,54,1,1.7,0.8,2.2,6.8,,0,0,,53,0,0,53,0,1,0
 chicago,Ashburn,illegal-dumping,117,5,1.7,0.9,2.5,5.8,,0,0,,117,0,0,117,0,0,0
 chicago,Ashburn,high-grass,93,5,1.7,0.9,1.8,6.7,,0,0,,93,0,0,93,0,0,0
 chicago,Ashburn,rats,536,8,6.0,5.0,6.9,12.8,,0,0,,533,0,1,532,0,3,0
-chicago,Ashburn,water-leak,389,102,1.1,0.9,1.2,19.0,,0,0,,384,0,22,362,0,5,0
+chicago,Ashburn,water-leak,389,102,1.1,1.0,1.2,19.0,,0,0,,383,0,22,361,0,6,0
 chicago,Ashburn,no-water,91,3,0.1,0.1,0.2,1.2,,0,0,,91,0,17,74,0,0,0
 chicago,Ashburn,sewer-in-basement,305,10,0.5,0.4,0.6,1.7,,0,0,,305,0,18,287,0,0,0
 chicago,Ashburn,storm-drain,209,35,4.5,2.9,5.9,83.8,,0,0,,201,0,5,196,0,8,0
@@ -102,25 +102,25 @@ chicago,Ashburn,sidewalk,219,60,281.1,250.9,287.3,,,0,0,,37,0,0,37,0,182,0
 chicago,Ashburn,tree-maintenance,430,58,,,,,,0,0,,80,0,78,2,0,350,0
 chicago,Ashburn,fallen-tree,1807,77,5.1,4.3,5.9,29.0,,0,0,,1746,0,183,1563,0,61,0
 chicago,Ashburn,graffiti,248,15,1.0,0.9,1.0,2.9,,0,0,,246,0,0,246,0,2,0
-chicago,Ashburn,dead-animal,277,37,1.7,1.3,1.9,4.0,,0,0,,276,0,1,275,0,1,0
+chicago,Ashburn,dead-animal,277,37,1.7,1.3,1.9,4.0,,0,0,,275,0,1,274,0,2,0
 chicago,Auburn Gresham,pothole,494,223,7.0,6.0,7.8,44.1,,0,0,,471,0,0,471,0,23,0
 chicago,Auburn Gresham,street-light,615,160,3.3,2.8,3.6,32.3,,0,0,,595,0,0,595,0,20,0
-chicago,Auburn Gresham,missed-trash,306,2,1.9,1.7,2.5,5.7,,0,0,,306,0,0,306,0,0,0
+chicago,Auburn Gresham,missed-trash,306,2,1.9,1.7,2.5,5.7,,0,0,,305,0,0,305,0,1,0
 chicago,Auburn Gresham,yard-waste,87,0,6.0,4.6,9.8,56.5,,0,0,,79,0,0,79,0,8,0
 chicago,Auburn Gresham,trash-cart,2031,56,34.8,33.0,35.9,61.9,,0,0,,1743,0,28,1715,0,288,0
 chicago,Auburn Gresham,dirty-alley,106,10,10.1,7.5,20.0,132.9,,0,0,,85,0,0,85,0,21,0
-chicago,Auburn Gresham,dirty-street,93,8,1.9,1.2,2.7,10.7,,0,0,,93,0,0,93,0,0,0
-chicago,Auburn Gresham,illegal-dumping,420,21,4.1,3.8,5.0,18.1,,0,0,,417,0,0,417,0,3,0
+chicago,Auburn Gresham,dirty-street,93,8,2.0,1.3,2.7,10.7,,0,0,,92,0,0,92,0,1,0
+chicago,Auburn Gresham,illegal-dumping,420,21,4.1,3.8,5.1,18.9,,0,0,,416,0,0,416,0,4,0
 chicago,Auburn Gresham,high-grass,306,9,1.7,1.0,1.9,8.1,,0,0,,306,0,0,306,0,0,0
 chicago,Auburn Gresham,rats,629,20,3.8,3.2,4.8,12.0,,0,0,,622,0,1,621,0,7,0
-chicago,Auburn Gresham,water-leak,420,94,1.3,1.0,1.8,88.7,,0,0,,399,0,31,368,0,21,0
+chicago,Auburn Gresham,water-leak,420,94,1.4,1.1,1.8,88.7,,0,0,,398,0,31,367,0,22,0
 chicago,Auburn Gresham,no-water,133,1,0.1,0.0,0.1,1.2,,0,0,,132,0,18,114,0,1,0
 chicago,Auburn Gresham,sewer-in-basement,239,16,0.5,0.4,0.6,2.4,,0,0,,236,0,17,219,0,3,0
 chicago,Auburn Gresham,storm-drain,234,19,10.8,6.7,16.9,228.7,,0,0,,195,0,7,188,0,39,0
 chicago,Auburn Gresham,vacant-building,181,10,34.0,28.1,41.8,116.9,,0,0,,156,0,0,156,0,25,0
 chicago,Auburn Gresham,property-condition,556,34,21.2,19.8,22.6,61.7,,0,0,,483,0,0,483,0,73,0
 chicago,Auburn Gresham,abandoned-vehicle,933,0,13.7,12.6,14.9,47.3,,0,0,,885,0,0,885,0,48,0
-chicago,Auburn Gresham,traffic-signal,191,49,0.2,0.1,0.4,14.4,,0,0,,188,0,0,188,0,3,0
+chicago,Auburn Gresham,traffic-signal,191,49,0.2,0.1,0.4,15.0,,0,0,,187,0,0,187,0,4,0
 chicago,Auburn Gresham,damaged-sign,143,17,207.1,154.9,,,,0,0,,62,0,0,62,0,81,0
 chicago,Auburn Gresham,sidewalk,135,24,258.8,245.5,293.5,,,0,0,,24,0,0,24,0,111,0
 chicago,Auburn Gresham,tree-maintenance,450,64,,,,,,0,0,,74,0,64,10,0,376,0
@@ -128,29 +128,29 @@ chicago,Auburn Gresham,fallen-tree,1819,73,5.2,4.3,6.1,60.9,,0,0,,1702,0,168,153
 chicago,Auburn Gresham,graffiti,115,1,0.9,0.9,1.0,2.9,,0,0,,115,0,3,112,0,0,0
 chicago,Auburn Gresham,dead-animal,425,91,1.7,1.6,1.8,4.2,,0,0,,422,0,0,422,0,3,0
 chicago,Austin,pothole,771,918,39.9,35.2,47.6,176.2,,0,0,,650,0,0,650,0,121,0
-chicago,Austin,street-light,805,172,2.9,2.7,3.2,19.9,,0,0,,756,0,0,756,0,49,0
+chicago,Austin,street-light,805,172,2.9,2.7,3.2,19.9,,0,0,,755,0,0,755,0,50,0
 chicago,Austin,missed-trash,517,21,7.0,6.6,7.6,29.0,,0,0,,512,0,0,512,0,5,0
 chicago,Austin,yard-waste,237,7,22.0,18.2,24.6,56.2,,0,0,,230,0,0,230,0,7,0
 chicago,Austin,trash-cart,3349,118,34.0,32.8,34.9,64.8,,0,0,,2940,0,40,2900,0,409,0
 chicago,Austin,dirty-alley,319,268,108.7,88.9,132.0,200.9,,0,0,,223,0,0,223,0,96,0
 chicago,Austin,dirty-street,141,4,13.1,10.3,17.2,40.6,,0,0,,134,0,18,116,0,7,0
-chicago,Austin,illegal-dumping,1531,118,22.0,20.9,23.2,52.6,,0,0,,1462,0,1,1461,0,69,0
+chicago,Austin,illegal-dumping,1531,118,22.0,20.9,23.2,52.8,,0,0,,1461,0,1,1460,0,70,0
 chicago,Austin,high-grass,267,40,23.3,20.8,27.4,53.2,,0,0,,267,0,19,248,0,0,0
 chicago,Austin,rats,1184,19,4.1,3.9,4.7,12.9,,0,0,,1175,0,1,1174,0,9,0
-chicago,Austin,water-leak,625,233,1.6,1.0,2.0,78.1,,0,0,,605,0,75,530,0,20,0
+chicago,Austin,water-leak,625,233,1.6,1.0,2.0,78.9,,0,0,,604,0,75,529,0,21,0
 chicago,Austin,no-water,187,23,0.1,0.0,0.1,0.9,,0,0,,186,0,40,146,0,1,0
 chicago,Austin,sewer-in-basement,344,40,0.7,0.6,0.8,3.8,,0,0,,341,0,34,307,0,3,0
 chicago,Austin,storm-drain,265,44,15.5,10.8,29.2,215.2,,0,0,,227,0,38,189,0,38,0
 chicago,Austin,vacant-building,222,12,25.4,23.0,28.3,60.8,,0,0,,202,0,0,202,0,20,0
-chicago,Austin,property-condition,905,55,24.7,15.1,34.8,105.9,,0,0,,755,0,0,755,0,150,0
+chicago,Austin,property-condition,905,55,25.6,15.1,34.8,105.9,,0,0,,754,0,0,754,0,151,0
 chicago,Austin,abandoned-vehicle,2892,0,10.0,9.3,10.9,36.7,,0,0,,2798,0,0,2798,0,94,0
 chicago,Austin,traffic-signal,426,123,0.2,0.1,0.2,8.8,,0,0,,413,0,1,412,0,13,0
 chicago,Austin,damaged-sign,322,46,161.0,47.0,206.8,,,0,0,,170,0,0,170,0,152,0
 chicago,Austin,sidewalk,169,32,266.7,242.3,293.3,295.4,,0,0,,37,0,0,37,0,132,0
 chicago,Austin,tree-maintenance,528,54,,,,,,0,0,,34,0,25,9,0,494,0
-chicago,Austin,fallen-tree,2131,72,5.0,4.3,5.9,77.2,,0,0,,1951,0,125,1826,0,180,0
+chicago,Austin,fallen-tree,2131,72,5.0,4.5,5.9,79.0,,0,0,,1949,0,125,1824,0,182,0
 chicago,Austin,graffiti,435,4,0.9,0.9,0.9,3.0,,0,0,,435,0,0,435,0,0,0
-chicago,Austin,dead-animal,603,102,2.8,2.5,2.9,6.9,,0,0,,601,0,6,595,0,2,0
+chicago,Austin,dead-animal,603,102,2.8,2.6,2.9,7.0,,0,0,,599,0,6,593,0,4,0
 chicago,Avalon Park,pothole,80,35,7.7,4.9,10.0,36.0,,0,0,,78,0,0,78,0,2,0
 chicago,Avalon Park,street-light,180,38,2.7,2.0,3.3,12.9,,0,0,,174,0,0,174,0,6,0
 chicago,Avalon Park,missed-trash,92,0,0.5,0.2,0.7,1.3,,0,0,,92,0,0,92,0,0,0
@@ -174,14 +174,14 @@ chicago,Avalon Park,dead-animal,113,43,1.9,1.4,2.1,5.0,,0,0,,112,0,1,111,0,1,0
 chicago,Avondale,pothole,395,708,21.0,19.5,25.9,153.2,,0,0,,365,0,0,365,0,30,0
 chicago,Avondale,street-light,285,55,1.7,1.6,1.8,8.2,,0,0,,279,0,0,279,0,6,0
 chicago,Avondale,missed-trash,110,1,3.5,3.0,4.1,7.0,,0,0,,109,0,0,109,0,1,0
-chicago,Avondale,yard-waste,645,10,1.8,1.7,1.9,4.7,,0,0,,642,0,0,642,0,3,0
+chicago,Avondale,yard-waste,645,10,1.8,1.7,1.9,4.7,,0,0,,641,0,0,641,0,4,0
 chicago,Avondale,trash-cart,938,40,42.0,37.9,44.7,70.0,,0,0,,805,0,5,800,0,133,0
 chicago,Avondale,dirty-alley,140,113,59.6,39.4,96.8,197.8,,0,0,,111,0,0,111,0,29,0
 chicago,Avondale,dirty-street,61,1,1.9,1.2,2.9,12.0,,0,0,,57,0,0,57,0,4,0
 chicago,Avondale,illegal-dumping,212,6,2.7,2.1,2.9,7.0,,0,0,,210,0,0,210,0,2,0
 chicago,Avondale,high-grass,64,1,3.1,2.5,4.1,8.7,,0,0,,64,0,0,64,0,0,0
 chicago,Avondale,rats,940,22,5.9,5.1,6.8,13.8,,0,0,,930,0,1,929,0,10,0
-chicago,Avondale,water-leak,294,171,1.2,0.9,1.8,35.0,,0,0,,283,0,39,244,0,11,0
+chicago,Avondale,water-leak,294,171,1.2,0.9,1.8,35.0,,0,0,,282,0,39,243,0,12,0
 chicago,Avondale,sewer-in-basement,46,4,0.3,0.0,0.6,1.9,,0,0,,46,0,3,43,0,0,0
 chicago,Avondale,storm-drain,128,35,73.8,28.6,107.9,,,0,0,,95,0,9,86,0,33,0
 chicago,Avondale,property-condition,219,31,22.8,9.0,44.5,218.9,,0,0,,169,0,0,169,0,50,0
@@ -191,29 +191,29 @@ chicago,Avondale,damaged-sign,285,87,147.0,127.2,174.2,271.9,,0,0,,205,0,1,204,0
 chicago,Avondale,sidewalk,120,24,224.5,206.0,252.0,,,0,0,,43,0,0,43,0,77,0
 chicago,Avondale,tree-maintenance,173,39,,,,,,0,0,,10,0,3,7,0,163,0
 chicago,Avondale,fallen-tree,691,34,4.3,3.2,4.8,35.0,,0,0,,688,0,50,638,0,3,0
-chicago,Avondale,graffiti,1453,71,0.9,0.9,0.9,2.9,,0,0,,1448,0,0,1448,0,5,0
+chicago,Avondale,graffiti,1453,71,0.9,0.9,0.9,2.9,,0,0,,1446,0,0,1446,0,7,0
 chicago,Avondale,dead-animal,184,24,3.1,2.9,4.0,8.9,,0,0,,184,0,1,183,0,0,0
 chicago,Belmont Cragin,pothole,750,816,23.8,21.8,27.7,144.4,,0,0,,703,0,0,703,0,47,0
 chicago,Belmont Cragin,street-light,451,85,2.0,1.8,2.4,8.5,,0,0,,443,0,1,442,0,8,0
 chicago,Belmont Cragin,missed-trash,276,8,1.7,1.1,1.9,5.9,,0,0,,275,0,0,275,0,1,0
-chicago,Belmont Cragin,yard-waste,339,5,1.1,1.1,1.3,3.2,,0,0,,339,0,0,339,0,0,0
+chicago,Belmont Cragin,yard-waste,339,5,1.2,1.1,1.3,3.2,,0,0,,337,0,0,337,0,2,0
 chicago,Belmont Cragin,trash-cart,2931,131,36.6,35.0,38.0,62.0,,0,0,,2622,0,25,2597,0,309,0
 chicago,Belmont Cragin,dirty-alley,297,222,53.3,40.9,70.0,176.4,,0,0,,249,0,0,249,0,48,0
-chicago,Belmont Cragin,dirty-street,62,1,0.9,0.7,1.0,3.9,,0,0,,61,0,0,61,0,1,0
-chicago,Belmont Cragin,illegal-dumping,469,21,1.5,1.2,1.8,7.1,,0,0,,466,0,2,464,0,3,0
-chicago,Belmont Cragin,rats,1079,31,7.0,6.2,7.9,13.9,,0,0,,1070,0,0,1070,0,9,0
-chicago,Belmont Cragin,water-leak,420,109,0.8,0.6,0.9,19.9,,0,0,,411,0,64,347,0,9,0
+chicago,Belmont Cragin,dirty-street,62,1,0.9,0.7,1.0,3.9,,0,0,,60,0,0,60,0,2,0
+chicago,Belmont Cragin,illegal-dumping,469,21,1.5,1.2,1.8,7.1,,0,0,,463,0,2,461,0,6,0
+chicago,Belmont Cragin,rats,1079,31,7.0,6.5,7.9,13.9,,0,0,,1067,0,0,1067,0,12,0
+chicago,Belmont Cragin,water-leak,420,109,0.8,0.7,0.9,19.9,,0,0,,409,0,64,345,0,11,0
 chicago,Belmont Cragin,no-water,105,8,0.1,0.0,0.1,1.4,,0,0,,104,0,40,64,0,1,0
-chicago,Belmont Cragin,sewer-in-basement,137,8,0.3,0.2,0.4,1.5,,0,0,,137,0,12,125,0,0,0
-chicago,Belmont Cragin,storm-drain,228,29,6.6,4.1,9.3,62.8,,0,0,,226,0,25,201,0,2,0
+chicago,Belmont Cragin,sewer-in-basement,137,8,0.3,0.2,0.4,1.6,,0,0,,135,0,12,123,0,2,0
+chicago,Belmont Cragin,storm-drain,228,29,6.7,4.3,9.3,62.8,,0,0,,225,0,25,200,0,3,0
 chicago,Belmont Cragin,vacant-building,43,12,29.0,26.0,31.9,57.6,,0,0,,37,0,0,37,0,6,0
 chicago,Belmont Cragin,property-condition,342,31,165.9,131.7,178.1,,,0,0,,193,0,0,193,0,149,0
 chicago,Belmont Cragin,abandoned-vehicle,2476,0,10.8,9.8,11.7,37.1,,0,0,,2379,0,0,2379,0,97,0
-chicago,Belmont Cragin,traffic-signal,210,92,0.2,0.1,0.3,11.9,,0,0,,205,0,1,204,0,5,0
+chicago,Belmont Cragin,traffic-signal,210,92,0.2,0.1,0.3,11.9,,0,0,,204,0,1,203,0,6,0
 chicago,Belmont Cragin,damaged-sign,395,156,180.8,157.1,216.0,,,0,0,,201,0,1,200,0,194,0
 chicago,Belmont Cragin,sidewalk,230,28,224.3,211.0,235.1,,,0,0,,73,0,0,73,0,157,0
 chicago,Belmont Cragin,tree-maintenance,351,33,,,,,,0,0,,53,0,5,48,0,298,0
-chicago,Belmont Cragin,fallen-tree,1060,35,4.2,3.7,4.9,28.1,,0,0,,1046,0,50,996,0,14,0
+chicago,Belmont Cragin,fallen-tree,1060,35,4.2,3.7,4.9,28.1,,0,0,,1045,0,50,995,0,15,0
 chicago,Belmont Cragin,graffiti,721,31,0.9,0.9,0.9,2.4,,0,0,,718,0,0,718,0,3,0
 chicago,Belmont Cragin,dead-animal,278,37,2.8,2.4,3.0,7.8,,0,0,,278,0,2,276,0,0,0
 chicago,Beverly,pothole,231,81,11.2,9.0,13.6,57.8,,0,0,,213,0,0,213,0,18,0
@@ -229,7 +229,7 @@ chicago,Beverly,rats,173,13,4.7,3.1,5.5,13.3,,0,0,,172,0,1,171,0,1,0
 chicago,Beverly,water-leak,297,59,1.1,0.9,1.5,28.3,,0,0,,280,0,11,269,0,17,0
 chicago,Beverly,no-water,44,2,0.2,0.0,0.4,2.5,,0,0,,44,0,5,39,0,0,0
 chicago,Beverly,sewer-in-basement,104,4,0.6,0.4,0.8,2.4,,0,0,,104,0,4,100,0,0,0
-chicago,Beverly,storm-drain,190,16,4.1,2.8,6.8,215.6,,0,0,,165,0,8,157,0,25,0
+chicago,Beverly,storm-drain,190,16,4.2,2.8,6.8,215.6,,0,0,,164,0,8,156,0,26,0
 chicago,Beverly,property-condition,94,13,18.0,14.1,24.9,49.4,,0,0,,85,0,0,85,0,9,0
 chicago,Beverly,abandoned-vehicle,199,0,15.0,12.9,18.8,48.8,,0,0,,183,0,0,183,0,16,0
 chicago,Beverly,traffic-signal,166,39,0.0,0.0,0.0,0.7,,0,0,,164,0,0,164,0,2,0
@@ -237,16 +237,16 @@ chicago,Beverly,damaged-sign,77,6,90.5,18.1,186.7,275.5,,0,0,,62,0,0,62,0,15,0
 chicago,Beverly,sidewalk,105,19,273.8,266.1,294.0,296.0,,0,0,,13,0,0,13,0,92,0
 chicago,Beverly,tree-maintenance,417,43,,,,,,0,0,,74,0,71,3,0,343,0
 chicago,Beverly,fallen-tree,1923,90,4.1,3.9,4.5,31.8,,0,0,,1904,0,172,1732,0,19,0
-chicago,Beverly,graffiti,37,0,1.0,0.8,1.8,3.6,,0,0,,35,0,0,35,0,2,0
-chicago,Beverly,dead-animal,188,35,1.7,1.6,1.9,4.0,,0,0,,188,0,1,187,0,0,0
+chicago,Beverly,graffiti,37,0,1.0,0.8,1.8,3.6,,0,0,,34,0,0,34,0,3,0
+chicago,Beverly,dead-animal,188,35,1.7,1.6,1.9,4.0,,0,0,,187,0,1,186,0,1,0
 chicago,Bridgeport,pothole,377,222,7.1,6.1,8.7,57.4,,0,0,,363,0,0,363,0,14,0
 chicago,Bridgeport,street-light,343,59,2.2,1.7,2.7,20.1,,0,0,,327,0,0,327,0,16,0
 chicago,Bridgeport,missed-trash,96,3,1.6,0.9,1.9,4.7,,0,0,,96,0,0,96,0,0,0
-chicago,Bridgeport,yard-waste,181,3,0.8,0.8,0.9,2.6,,0,0,,180,0,0,180,0,1,0
+chicago,Bridgeport,yard-waste,181,3,0.8,0.8,0.9,2.6,,0,0,,179,0,0,179,0,2,0
 chicago,Bridgeport,trash-cart,1046,57,43.7,41.5,46.6,67.7,,0,0,,868,0,8,860,0,178,0
 chicago,Bridgeport,dirty-alley,64,37,52.6,24.9,95.7,191.1,,0,0,,43,0,0,43,0,21,0
 chicago,Bridgeport,dirty-street,38,0,0.7,0.7,1.0,2.8,,0,0,,38,0,0,38,0,0,0
-chicago,Bridgeport,illegal-dumping,155,4,0.8,0.8,1.0,2.9,,0,0,,155,0,0,155,0,0,0
+chicago,Bridgeport,illegal-dumping,155,4,0.8,0.8,1.0,2.9,,0,0,,154,0,0,154,0,1,0
 chicago,Bridgeport,high-grass,82,2,0.6,0.6,0.7,3.3,,0,0,,82,0,0,82,0,0,0
 chicago,Bridgeport,rats,857,8,3.8,3.2,4.5,12.9,,0,0,,852,0,0,852,0,5,0
 chicago,Bridgeport,water-leak,183,40,0.6,0.5,0.9,35.1,,0,0,,180,0,17,163,0,3,0
@@ -260,18 +260,18 @@ chicago,Bridgeport,damaged-sign,167,30,45.1,22.0,73.8,222.8,,0,0,,129,0,0,129,0,
 chicago,Bridgeport,sidewalk,95,32,249.9,224.8,277.0,,,0,0,,22,0,0,22,0,73,0
 chicago,Bridgeport,tree-maintenance,206,32,,,,,,0,0,,8,0,2,6,0,198,0
 chicago,Bridgeport,fallen-tree,824,26,2.8,2.1,3.2,18.1,,0,0,,804,0,29,775,0,20,0
-chicago,Bridgeport,graffiti,703,31,0.9,0.9,0.9,2.8,,0,0,,685,0,0,685,0,18,0
+chicago,Bridgeport,graffiti,703,31,0.9,0.9,1.0,2.9,,0,0,,681,0,0,681,0,22,0
 chicago,Bridgeport,dead-animal,155,29,1.8,1.6,2.5,5.3,,0,0,,154,0,0,154,0,1,0
 chicago,Brighton Park,pothole,392,230,11.9,9.2,14.0,92.7,,0,0,,362,0,1,361,0,30,0
-chicago,Brighton Park,street-light,485,111,2.6,2.1,2.7,13.5,,0,0,,475,0,0,475,0,10,0
+chicago,Brighton Park,street-light,485,111,2.6,2.2,2.7,13.5,,0,0,,474,0,0,474,0,11,0
 chicago,Brighton Park,missed-trash,114,4,3.8,3.0,5.0,7.1,,0,0,,114,0,0,114,0,0,0
 chicago,Brighton Park,yard-waste,58,1,0.9,0.8,1.5,3.8,,0,0,,58,0,0,58,0,0,0
 chicago,Brighton Park,trash-cart,1155,42,36.7,34.9,38.8,64.0,,0,0,,979,0,13,966,0,176,0
 chicago,Brighton Park,dirty-alley,106,67,44.4,24.1,63.0,,,0,0,,79,0,0,79,0,27,0
 chicago,Brighton Park,illegal-dumping,154,6,2.7,1.8,3.1,7.9,,0,0,,154,0,0,154,0,0,0
 chicago,Brighton Park,high-grass,31,2,5.8,3.9,7.7,20.4,,0,0,,31,0,0,31,0,0,0
-chicago,Brighton Park,rats,370,7,5.0,3.9,6.6,14.8,,0,0,,368,0,0,368,0,2,0
-chicago,Brighton Park,water-leak,189,61,0.9,0.5,1.1,75.0,,0,0,,181,0,17,164,0,8,0
+chicago,Brighton Park,rats,370,7,5.0,4.0,6.7,14.8,,0,0,,367,0,0,367,0,3,0
+chicago,Brighton Park,water-leak,189,61,0.9,0.5,1.1,75.0,,0,0,,180,0,17,163,0,9,0
 chicago,Brighton Park,no-water,34,4,0.0,0.0,0.2,0.9,,0,0,,34,0,6,28,0,0,0
 chicago,Brighton Park,sewer-in-basement,51,8,0.7,0.2,0.9,2.9,,0,0,,51,0,4,47,0,0,0
 chicago,Brighton Park,storm-drain,103,17,76.9,44.9,118.1,222.8,,0,0,,78,0,4,74,0,25,0
@@ -283,21 +283,21 @@ chicago,Brighton Park,damaged-sign,217,26,68.0,15.9,110.8,260.7,,0,0,,139,0,0,13
 chicago,Brighton Park,sidewalk,56,7,218.8,208.8,252.9,295.5,,0,0,,21,0,0,21,0,35,0
 chicago,Brighton Park,tree-maintenance,215,33,,,,,,0,0,,23,0,18,5,0,192,0
 chicago,Brighton Park,fallen-tree,1145,77,5.9,5.1,6.5,37.4,,0,0,,1091,0,114,977,0,54,0
-chicago,Brighton Park,graffiti,2334,124,0.8,0.8,0.9,2.7,,0,0,,2325,0,24,2301,0,9,0
+chicago,Brighton Park,graffiti,2334,124,0.8,0.8,0.9,2.7,,0,0,,2321,0,24,2297,0,13,0
 chicago,Brighton Park,dead-animal,139,25,1.9,1.6,2.1,5.1,,0,0,,139,0,0,139,0,0,0
 chicago,Burnside,street-light,45,14,2.6,1.8,3.4,30.7,,0,0,,45,0,0,45,0,0,0
 chicago,Burnside,trash-cart,142,4,25.0,21.9,29.9,51.2,,0,0,,125,0,3,122,0,17,0
 chicago,Burnside,illegal-dumping,32,3,10.9,2.2,25.5,55.3,,0,0,,30,0,0,30,0,2,0
 chicago,Burnside,abandoned-vehicle,81,0,6.1,1.7,9.9,34.8,,0,0,,78,0,0,78,0,3,0
 chicago,Burnside,tree-maintenance,41,3,,,,,,0,0,,7,0,6,1,0,34,0
-chicago,Burnside,fallen-tree,225,10,6.7,3.7,9.3,40.1,,0,0,,215,0,8,207,0,10,0
+chicago,Burnside,fallen-tree,225,10,6.8,3.7,9.8,40.1,,0,0,,214,0,7,207,0,11,0
 chicago,Burnside,dead-animal,32,5,2.0,1.1,3.1,5.7,,0,0,,32,0,0,32,0,0,0
 chicago,Calumet Heights,pothole,138,63,6.9,5.1,8.1,64.4,,0,0,,130,0,0,130,0,8,0
-chicago,Calumet Heights,street-light,265,60,2.6,1.8,2.9,9.0,,0,0,,259,0,0,259,0,6,0
+chicago,Calumet Heights,street-light,265,60,2.6,1.9,2.9,9.0,,0,0,,258,0,0,258,0,7,0
 chicago,Calumet Heights,missed-trash,74,0,1.0,0.7,2.1,8.9,,0,0,,74,0,0,74,0,0,0
 chicago,Calumet Heights,yard-waste,60,1,12.7,8.8,23.7,65.0,,0,0,,54,0,0,54,0,6,0
 chicago,Calumet Heights,trash-cart,673,13,33.0,29.9,35.9,62.9,,0,0,,581,0,6,575,0,92,0
-chicago,Calumet Heights,dirty-street,31,3,4.9,1.0,18.0,30.0,,0,0,,26,0,0,26,0,5,0
+chicago,Calumet Heights,dirty-street,31,3,5.0,1.4,18.0,40.8,,0,0,,25,0,0,25,0,6,0
 chicago,Calumet Heights,illegal-dumping,128,3,9.1,5.6,13.5,58.1,,0,0,,116,0,0,116,0,12,0
 chicago,Calumet Heights,high-grass,70,6,7.1,4.1,13.8,39.1,,0,0,,70,0,0,70,0,0,0
 chicago,Calumet Heights,rats,108,2,3.7,2.8,4.9,14.5,,0,0,,108,0,0,108,0,0,0
@@ -311,11 +311,11 @@ chicago,Calumet Heights,traffic-signal,145,87,0.0,0.0,0.1,16.6,,0,0,,140,0,0,140
 chicago,Calumet Heights,damaged-sign,78,8,148.6,56.0,170.8,335.9,,0,0,,54,0,1,53,0,24,0
 chicago,Calumet Heights,sidewalk,77,9,246.6,215.9,252.9,,,0,0,,17,0,0,17,0,60,0
 chicago,Calumet Heights,tree-maintenance,279,19,,,,,,0,0,,73,0,68,5,0,206,0
-chicago,Calumet Heights,fallen-tree,1231,42,2.8,2.2,3.0,26.1,,0,0,,1209,0,119,1090,0,22,0
+chicago,Calumet Heights,fallen-tree,1231,42,2.9,2.3,3.0,26.1,,0,0,,1208,0,118,1090,0,23,0
 chicago,Calumet Heights,graffiti,38,2,0.9,0.7,1.0,2.9,,0,0,,38,0,0,38,0,0,0
 chicago,Calumet Heights,dead-animal,151,29,1.8,1.6,2.0,4.1,,0,0,,150,0,0,150,0,1,0
 chicago,Chatham,pothole,248,58,7.8,6.3,10.1,55.1,,0,0,,216,0,0,216,0,32,0
-chicago,Chatham,street-light,412,119,2.7,2.3,3.0,24.4,,0,0,,403,0,0,403,0,9,0
+chicago,Chatham,street-light,412,119,2.7,2.3,3.1,24.4,,0,0,,401,0,0,401,0,11,0
 chicago,Chatham,missed-trash,136,1,1.0,0.8,1.1,3.3,,0,0,,136,0,0,136,0,0,0
 chicago,Chatham,yard-waste,90,1,2.9,1.8,4.0,54.2,,0,0,,86,0,0,86,0,4,0
 chicago,Chatham,trash-cart,956,38,32.9,30.7,34.8,58.9,,0,0,,861,0,19,842,0,95,0
@@ -326,7 +326,7 @@ chicago,Chatham,high-grass,134,7,0.9,0.9,1.5,6.9,,0,0,,134,0,0,134,0,0,0
 chicago,Chatham,rats,270,4,4.7,3.7,5.6,12.8,,0,0,,268,0,0,268,0,2,0
 chicago,Chatham,water-leak,369,128,1.3,1.0,1.8,118.9,,0,0,,342,0,23,319,0,27,0
 chicago,Chatham,no-water,89,3,0.0,0.0,0.1,0.6,,0,0,,89,0,8,81,0,0,0
-chicago,Chatham,sewer-in-basement,180,7,0.4,0.2,0.6,2.6,,0,0,,178,0,8,170,0,2,0
+chicago,Chatham,sewer-in-basement,180,7,0.4,0.2,0.6,2.6,,0,0,,177,0,8,169,0,3,0
 chicago,Chatham,storm-drain,130,22,19.0,10.5,30.9,272.9,,0,0,,98,0,4,94,0,32,0
 chicago,Chatham,vacant-building,196,27,27.7,24.6,33.7,64.0,,0,0,,186,0,0,186,0,10,0
 chicago,Chatham,property-condition,571,20,19.1,17.8,20.6,58.7,,0,0,,493,0,0,493,0,78,0
@@ -350,18 +350,18 @@ chicago,Chicago Lawn,high-grass,142,10,1.2,1.0,1.6,4.9,,0,0,,142,0,0,142,0,0,0
 chicago,Chicago Lawn,rats,598,10,4.9,3.9,5.8,13.5,,0,0,,591,0,0,591,0,7,0
 chicago,Chicago Lawn,water-leak,455,155,1.2,1.0,1.6,102.4,,0,0,,417,0,31,386,0,38,0
 chicago,Chicago Lawn,no-water,66,4,0.1,0.0,0.2,1.0,,0,0,,66,0,7,59,0,0,0
-chicago,Chicago Lawn,sewer-in-basement,209,21,0.5,0.4,0.6,2.1,,0,0,,206,0,18,188,0,3,0
+chicago,Chicago Lawn,sewer-in-basement,209,21,0.5,0.4,0.6,2.2,,0,0,,204,0,18,186,0,5,0
 chicago,Chicago Lawn,storm-drain,203,52,62.7,17.5,106.7,,,0,0,,142,0,10,132,0,61,0
 chicago,Chicago Lawn,vacant-building,111,11,22.9,19.1,27.8,48.1,,0,0,,107,0,0,107,0,4,0
-chicago,Chicago Lawn,property-condition,506,36,41.0,27.1,51.2,143.3,,0,0,,435,0,0,435,0,71,0
+chicago,Chicago Lawn,property-condition,506,36,41.0,28.7,51.2,143.3,,0,0,,434,0,0,434,0,72,0
 chicago,Chicago Lawn,abandoned-vehicle,1646,0,8.7,7.7,9.9,43.5,,0,0,,1594,0,0,1594,0,52,0
 chicago,Chicago Lawn,traffic-signal,149,74,0.0,0.0,0.1,7.6,,0,0,,146,0,0,146,0,3,0
-chicago,Chicago Lawn,damaged-sign,197,15,87.0,63.3,168.6,308.1,,0,0,,121,0,0,121,0,76,0
+chicago,Chicago Lawn,damaged-sign,197,15,89.1,65.0,168.6,308.1,,0,0,,120,0,0,120,0,77,0
 chicago,Chicago Lawn,sidewalk,107,28,,276.7,,,,0,0,,15,0,0,15,0,92,0
 chicago,Chicago Lawn,tree-maintenance,330,31,,,,,,0,0,,47,0,42,5,0,283,0
 chicago,Chicago Lawn,fallen-tree,1455,55,5.0,4.3,6.0,45.0,,0,0,,1353,0,106,1247,0,102,0
-chicago,Chicago Lawn,graffiti,1033,58,0.9,0.9,0.9,2.7,,0,0,,1027,0,14,1013,0,6,0
-chicago,Chicago Lawn,dead-animal,296,51,1.8,1.6,1.9,4.6,,0,0,,296,0,1,295,0,0,0
+chicago,Chicago Lawn,graffiti,1033,58,0.9,0.9,0.9,2.7,,0,0,,1022,0,14,1008,0,11,0
+chicago,Chicago Lawn,dead-animal,296,51,1.8,1.6,1.9,4.6,,0,0,,295,0,1,294,0,1,0
 chicago,Clearing,pothole,383,271,11.1,9.8,12.7,99.1,,0,0,,361,0,0,361,0,22,0
 chicago,Clearing,street-light,196,37,3.5,2.8,4.9,67.5,,0,0,,187,0,1,186,0,9,0
 chicago,Clearing,missed-trash,48,1,2.2,1.1,3.6,7.2,,0,0,,48,0,0,48,0,0,0
@@ -376,11 +376,11 @@ chicago,Clearing,sewer-in-basement,56,1,0.5,0.4,0.8,2.8,,0,0,,56,0,2,54,0,0,0
 chicago,Clearing,storm-drain,113,38,100.0,57.4,134.7,,,0,0,,70,0,7,63,0,43,0
 chicago,Clearing,property-condition,140,16,35.6,18.7,46.9,110.0,,0,0,,121,0,0,121,0,19,0
 chicago,Clearing,abandoned-vehicle,611,0,6.2,5.0,7.4,38.1,,0,0,,597,0,0,597,0,14,0
-chicago,Clearing,traffic-signal,143,51,0.0,0.0,0.1,1.1,,0,0,,143,0,0,143,0,0,0
+chicago,Clearing,traffic-signal,143,51,0.0,0.0,0.1,2.0,,0,0,,141,0,0,141,0,2,0
 chicago,Clearing,damaged-sign,160,11,78.2,1.6,155.9,214.6,,0,0,,112,0,0,112,0,48,0
 chicago,Clearing,sidewalk,40,11,285.8,197.8,,,,0,0,,11,0,0,11,0,29,0
 chicago,Clearing,tree-maintenance,213,27,,,,,,0,0,,37,0,36,1,0,176,0
-chicago,Clearing,fallen-tree,1033,69,4.2,3.9,4.7,17.9,,0,0,,1015,0,73,942,0,18,0
+chicago,Clearing,fallen-tree,1033,69,4.2,3.9,4.8,17.9,,0,0,,1014,0,73,941,0,19,0
 chicago,Clearing,graffiti,167,22,1.0,1.0,1.1,2.6,,0,0,,164,0,0,164,0,3,0
 chicago,Clearing,dead-animal,71,19,2.1,1.8,2.8,5.8,,0,0,,71,0,1,70,0,0,0
 chicago,Douglas,pothole,81,11,7.6,5.0,9.7,74.8,,0,0,,76,0,0,76,0,5,0
@@ -391,11 +391,11 @@ chicago,Douglas,water-leak,66,24,1.5,0.8,2.4,164.8,,0,0,,60,0,4,56,0,6,0
 chicago,Douglas,storm-drain,30,4,31.1,9.4,46.1,156.3,,0,0,,28,0,1,27,0,2,0
 chicago,Douglas,property-condition,161,28,35.9,20.0,55.6,189.5,,0,0,,121,0,0,121,0,40,0
 chicago,Douglas,abandoned-vehicle,166,0,8.9,7.0,11.0,41.2,,0,0,,160,0,0,160,0,6,0
-chicago,Douglas,traffic-signal,101,27,0.3,0.2,0.4,18.7,,0,0,,99,0,0,99,0,2,0
+chicago,Douglas,traffic-signal,101,27,0.3,0.2,0.4,22.2,,0,0,,98,0,0,98,0,3,0
 chicago,Douglas,damaged-sign,64,1,171.9,14.2,216.9,,,0,0,,34,0,0,34,0,30,0
 chicago,Douglas,fallen-tree,221,5,2.4,2.0,3.3,18.3,,0,0,,216,0,5,211,0,5,0
 chicago,Douglas,graffiti,56,0,1.0,0.8,1.1,,,0,0,,48,0,0,48,0,8,0
-chicago,Douglas,dead-animal,56,6,1.6,0.9,1.9,5.0,,0,0,,56,0,0,56,0,0,0
+chicago,Douglas,dead-animal,56,6,1.6,0.9,2.0,5.0,,0,0,,55,0,0,55,0,1,0
 chicago,Dunning,pothole,437,502,38.0,27.5,43.7,156.0,,0,0,,378,0,0,378,0,59,0
 chicago,Dunning,street-light,512,89,1.7,1.6,1.9,8.7,,0,0,,501,0,0,501,0,11,0
 chicago,Dunning,missed-trash,287,7,0.7,0.7,0.7,2.0,,0,0,,283,0,0,283,0,4,0
@@ -407,7 +407,7 @@ chicago,Dunning,illegal-dumping,107,1,0.9,0.8,1.1,3.9,,0,0,,106,0,0,106,0,1,0
 chicago,Dunning,rats,1108,26,5.9,5.1,6.9,14.3,,0,0,,1105,0,0,1105,0,3,0
 chicago,Dunning,water-leak,289,69,0.9,0.7,1.3,43.0,,0,0,,272,0,42,230,0,17,0
 chicago,Dunning,no-water,58,4,0.1,0.0,0.4,1.4,,0,0,,58,0,13,45,0,0,0
-chicago,Dunning,sewer-in-basement,92,11,0.3,0.2,0.4,1.6,,0,0,,91,0,9,82,0,1,0
+chicago,Dunning,sewer-in-basement,92,11,0.3,0.2,0.5,1.9,,0,0,,89,0,9,80,0,3,0
 chicago,Dunning,storm-drain,122,7,3.1,2.0,6.1,34.9,,0,0,,119,0,11,108,0,3,0
 chicago,Dunning,vacant-building,75,6,38.9,33.0,46.7,77.0,,0,0,,65,0,0,65,0,10,0
 chicago,Dunning,property-condition,205,9,92.4,33.9,169.0,285.8,,0,0,,132,0,0,132,0,73,0
@@ -416,11 +416,11 @@ chicago,Dunning,traffic-signal,97,31,0.1,0.0,0.2,2.9,,0,0,,94,0,0,94,0,3,0
 chicago,Dunning,damaged-sign,138,25,232.7,217.0,,,,0,0,,58,0,0,58,0,80,0
 chicago,Dunning,sidewalk,172,19,246.0,227.3,294.2,,,0,0,,40,0,0,40,0,132,0
 chicago,Dunning,tree-maintenance,420,55,,,,,,0,0,,34,0,11,23,0,386,0
-chicago,Dunning,fallen-tree,910,38,2.7,2.1,3.1,22.0,,0,0,,897,0,41,856,0,13,0
-chicago,Dunning,graffiti,262,8,1.0,0.9,1.0,2.8,,0,0,,248,0,0,248,0,14,0
+chicago,Dunning,fallen-tree,910,38,2.7,2.1,3.1,22.0,,0,0,,896,0,41,855,0,14,0
+chicago,Dunning,graffiti,262,8,1.0,0.9,1.0,2.9,,0,0,,244,0,0,244,0,18,0
 chicago,Dunning,dead-animal,261,42,3.0,2.7,3.9,7.9,,0,0,,261,0,2,259,0,0,0
 chicago,East Garfield Park,pothole,226,79,33.9,28.9,46.5,143.1,,0,0,,213,0,0,213,0,13,0
-chicago,East Garfield Park,street-light,272,36,2.5,1.7,3.3,26.6,,0,0,,253,0,0,253,0,19,0
+chicago,East Garfield Park,street-light,272,36,2.6,1.7,3.3,26.6,,0,0,,251,0,0,251,0,21,0
 chicago,East Garfield Park,missed-trash,148,10,8.7,7.2,11.0,27.9,,0,0,,144,0,0,144,0,4,0
 chicago,East Garfield Park,yard-waste,64,0,26.9,18.1,35.0,94.0,,0,0,,54,0,0,54,0,10,0
 chicago,East Garfield Park,trash-cart,837,42,40.8,38.0,43.0,68.0,,0,0,,718,0,20,698,0,119,0
@@ -462,7 +462,7 @@ chicago,East Side,damaged-sign,111,13,28.2,14.1,47.2,175.6,,0,0,,105,0,0,105,0,6
 chicago,East Side,sidewalk,137,20,186.0,178.1,198.7,,,0,0,,57,0,0,57,0,80,0
 chicago,East Side,tree-maintenance,206,26,,,,,,0,0,,32,0,31,1,0,174,0
 chicago,East Side,fallen-tree,518,7,2.9,2.2,3.9,22.0,,0,0,,516,0,22,494,0,2,0
-chicago,East Side,graffiti,235,10,1.0,0.9,1.0,2.9,,0,0,,229,0,0,229,0,6,0
+chicago,East Side,graffiti,235,10,1.0,0.9,1.0,2.9,,0,0,,227,0,0,227,0,8,0
 chicago,East Side,dead-animal,105,12,1.9,1.7,2.2,5.6,,0,0,,103,0,0,103,0,2,0
 chicago,Edgewater,pothole,592,282,9.9,8.0,11.8,94.6,,0,0,,522,0,0,522,0,70,0
 chicago,Edgewater,street-light,324,49,2.3,1.7,2.7,27.8,,0,0,,314,0,0,314,0,10,0
@@ -471,25 +471,25 @@ chicago,Edgewater,yard-waste,785,20,2.5,2.1,2.7,6.7,,0,0,,774,0,0,774,0,11,0
 chicago,Edgewater,trash-cart,357,21,44.7,38.6,49.9,83.9,,0,0,,291,0,4,287,0,66,0
 chicago,Edgewater,dirty-alley,179,85,13.1,11.0,17.2,,,0,0,,147,0,0,147,0,32,0
 chicago,Edgewater,dirty-street,56,1,1.8,0.8,3.0,5.9,,0,0,,54,0,0,54,0,2,0
-chicago,Edgewater,illegal-dumping,392,41,1.9,1.7,2.4,7.0,,0,0,,391,0,0,391,0,1,0
+chicago,Edgewater,illegal-dumping,392,41,2.0,1.7,2.4,7.0,,0,0,,390,0,0,390,0,2,0
 chicago,Edgewater,high-grass,43,0,1.0,0.9,1.8,5.8,,0,0,,43,0,0,43,0,0,0
 chicago,Edgewater,rats,532,18,5.0,4.1,5.6,13.7,,0,0,,525,0,0,525,0,7,0
 chicago,Edgewater,water-leak,358,193,1.0,0.9,1.1,21.0,,0,0,,335,0,48,287,0,23,0
 chicago,Edgewater,no-water,67,13,0.0,0.0,0.0,0.8,,0,0,,67,0,36,31,0,0,0
 chicago,Edgewater,sewer-in-basement,118,18,0.2,0.1,0.4,2.0,,0,0,,117,0,20,97,0,1,0
 chicago,Edgewater,storm-drain,114,35,54.7,32.8,115.0,,,0,0,,78,0,6,72,0,36,0
-chicago,Edgewater,property-condition,431,65,61.0,42.0,87.5,231.5,,0,0,,301,0,0,301,0,130,0
+chicago,Edgewater,property-condition,431,65,62.3,42.5,89.5,231.5,,0,0,,299,0,0,299,0,132,0
 chicago,Edgewater,abandoned-vehicle,651,0,15.9,14.7,17.3,54.3,,0,0,,621,0,0,621,0,30,0
-chicago,Edgewater,traffic-signal,229,116,0.1,0.0,0.1,4.1,,0,0,,221,0,1,220,0,8,0
+chicago,Edgewater,traffic-signal,229,116,0.1,0.0,0.1,4.1,,0,0,,220,0,1,219,0,9,0
 chicago,Edgewater,damaged-sign,230,79,163.1,124.1,193.7,,,0,0,,126,0,2,124,0,104,0
-chicago,Edgewater,sidewalk,118,39,255.2,232.2,,,,0,0,,22,0,0,22,0,96,0
+chicago,Edgewater,sidewalk,119,38,255.2,232.2,,,,0,0,,22,0,0,22,0,97,0
 chicago,Edgewater,tree-maintenance,223,30,,,,,,0,0,,32,0,20,12,0,191,0
 chicago,Edgewater,fallen-tree,1011,59,2.0,1.8,2.4,24.3,,0,0,,1006,0,43,963,0,5,0
-chicago,Edgewater,graffiti,700,34,1.1,1.1,1.2,4.9,,0,0,,644,0,0,644,0,56,0
+chicago,Edgewater,graffiti,700,34,1.2,1.1,1.2,5.0,,0,0,,639,0,0,639,0,61,0
 chicago,Edgewater,dead-animal,183,20,2.7,2.0,3.1,7.8,,0,0,,182,0,3,179,0,1,0
 chicago,Edison Park,pothole,224,231,35.8,20.1,52.8,158.9,,0,0,,205,0,0,205,0,19,0
-chicago,Edison Park,street-light,110,19,1.5,1.2,2.0,7.5,,0,0,,107,0,0,107,0,3,0
-chicago,Edison Park,yard-waste,62,3,1.4,0.8,1.9,4.6,,0,0,,62,0,0,62,0,0,0
+chicago,Edison Park,street-light,110,19,1.5,1.2,2.1,7.5,,0,0,,106,0,0,106,0,4,0
+chicago,Edison Park,yard-waste,62,3,1.4,0.8,2.0,4.7,,0,0,,61,0,0,61,0,1,0
 chicago,Edison Park,trash-cart,533,22,29.0,27.8,32.9,53.0,,0,0,,501,0,5,496,0,32,0
 chicago,Edison Park,dirty-alley,66,45,62.9,24.7,121.1,186.9,,0,0,,48,0,0,48,0,18,0
 chicago,Edison Park,rats,65,1,5.7,3.6,7.4,13.7,,0,0,,65,0,0,65,0,0,0
@@ -520,19 +520,19 @@ chicago,Englewood,no-water,69,6,0.1,0.1,0.2,4.0,,0,0,,69,0,13,56,0,0,0
 chicago,Englewood,sewer-in-basement,92,7,0.7,0.5,0.8,4.1,,0,0,,92,0,9,83,0,0,0
 chicago,Englewood,storm-drain,89,17,74.9,33.9,128.8,255.2,,0,0,,66,0,6,60,0,23,0
 chicago,Englewood,vacant-building,222,15,25.4,21.1,27.6,54.8,,0,0,,199,0,0,199,0,23,0
-chicago,Englewood,property-condition,540,40,38.6,27.0,49.7,125.6,,0,0,,441,0,0,441,0,99,0
-chicago,Englewood,abandoned-vehicle,468,0,8.4,6.9,9.9,37.2,,0,0,,451,0,0,451,0,17,0
+chicago,Englewood,property-condition,540,40,38.6,27.0,49.7,125.6,,0,0,,440,0,0,440,0,100,0
+chicago,Englewood,abandoned-vehicle,468,0,8.4,6.9,9.9,37.2,,0,0,,450,0,0,450,0,18,0
 chicago,Englewood,traffic-signal,171,25,0.2,0.1,0.2,9.8,,0,0,,169,0,0,169,0,2,0
 chicago,Englewood,damaged-sign,100,6,260.9,185.2,338.8,338.8,,0,0,,42,0,0,42,0,58,0
 chicago,Englewood,sidewalk,31,7,260.8,230.0,,,,0,0,,5,0,0,5,0,26,0
 chicago,Englewood,tree-maintenance,206,13,,,,,,0,0,,25,0,22,3,0,181,0
 chicago,Englewood,fallen-tree,934,45,4.4,3.9,5.9,,,0,0,,801,0,59,742,0,133,0
 chicago,Englewood,graffiti,176,3,0.9,0.9,1.0,2.9,,0,0,,176,0,0,176,0,0,0
-chicago,Englewood,dead-animal,226,33,1.8,1.7,2.1,4.7,,0,0,,226,0,1,225,0,0,0
+chicago,Englewood,dead-animal,226,33,1.8,1.7,2.2,4.7,,0,0,,225,0,1,224,0,1,0
 chicago,Forest Glen,pothole,422,614,37.6,26.0,43.2,174.8,,0,0,,346,0,0,346,0,76,0
 chicago,Forest Glen,street-light,274,22,1.9,1.6,2.3,10.4,,0,0,,270,0,0,270,0,4,0
 chicago,Forest Glen,missed-trash,56,0,0.8,0.7,1.0,3.9,,0,0,,56,0,0,56,0,0,0
-chicago,Forest Glen,yard-waste,834,14,1.0,1.0,1.1,3.7,,0,0,,830,0,0,830,0,4,0
+chicago,Forest Glen,yard-waste,834,14,1.0,1.0,1.1,3.8,,0,0,,826,0,0,826,0,8,0
 chicago,Forest Glen,trash-cart,910,27,35.9,34.0,38.0,57.0,,0,0,,836,0,5,831,0,74,0
 chicago,Forest Glen,dirty-alley,77,48,67.8,54.0,76.4,154.9,,0,0,,64,0,0,64,0,13,0
 chicago,Forest Glen,dirty-street,73,16,0.9,0.7,1.0,2.9,,0,0,,72,0,0,72,0,1,0
@@ -541,7 +541,7 @@ chicago,Forest Glen,rats,335,8,6.6,5.0,7.7,13.9,,0,0,,331,0,0,331,0,4,0
 chicago,Forest Glen,water-leak,212,55,0.8,0.6,0.9,21.3,,0,0,,207,0,33,174,0,5,0
 chicago,Forest Glen,no-water,33,2,0.0,0.0,0.0,0.2,,0,0,,33,0,15,18,0,0,0
 chicago,Forest Glen,sewer-in-basement,78,4,0.1,0.0,0.2,0.9,,0,0,,78,0,5,73,0,0,0
-chicago,Forest Glen,storm-drain,111,14,9.1,6.2,14.0,70.9,,0,0,,108,0,15,93,0,3,0
+chicago,Forest Glen,storm-drain,111,14,10.1,6.7,14.0,70.9,,0,0,,107,0,15,92,0,4,0
 chicago,Forest Glen,property-condition,54,3,16.3,2.7,221.1,221.1,,0,0,,32,0,0,32,0,22,0
 chicago,Forest Glen,abandoned-vehicle,303,0,15.8,14.6,17.8,37.6,,0,0,,288,0,0,288,0,15,0
 chicago,Forest Glen,traffic-signal,118,41,0.1,0.0,0.2,1.5,,0,0,,118,0,0,118,0,0,0
@@ -556,7 +556,7 @@ chicago,Fuller Park,street-light,46,7,4.1,1.8,6.6,38.0,,0,0,,41,0,0,41,0,5,0
 chicago,Fuller Park,trash-cart,133,6,42.9,33.8,51.7,71.5,,0,0,,120,0,2,118,0,13,0
 chicago,Fuller Park,high-grass,44,10,20.7,11.9,31.8,53.4,,0,0,,44,0,0,44,0,0,0
 chicago,Fuller Park,rats,75,0,2.9,2.0,3.6,12.2,,0,0,,73,0,0,73,0,2,0
-chicago,Fuller Park,water-leak,46,24,1.2,0.4,4.3,178.8,,0,0,,42,0,5,37,0,4,0
+chicago,Fuller Park,water-leak,46,24,1.4,0.4,18.7,178.8,,0,0,,40,0,5,35,0,6,0
 chicago,Fuller Park,property-condition,40,2,24.2,7.9,89.9,127.4,,0,0,,31,0,0,31,0,9,0
 chicago,Fuller Park,abandoned-vehicle,86,0,8.2,5.4,8.6,49.1,,0,0,,82,0,0,82,0,4,0
 chicago,Fuller Park,traffic-signal,78,12,0.0,0.0,0.1,15.2,,0,0,,74,0,0,74,0,4,0
@@ -567,16 +567,16 @@ chicago,Fuller Park,graffiti,78,4,0.9,0.8,1.0,2.7,,0,0,,78,0,0,78,0,0,0
 chicago,Gage Park,pothole,401,380,12.9,11.9,17.0,83.8,,0,0,,369,0,0,369,0,32,0
 chicago,Gage Park,street-light,278,74,3.3,2.6,4.1,29.4,,0,0,,269,0,0,269,0,9,0
 chicago,Gage Park,missed-trash,104,3,3.9,2.7,5.1,7.3,,0,0,,101,0,0,101,0,3,0
-chicago,Gage Park,yard-waste,33,0,2.8,1.3,5.0,24.2,,0,0,,33,0,0,33,0,0,0
+chicago,Gage Park,yard-waste,33,0,3.9,1.3,5.7,24.2,,0,0,,32,0,0,32,0,1,0
 chicago,Gage Park,trash-cart,1014,35,41.8,39.7,43.8,65.8,,0,0,,884,0,8,876,0,130,0
 chicago,Gage Park,dirty-alley,140,122,42.0,26.9,70.0,181.6,,0,0,,99,0,0,99,0,41,0
 chicago,Gage Park,dirty-street,48,0,2.2,1.3,3.1,5.9,,0,0,,48,0,0,48,0,0,0
 chicago,Gage Park,illegal-dumping,117,4,3.3,2.7,3.9,8.1,,0,0,,116,0,0,116,0,1,0
 chicago,Gage Park,high-grass,38,1,3.8,2.1,5.0,9.0,,0,0,,38,0,0,38,0,0,0
-chicago,Gage Park,rats,401,6,4.8,4.7,5.3,13.9,,0,0,,399,0,0,399,0,2,0
+chicago,Gage Park,rats,401,6,4.8,4.7,5.5,13.9,,0,0,,398,0,0,398,0,3,0
 chicago,Gage Park,water-leak,208,84,1.3,0.8,1.9,92.9,,0,0,,198,0,13,185,0,10,0
 chicago,Gage Park,no-water,36,6,0.0,0.0,0.1,0.6,,0,0,,36,0,6,30,0,0,0
-chicago,Gage Park,sewer-in-basement,83,7,0.9,0.7,1.0,2.9,,0,0,,83,0,6,77,0,0,0
+chicago,Gage Park,sewer-in-basement,83,7,0.9,0.7,1.0,3.0,,0,0,,82,0,6,76,0,1,0
 chicago,Gage Park,storm-drain,177,68,91.0,64.5,120.2,,,0,0,,119,0,12,107,0,58,0
 chicago,Gage Park,property-condition,243,19,25.2,16.1,39.9,149.7,,0,0,,204,0,0,204,0,39,0
 chicago,Gage Park,abandoned-vehicle,943,0,5.2,4.7,5.9,50.1,,0,0,,916,0,0,916,0,27,0
@@ -585,8 +585,8 @@ chicago,Gage Park,damaged-sign,176,42,69.9,55.0,96.6,259.2,,0,0,,134,0,0,134,0,4
 chicago,Gage Park,sidewalk,59,21,,,,,,0,0,,1,0,0,1,0,58,0
 chicago,Gage Park,tree-maintenance,208,26,,,,,,0,0,,28,0,26,2,0,180,0
 chicago,Gage Park,fallen-tree,861,20,6.9,6.1,7.8,41.7,,0,0,,838,0,69,769,0,23,0
-chicago,Gage Park,graffiti,1291,70,0.9,0.8,0.9,2.7,,0,0,,1265,0,19,1246,0,26,0
-chicago,Gage Park,dead-animal,164,30,1.9,1.2,2.1,5.9,,0,0,,164,0,1,163,0,0,0
+chicago,Gage Park,graffiti,1291,70,0.9,0.8,0.9,2.7,,0,0,,1253,0,19,1234,0,38,0
+chicago,Gage Park,dead-animal,164,30,1.9,1.2,2.3,5.9,,0,0,,163,0,1,162,0,1,0
 chicago,Garfield Ridge,pothole,490,342,7.7,6.9,9.2,64.0,,0,0,,474,0,0,474,0,16,0
 chicago,Garfield Ridge,street-light,493,112,2.1,1.7,2.6,23.4,,0,0,,483,0,0,483,0,10,0
 chicago,Garfield Ridge,missed-trash,137,0,2.9,2.2,3.6,7.0,,0,0,,137,0,0,137,0,0,0
@@ -596,20 +596,20 @@ chicago,Garfield Ridge,dirty-alley,60,16,93.7,15.0,142.8,,,0,0,,36,0,1,35,0,24,0
 chicago,Garfield Ridge,dirty-street,70,1,3.2,2.8,4.7,12.9,,0,0,,69,0,1,68,0,1,0
 chicago,Garfield Ridge,illegal-dumping,74,5,2.8,2.0,3.9,7.7,,0,0,,74,0,0,74,0,0,0
 chicago,Garfield Ridge,high-grass,34,2,5.8,3.2,12.8,44.0,,0,0,,34,0,0,34,0,0,0
-chicago,Garfield Ridge,rats,1231,40,4.5,3.8,5.1,12.9,,0,0,,1220,0,0,1220,0,11,0
+chicago,Garfield Ridge,rats,1231,40,4.7,3.9,5.8,12.9,,0,0,,1209,0,0,1209,0,22,0
 chicago,Garfield Ridge,water-leak,348,229,0.8,0.6,1.1,48.8,,0,0,,334,0,46,288,0,14,0
 chicago,Garfield Ridge,no-water,107,13,0.0,0.0,0.0,0.2,,0,0,,107,0,18,89,0,0,0
 chicago,Garfield Ridge,sewer-in-basement,112,13,0.5,0.3,0.8,2.8,,0,0,,109,0,13,96,0,3,0
 chicago,Garfield Ridge,storm-drain,202,41,73.0,51.3,93.8,265.6,,0,0,,152,0,15,137,0,50,0
 chicago,Garfield Ridge,property-condition,136,6,15.7,8.7,31.9,162.9,,0,0,,114,0,0,114,0,22,0
 chicago,Garfield Ridge,abandoned-vehicle,927,0,6.7,5.9,7.5,31.6,,0,0,,904,0,0,904,0,23,0
-chicago,Garfield Ridge,traffic-signal,265,109,0.0,0.0,0.1,2.8,,0,0,,260,0,1,259,0,5,0
+chicago,Garfield Ridge,traffic-signal,265,109,0.0,0.0,0.1,4.4,,0,0,,259,0,1,258,0,6,0
 chicago,Garfield Ridge,damaged-sign,177,20,63.8,46.7,84.8,192.5,,0,0,,148,0,0,148,0,29,0
-chicago,Garfield Ridge,sidewalk,108,17,,277.2,,,,0,0,,11,0,0,11,0,97,0
+chicago,Garfield Ridge,sidewalk,109,16,,277.2,,,,0,0,,11,0,0,11,0,98,0
 chicago,Garfield Ridge,tree-maintenance,541,85,,,,,,0,0,,80,0,72,8,0,461,0
 chicago,Garfield Ridge,fallen-tree,2097,102,3.3,3.2,3.8,20.1,,0,0,,2035,0,136,1899,0,62,0
-chicago,Garfield Ridge,graffiti,845,52,0.9,0.9,1.0,2.8,,0,0,,839,0,10,829,0,6,0
-chicago,Garfield Ridge,dead-animal,220,42,2.3,2.0,2.8,5.8,,0,0,,220,0,0,220,0,0,0
+chicago,Garfield Ridge,graffiti,845,52,0.9,0.9,1.0,2.8,,0,0,,837,0,10,827,0,8,0
+chicago,Garfield Ridge,dead-animal,220,42,2.4,2.0,2.8,5.8,,0,0,,219,0,0,219,0,1,0
 chicago,Grand Boulevard,pothole,115,38,14.8,9.1,17.2,87.1,,0,0,,101,0,0,101,0,14,0
 chicago,Grand Boulevard,street-light,234,73,3.7,3.0,4.2,31.7,,0,0,,219,0,0,219,0,15,0
 chicago,Grand Boulevard,missed-trash,122,4,4.2,2.5,5.0,15.9,,0,0,,122,0,0,122,0,0,0
@@ -627,7 +627,7 @@ chicago,Grand Boulevard,storm-drain,89,24,78.8,33.0,124.9,204.3,,0,0,,71,0,8,63,
 chicago,Grand Boulevard,vacant-building,43,1,26.1,20.7,34.2,78.0,,0,0,,35,0,0,35,0,8,0
 chicago,Grand Boulevard,property-condition,368,36,18.2,15.7,21.2,65.1,,0,0,,306,0,0,306,0,62,0
 chicago,Grand Boulevard,abandoned-vehicle,405,0,7.2,5.9,8.5,38.9,,0,0,,396,0,0,396,0,9,0
-chicago,Grand Boulevard,traffic-signal,120,24,0.3,0.2,0.7,20.1,,0,0,,114,0,1,113,0,6,0
+chicago,Grand Boulevard,traffic-signal,120,24,0.3,0.2,0.7,23.2,,0,0,,113,0,1,112,0,7,0
 chicago,Grand Boulevard,damaged-sign,84,10,1.7,0.7,164.7,211.8,,0,0,,58,0,0,58,0,26,0
 chicago,Grand Boulevard,sidewalk,30,9,219.0,204.8,307.6,,,0,0,,10,0,0,10,0,20,0
 chicago,Grand Boulevard,tree-maintenance,76,6,,,,,,0,0,,4,0,2,2,0,72,0
@@ -644,7 +644,7 @@ chicago,Greater Grand Crossing,dirty-street,113,0,1.2,1.0,1.9,4.8,,0,0,,112,0,0,
 chicago,Greater Grand Crossing,illegal-dumping,478,18,2.4,2.0,2.9,10.1,,0,0,,471,0,0,471,0,7,0
 chicago,Greater Grand Crossing,high-grass,194,14,0.9,0.8,0.9,4.1,,0,0,,194,0,0,194,0,0,0
 chicago,Greater Grand Crossing,rats,381,4,5.1,4.0,5.8,12.8,,0,0,,376,0,0,376,0,5,0
-chicago,Greater Grand Crossing,water-leak,345,115,1.9,1.4,2.2,,,0,0,,297,0,20,277,0,48,0
+chicago,Greater Grand Crossing,water-leak,345,115,1.9,1.4,2.2,,,0,0,,296,0,20,276,0,49,0
 chicago,Greater Grand Crossing,no-water,75,4,0.1,0.1,0.3,1.9,,0,0,,75,0,3,72,0,0,0
 chicago,Greater Grand Crossing,sewer-in-basement,163,13,0.5,0.3,0.7,2.9,,0,0,,162,0,8,154,0,1,0
 chicago,Greater Grand Crossing,storm-drain,142,23,21.8,10.0,36.8,275.1,,0,0,,103,0,5,98,0,39,0
@@ -655,9 +655,9 @@ chicago,Greater Grand Crossing,traffic-signal,175,81,0.2,0.1,0.3,22.2,,0,0,,168,
 chicago,Greater Grand Crossing,damaged-sign,143,19,209.2,149.0,294.1,323.9,,0,0,,70,0,0,70,0,73,0
 chicago,Greater Grand Crossing,sidewalk,97,9,270.7,195.1,285.6,,,0,0,,23,0,0,23,0,74,0
 chicago,Greater Grand Crossing,tree-maintenance,315,39,,,,,,0,0,,35,0,34,1,0,280,0
-chicago,Greater Grand Crossing,fallen-tree,1386,60,4.0,3.4,4.6,90.9,,0,0,,1230,0,125,1105,0,156,0
+chicago,Greater Grand Crossing,fallen-tree,1386,60,4.0,3.4,4.6,90.9,,0,0,,1229,0,125,1104,0,157,0
 chicago,Greater Grand Crossing,graffiti,113,4,1.0,0.9,1.1,3.1,,0,0,,113,0,0,113,0,0,0
-chicago,Greater Grand Crossing,dead-animal,278,43,2.0,1.8,2.1,5.0,,0,0,,276,0,1,275,0,2,0
+chicago,Greater Grand Crossing,dead-animal,278,43,2.0,1.8,2.2,5.0,,0,0,,275,0,1,274,0,3,0
 chicago,Hegewisch,pothole,134,78,8.1,5.3,12.7,35.8,,0,0,,125,0,0,125,0,9,0
 chicago,Hegewisch,street-light,131,23,2.2,1.7,3.2,20.0,,0,0,,127,0,0,127,0,4,0
 chicago,Hegewisch,trash-cart,440,17,32.7,28.6,35.8,57.9,,0,0,,383,0,3,380,0,57,0
@@ -673,12 +673,12 @@ chicago,Hegewisch,tree-maintenance,109,8,,,,,,0,0,,17,0,14,3,0,92,0
 chicago,Hegewisch,fallen-tree,247,9,3.3,1.9,4.9,26.0,,0,0,,241,0,19,222,0,6,0
 chicago,Hegewisch,dead-animal,80,19,2.0,1.6,2.8,5.7,,0,0,,79,0,0,79,0,1,0
 chicago,Hermosa,pothole,211,215,47.9,31.8,61.0,178.6,,0,0,,171,0,1,170,0,40,0
-chicago,Hermosa,street-light,149,30,2.7,2.2,3.6,13.7,,0,0,,144,0,1,143,0,5,0
+chicago,Hermosa,street-light,149,30,2.7,2.2,3.7,13.7,,0,0,,143,0,1,142,0,6,0
 chicago,Hermosa,missed-trash,94,1,2.1,1.8,3.0,6.9,,0,0,,94,0,0,94,0,0,0
 chicago,Hermosa,yard-waste,243,3,1.3,1.1,1.7,3.2,,0,0,,242,0,0,242,0,1,0
 chicago,Hermosa,trash-cart,745,24,45.7,43.0,46.9,69.1,,0,0,,642,0,6,636,0,103,0
 chicago,Hermosa,dirty-alley,100,120,64.6,37.8,80.9,199.0,,0,0,,81,0,0,81,0,19,0
-chicago,Hermosa,illegal-dumping,159,5,1.3,1.0,2.0,4.6,,0,0,,157,0,2,155,0,2,0
+chicago,Hermosa,illegal-dumping,159,5,1.3,1.0,2.0,4.6,,0,0,,156,0,2,154,0,3,0
 chicago,Hermosa,rats,571,13,6.6,5.2,7.0,13.8,,0,0,,569,0,0,569,0,2,0
 chicago,Hermosa,water-leak,148,71,1.0,0.7,1.6,21.8,,0,0,,145,0,18,127,0,3,0
 chicago,Hermosa,sewer-in-basement,35,1,0.1,0.0,0.4,1.8,,0,0,,35,0,4,31,0,0,0
@@ -690,7 +690,7 @@ chicago,Hermosa,damaged-sign,150,59,87.2,63.0,134.1,231.8,,0,0,,120,0,0,120,0,30
 chicago,Hermosa,sidewalk,52,6,216.0,181.0,234.9,,,0,0,,25,0,0,25,0,27,0
 chicago,Hermosa,tree-maintenance,105,14,,,,,,0,0,,16,0,7,9,0,89,0
 chicago,Hermosa,fallen-tree,333,12,4.9,3.9,6.8,29.0,,0,0,,327,0,7,320,0,6,0
-chicago,Hermosa,graffiti,280,9,0.9,0.9,0.9,2.9,,0,0,,272,0,0,272,0,8,0
+chicago,Hermosa,graffiti,280,9,0.9,0.9,0.9,2.9,,0,0,,269,0,0,269,0,11,0
 chicago,Hermosa,dead-animal,75,9,3.2,2.9,4.0,8.9,,0,0,,75,0,0,75,0,0,0
 chicago,Humboldt Park,pothole,468,400,27.7,25.2,34.9,170.0,,0,0,,419,0,1,418,0,49,0
 chicago,Humboldt Park,street-light,437,67,2.0,1.7,2.6,13.5,,0,0,,417,0,0,417,0,20,0
@@ -698,26 +698,26 @@ chicago,Humboldt Park,missed-trash,330,7,4.3,3.7,4.8,28.0,,0,0,,330,0,2,328,0,0,
 chicago,Humboldt Park,yard-waste,300,4,0.9,0.8,1.0,16.1,,0,0,,298,0,0,298,0,2,0
 chicago,Humboldt Park,trash-cart,1873,87,41.9,40.0,43.7,70.6,,0,0,,1634,0,29,1605,0,239,0
 chicago,Humboldt Park,dirty-alley,172,103,42.5,33.9,56.0,197.9,,0,0,,136,0,0,136,0,36,0
-chicago,Humboldt Park,dirty-street,108,2,3.0,1.8,9.9,33.8,,0,0,,107,0,2,105,0,1,0
+chicago,Humboldt Park,dirty-street,108,2,3.1,1.8,10.1,36.0,,0,0,,106,0,2,104,0,2,0
 chicago,Humboldt Park,illegal-dumping,672,37,8.1,6.0,10.1,80.7,,0,0,,658,0,2,656,0,14,0
 chicago,Humboldt Park,high-grass,139,9,5.8,2.2,8.8,37.6,,0,0,,139,0,2,137,0,0,0
 chicago,Humboldt Park,rats,966,25,5.1,4.7,5.9,13.6,,0,0,,958,0,0,958,0,8,0
 chicago,Humboldt Park,water-leak,283,94,1.7,1.1,2.2,69.7,,0,0,,266,0,34,232,0,17,0
 chicago,Humboldt Park,no-water,87,8,0.1,0.0,0.2,2.3,,0,0,,87,0,28,59,0,0,0
-chicago,Humboldt Park,sewer-in-basement,92,10,0.6,0.3,0.9,3.7,,0,0,,92,0,11,81,0,0,0
+chicago,Humboldt Park,sewer-in-basement,92,10,0.6,0.3,0.9,3.9,,0,0,,91,0,11,80,0,1,0
 chicago,Humboldt Park,storm-drain,131,25,43.8,24.8,96.0,,,0,0,,99,0,15,84,0,32,0
 chicago,Humboldt Park,vacant-building,94,13,24.7,19.7,28.8,59.8,,0,0,,87,0,0,87,0,7,0
 chicago,Humboldt Park,property-condition,386,20,37.0,24.8,42.0,99.1,,0,0,,315,0,0,315,0,71,0
-chicago,Humboldt Park,abandoned-vehicle,1480,0,8.1,7.4,8.6,35.3,,0,0,,1427,0,0,1427,0,53,0
+chicago,Humboldt Park,abandoned-vehicle,1480,0,8.1,7.4,8.7,35.3,,0,0,,1426,0,0,1426,0,54,0
 chicago,Humboldt Park,traffic-signal,179,86,0.1,0.1,0.2,16.9,,0,0,,177,0,0,177,0,2,0
 chicago,Humboldt Park,damaged-sign,226,54,48.8,19.9,84.9,,,0,0,,154,0,0,154,0,72,0
 chicago,Humboldt Park,sidewalk,72,17,,,,,,0,0,,4,0,0,4,0,68,0
 chicago,Humboldt Park,tree-maintenance,262,31,,,,,,0,0,,15,0,8,7,0,247,0
 chicago,Humboldt Park,fallen-tree,754,39,4.8,3.9,6.1,58.0,,0,0,,703,0,29,674,0,51,0
-chicago,Humboldt Park,graffiti,839,41,0.9,0.9,1.0,3.0,,0,0,,824,0,0,824,0,15,0
+chicago,Humboldt Park,graffiti,839,41,0.9,0.9,1.0,3.0,,0,0,,821,0,0,821,0,18,0
 chicago,Humboldt Park,dead-animal,202,39,2.6,2.0,3.0,6.5,,0,0,,200,0,0,200,0,2,0
 chicago,Hyde Park,pothole,190,152,15.0,11.9,18.1,170.2,,0,0,,162,0,0,162,0,28,0
-chicago,Hyde Park,street-light,271,41,3.6,2.8,4.3,28.5,,0,0,,260,0,0,260,0,11,0
+chicago,Hyde Park,street-light,271,41,3.6,2.9,4.4,28.5,,0,0,,258,0,0,258,0,13,0
 chicago,Hyde Park,missed-trash,52,0,2.8,1.9,4.4,7.8,,0,0,,51,0,0,51,0,1,0
 chicago,Hyde Park,yard-waste,104,1,2.2,1.9,3.4,7.0,,0,0,,100,0,0,100,0,4,0
 chicago,Hyde Park,trash-cart,237,12,41.0,36.0,46.8,72.9,,0,0,,207,0,1,206,0,30,0
@@ -725,11 +725,11 @@ chicago,Hyde Park,dirty-alley,33,13,117.0,29.9,183.8,,,0,0,,19,0,0,19,0,14,0
 chicago,Hyde Park,dirty-street,30,1,3.1,1.6,4.6,6.7,,0,0,,30,0,0,30,0,0,0
 chicago,Hyde Park,illegal-dumping,38,3,3.0,2.7,3.9,6.2,,0,0,,37,0,0,37,0,1,0
 chicago,Hyde Park,rats,320,16,3.5,2.9,4.5,11.9,,0,0,,316,0,1,315,0,4,0
-chicago,Hyde Park,water-leak,201,77,1.6,0.9,2.0,,,0,0,,168,0,21,147,0,33,0
+chicago,Hyde Park,water-leak,201,77,1.6,0.9,2.0,,,0,0,,167,0,21,146,0,34,0
 chicago,Hyde Park,no-water,31,2,0.1,0.0,0.1,0.5,,0,0,,31,0,7,24,0,0,0
 chicago,Hyde Park,storm-drain,40,13,106.7,23.6,217.7,,,0,0,,24,0,7,17,0,16,0
 chicago,Hyde Park,property-condition,344,38,17.2,15.2,19.8,72.2,,0,0,,296,0,0,296,0,48,0
-chicago,Hyde Park,abandoned-vehicle,269,0,9.0,7.9,9.9,36.4,,0,0,,263,0,0,263,0,6,0
+chicago,Hyde Park,abandoned-vehicle,269,0,9.0,7.9,10.0,36.4,,0,0,,261,0,0,261,0,8,0
 chicago,Hyde Park,traffic-signal,228,68,0.1,0.0,0.2,9.5,,0,0,,225,0,1,224,0,3,0
 chicago,Hyde Park,damaged-sign,136,18,42.3,0.9,175.6,,,0,0,,81,0,0,81,0,55,0
 chicago,Hyde Park,sidewalk,75,4,279.9,266.0,,,,0,0,,13,0,0,13,0,62,0
@@ -737,28 +737,28 @@ chicago,Hyde Park,tree-maintenance,105,18,,289.7,,,,0,0,,11,0,6,5,0,94,0
 chicago,Hyde Park,fallen-tree,643,39,4.9,4.0,5.9,31.0,,0,0,,589,0,31,558,0,54,0
 chicago,Hyde Park,graffiti,113,2,1.0,0.9,1.2,,,0,0,,101,0,0,101,0,12,0
 chicago,Hyde Park,dead-animal,112,25,1.9,1.6,2.7,6.9,,0,0,,111,0,2,109,0,1,0
-chicago,Irving Park,pothole,693,1078,21.1,18.7,26.7,160.0,,0,0,,609,0,0,609,0,84,0
+chicago,Irving Park,pothole,698,1073,21.1,18.7,26.7,160.0,,0,0,,609,0,0,609,0,89,0
 chicago,Irving Park,street-light,359,58,2.2,1.7,2.6,14.5,,0,0,,346,0,0,346,0,13,0
 chicago,Irving Park,missed-trash,187,4,2.8,2.2,3.0,6.8,,0,0,,186,0,0,186,0,1,0
-chicago,Irving Park,yard-waste,1301,32,1.8,1.6,1.8,5.1,,0,0,,1292,0,0,1292,0,9,0
+chicago,Irving Park,yard-waste,1301,32,1.8,1.6,1.8,5.2,,0,0,,1289,0,0,1289,0,12,0
 chicago,Irving Park,trash-cart,1176,40,41.8,39.0,42.8,70.8,,0,0,,981,0,23,958,0,195,0
 chicago,Irving Park,dirty-alley,233,193,59.8,38.9,95.0,183.9,,0,0,,191,0,0,191,0,42,0
 chicago,Irving Park,dirty-street,75,2,2.3,1.5,3.0,7.8,,0,0,,74,0,0,74,0,1,0
 chicago,Irving Park,illegal-dumping,231,11,2.2,1.9,2.8,6.0,,0,0,,231,0,0,231,0,0,0
 chicago,Irving Park,high-grass,78,2,2.7,2.1,3.6,15.1,,0,0,,78,0,0,78,0,0,0
 chicago,Irving Park,rats,1030,42,5.0,4.8,5.8,13.9,,0,0,,1016,0,0,1016,0,14,0
-chicago,Irving Park,water-leak,419,193,0.8,0.7,1.1,25.8,,0,0,,405,0,51,354,0,14,0
+chicago,Irving Park,water-leak,419,193,0.9,0.7,1.1,25.8,,0,0,,404,0,51,353,0,15,0
 chicago,Irving Park,no-water,69,8,0.1,0.0,0.2,1.6,,0,0,,69,0,25,44,0,0,0
 chicago,Irving Park,sewer-in-basement,108,15,0.2,0.1,0.4,1.6,,0,0,,106,0,15,91,0,2,0
 chicago,Irving Park,storm-drain,207,49,37.9,26.6,57.6,160.8,,0,0,,190,0,25,165,0,17,0
-chicago,Irving Park,property-condition,279,17,87.9,19.9,153.1,250.6,,0,0,,183,0,0,183,0,96,0
+chicago,Irving Park,property-condition,279,17,87.9,21.6,153.1,250.6,,0,0,,182,0,0,182,0,97,0
 chicago,Irving Park,abandoned-vehicle,1119,0,12.9,11.9,14.0,30.8,,0,0,,1072,0,0,1072,0,47,0
 chicago,Irving Park,traffic-signal,179,51,0.2,0.1,0.3,41.0,,0,0,,169,0,1,168,0,10,0
 chicago,Irving Park,damaged-sign,335,102,127.8,97.8,152.9,285.0,,0,0,,237,0,0,237,0,98,0
 chicago,Irving Park,sidewalk,145,30,264.0,226.0,,,,0,0,,24,0,0,24,0,121,0
 chicago,Irving Park,tree-maintenance,391,61,,292.1,,,,0,0,,24,0,12,12,0,367,0
-chicago,Irving Park,fallen-tree,1369,101,3.9,3.1,4.1,34.7,,0,0,,1350,0,67,1283,0,19,0
-chicago,Irving Park,graffiti,1140,78,1.0,1.0,1.1,3.8,,0,0,,1096,0,0,1096,0,44,0
+chicago,Irving Park,fallen-tree,1369,101,3.9,3.1,4.2,34.7,,0,0,,1349,0,67,1282,0,20,0
+chicago,Irving Park,graffiti,1140,78,1.0,1.0,1.1,3.9,,0,0,,1089,0,0,1089,0,51,0
 chicago,Irving Park,dead-animal,284,21,3.0,2.8,3.7,7.7,,0,0,,279,0,1,278,0,5,0
 chicago,Jefferson Park,pothole,399,436,23.9,21.0,29.1,171.9,,0,0,,338,0,0,338,0,61,0
 chicago,Jefferson Park,street-light,270,37,1.6,1.5,1.8,5.0,,0,0,,265,0,0,265,0,5,0
@@ -769,8 +769,8 @@ chicago,Jefferson Park,dirty-alley,95,69,76.8,58.7,94.9,180.0,,0,0,,68,0,0,68,0,
 chicago,Jefferson Park,dirty-street,50,5,1.7,1.1,1.9,4.7,,0,0,,50,0,0,50,0,0,0
 chicago,Jefferson Park,illegal-dumping,48,0,1.7,0.7,2.0,4.9,,0,0,,48,0,0,48,0,0,0
 chicago,Jefferson Park,high-grass,47,2,1.8,0.9,2.9,5.6,,0,0,,47,0,0,47,0,0,0
-chicago,Jefferson Park,rats,791,28,4.9,4.6,5.8,14.7,,0,0,,781,0,0,781,0,10,0
-chicago,Jefferson Park,water-leak,242,116,0.7,0.5,0.9,17.1,,0,0,,240,0,38,202,0,2,0
+chicago,Jefferson Park,rats,791,28,4.9,4.6,5.8,14.7,,0,0,,780,0,0,780,0,11,0
+chicago,Jefferson Park,water-leak,242,116,0.7,0.5,0.9,17.1,,0,0,,239,0,38,201,0,3,0
 chicago,Jefferson Park,no-water,55,12,0.0,0.0,0.0,0.5,,0,0,,55,0,33,22,0,0,0
 chicago,Jefferson Park,sewer-in-basement,96,4,0.1,0.0,0.2,0.6,,0,0,,96,0,5,91,0,0,0
 chicago,Jefferson Park,storm-drain,154,14,6.0,3.9,8.5,85.0,,0,0,,148,0,25,123,0,6,0
@@ -802,14 +802,14 @@ chicago,Kenwood,dead-animal,72,16,2.2,1.7,2.8,7.9,,0,0,,72,0,0,72,0,0,0
 chicago,Lake View,pothole,779,520,15.1,13.5,16.2,110.9,,0,0,,677,0,0,677,0,102,0
 chicago,Lake View,street-light,535,93,1.8,1.6,2.4,13.0,,0,0,,524,0,1,523,0,11,0
 chicago,Lake View,missed-trash,206,6,1.1,0.9,1.8,5.9,,0,0,,204,0,0,204,0,2,0
-chicago,Lake View,yard-waste,1180,21,1.5,1.2,1.7,5.6,,0,0,,1163,0,0,1163,0,17,0
+chicago,Lake View,yard-waste,1180,21,1.5,1.2,1.7,5.6,,0,0,,1157,0,0,1157,0,23,0
 chicago,Lake View,trash-cart,1007,54,47.9,43.0,49.8,72.6,,0,0,,850,0,6,844,0,157,0
 chicago,Lake View,dirty-alley,240,101,14.2,13.1,16.7,147.9,,0,0,,207,0,0,207,0,33,0
-chicago,Lake View,dirty-street,157,7,1.0,0.8,1.6,5.6,,0,0,,154,0,0,154,0,3,0
-chicago,Lake View,illegal-dumping,423,15,1.6,1.1,1.8,10.1,,0,0,,420,0,0,420,0,3,0
+chicago,Lake View,dirty-street,157,7,1.1,0.8,1.7,5.7,,0,0,,151,0,0,151,0,6,0
+chicago,Lake View,illegal-dumping,423,15,1.6,1.1,1.8,10.1,,0,0,,419,0,0,419,0,4,0
 chicago,Lake View,high-grass,126,2,1.2,0.9,1.9,5.0,,0,0,,126,0,0,126,0,0,0
 chicago,Lake View,rats,1993,75,6.7,5.9,7.1,13.9,,0,0,,1968,0,2,1966,0,25,0
-chicago,Lake View,water-leak,639,285,1.1,0.9,1.3,20.9,,0,0,,625,0,98,527,0,14,0
+chicago,Lake View,water-leak,639,285,1.1,1.0,1.3,20.9,,0,0,,623,0,98,525,0,16,0
 chicago,Lake View,no-water,54,8,0.0,0.0,0.0,1.1,,0,0,,54,0,34,20,0,0,0
 chicago,Lake View,sewer-in-basement,109,8,0.1,0.0,0.2,2.0,,0,0,,109,0,19,90,0,0,0
 chicago,Lake View,storm-drain,237,51,47.7,31.9,75.8,,,0,0,,152,0,15,137,0,85,0
@@ -819,34 +819,34 @@ chicago,Lake View,traffic-signal,638,153,0.1,0.0,0.1,9.2,,0,0,,616,0,1,615,0,22,
 chicago,Lake View,damaged-sign,676,142,92.7,76.0,108.0,227.8,,0,0,,531,0,0,531,0,145,0
 chicago,Lake View,sidewalk,228,65,,286.8,,,,0,0,,19,0,0,19,0,209,0
 chicago,Lake View,tree-maintenance,423,64,,,,,,0,0,,84,0,60,24,0,339,0
-chicago,Lake View,fallen-tree,1667,115,2.3,2.1,2.8,15.7,,0,0,,1656,0,81,1575,0,11,0
-chicago,Lake View,graffiti,2965,382,1.1,1.1,1.1,3.8,,0,0,,2878,0,0,2878,0,87,0
+chicago,Lake View,fallen-tree,1667,115,2.3,2.1,2.8,15.7,,0,0,,1653,0,81,1572,0,14,0
+chicago,Lake View,graffiti,2965,382,1.1,1.1,1.2,3.8,,0,0,,2876,0,0,2876,0,89,0
 chicago,Lake View,dead-animal,562,45,3.3,2.9,3.8,9.9,,0,0,,551,0,0,551,0,11,0
 chicago,Lincoln Park,pothole,992,899,12.0,10.4,13.3,96.2,,0,0,,922,0,0,922,0,70,0
 chicago,Lincoln Park,street-light,684,171,2.7,2.5,3.2,37.6,,0,0,,667,0,0,667,0,17,0
 chicago,Lincoln Park,missed-trash,136,3,0.7,0.6,0.8,2.8,,0,0,,135,0,0,135,0,1,0
-chicago,Lincoln Park,yard-waste,669,7,0.9,0.9,0.9,2.9,,0,0,,656,0,0,656,0,13,0
+chicago,Lincoln Park,yard-waste,669,7,0.9,0.9,0.9,2.9,,0,0,,653,0,0,653,0,16,0
 chicago,Lincoln Park,trash-cart,842,65,38.7,35.9,40.9,69.1,,0,0,,723,0,10,713,0,119,0
 chicago,Lincoln Park,dirty-alley,167,144,20.7,11.6,30.1,148.7,,0,0,,141,0,0,141,0,26,0
 chicago,Lincoln Park,dirty-street,107,20,0.8,0.6,0.9,2.9,,0,0,,107,0,0,107,0,0,0
 chicago,Lincoln Park,illegal-dumping,328,9,0.8,0.7,1.0,3.8,,0,0,,327,0,0,327,0,1,0
 chicago,Lincoln Park,high-grass,102,14,0.6,0.5,0.9,2.4,,0,0,,102,0,0,102,0,0,0
 chicago,Lincoln Park,rats,1385,57,5.0,4.8,5.7,13.7,,0,0,,1365,0,0,1365,0,20,0
-chicago,Lincoln Park,water-leak,563,264,1.2,1.0,1.6,37.9,,0,0,,554,0,70,484,0,9,0
+chicago,Lincoln Park,water-leak,563,264,1.3,1.0,1.7,40.8,,0,0,,551,0,70,481,0,12,0
 chicago,Lincoln Park,no-water,64,7,0.0,0.0,0.1,1.1,,0,0,,64,0,38,26,0,0,0
 chicago,Lincoln Park,sewer-in-basement,91,13,0.1,0.0,0.2,2.0,,0,0,,91,0,11,80,0,0,0
 chicago,Lincoln Park,storm-drain,196,71,71.0,36.2,,,,0,0,,103,0,9,94,0,93,0
 chicago,Lincoln Park,property-condition,311,20,16.3,9.8,26.3,,,0,0,,227,0,0,227,0,84,0
 chicago,Lincoln Park,abandoned-vehicle,440,0,19.6,18.5,20.3,40.2,,0,0,,427,0,0,427,0,13,0
-chicago,Lincoln Park,traffic-signal,427,71,0.1,0.1,0.2,14.8,,0,0,,411,0,1,410,0,16,0
+chicago,Lincoln Park,traffic-signal,427,71,0.1,0.1,0.2,14.8,,0,0,,410,0,1,409,0,17,0
 chicago,Lincoln Park,damaged-sign,642,208,107.8,98.6,116.9,235.1,,0,0,,471,0,11,460,0,171,0
 chicago,Lincoln Park,sidewalk,281,93,,277.7,,,,0,0,,35,0,0,35,0,246,0
 chicago,Lincoln Park,tree-maintenance,417,79,,,,,,0,0,,53,0,44,9,0,364,0
 chicago,Lincoln Park,fallen-tree,1505,106,1.9,1.7,2.1,18.0,,0,0,,1491,0,88,1403,0,14,0
-chicago,Lincoln Park,graffiti,2868,462,1.2,1.1,1.3,3.8,,0,0,,2755,0,0,2755,0,113,0
+chicago,Lincoln Park,graffiti,2868,462,1.2,1.1,1.3,3.8,,0,0,,2737,0,0,2737,0,131,0
 chicago,Lincoln Park,dead-animal,370,32,3.8,3.0,4.1,10.8,,0,0,,359,0,0,359,0,11,0
 chicago,Lincoln Square,pothole,525,190,5.1,4.9,5.9,32.5,,0,0,,508,0,0,508,0,17,0
-chicago,Lincoln Square,street-light,422,76,1.8,1.6,2.5,37.3,,0,0,,395,0,0,395,0,27,0
+chicago,Lincoln Square,street-light,422,76,1.9,1.7,2.5,37.3,,0,0,,391,0,0,391,0,31,0
 chicago,Lincoln Square,missed-trash,83,2,0.8,0.7,1.5,5.0,,0,0,,83,0,0,83,0,0,0
 chicago,Lincoln Square,yard-waste,844,44,3.0,2.8,3.1,6.6,,0,0,,824,0,0,824,0,20,0
 chicago,Lincoln Square,trash-cart,621,43,44.9,40.1,48.9,74.4,,0,0,,520,0,3,517,0,101,0
@@ -854,7 +854,7 @@ chicago,Lincoln Square,dirty-alley,193,61,9.0,6.8,11.0,42.9,,0,0,,180,0,0,180,0,
 chicago,Lincoln Square,dirty-street,56,4,1.9,0.9,2.4,4.2,,0,0,,55,0,0,55,0,1,0
 chicago,Lincoln Square,illegal-dumping,138,6,1.9,1.2,2.3,5.9,,0,0,,137,0,0,137,0,1,0
 chicago,Lincoln Square,high-grass,55,2,2.0,1.0,2.6,5.1,,0,0,,55,0,0,55,0,0,0
-chicago,Lincoln Square,rats,1071,47,7.0,5.9,8.0,13.9,,0,0,,1062,0,2,1060,0,9,0
+chicago,Lincoln Square,rats,1071,47,7.0,5.9,8.0,13.9,,0,0,,1061,0,2,1059,0,10,0
 chicago,Lincoln Square,water-leak,364,228,0.8,0.7,1.0,13.9,,0,0,,352,0,51,301,0,12,0
 chicago,Lincoln Square,no-water,46,8,0.0,0.0,0.1,0.8,,0,0,,46,0,23,23,0,0,0
 chicago,Lincoln Square,sewer-in-basement,49,2,0.1,0.0,0.2,1.3,,0,0,,49,0,5,44,0,0,0
@@ -866,23 +866,23 @@ chicago,Lincoln Square,traffic-signal,239,40,0.0,0.0,0.2,18.2,,0,0,,226,0,0,226,
 chicago,Lincoln Square,damaged-sign,252,54,88.0,71.9,120.6,209.0,,0,0,,191,0,1,190,0,61,0
 chicago,Lincoln Square,sidewalk,127,23,285.2,244.0,311.1,311.1,,0,0,,14,0,0,14,0,113,0
 chicago,Lincoln Square,tree-maintenance,287,53,,,,,,0,0,,41,0,26,15,0,246,0
-chicago,Lincoln Square,fallen-tree,1337,90,3.0,2.8,3.2,17.9,,0,0,,1322,0,59,1263,0,15,0
-chicago,Lincoln Square,graffiti,575,28,1.2,1.2,1.7,4.2,,0,0,,540,0,0,540,0,35,0
+chicago,Lincoln Square,fallen-tree,1337,90,3.0,2.8,3.2,17.9,,0,0,,1321,0,59,1262,0,16,0
+chicago,Lincoln Square,graffiti,575,28,1.2,1.2,1.7,4.2,,0,0,,538,0,0,538,0,37,0
 chicago,Lincoln Square,dead-animal,293,17,2.6,2.1,2.9,7.2,,0,0,,292,0,1,291,0,1,0
 chicago,Logan Square,pothole,895,971,26.8,23.1,28.7,128.0,,0,0,,820,0,0,820,0,75,0
 chicago,Logan Square,street-light,561,67,1.8,1.7,2.0,10.1,,0,0,,550,0,0,550,0,11,0
 chicago,Logan Square,missed-trash,208,2,2.1,1.6,2.9,6.9,,0,0,,208,0,3,205,0,0,0
-chicago,Logan Square,yard-waste,1423,23,1.3,1.1,1.6,4.0,,0,0,,1415,0,0,1415,0,8,0
+chicago,Logan Square,yard-waste,1423,23,1.3,1.1,1.6,4.0,,0,0,,1409,0,0,1409,0,14,0
 chicago,Logan Square,trash-cart,1385,64,45.6,43.9,47.9,70.0,,0,0,,1148,0,6,1142,0,237,0
 chicago,Logan Square,dirty-alley,301,256,38.7,32.8,42.8,194.1,,0,0,,248,0,0,248,0,53,0
 chicago,Logan Square,dirty-street,143,8,1.2,0.9,2.0,9.0,,0,0,,141,0,7,134,0,2,0
 chicago,Logan Square,illegal-dumping,456,33,1.9,1.7,2.2,7.9,,0,0,,455,0,9,446,0,1,0
 chicago,Logan Square,high-grass,119,6,2.1,1.6,2.7,10.9,,0,0,,119,0,3,116,0,0,0
 chicago,Logan Square,rats,1470,38,6.9,5.6,7.5,13.9,,0,0,,1451,0,0,1451,0,19,0
-chicago,Logan Square,water-leak,623,255,1.7,1.3,2.0,56.2,,0,0,,602,0,56,546,0,21,0
+chicago,Logan Square,water-leak,623,255,1.7,1.4,2.0,56.2,,0,0,,601,0,56,545,0,22,0
 chicago,Logan Square,no-water,101,3,0.1,0.0,0.2,3.8,,0,0,,100,0,52,48,0,1,0
-chicago,Logan Square,sewer-in-basement,86,6,0.4,0.1,0.6,3.5,,0,0,,83,0,9,74,0,3,0
-chicago,Logan Square,storm-drain,277,96,106.9,58.3,134.1,,,0,0,,176,0,27,149,0,101,0
+chicago,Logan Square,sewer-in-basement,86,6,0.4,0.1,0.6,3.6,,0,0,,82,0,9,73,0,4,0
+chicago,Logan Square,storm-drain,277,96,106.9,61.6,136.9,,,0,0,,175,0,27,148,0,102,0
 chicago,Logan Square,vacant-building,46,0,29.9,17.0,36.3,65.9,,0,0,,44,0,0,44,0,2,0
 chicago,Logan Square,property-condition,500,43,11.7,7.3,20.2,200.0,,0,0,,398,0,0,398,0,102,0
 chicago,Logan Square,abandoned-vehicle,1217,0,14.2,13.0,14.9,42.9,,0,0,,1165,0,0,1165,0,52,0
@@ -890,28 +890,28 @@ chicago,Logan Square,traffic-signal,506,156,0.1,0.0,0.1,12.0,,0,0,,476,0,0,476,0
 chicago,Logan Square,damaged-sign,500,114,123.7,90.8,145.9,240.2,,0,0,,388,0,3,385,0,112,0
 chicago,Logan Square,sidewalk,249,61,285.9,265.0,,,,0,0,,40,0,0,40,0,209,0
 chicago,Logan Square,tree-maintenance,462,56,,,,,,0,0,,53,0,36,17,0,409,0
-chicago,Logan Square,fallen-tree,1534,73,3.0,2.8,3.3,29.3,,0,0,,1466,0,92,1374,0,68,0
-chicago,Logan Square,graffiti,3180,179,1.0,1.0,1.0,3.0,,0,0,,3149,0,1,3148,0,31,0
-chicago,Logan Square,dead-animal,384,37,3.0,2.8,3.7,8.8,,0,0,,382,0,0,382,0,2,0
+chicago,Logan Square,fallen-tree,1534,73,3.1,2.9,3.3,29.8,,0,0,,1461,0,92,1369,0,73,0
+chicago,Logan Square,graffiti,3180,179,1.0,1.0,1.0,3.0,,0,0,,3138,0,1,3137,0,42,0
+chicago,Logan Square,dead-animal,384,37,3.0,2.9,3.7,9.0,,0,0,,381,0,0,381,0,3,0
 chicago,Loop,pothole,592,134,5.5,4.9,5.8,16.2,,0,0,,564,0,0,564,0,28,0
 chicago,Loop,street-light,584,60,5.0,4.1,6.3,91.0,,0,0,,526,0,1,525,0,58,0
 chicago,Loop,trash-cart,54,14,40.3,30.1,52.0,79.7,,0,0,,48,0,1,47,0,6,0
 chicago,Loop,dirty-alley,47,5,7.1,5.7,9.6,25.7,,0,0,,45,0,0,45,0,2,0
-chicago,Loop,dirty-street,93,3,1.9,1.2,2.7,10.0,,0,0,,93,0,0,93,0,0,0
+chicago,Loop,dirty-street,93,3,1.9,1.2,2.7,10.0,,0,0,,92,0,0,92,0,1,0
 chicago,Loop,illegal-dumping,89,3,1.7,1.1,2.8,9.7,,0,0,,86,0,0,86,0,3,0
 chicago,Loop,rats,134,6,3.8,2.6,4.2,10.9,,0,0,,130,0,0,130,0,4,0
 chicago,Loop,water-leak,173,33,0.7,0.5,0.9,10.1,,0,0,,167,0,20,147,0,6,0
 chicago,Loop,property-condition,235,64,15.8,10.9,20.9,167.1,,0,0,,194,0,0,194,0,41,0
 chicago,Loop,abandoned-vehicle,210,0,3.8,1.8,5.9,36.4,,0,0,,202,0,0,202,0,8,0
-chicago,Loop,traffic-signal,594,204,0.1,0.1,0.1,7.4,,0,0,,573,0,4,569,0,21,0
-chicago,Loop,damaged-sign,312,54,141.6,101.7,180.2,,,0,0,,198,0,0,198,0,114,0
+chicago,Loop,traffic-signal,594,204,0.1,0.1,0.1,8.1,,0,0,,571,0,4,567,0,23,0
+chicago,Loop,damaged-sign,312,54,141.6,101.7,180.2,,,0,0,,197,0,0,197,0,115,0
 chicago,Loop,sidewalk,192,78,,281.9,,,,0,0,,13,0,0,13,0,179,0
 chicago,Loop,tree-maintenance,43,3,,,,,,0,0,,3,0,2,1,0,40,0
 chicago,Loop,fallen-tree,86,7,2.9,1.9,5.9,20.0,,0,0,,85,0,4,81,0,1,0
-chicago,Loop,graffiti,1392,131,1.0,0.9,1.0,3.3,,0,0,,1333,0,0,1333,0,59,0
-chicago,Loop,dead-animal,90,1,3.6,2.5,4.0,7.8,,0,0,,90,0,2,88,0,0,0
+chicago,Loop,graffiti,1392,131,1.0,0.9,1.0,3.3,,0,0,,1329,0,0,1329,0,63,0
+chicago,Loop,dead-animal,90,1,3.7,2.6,4.0,7.8,,0,0,,89,0,2,87,0,1,0
 chicago,Lower West Side,pothole,498,531,30.9,24.3,36.6,134.0,,0,0,,439,0,1,438,0,59,0
-chicago,Lower West Side,street-light,497,76,1.8,1.7,2.2,11.1,,0,0,,488,0,0,488,0,9,0
+chicago,Lower West Side,street-light,497,76,1.8,1.7,2.4,11.3,,0,0,,486,0,0,486,0,11,0
 chicago,Lower West Side,missed-trash,126,7,5.9,4.3,6.9,13.9,,0,0,,120,0,0,120,0,6,0
 chicago,Lower West Side,yard-waste,75,1,2.0,1.4,2.8,10.2,,0,0,,74,0,0,74,0,1,0
 chicago,Lower West Side,trash-cart,812,31,37.7,34.6,39.7,69.9,,0,0,,707,0,10,697,0,105,0
@@ -920,19 +920,19 @@ chicago,Lower West Side,dirty-street,69,2,3.0,2.0,5.0,25.8,,0,0,,67,0,0,67,0,2,0
 chicago,Lower West Side,illegal-dumping,248,7,4.0,3.1,4.8,19.8,,0,0,,245,0,0,245,0,3,0
 chicago,Lower West Side,high-grass,84,3,10.8,6.8,13.8,35.7,,0,0,,84,0,0,84,0,0,0
 chicago,Lower West Side,rats,691,15,5.5,4.6,6.0,13.1,,0,0,,683,0,0,683,0,8,0
-chicago,Lower West Side,water-leak,258,112,0.9,0.6,1.2,,,0,0,,226,0,26,200,0,32,0
+chicago,Lower West Side,water-leak,258,112,0.9,0.6,1.2,,,0,0,,223,0,26,197,0,35,0
 chicago,Lower West Side,no-water,117,11,0.2,0.1,0.3,0.9,,0,0,,117,0,10,107,0,0,0
 chicago,Lower West Side,sewer-in-basement,42,6,0.6,0.4,0.7,3.2,,0,0,,39,0,7,32,0,3,0
 chicago,Lower West Side,storm-drain,116,32,9.6,7.5,14.4,130.5,,0,0,,106,0,16,90,0,10,0
 chicago,Lower West Side,vacant-building,43,1,25.7,16.8,31.5,60.0,,0,0,,40,0,0,40,0,3,0
-chicago,Lower West Side,property-condition,271,28,34.9,21.4,44.9,142.9,,0,0,,243,0,0,243,0,28,0
+chicago,Lower West Side,property-condition,271,28,35.5,23.3,46.0,142.9,,0,0,,241,0,0,241,0,30,0
 chicago,Lower West Side,abandoned-vehicle,550,0,14.1,12.6,15.7,42.6,,0,0,,520,0,0,520,0,30,0
-chicago,Lower West Side,traffic-signal,265,83,0.1,0.0,0.1,11.5,,0,0,,251,0,1,250,0,14,0
-chicago,Lower West Side,damaged-sign,235,34,153.1,118.7,184.1,273.1,,0,0,,162,0,0,162,0,73,0
+chicago,Lower West Side,traffic-signal,265,83,0.1,0.0,0.1,11.5,,0,0,,250,0,1,249,0,15,0
+chicago,Lower West Side,damaged-sign,235,34,154.9,122.0,184.1,273.1,,0,0,,161,0,0,161,0,74,0
 chicago,Lower West Side,sidewalk,116,38,280.9,234.8,,,,0,0,,15,0,0,15,0,101,0
 chicago,Lower West Side,tree-maintenance,73,7,,,,,,0,0,,0,0,0,0,0,73,0
 chicago,Lower West Side,fallen-tree,292,18,3.1,2.2,4.1,21.0,,0,0,,284,0,7,277,0,8,0
-chicago,Lower West Side,graffiti,2088,119,0.9,0.9,0.9,2.8,,0,0,,2073,0,3,2070,0,15,0
+chicago,Lower West Side,graffiti,2088,119,0.9,0.9,0.9,2.8,,0,0,,2065,0,3,2062,0,23,0
 chicago,Lower West Side,dead-animal,133,31,2.5,1.9,2.8,5.8,,0,0,,133,0,1,132,0,0,0
 chicago,McKinley Park,pothole,245,148,6.9,5.9,9.2,62.8,,0,0,,231,0,0,231,0,14,0
 chicago,McKinley Park,street-light,151,18,3.1,2.4,4.5,51.3,,0,0,,147,0,0,147,0,4,0
@@ -951,16 +951,16 @@ chicago,McKinley Park,damaged-sign,95,7,6.9,0.9,86.1,265.0,,0,0,,70,0,0,70,0,25,
 chicago,McKinley Park,sidewalk,35,4,267.0,212.7,337.5,,,0,0,,12,0,0,12,0,23,0
 chicago,McKinley Park,tree-maintenance,82,12,,,,,,0,0,,10,0,8,2,0,72,0
 chicago,McKinley Park,fallen-tree,448,22,4.0,3.3,5.0,27.7,,0,0,,439,0,32,407,0,9,0
-chicago,McKinley Park,graffiti,1239,67,0.9,0.8,0.9,2.7,,0,0,,1231,0,7,1224,0,8,0
+chicago,McKinley Park,graffiti,1239,67,0.9,0.8,0.9,2.7,,0,0,,1225,0,7,1218,0,14,0
 chicago,McKinley Park,dead-animal,90,19,1.6,1.1,1.9,4.7,,0,0,,90,0,0,90,0,0,0
-chicago,Montclare,pothole,161,243,23.4,18.2,39.5,161.1,,0,0,,138,0,1,137,0,23,0
+chicago,Montclare,pothole,162,242,23.4,18.2,39.5,161.1,,0,0,,138,0,1,137,0,24,0
 chicago,Montclare,street-light,146,24,2.0,1.7,2.6,11.1,,0,0,,139,0,0,139,0,7,0
 chicago,Montclare,missed-trash,103,3,1.2,1.0,3.8,22.0,,0,0,,103,0,0,103,0,0,0
 chicago,Montclare,yard-waste,87,1,1.5,1.1,1.9,28.0,,0,0,,85,0,0,85,0,2,0
 chicago,Montclare,trash-cart,739,21,24.8,21.9,27.8,53.8,,0,0,,693,0,6,687,0,46,0
 chicago,Montclare,dirty-alley,35,7,,69.8,,,,0,0,,12,0,0,12,0,23,0
 chicago,Montclare,illegal-dumping,82,3,2.9,1.8,5.4,46.8,,0,0,,80,0,0,80,0,2,0
-chicago,Montclare,rats,203,7,6.0,4.9,7.1,13.6,,0,0,,203,0,0,203,0,0,0
+chicago,Montclare,rats,203,7,6.0,4.9,7.1,13.6,,0,0,,202,0,0,202,0,1,0
 chicago,Montclare,water-leak,81,24,1.0,0.6,1.8,57.3,,0,0,,75,0,9,66,0,6,0
 chicago,Montclare,sewer-in-basement,31,4,0.2,0.0,0.6,1.2,,0,0,,31,0,5,26,0,0,0
 chicago,Montclare,storm-drain,34,1,6.1,3.6,21.0,54.8,,0,0,,34,0,2,32,0,0,0
@@ -973,7 +973,7 @@ chicago,Montclare,fallen-tree,367,24,4.0,2.9,5.1,40.5,,0,0,,355,0,23,332,0,12,0
 chicago,Montclare,graffiti,115,1,0.9,0.9,0.9,2.7,,0,0,,115,0,0,115,0,0,0
 chicago,Montclare,dead-animal,59,6,3.0,2.2,5.0,7.8,,0,0,,59,0,0,59,0,0,0
 chicago,Morgan Park,pothole,268,69,8.0,6.6,10.6,48.0,,0,0,,253,0,0,253,0,15,0
-chicago,Morgan Park,street-light,430,101,3.6,2.7,4.1,33.3,,0,0,,419,0,0,419,0,11,0
+chicago,Morgan Park,street-light,430,101,3.6,2.8,4.1,33.3,,0,0,,418,0,0,418,0,12,0
 chicago,Morgan Park,missed-trash,143,4,2.1,1.8,2.7,7.1,,0,0,,142,0,0,142,0,1,0
 chicago,Morgan Park,yard-waste,157,3,5.2,3.8,6.8,58.8,,0,0,,146,0,0,146,0,11,0
 chicago,Morgan Park,trash-cart,1158,30,35.3,34.0,37.0,61.9,,0,0,,1008,0,19,989,0,150,0
@@ -981,7 +981,7 @@ chicago,Morgan Park,dirty-alley,92,11,12.1,7.9,25.5,77.9,,0,0,,85,0,0,85,0,7,0
 chicago,Morgan Park,dirty-street,43,1,3.2,1.9,4.6,12.8,,0,0,,43,0,5,38,0,0,0
 chicago,Morgan Park,illegal-dumping,112,7,9.8,7.8,15.2,49.2,,0,0,,110,0,1,109,0,2,0
 chicago,Morgan Park,high-grass,184,14,4.0,2.8,4.9,18.2,,0,0,,184,0,0,184,0,0,0
-chicago,Morgan Park,rats,265,3,4.3,3.8,5.0,12.8,,0,0,,263,0,1,262,0,2,0
+chicago,Morgan Park,rats,265,3,4.5,3.8,5.0,12.8,,0,0,,262,0,1,261,0,3,0
 chicago,Morgan Park,water-leak,273,62,1.1,0.8,1.6,46.9,,0,0,,254,0,27,227,0,19,0
 chicago,Morgan Park,no-water,49,2,0.2,0.1,0.4,5.7,,0,0,,49,0,6,43,0,0,0
 chicago,Morgan Park,sewer-in-basement,109,7,0.5,0.3,0.8,2.0,,0,0,,109,0,7,102,0,0,0
@@ -1001,10 +1001,10 @@ chicago,Mount Greenwood,missed-trash,119,2,1.7,1.3,1.9,6.2,,0,0,,119,0,0,119,0,0
 chicago,Mount Greenwood,yard-waste,76,6,2.4,1.8,3.7,8.4,,0,0,,75,0,0,75,0,1,0
 chicago,Mount Greenwood,trash-cart,1035,35,34.6,31.0,35.7,57.0,,0,0,,920,0,15,905,0,115,0
 chicago,Mount Greenwood,dirty-alley,68,17,7.0,4.8,9.8,99.8,,0,0,,59,0,1,58,0,9,0
-chicago,Mount Greenwood,rats,463,13,3.6,3.0,4.0,11.7,,0,0,,463,0,0,463,0,0,0
+chicago,Mount Greenwood,rats,463,13,3.7,3.0,4.0,11.7,,0,0,,462,0,0,462,0,1,0
 chicago,Mount Greenwood,water-leak,281,95,1.4,1.1,1.6,128.1,,0,0,,262,0,21,241,0,19,0
 chicago,Mount Greenwood,sewer-in-basement,56,5,0.4,0.1,0.5,2.8,,0,0,,56,0,6,50,0,0,0
-chicago,Mount Greenwood,storm-drain,129,22,5.9,3.1,8.8,130.9,,0,0,,117,0,4,113,0,12,0
+chicago,Mount Greenwood,storm-drain,129,22,5.9,3.5,8.9,130.9,,0,0,,116,0,4,112,0,13,0
 chicago,Mount Greenwood,property-condition,39,7,44.6,22.1,55.0,113.0,,0,0,,30,0,0,30,0,9,0
 chicago,Mount Greenwood,abandoned-vehicle,134,0,12.0,9.9,15.1,38.6,,0,0,,131,0,0,131,0,3,0
 chicago,Mount Greenwood,traffic-signal,48,10,0.0,0.0,0.1,3.5,,0,0,,48,0,0,48,0,0,0
@@ -1012,32 +1012,32 @@ chicago,Mount Greenwood,damaged-sign,36,4,53.0,0.9,179.9,286.7,,0,0,,27,0,0,27,0
 chicago,Mount Greenwood,sidewalk,82,27,242.8,226.0,287.8,296.7,,0,0,,13,0,0,13,0,69,0
 chicago,Mount Greenwood,tree-maintenance,309,49,,,,,,0,0,,51,0,47,4,0,258,0
 chicago,Mount Greenwood,fallen-tree,651,31,5.7,4.9,6.8,38.0,,0,0,,627,0,68,559,0,24,0
-chicago,Mount Greenwood,dead-animal,78,15,2.0,1.5,2.9,5.1,,0,0,,78,0,0,78,0,0,0
+chicago,Mount Greenwood,dead-animal,78,15,2.1,1.7,2.9,5.1,,0,0,,77,0,0,77,0,1,0
 chicago,Near North Side,pothole,776,352,8.4,7.7,9.3,64.2,,0,0,,732,0,0,732,0,44,0
-chicago,Near North Side,street-light,681,69,3.6,2.8,4.3,84.1,,0,0,,646,0,0,646,0,35,0
+chicago,Near North Side,street-light,681,69,3.6,2.8,4.5,86.3,,0,0,,642,0,0,642,0,39,0
 chicago,Near North Side,missed-trash,98,4,0.9,0.8,1.7,23.7,,0,0,,98,0,0,98,0,0,0
-chicago,Near North Side,yard-waste,46,1,1.1,0.7,1.9,7.1,,0,0,,44,0,0,44,0,2,0
+chicago,Near North Side,yard-waste,46,1,1.2,0.7,1.9,7.1,,0,0,,43,0,0,43,0,3,0
 chicago,Near North Side,trash-cart,183,6,34.9,29.7,37.8,68.7,,0,0,,168,0,1,167,0,15,0
 chicago,Near North Side,dirty-alley,82,25,16.5,10.0,24.0,134.6,,0,0,,72,0,0,72,0,10,0
 chicago,Near North Side,dirty-street,122,3,2.1,1.7,2.9,44.8,,0,0,,120,0,0,120,0,2,0
 chicago,Near North Side,illegal-dumping,197,15,2.8,2.2,4.8,78.3,,0,0,,191,0,0,191,0,6,0
 chicago,Near North Side,high-grass,69,4,7.0,3.9,10.3,39.6,,0,0,,68,0,0,68,0,1,0
 chicago,Near North Side,rats,438,16,3.5,3.0,3.9,12.8,,0,0,,434,0,1,433,0,4,0
-chicago,Near North Side,water-leak,309,96,1.4,1.0,1.8,87.8,,0,0,,288,0,47,241,0,21,0
+chicago,Near North Side,water-leak,309,96,1.5,1.0,1.9,87.8,,0,0,,286,0,47,239,0,23,0
 chicago,Near North Side,no-water,30,7,0.1,0.0,0.2,1.2,,0,0,,30,0,12,18,0,0,0
 chicago,Near North Side,sewer-in-basement,34,5,0.7,0.0,1.3,3.9,,0,0,,33,0,8,25,0,1,0
 chicago,Near North Side,storm-drain,107,14,57.1,37.9,99.3,,,0,0,,82,0,11,71,0,25,0
-chicago,Near North Side,property-condition,436,139,21.1,12.3,37.7,260.0,,0,0,,326,0,0,326,0,110,0
+chicago,Near North Side,property-condition,436,139,21.1,12.5,37.7,260.0,,0,0,,325,0,0,325,0,111,0
 chicago,Near North Side,abandoned-vehicle,267,0,16.5,14.6,18.8,37.6,,0,0,,251,0,0,251,0,16,0
-chicago,Near North Side,traffic-signal,469,117,0.2,0.2,0.3,22.4,,0,0,,449,0,1,448,0,20,0
+chicago,Near North Side,traffic-signal,469,117,0.2,0.2,0.3,22.4,,0,0,,448,0,1,447,0,21,0
 chicago,Near North Side,damaged-sign,701,147,116.2,101.3,124.5,275.6,,0,0,,544,0,3,541,0,157,0
 chicago,Near North Side,sidewalk,260,87,285.8,268.1,,,,0,0,,21,0,0,21,0,239,0
 chicago,Near North Side,tree-maintenance,178,16,,,,,,0,0,,19,0,10,9,0,159,0
 chicago,Near North Side,fallen-tree,296,15,2.1,1.6,2.9,20.2,,0,0,,281,0,7,274,0,15,0
-chicago,Near North Side,graffiti,2525,138,0.9,0.9,1.0,3.0,,0,0,,2465,0,0,2465,0,60,0
+chicago,Near North Side,graffiti,2525,138,0.9,0.9,1.0,3.0,,0,0,,2449,0,0,2449,0,76,0
 chicago,Near North Side,dead-animal,141,27,3.1,2.5,3.7,7.2,,0,0,,141,0,0,141,0,0,0
 chicago,Near South Side,pothole,224,112,14.7,11.0,18.1,162.8,,0,0,,201,0,0,201,0,23,0
-chicago,Near South Side,street-light,154,24,3.4,2.4,4.7,110.1,,0,0,,137,0,0,137,0,17,0
+chicago,Near South Side,street-light,154,24,3.5,2.7,5.0,146.6,,0,0,,136,0,0,136,0,18,0
 chicago,Near South Side,missed-trash,31,0,4.1,2.3,6.8,8.8,,0,0,,31,0,0,31,0,0,0
 chicago,Near South Side,yard-waste,31,5,4.2,2.9,6.8,15.4,,0,0,,31,0,0,31,0,0,0
 chicago,Near South Side,trash-cart,120,8,47.1,34.7,52.8,70.7,,0,0,,96,0,2,94,0,24,0
@@ -1053,7 +1053,7 @@ chicago,Near South Side,damaged-sign,85,6,167.3,153.5,193.9,,,0,0,,47,0,0,47,0,3
 chicago,Near South Side,sidewalk,36,4,,227.9,,,,0,0,,7,0,0,7,0,29,0
 chicago,Near South Side,tree-maintenance,58,3,,,,,,0,0,,3,0,2,1,0,55,0
 chicago,Near South Side,fallen-tree,166,8,1.3,0.9,2.8,19.8,,0,0,,163,0,3,160,0,3,0
-chicago,Near South Side,graffiti,209,8,1.0,0.9,1.1,4.9,,0,0,,192,0,0,192,0,17,0
+chicago,Near South Side,graffiti,209,8,1.0,0.9,1.1,6.2,,0,0,,191,0,0,191,0,18,0
 chicago,Near South Side,dead-animal,65,9,2.0,1.8,3.4,9.9,,0,0,,65,0,0,65,0,0,0
 chicago,Near West Side,pothole,1065,450,23.5,20.7,25.7,113.0,,0,0,,990,0,0,990,0,75,0
 chicago,Near West Side,street-light,696,82,2.7,2.3,3.2,48.7,,0,0,,641,0,0,641,0,55,0
@@ -1065,22 +1065,22 @@ chicago,Near West Side,dirty-street,169,7,8.9,7.5,12.0,43.0,,0,0,,168,0,0,168,0,
 chicago,Near West Side,illegal-dumping,481,32,30.9,28.9,31.9,82.0,,0,0,,460,0,2,458,0,21,0
 chicago,Near West Side,high-grass,115,14,9.8,7.9,13.5,31.4,,0,0,,114,0,21,93,0,1,0
 chicago,Near West Side,rats,484,17,4.7,4.1,5.1,12.7,,0,0,,478,0,0,478,0,6,0
-chicago,Near West Side,water-leak,489,185,1.2,0.9,1.4,163.5,,0,0,,460,0,44,416,0,29,0
+chicago,Near West Side,water-leak,489,185,1.2,0.9,1.5,171.7,,0,0,,458,0,43,415,0,31,0
 chicago,Near West Side,no-water,52,4,0.0,0.0,0.1,0.5,,0,0,,52,0,16,36,0,0,0
 chicago,Near West Side,sewer-in-basement,57,6,0.7,0.4,0.8,1.9,,0,0,,57,0,9,48,0,0,0
 chicago,Near West Side,storm-drain,152,60,35.3,26.1,42.3,147.1,,0,0,,133,0,13,120,0,19,0
 chicago,Near West Side,vacant-building,38,4,20.5,15.7,27.7,47.9,,0,0,,36,0,0,36,0,2,0
-chicago,Near West Side,property-condition,469,241,23.8,14.9,45.1,205.0,,0,0,,361,0,0,361,0,108,0
+chicago,Near West Side,property-condition,469,241,23.8,14.9,45.3,205.0,,0,0,,360,0,0,360,0,109,0
 chicago,Near West Side,abandoned-vehicle,611,0,14.0,12.2,15.7,47.8,,0,0,,562,0,0,562,0,49,0
 chicago,Near West Side,traffic-signal,790,188,0.2,0.1,0.2,7.9,,0,0,,761,0,3,758,0,29,0
 chicago,Near West Side,damaged-sign,486,49,96.1,62.8,115.0,307.0,,0,0,,342,0,0,342,0,144,0
 chicago,Near West Side,sidewalk,200,53,287.5,263.0,,,,0,0,,18,0,0,18,0,182,0
 chicago,Near West Side,tree-maintenance,149,19,,,,,,0,0,,7,0,2,5,0,142,0
 chicago,Near West Side,fallen-tree,546,31,4.1,3.1,6.0,57.9,,0,0,,501,0,21,480,0,45,0
-chicago,Near West Side,graffiti,1443,79,1.0,1.0,1.0,3.6,,0,0,,1435,0,0,1435,0,8,0
+chicago,Near West Side,graffiti,1443,79,1.0,1.0,1.0,3.7,,0,0,,1431,0,0,1431,0,12,0
 chicago,Near West Side,dead-animal,194,29,2.9,2.2,3.5,8.0,,0,0,,194,0,1,193,0,0,0
 chicago,New City,pothole,334,290,37.3,22.7,65.9,227.9,,0,0,,243,0,0,243,0,91,0
-chicago,New City,street-light,684,202,2.6,2.2,2.8,12.7,,0,0,,667,0,0,667,0,17,0
+chicago,New City,street-light,684,202,2.6,2.2,2.8,12.7,,0,0,,666,0,0,666,0,18,0
 chicago,New City,missed-trash,163,2,3.5,2.8,4.0,8.9,,0,0,,160,0,0,160,0,3,0
 chicago,New City,yard-waste,49,1,2.9,1.7,5.6,19.1,,0,0,,46,0,0,46,0,3,0
 chicago,New City,trash-cart,1283,45,40.1,38.6,42.9,70.9,,0,0,,1070,0,22,1048,0,213,0
@@ -1091,40 +1091,40 @@ chicago,New City,high-grass,199,22,3.1,2.5,4.0,38.9,,0,0,,199,0,0,199,0,0,0
 chicago,New City,rats,907,8,6.0,4.8,7.1,14.7,,0,0,,900,0,1,899,0,7,0
 chicago,New City,water-leak,239,74,0.8,0.5,0.9,107.2,,0,0,,230,0,14,216,0,9,0
 chicago,New City,no-water,67,7,0.0,0.0,0.1,0.3,,0,0,,67,0,15,52,0,0,0
-chicago,New City,sewer-in-basement,61,8,0.8,0.5,0.9,3.0,,0,0,,59,0,5,54,0,2,0
+chicago,New City,sewer-in-basement,61,8,0.8,0.5,0.9,3.0,,0,0,,58,0,5,53,0,3,0
 chicago,New City,storm-drain,163,23,36.8,12.0,62.8,212.4,,0,0,,138,0,1,137,0,25,0
 chicago,New City,vacant-building,128,6,23.0,19.6,26.9,62.1,,0,0,,118,0,0,118,0,10,0
 chicago,New City,property-condition,317,12,34.6,23.0,56.8,136.0,,0,0,,272,0,0,272,0,45,0
 chicago,New City,abandoned-vehicle,1317,0,6.7,5.1,7.6,52.3,,0,0,,1285,0,0,1285,0,32,0
 chicago,New City,traffic-signal,236,37,0.1,0.1,0.2,9.1,,0,0,,231,0,0,231,0,5,0
-chicago,New City,damaged-sign,230,41,61.7,30.9,95.5,314.9,,0,0,,149,0,0,149,0,81,0
+chicago,New City,damaged-sign,230,41,61.7,39.7,95.5,314.9,,0,0,,148,0,0,148,0,82,0
 chicago,New City,sidewalk,129,16,280.8,279.9,,,,0,0,,11,0,0,11,0,118,0
 chicago,New City,tree-maintenance,300,32,,,,,,0,0,,39,0,32,7,0,261,0
-chicago,New City,fallen-tree,1216,50,5.1,4.6,5.8,45.9,,0,0,,1135,0,80,1055,0,81,0
-chicago,New City,graffiti,1181,43,0.9,0.9,0.9,2.6,,0,0,,1169,0,17,1152,0,12,0
+chicago,New City,fallen-tree,1216,50,5.1,4.6,5.8,45.9,,0,0,,1134,0,80,1054,0,82,0
+chicago,New City,graffiti,1181,43,0.9,0.9,0.9,2.6,,0,0,,1165,0,17,1148,0,16,0
 chicago,New City,dead-animal,199,37,1.8,1.6,2.0,4.1,,0,0,,199,0,0,199,0,0,0
 chicago,North Center,pothole,581,444,8.9,6.9,10.7,66.8,,0,0,,570,0,0,570,0,11,0
-chicago,North Center,street-light,285,30,1.8,1.5,2.5,27.7,,0,0,,254,0,0,254,0,31,0
+chicago,North Center,street-light,285,30,1.8,1.6,2.5,27.7,,0,0,,252,0,0,252,0,33,0
 chicago,North Center,missed-trash,102,4,2.2,1.9,2.8,5.8,,0,0,,100,0,0,100,0,2,0
-chicago,North Center,yard-waste,749,16,2.8,2.5,2.9,5.9,,0,0,,732,0,0,732,0,17,0
+chicago,North Center,yard-waste,749,16,2.8,2.6,2.9,5.9,,0,0,,729,0,0,729,0,20,0
 chicago,North Center,trash-cart,956,46,40.9,37.9,42.8,68.2,,0,0,,806,0,2,804,0,150,0
 chicago,North Center,dirty-alley,211,89,13.8,11.1,18.6,83.8,,0,0,,207,0,0,207,0,4,0
-chicago,North Center,dirty-street,68,0,1.2,1.0,1.7,4.0,,0,0,,68,0,0,68,0,0,0
+chicago,North Center,dirty-street,68,0,1.2,1.0,1.7,4.0,,0,0,,67,0,0,67,0,1,0
 chicago,North Center,illegal-dumping,104,5,3.0,2.0,3.8,8.9,,0,0,,103,0,0,103,0,1,0
 chicago,North Center,high-grass,59,5,2.3,1.1,3.6,6.2,,0,0,,59,0,0,59,0,0,0
 chicago,North Center,rats,965,32,6.8,5.6,7.6,14.1,,0,0,,953,0,1,952,0,12,0
 chicago,North Center,water-leak,312,150,1.2,0.9,1.5,47.1,,0,0,,298,0,33,265,0,14,0
 chicago,North Center,no-water,32,3,0.1,0.0,0.2,1.3,,0,0,,32,0,13,19,0,0,0
-chicago,North Center,sewer-in-basement,61,1,0.2,0.1,0.3,1.2,,0,0,,61,0,4,57,0,0,0
+chicago,North Center,sewer-in-basement,61,1,0.2,0.1,0.4,1.2,,0,0,,60,0,4,56,0,1,0
 chicago,North Center,storm-drain,156,53,33.9,18.6,66.1,,,0,0,,112,0,6,106,0,44,0
-chicago,North Center,property-condition,160,14,17.3,9.7,26.1,,,0,0,,118,0,0,118,0,42,0
+chicago,North Center,property-condition,160,14,17.3,10.0,26.4,,,0,0,,117,0,0,117,0,43,0
 chicago,North Center,abandoned-vehicle,787,0,13.8,12.8,14.9,30.6,,0,0,,750,0,0,750,0,37,0
 chicago,North Center,traffic-signal,274,93,0.0,0.0,0.1,7.8,,0,0,,264,0,0,264,0,10,0
 chicago,North Center,damaged-sign,266,40,78.0,52.7,101.9,224.8,,0,0,,218,0,1,217,0,48,0
 chicago,North Center,sidewalk,160,47,,266.1,,,,0,0,,9,0,0,9,0,151,0
 chicago,North Center,tree-maintenance,309,57,,,,,,0,0,,59,0,46,13,0,250,0
 chicago,North Center,fallen-tree,1199,80,3.1,2.9,3.8,18.1,,0,0,,1192,0,76,1116,0,7,0
-chicago,North Center,graffiti,738,45,1.1,1.0,1.1,3.8,,0,0,,708,0,0,708,0,30,0
+chicago,North Center,graffiti,738,45,1.1,1.0,1.1,3.9,,0,0,,705,0,0,705,0,33,0
 chicago,North Center,dead-animal,277,22,2.7,2.0,3.0,8.0,,0,0,,276,0,3,273,0,1,0
 chicago,North Lawndale,pothole,302,148,27.2,22.9,35.8,136.6,,0,0,,279,0,0,279,0,23,0
 chicago,North Lawndale,street-light,379,61,2.4,1.9,2.6,25.8,,0,0,,359,0,0,359,0,20,0
@@ -1153,10 +1153,10 @@ chicago,North Lawndale,dead-animal,268,59,2.8,2.2,3.1,6.8,,0,0,,266,0,2,264,0,2,
 chicago,North Park,pothole,413,514,13.1,11.5,15.0,96.5,,0,0,,396,0,0,396,0,17,0
 chicago,North Park,street-light,149,28,2.3,1.7,2.6,25.9,,0,0,,142,0,0,142,0,7,0
 chicago,North Park,missed-trash,44,1,1.6,0.8,2.0,2.8,,0,0,,44,0,0,44,0,0,0
-chicago,North Park,yard-waste,217,5,0.8,0.8,1.0,3.1,,0,0,,215,0,0,215,0,2,0
+chicago,North Park,yard-waste,217,5,0.8,0.8,1.0,3.1,,0,0,,214,0,0,214,0,3,0
 chicago,North Park,trash-cart,437,14,40.8,37.0,44.2,65.8,,0,0,,390,0,10,380,0,47,0
 chicago,North Park,dirty-alley,114,104,26.1,19.3,44.1,117.7,,0,0,,110,0,0,110,0,4,0
-chicago,North Park,illegal-dumping,89,1,1.4,0.9,1.8,4.1,,0,0,,89,0,0,89,0,0,0
+chicago,North Park,illegal-dumping,89,1,1.4,0.9,1.8,4.1,,0,0,,88,0,0,88,0,1,0
 chicago,North Park,rats,277,11,4.9,4.0,5.8,13.7,,0,0,,276,0,0,276,0,1,0
 chicago,North Park,water-leak,100,37,0.9,0.6,3.1,33.2,,0,0,,97,0,13,84,0,3,0
 chicago,North Park,sewer-in-basement,103,4,0.1,0.1,0.2,0.8,,0,0,,103,0,4,99,0,0,0
@@ -1173,16 +1173,16 @@ chicago,North Park,dead-animal,175,39,2.2,1.8,2.9,5.5,,0,0,,173,0,0,173,0,2,0
 chicago,Norwood Park,pothole,738,886,28.1,23.1,31.9,163.8,,0,0,,647,0,0,647,0,91,0
 chicago,Norwood Park,street-light,406,58,2.0,1.6,2.5,7.7,,0,0,,393,0,0,393,0,13,0
 chicago,Norwood Park,missed-trash,142,3,0.7,0.6,0.8,2.1,,0,0,,140,0,0,140,0,2,0
-chicago,Norwood Park,yard-waste,321,3,1.1,0.9,1.5,5.7,,0,0,,320,0,0,320,0,1,0
+chicago,Norwood Park,yard-waste,321,3,1.1,0.9,1.6,5.7,,0,0,,319,0,0,319,0,2,0
 chicago,Norwood Park,trash-cart,2099,84,41.1,39.9,42.8,64.5,,0,0,,1870,0,13,1857,0,229,0
 chicago,Norwood Park,dirty-alley,118,99,77.8,52.8,106.0,183.8,,0,0,,83,0,0,83,0,35,0
 chicago,Norwood Park,dirty-street,48,2,0.9,0.6,1.3,1.9,,0,0,,47,0,0,47,0,1,0
 chicago,Norwood Park,illegal-dumping,46,1,1.1,0.9,1.9,4.9,,0,0,,46,0,0,46,0,0,0
 chicago,Norwood Park,high-grass,43,2,0.6,0.3,1.0,3.6,,0,0,,43,0,0,43,0,0,0
 chicago,Norwood Park,rats,876,23,5.1,4.7,5.9,13.9,,0,0,,873,0,2,871,0,3,0
-chicago,Norwood Park,water-leak,378,155,0.6,0.5,1.0,20.9,,0,0,,370,0,55,315,0,8,0
+chicago,Norwood Park,water-leak,378,155,0.6,0.5,1.0,20.9,,0,0,,369,0,55,314,0,9,0
 chicago,Norwood Park,no-water,63,6,0.0,0.0,0.0,0.5,,0,0,,63,0,38,25,0,0,0
-chicago,Norwood Park,sewer-in-basement,241,13,0.1,0.1,0.1,0.6,,0,0,,240,0,17,223,0,1,0
+chicago,Norwood Park,sewer-in-basement,241,13,0.1,0.1,0.1,0.6,,0,0,,239,0,17,222,0,2,0
 chicago,Norwood Park,storm-drain,184,19,7.7,6.0,8.2,45.1,,0,0,,179,0,18,161,0,5,0
 chicago,Norwood Park,vacant-building,37,1,31.5,24.0,40.9,81.2,,0,0,,33,0,0,33,0,4,0
 chicago,Norwood Park,property-condition,134,24,20.0,9.8,41.9,259.8,,0,0,,96,0,0,96,0,38,0
@@ -1192,8 +1192,8 @@ chicago,Norwood Park,damaged-sign,279,27,182.9,131.1,188.9,,,0,0,,146,0,0,146,0,
 chicago,Norwood Park,sidewalk,158,29,,320.8,,,,0,0,,9,0,0,9,0,149,0
 chicago,Norwood Park,tree-maintenance,544,77,218.6,203.8,235.9,,,0,0,,228,0,44,184,0,316,0
 chicago,Norwood Park,fallen-tree,1313,49,3.7,3.1,4.0,29.9,,0,0,,1289,0,53,1236,0,24,0
-chicago,Norwood Park,graffiti,164,4,0.9,0.8,0.9,2.8,,0,0,,162,0,0,162,0,2,0
-chicago,Norwood Park,dead-animal,245,31,2.1,1.9,2.4,6.9,,0,0,,245,0,2,243,0,0,0
+chicago,Norwood Park,graffiti,164,4,0.9,0.8,0.9,2.8,,0,0,,161,0,0,161,0,3,0
+chicago,Norwood Park,dead-animal,245,31,2.1,1.9,2.7,6.9,,0,0,,244,0,2,242,0,1,0
 chicago,O'Hare,pothole,169,176,33.2,21.5,75.5,177.0,,0,0,,142,0,0,142,0,27,0
 chicago,O'Hare,street-light,83,7,2.8,1.8,4.5,17.5,,0,0,,80,0,0,80,0,3,0
 chicago,O'Hare,trash-cart,123,1,31.0,24.7,39.9,58.1,,0,0,,111,0,1,110,0,12,0
@@ -1217,17 +1217,17 @@ chicago,Oakland,fallen-tree,52,2,4.1,1.9,11.0,19.1,,0,0,,50,0,2,48,0,2,0
 chicago,Oakland,dead-animal,35,3,2.9,1.9,3.1,4.8,,0,0,,35,0,0,35,0,0,0
 chicago,Portage Park,pothole,802,1045,21.8,17.9,24.0,146.8,,0,0,,735,0,0,735,0,67,0
 chicago,Portage Park,street-light,469,84,1.8,1.6,2.2,8.9,,0,0,,458,0,0,458,0,11,0
-chicago,Portage Park,missed-trash,295,4,0.9,0.8,1.1,4.9,,0,0,,295,0,0,295,0,0,0
+chicago,Portage Park,missed-trash,295,4,0.9,0.8,1.1,4.9,,0,0,,294,0,0,294,0,1,0
 chicago,Portage Park,yard-waste,1054,26,1.6,1.3,1.7,5.0,,0,0,,1044,0,0,1044,0,10,0
 chicago,Portage Park,trash-cart,2462,108,38.7,37.0,39.9,65.7,,0,0,,2182,0,28,2154,0,280,0
 chicago,Portage Park,dirty-alley,292,277,75.7,55.0,90.8,181.2,,0,0,,222,0,0,222,0,70,0
 chicago,Portage Park,dirty-street,83,0,1.0,0.8,1.4,4.6,,0,0,,82,0,0,82,0,1,0
 chicago,Portage Park,illegal-dumping,217,13,1.1,1.0,1.6,3.8,,0,0,,214,0,0,214,0,3,0
 chicago,Portage Park,high-grass,48,1,1.3,0.9,1.8,5.1,,0,0,,48,0,0,48,0,0,0
-chicago,Portage Park,rats,1849,35,6.2,5.7,6.9,14.0,,0,0,,1835,0,0,1835,0,14,0
+chicago,Portage Park,rats,1849,35,6.2,5.7,6.9,14.0,,0,0,,1834,0,0,1834,0,15,0
 chicago,Portage Park,water-leak,395,136,0.8,0.6,0.9,23.9,,0,0,,384,0,56,328,0,11,0
 chicago,Portage Park,no-water,72,5,0.0,0.0,0.1,1.1,,0,0,,72,0,34,38,0,0,0
-chicago,Portage Park,sewer-in-basement,156,16,0.3,0.1,0.4,0.9,,0,0,,156,0,14,142,0,0,0
+chicago,Portage Park,sewer-in-basement,156,16,0.3,0.1,0.4,0.9,,0,0,,155,0,14,141,0,1,0
 chicago,Portage Park,storm-drain,217,33,15.5,10.1,22.1,97.7,,0,0,,213,0,29,184,0,4,0
 chicago,Portage Park,vacant-building,83,6,29.0,24.8,34.7,55.0,,0,0,,67,0,0,67,0,16,0
 chicago,Portage Park,property-condition,310,32,89.8,38.3,147.5,236.1,,0,0,,208,0,0,208,0,102,0
@@ -1237,7 +1237,7 @@ chicago,Portage Park,damaged-sign,284,97,117.0,85.8,149.9,,,0,0,,179,0,0,179,0,1
 chicago,Portage Park,sidewalk,232,31,224.2,209.8,238.0,,,0,0,,63,0,0,63,0,169,0
 chicago,Portage Park,tree-maintenance,489,79,,,,,,0,0,,85,0,28,57,0,404,0
 chicago,Portage Park,fallen-tree,1528,74,3.7,3.0,4.0,28.0,,0,0,,1505,0,78,1427,0,23,0
-chicago,Portage Park,graffiti,803,34,0.9,0.9,0.9,2.5,,0,0,,798,0,0,798,0,5,0
+chicago,Portage Park,graffiti,803,34,0.9,0.9,0.9,2.6,,0,0,,797,0,0,797,0,6,0
 chicago,Portage Park,dead-animal,306,35,3.0,2.6,3.7,7.0,,0,0,,306,0,1,305,0,0,0
 chicago,Pullman,pothole,94,23,7.1,5.0,10.9,81.2,,0,0,,84,0,0,84,0,10,0
 chicago,Pullman,street-light,97,9,3.1,1.9,4.8,20.6,,0,0,,95,0,0,95,0,2,0
@@ -1251,14 +1251,14 @@ chicago,Pullman,sewer-in-basement,79,9,0.2,0.1,0.3,4.3,,0,0,,76,0,5,71,0,3,0
 chicago,Pullman,storm-drain,49,8,10.7,6.2,20.0,162.7,,0,0,,44,0,2,42,0,5,0
 chicago,Pullman,vacant-building,35,0,39.0,24.6,56.7,83.9,,0,0,,33,0,0,33,0,2,0
 chicago,Pullman,property-condition,62,3,21.0,17.8,28.2,66.3,,0,0,,51,0,0,51,0,11,0
-chicago,Pullman,abandoned-vehicle,175,0,13.7,9.8,15.1,44.9,,0,0,,169,0,0,169,0,6,0
+chicago,Pullman,abandoned-vehicle,175,0,13.7,10.1,15.2,44.9,,0,0,,168,0,0,168,0,7,0
 chicago,Pullman,traffic-signal,45,16,0.2,0.1,0.5,15.8,,0,0,,45,0,0,45,0,0,0
 chicago,Pullman,sidewalk,30,4,224.5,198.0,286.9,286.9,,0,0,,6,0,0,6,0,24,0
 chicago,Pullman,tree-maintenance,84,11,,,,,,0,0,,13,0,9,4,0,71,0
 chicago,Pullman,fallen-tree,360,19,5.8,3.7,7.0,63.2,,0,0,,335,0,39,296,0,25,0
 chicago,Pullman,dead-animal,64,11,1.9,1.1,2.2,4.1,,0,0,,64,0,0,64,0,0,0
 chicago,Riverdale,pothole,64,11,10.9,7.0,19.1,96.1,,0,0,,59,0,0,59,0,5,0
-chicago,Riverdale,street-light,79,8,2.3,1.7,3.3,14.6,,0,0,,78,0,0,78,0,1,0
+chicago,Riverdale,street-light,79,8,2.5,1.7,3.5,14.6,,0,0,,77,0,0,77,0,2,0
 chicago,Riverdale,trash-cart,64,2,39.6,20.6,49.1,70.5,,0,0,,59,0,1,58,0,5,0
 chicago,Riverdale,illegal-dumping,43,3,7.0,5.6,12.7,22.8,,0,0,,40,0,0,40,0,3,0
 chicago,Riverdale,water-leak,43,9,1.6,0.8,3.1,218.6,,0,0,,39,0,4,35,0,4,0
@@ -1276,18 +1276,18 @@ chicago,Rogers Park,dirty-street,34,0,2.9,1.9,4.0,7.9,,0,0,,34,0,0,34,0,0,0
 chicago,Rogers Park,illegal-dumping,191,7,2.8,2.1,3.1,7.9,,0,0,,190,0,0,190,0,1,0
 chicago,Rogers Park,high-grass,41,9,8.8,3.9,15.5,31.5,,0,0,,41,0,0,41,0,0,0
 chicago,Rogers Park,rats,866,36,5.7,4.8,6.7,13.5,,0,0,,862,0,0,862,0,4,0
-chicago,Rogers Park,water-leak,273,164,1.1,0.9,1.4,19.8,,0,0,,258,0,30,228,0,15,0
+chicago,Rogers Park,water-leak,273,164,1.1,0.9,1.5,19.8,,0,0,,256,0,30,226,0,17,0
 chicago,Rogers Park,no-water,42,3,0.0,0.0,0.1,0.9,,0,0,,42,0,20,22,0,0,0
 chicago,Rogers Park,sewer-in-basement,108,5,0.2,0.1,0.3,1.9,,0,0,,106,0,11,95,0,2,0
 chicago,Rogers Park,storm-drain,138,24,57.0,25.6,77.9,,,0,0,,97,0,9,88,0,41,0
 chicago,Rogers Park,property-condition,545,64,81.0,55.8,113.1,213.1,,0,0,,371,0,0,371,0,174,0
 chicago,Rogers Park,abandoned-vehicle,779,0,14.1,12.8,15.6,51.8,,0,0,,748,0,0,748,0,31,0
-chicago,Rogers Park,traffic-signal,210,95,0.1,0.1,0.2,18.1,,0,0,,203,0,0,203,0,7,0
+chicago,Rogers Park,traffic-signal,210,95,0.1,0.1,0.2,18.1,,0,0,,202,0,0,202,0,8,0
 chicago,Rogers Park,damaged-sign,198,45,236.7,210.9,,,,0,0,,80,0,0,80,0,118,0
 chicago,Rogers Park,sidewalk,90,16,,,,,,0,0,,11,0,0,11,0,79,0
 chicago,Rogers Park,tree-maintenance,187,20,,,,,,0,0,,25,0,14,11,0,162,0
-chicago,Rogers Park,fallen-tree,1053,66,3.0,2.6,3.1,31.9,,0,0,,1047,0,81,966,0,6,0
-chicago,Rogers Park,graffiti,380,11,1.3,1.2,1.8,187.1,,0,0,,340,0,0,340,0,40,0
+chicago,Rogers Park,fallen-tree,1053,66,3.0,2.6,3.1,31.9,,0,0,,1046,0,81,965,0,7,0
+chicago,Rogers Park,graffiti,380,11,1.4,1.2,1.9,228.8,,0,0,,333,0,0,333,0,47,0
 chicago,Rogers Park,dead-animal,194,24,2.8,2.1,3.1,7.0,,0,0,,194,0,0,194,0,0,0
 chicago,Roseland,pothole,309,91,7.0,5.9,9.0,54.1,,0,0,,282,0,0,282,0,27,0
 chicago,Roseland,street-light,792,189,2.6,2.3,2.9,26.5,,0,0,,771,0,0,771,0,21,0
@@ -1299,9 +1299,9 @@ chicago,Roseland,dirty-street,96,0,6.1,4.0,8.5,20.9,,0,0,,90,0,0,90,0,6,0
 chicago,Roseland,illegal-dumping,437,24,14.1,11.7,15.3,48.7,,0,0,,404,0,0,404,0,33,0
 chicago,Roseland,high-grass,571,44,3.5,3.0,3.9,10.8,,0,0,,571,0,0,571,0,0,0
 chicago,Roseland,rats,452,6,5.8,4.7,6.7,13.8,,0,0,,451,0,1,450,0,1,0
-chicago,Roseland,water-leak,422,132,1.2,0.9,1.6,98.2,,0,0,,392,0,20,372,0,30,0
+chicago,Roseland,water-leak,422,132,1.2,0.9,1.6,98.2,,0,0,,391,0,20,371,0,31,0
 chicago,Roseland,no-water,128,4,0.1,0.1,0.2,1.9,,0,0,,128,0,15,113,0,0,0
-chicago,Roseland,sewer-in-basement,335,18,0.5,0.3,0.7,2.7,,0,0,,332,0,19,313,0,3,0
+chicago,Roseland,sewer-in-basement,335,18,0.5,0.3,0.7,2.7,,0,0,,330,0,19,311,0,5,0
 chicago,Roseland,storm-drain,224,25,25.7,14.1,32.8,,,0,0,,170,0,13,157,0,54,0
 chicago,Roseland,vacant-building,313,12,49.7,39.7,59.8,135.9,,0,0,,248,0,0,248,0,65,0
 chicago,Roseland,property-condition,410,30,20.3,18.0,23.0,71.2,,0,0,,333,0,0,333,0,77,0
@@ -1312,9 +1312,9 @@ chicago,Roseland,sidewalk,141,31,292.7,240.0,,,,0,0,,15,0,0,15,0,126,0
 chicago,Roseland,tree-maintenance,428,38,,,,,,0,0,,94,0,91,3,0,334,0
 chicago,Roseland,fallen-tree,2086,66,5.1,4.2,5.9,69.7,,0,0,,1927,0,216,1711,0,159,0
 chicago,Roseland,graffiti,61,1,0.9,0.9,1.0,3.0,,0,0,,61,0,0,61,0,0,0
-chicago,Roseland,dead-animal,389,67,1.7,1.1,1.8,4.0,,0,0,,388,0,1,387,0,1,0
+chicago,Roseland,dead-animal,389,67,1.7,1.2,1.8,4.0,,0,0,,387,0,1,386,0,2,0
 chicago,South Chicago,pothole,185,31,10.2,7.8,13.0,67.1,,0,0,,174,0,0,174,0,11,0
-chicago,South Chicago,street-light,504,113,2.7,2.4,2.9,15.9,,0,0,,488,0,0,488,0,16,0
+chicago,South Chicago,street-light,504,113,2.7,2.4,2.9,15.9,,0,0,,486,0,0,486,0,18,0
 chicago,South Chicago,missed-trash,120,2,3.4,2.3,4.1,10.5,,0,0,,120,0,0,120,0,0,0
 chicago,South Chicago,yard-waste,68,0,15.8,9.7,19.9,56.6,,0,0,,62,0,0,62,0,6,0
 chicago,South Chicago,trash-cart,1083,29,37.9,35.9,39.9,63.8,,0,0,,973,0,27,946,0,110,0
@@ -1325,7 +1325,7 @@ chicago,South Chicago,high-grass,160,19,14.8,11.7,18.0,48.1,,0,0,,160,0,0,160,0,
 chicago,South Chicago,rats,266,4,4.2,3.7,5.9,13.6,,0,0,,261,0,0,261,0,5,0
 chicago,South Chicago,water-leak,234,84,1.8,1.3,2.3,195.0,,0,0,,208,0,17,191,0,26,0
 chicago,South Chicago,no-water,82,1,0.1,0.1,0.2,1.1,,0,0,,82,0,12,70,0,0,0
-chicago,South Chicago,sewer-in-basement,140,11,0.5,0.3,0.7,2.3,,0,0,,138,0,7,131,0,2,0
+chicago,South Chicago,sewer-in-basement,140,11,0.5,0.3,0.7,2.5,,0,0,,137,0,7,130,0,3,0
 chicago,South Chicago,storm-drain,195,29,21.5,12.8,27.0,,,0,0,,159,0,10,149,0,36,0
 chicago,South Chicago,vacant-building,157,0,32.9,22.6,37.0,112.4,,0,0,,134,0,0,134,0,23,0
 chicago,South Chicago,property-condition,402,24,22.9,21.0,26.0,77.1,,0,0,,334,0,0,334,0,68,0
@@ -1358,10 +1358,10 @@ chicago,South Deering,damaged-sign,107,16,81.8,14.1,133.0,239.7,,0,0,,92,0,0,92,
 chicago,South Deering,sidewalk,35,4,195.2,183.9,223.9,278.1,,0,0,,16,0,0,16,0,19,0
 chicago,South Deering,tree-maintenance,142,14,,,,,,0,0,,15,0,12,3,0,127,0
 chicago,South Deering,fallen-tree,1148,33,2.8,2.2,3.1,27.6,,0,0,,1143,0,145,998,0,5,0
-chicago,South Deering,graffiti,286,23,1.0,1.0,1.0,3.0,,0,0,,282,0,0,282,0,4,0
+chicago,South Deering,graffiti,286,23,1.0,1.0,1.0,3.0,,0,0,,281,0,0,281,0,5,0
 chicago,South Deering,dead-animal,181,17,1.1,1.1,1.7,4.9,,0,0,,179,0,0,179,0,2,0
 chicago,South Lawndale,pothole,614,589,19.1,15.1,24.8,123.1,,0,0,,519,0,0,519,0,95,0
-chicago,South Lawndale,street-light,682,203,2.7,2.4,2.9,24.6,,0,0,,665,0,0,665,0,17,0
+chicago,South Lawndale,street-light,682,203,2.7,2.4,2.9,24.6,,0,0,,662,0,0,662,0,20,0
 chicago,South Lawndale,missed-trash,227,8,3.9,3.1,4.3,20.0,,0,0,,224,0,8,216,0,3,0
 chicago,South Lawndale,yard-waste,96,2,3.0,2.1,4.0,15.1,,0,0,,94,0,1,93,0,2,0
 chicago,South Lawndale,trash-cart,1625,55,44.7,42.6,46.0,68.7,,0,0,,1417,0,22,1395,0,208,0
@@ -1382,7 +1382,7 @@ chicago,South Lawndale,damaged-sign,290,51,140.5,119.2,172.9,,,0,0,,176,0,0,176,
 chicago,South Lawndale,sidewalk,99,22,,273.8,,,,0,0,,14,0,0,14,0,85,0
 chicago,South Lawndale,tree-maintenance,256,14,,,,,,0,0,,23,0,20,3,0,233,0
 chicago,South Lawndale,fallen-tree,1108,82,6.5,5.2,7.5,55.5,,0,0,,999,0,56,943,0,109,0
-chicago,South Lawndale,graffiti,2769,364,0.9,0.9,0.9,2.9,,0,0,,2762,0,2,2760,0,7,0
+chicago,South Lawndale,graffiti,2769,364,0.9,0.9,0.9,2.9,,0,0,,2759,0,2,2757,0,10,0
 chicago,South Lawndale,dead-animal,207,43,2.9,2.3,3.2,6.8,,0,0,,205,0,1,204,0,2,0
 chicago,South Shore,pothole,310,92,7.9,6.1,9.3,82.9,,0,0,,281,0,0,281,0,29,0
 chicago,South Shore,street-light,436,106,3.5,2.8,4.4,34.7,,0,0,,411,0,0,411,0,25,0
@@ -1396,11 +1396,11 @@ chicago,South Shore,high-grass,103,17,18.9,12.4,25.7,53.2,,0,0,,102,0,0,102,0,1,
 chicago,South Shore,rats,319,11,4.5,3.2,5.7,12.9,,0,0,,317,0,0,317,0,2,0
 chicago,South Shore,water-leak,429,140,1.6,1.2,1.9,169.8,,0,0,,387,0,37,350,0,42,0
 chicago,South Shore,no-water,153,24,0.1,0.1,0.2,1.5,,0,0,,153,0,27,126,0,0,0
-chicago,South Shore,sewer-in-basement,181,6,0.6,0.3,0.7,2.6,,0,0,,179,0,18,161,0,2,0
+chicago,South Shore,sewer-in-basement,181,6,0.6,0.3,0.7,2.9,,0,0,,176,0,18,158,0,5,0
 chicago,South Shore,storm-drain,200,31,19.9,13.1,34.8,,,0,0,,164,0,12,152,0,36,0
 chicago,South Shore,vacant-building,169,5,30.7,24.9,37.7,73.0,,0,0,,160,0,0,160,0,9,0
 chicago,South Shore,property-condition,1209,85,18.9,17.0,20.0,63.2,,0,0,,1035,0,0,1035,0,174,0
-chicago,South Shore,abandoned-vehicle,1012,0,8.8,7.7,10.7,51.0,,0,0,,961,0,0,961,0,51,0
+chicago,South Shore,abandoned-vehicle,1012,0,8.9,7.7,10.8,51.0,,0,0,,960,0,0,960,0,52,0
 chicago,South Shore,traffic-signal,160,50,0.1,0.1,0.2,6.0,,0,0,,156,0,0,156,0,4,0
 chicago,South Shore,damaged-sign,187,18,152.0,95.8,197.7,348.9,,0,0,,113,0,0,113,0,74,0
 chicago,South Shore,sidewalk,67,13,227.2,197.1,247.6,,,0,0,,21,0,0,21,0,46,0
@@ -1418,20 +1418,20 @@ chicago,Uptown,dirty-street,100,16,3.0,2.3,3.3,11.8,,0,0,,98,0,0,98,0,2,0
 chicago,Uptown,illegal-dumping,658,63,4.6,3.9,5.0,23.2,,0,0,,655,0,0,655,0,3,0
 chicago,Uptown,high-grass,66,5,8.8,5.8,13.6,47.0,,0,0,,66,0,0,66,0,0,0
 chicago,Uptown,rats,739,30,4.1,3.8,4.9,13.8,,0,0,,732,0,0,732,0,7,0
-chicago,Uptown,water-leak,396,212,1.1,1.0,1.4,15.5,,0,0,,377,0,54,323,0,19,0
+chicago,Uptown,water-leak,396,212,1.1,1.0,1.6,16.7,,0,0,,375,0,54,321,0,21,0
 chicago,Uptown,sewer-in-basement,62,0,0.1,0.0,0.3,2.5,,0,0,,62,0,6,56,0,0,0
 chicago,Uptown,storm-drain,136,31,60.9,37.6,142.9,,,0,0,,80,0,8,72,0,56,0
-chicago,Uptown,property-condition,499,92,72.0,37.1,92.1,221.5,,0,0,,336,0,0,336,0,163,0
+chicago,Uptown,property-condition,499,92,73.0,37.1,94.1,221.5,,0,0,,334,0,0,334,0,165,0
 chicago,Uptown,abandoned-vehicle,497,0,19.8,18.0,22.0,57.9,,0,0,,474,0,0,474,0,23,0
 chicago,Uptown,traffic-signal,265,40,0.1,0.0,0.1,9.0,,0,0,,255,0,1,254,0,10,0
 chicago,Uptown,damaged-sign,289,86,193.0,184.6,203.1,,,0,0,,137,0,0,137,0,152,0
 chicago,Uptown,sidewalk,164,26,,284.7,,,,0,0,,18,0,0,18,0,146,0
 chicago,Uptown,tree-maintenance,222,35,,,,,,0,0,,36,0,29,7,0,186,0
 chicago,Uptown,fallen-tree,787,60,3.5,3.0,4.2,18.9,,0,0,,783,0,46,737,0,4,0
-chicago,Uptown,graffiti,887,63,1.2,1.2,1.7,,,0,0,,776,0,0,776,0,111,0
+chicago,Uptown,graffiti,887,63,1.2,1.2,1.7,,,0,0,,771,0,0,771,0,116,0
 chicago,Uptown,dead-animal,229,16,3.0,2.8,3.8,9.8,,0,0,,229,0,0,229,0,0,0
 chicago,Washington Heights,pothole,234,81,7.0,6.1,9.0,54.0,,0,0,,218,0,0,218,0,16,0
-chicago,Washington Heights,street-light,524,156,2.7,2.6,3.1,20.1,,0,0,,511,0,0,511,0,13,0
+chicago,Washington Heights,street-light,524,156,2.7,2.6,3.1,20.6,,0,0,,509,0,0,509,0,15,0
 chicago,Washington Heights,missed-trash,170,10,3.7,2.7,4.6,9.4,,0,0,,169,0,0,169,0,1,0
 chicago,Washington Heights,yard-waste,123,4,20.9,17.8,23.7,52.8,,0,0,,110,0,0,110,0,13,0
 chicago,Washington Heights,trash-cart,1336,36,35.9,34.2,37.9,64.7,,0,0,,1163,0,10,1153,0,173,0
@@ -1442,8 +1442,8 @@ chicago,Washington Heights,high-grass,245,20,2.8,2.0,3.8,8.9,,0,0,,245,0,1,244,0
 chicago,Washington Heights,rats,303,7,4.7,3.9,5.8,13.2,,0,0,,300,0,0,300,0,3,0
 chicago,Washington Heights,water-leak,306,90,1.6,1.3,1.9,90.7,,0,0,,284,0,21,263,0,22,0
 chicago,Washington Heights,no-water,85,3,0.0,0.0,0.1,1.7,,0,0,,84,0,12,72,0,1,0
-chicago,Washington Heights,sewer-in-basement,237,14,0.5,0.4,0.5,2.5,,0,0,,235,0,12,223,0,2,0
-chicago,Washington Heights,storm-drain,182,19,5.3,3.6,11.1,,,0,0,,144,0,16,128,0,38,0
+chicago,Washington Heights,sewer-in-basement,237,14,0.5,0.4,0.6,2.5,,0,0,,233,0,12,221,0,4,0
+chicago,Washington Heights,storm-drain,182,19,5.7,3.7,12.3,,,0,0,,143,0,15,128,0,39,0
 chicago,Washington Heights,vacant-building,168,7,37.0,33.4,41.1,118.9,,0,0,,140,0,0,140,0,28,0
 chicago,Washington Heights,property-condition,179,11,18.2,16.0,24.1,78.1,,0,0,,152,0,0,152,0,27,0
 chicago,Washington Heights,abandoned-vehicle,546,0,13.7,12.6,15.0,45.2,,0,0,,520,0,0,520,0,26,0
@@ -1451,9 +1451,9 @@ chicago,Washington Heights,traffic-signal,149,59,0.0,0.0,0.1,6.3,,0,0,,147,0,0,1
 chicago,Washington Heights,damaged-sign,90,4,1.7,0.8,,,,0,0,,49,0,0,49,0,41,0
 chicago,Washington Heights,sidewalk,132,27,296.7,279.2,,,,0,0,,12,0,0,12,0,120,0
 chicago,Washington Heights,tree-maintenance,432,56,,,,,,0,0,,54,0,50,4,0,378,0
-chicago,Washington Heights,fallen-tree,1786,79,3.6,3.1,4.0,65.9,,0,0,,1664,0,194,1470,0,122,0
+chicago,Washington Heights,fallen-tree,1786,79,3.7,3.1,4.0,65.9,,0,0,,1663,0,193,1470,0,123,0
 chicago,Washington Heights,graffiti,43,0,1.0,0.8,1.1,3.1,,0,0,,43,0,0,43,0,0,0
-chicago,Washington Heights,dead-animal,368,93,1.8,1.7,2.0,5.0,,0,0,,366,0,3,363,0,2,0
+chicago,Washington Heights,dead-animal,368,93,1.8,1.7,2.0,5.0,,0,0,,365,0,3,362,0,3,0
 chicago,Washington Park,pothole,116,27,9.9,7.8,12.1,48.7,,0,0,,110,0,0,110,0,6,0
 chicago,Washington Park,street-light,215,58,3.6,2.4,4.7,39.4,,0,0,,203,0,0,203,0,12,0
 chicago,Washington Park,missed-trash,43,0,4.9,3.8,6.8,12.4,,0,0,,43,0,0,43,0,0,0
@@ -1461,7 +1461,7 @@ chicago,Washington Park,trash-cart,130,6,38.9,27.8,46.8,75.6,,0,0,,112,0,1,111,0
 chicago,Washington Park,illegal-dumping,99,7,8.7,5.9,10.0,24.2,,0,0,,98,0,0,98,0,1,0
 chicago,Washington Park,high-grass,53,7,13.8,8.3,18.2,32.9,,0,0,,53,0,0,53,0,0,0
 chicago,Washington Park,rats,65,0,2.9,1.9,5.9,10.7,,0,0,,65,0,0,65,0,0,0
-chicago,Washington Park,water-leak,85,22,1.2,0.7,1.9,,,0,0,,74,0,7,67,0,11,0
+chicago,Washington Park,water-leak,85,22,1.2,0.7,1.9,,,0,0,,73,0,7,66,0,12,0
 chicago,Washington Park,property-condition,242,13,17.9,14.8,19.7,60.9,,0,0,,203,0,0,203,0,39,0
 chicago,Washington Park,abandoned-vehicle,337,0,8.1,8.1,8.9,62.4,,0,0,,332,0,0,332,0,5,0
 chicago,Washington Park,traffic-signal,125,36,0.2,0.1,0.3,32.9,,0,0,,118,0,0,118,0,7,0
@@ -1477,28 +1477,28 @@ chicago,West Elsdon,yard-waste,31,0,4.4,2.9,5.9,11.6,,0,0,,31,0,1,30,0,0,0
 chicago,West Elsdon,trash-cart,513,15,44.4,41.7,47.6,71.6,,0,0,,453,0,5,448,0,60,0
 chicago,West Elsdon,illegal-dumping,35,2,2.9,1.7,4.6,7.3,,0,0,,34,0,0,34,0,1,0
 chicago,West Elsdon,rats,260,7,6.7,4.1,7.6,13.8,,0,0,,257,0,0,257,0,3,0
-chicago,West Elsdon,water-leak,117,27,1.2,0.9,2.4,80.8,,0,0,,114,0,5,109,0,3,0
+chicago,West Elsdon,water-leak,117,27,1.3,0.9,2.5,80.8,,0,0,,113,0,5,108,0,4,0
 chicago,West Elsdon,sewer-in-basement,33,4,0.8,0.5,0.9,3.9,,0,0,,32,0,1,31,0,1,0
 chicago,West Elsdon,storm-drain,75,22,94.1,40.4,188.0,,,0,0,,43,0,4,39,0,32,0
-chicago,West Elsdon,property-condition,71,9,57.0,10.5,85.2,156.1,,0,0,,59,0,0,59,0,12,0
+chicago,West Elsdon,property-condition,71,9,57.0,12.9,85.2,156.1,,0,0,,58,0,0,58,0,13,0
 chicago,West Elsdon,abandoned-vehicle,550,0,7.7,6.5,8.8,46.1,,0,0,,530,0,0,530,0,20,0
 chicago,West Elsdon,traffic-signal,94,5,0.0,0.0,0.1,1.5,,0,0,,94,0,1,93,0,0,0
 chicago,West Elsdon,damaged-sign,76,6,14.8,0.8,98.6,204.8,,0,0,,58,0,0,58,0,18,0
 chicago,West Elsdon,tree-maintenance,118,18,,,,,,0,0,,15,0,14,1,0,103,0
 chicago,West Elsdon,fallen-tree,590,31,4.2,3.3,5.2,20.2,,0,0,,582,0,62,520,0,8,0
 chicago,West Elsdon,graffiti,402,18,0.9,0.9,0.9,2.5,,0,0,,402,0,7,395,0,0,0
-chicago,West Elsdon,dead-animal,68,9,2.1,1.7,3.1,5.3,,0,0,,68,0,0,68,0,0,0
+chicago,West Elsdon,dead-animal,68,9,2.1,1.7,3.2,5.3,,0,0,,67,0,0,67,0,1,0
 chicago,West Englewood,pothole,288,94,9.5,7.6,10.9,92.0,,0,0,,258,0,0,258,0,30,0
-chicago,West Englewood,street-light,362,62,4.7,3.6,5.7,39.7,,0,0,,341,0,0,341,0,21,0
+chicago,West Englewood,street-light,362,62,4.7,3.7,5.7,39.7,,0,0,,340,0,0,340,0,22,0
 chicago,West Englewood,missed-trash,270,6,2.2,1.9,2.7,5.1,,0,0,,270,0,0,270,0,0,0
 chicago,West Englewood,yard-waste,74,1,4.2,2.1,5.0,18.8,,0,0,,71,0,0,71,0,3,0
 chicago,West Englewood,trash-cart,1533,57,38.1,36.0,40.0,63.0,,0,0,,1344,0,38,1306,0,189,0
 chicago,West Englewood,dirty-alley,63,9,45.6,22.0,128.8,222.1,,0,0,,44,0,0,44,0,19,0
 chicago,West Englewood,dirty-street,91,1,1.8,1.1,2.2,6.7,,0,0,,87,0,0,87,0,4,0
-chicago,West Englewood,illegal-dumping,517,22,3.2,2.9,3.9,13.4,,0,0,,510,0,0,510,0,7,0
+chicago,West Englewood,illegal-dumping,517,22,3.2,2.9,3.9,13.4,,0,0,,509,0,0,509,0,8,0
 chicago,West Englewood,high-grass,598,80,1.6,1.2,1.9,6.0,,0,0,,598,0,0,598,0,0,0
 chicago,West Englewood,rats,906,5,7.8,6.1,7.9,13.8,,0,0,,902,0,1,901,0,4,0
-chicago,West Englewood,water-leak,243,59,1.5,1.0,2.1,139.7,,0,0,,229,0,14,215,0,14,0
+chicago,West Englewood,water-leak,243,59,1.5,1.0,2.2,139.7,,0,0,,227,0,14,213,0,16,0
 chicago,West Englewood,no-water,62,3,0.0,0.0,0.1,1.8,,0,0,,61,0,4,57,0,1,0
 chicago,West Englewood,sewer-in-basement,119,14,0.5,0.3,0.6,2.9,,0,0,,119,0,7,112,0,0,0
 chicago,West Englewood,storm-drain,179,50,91.2,69.9,112.7,,,0,0,,121,0,8,113,0,58,0
@@ -1511,7 +1511,7 @@ chicago,West Englewood,sidewalk,55,7,,279.1,,,,0,0,,2,0,0,2,0,53,0
 chicago,West Englewood,tree-maintenance,242,21,,,,,,0,0,,30,0,26,4,0,212,0
 chicago,West Englewood,fallen-tree,1125,24,6.8,5.3,7.9,,,0,0,,961,0,68,893,0,164,0
 chicago,West Englewood,graffiti,426,13,0.9,0.9,0.9,2.8,,0,0,,424,0,6,418,0,2,0
-chicago,West Englewood,dead-animal,237,60,1.7,1.3,1.8,4.0,,0,0,,237,0,0,237,0,0,0
+chicago,West Englewood,dead-animal,237,60,1.7,1.3,1.9,4.0,,0,0,,236,0,0,236,0,1,0
 chicago,West Garfield Park,pothole,194,116,31.8,25.7,36.1,117.9,,0,0,,180,0,0,180,0,14,0
 chicago,West Garfield Park,street-light,183,37,2.8,2.3,3.7,37.4,,0,0,,170,0,0,170,0,13,0
 chicago,West Garfield Park,missed-trash,102,3,4.8,3.8,5.6,16.7,,0,0,,97,0,0,97,0,5,0
@@ -1532,20 +1532,20 @@ chicago,West Garfield Park,damaged-sign,111,4,48.8,12.0,79.2,267.6,,0,0,,94,0,0,
 chicago,West Garfield Park,sidewalk,30,5,,226.9,,,,0,0,,3,0,0,3,0,27,0
 chicago,West Garfield Park,tree-maintenance,71,6,,,,,,0,0,,7,0,5,2,0,64,0
 chicago,West Garfield Park,fallen-tree,370,7,5.8,3.2,7.8,77.0,,0,0,,337,0,9,328,0,33,0
-chicago,West Garfield Park,graffiti,98,3,1.1,1.0,1.3,3.2,,0,0,,97,0,0,97,0,1,0
-chicago,West Garfield Park,dead-animal,95,10,3.0,2.2,3.6,7.8,,0,0,,95,0,3,92,0,0,0
+chicago,West Garfield Park,graffiti,98,3,1.1,1.0,1.3,3.2,,0,0,,96,0,0,96,0,2,0
+chicago,West Garfield Park,dead-animal,95,10,3.0,2.4,3.7,7.8,,0,0,,94,0,3,91,0,1,0
 chicago,West Lawn,pothole,455,377,14.5,12.8,17.0,105.1,,0,0,,408,0,0,408,0,47,0
 chicago,West Lawn,street-light,316,80,2.5,2.1,2.7,30.6,,0,0,,311,0,0,311,0,5,0
 chicago,West Lawn,missed-trash,61,0,3.8,2.9,4.9,8.0,,0,0,,61,0,0,61,0,0,0
-chicago,West Lawn,yard-waste,32,1,2.7,1.4,3.8,10.8,,0,0,,32,0,1,31,0,0,0
+chicago,West Lawn,yard-waste,32,1,2.9,1.4,3.8,10.8,,0,0,,31,0,1,30,0,1,0
 chicago,West Lawn,trash-cart,1044,46,36.8,34.8,39.9,64.9,,0,0,,928,0,12,916,0,116,0
 chicago,West Lawn,dirty-alley,48,14,62.1,28.0,82.0,,,0,0,,32,0,0,32,0,16,0
 chicago,West Lawn,illegal-dumping,70,3,2.6,1.8,3.0,10.9,,0,0,,70,0,0,70,0,0,0
-chicago,West Lawn,rats,462,11,6.9,5.9,7.9,13.4,,0,0,,455,0,1,454,0,7,0
+chicago,West Lawn,rats,462,11,6.9,5.9,7.9,13.4,,0,0,,454,0,1,453,0,8,0
 chicago,West Lawn,water-leak,211,74,1.7,1.2,2.6,66.1,,0,0,,201,0,9,192,0,10,0
 chicago,West Lawn,no-water,43,4,0.1,0.0,0.1,0.9,,0,0,,43,0,9,34,0,0,0
 chicago,West Lawn,sewer-in-basement,132,12,0.3,0.2,0.5,1.8,,0,0,,132,0,12,120,0,0,0
-chicago,West Lawn,storm-drain,182,48,34.8,23.6,62.9,235.5,,0,0,,133,0,10,123,0,49,0
+chicago,West Lawn,storm-drain,182,48,34.9,23.6,69.0,235.5,,0,0,,132,0,10,122,0,50,0
 chicago,West Lawn,property-condition,194,75,12.9,7.6,29.0,124.5,,0,0,,168,0,0,168,0,26,0
 chicago,West Lawn,abandoned-vehicle,911,0,9.0,7.7,10.7,46.0,,0,0,,895,0,0,895,0,16,0
 chicago,West Lawn,traffic-signal,80,16,0.1,0.0,0.2,1.7,,0,0,,77,0,0,77,0,3,0
@@ -1553,10 +1553,10 @@ chicago,West Lawn,damaged-sign,120,11,54.0,17.1,84.8,198.1,,0,0,,92,0,0,92,0,28,
 chicago,West Lawn,sidewalk,106,24,276.4,271.2,295.3,,,0,0,,24,0,0,24,0,82,0
 chicago,West Lawn,tree-maintenance,230,29,,,,,,0,0,,37,0,32,5,0,193,0
 chicago,West Lawn,fallen-tree,949,33,3.4,3.1,3.9,15.2,,0,0,,936,0,76,860,0,13,0
-chicago,West Lawn,graffiti,560,38,0.9,0.9,0.9,2.8,,0,0,,558,0,7,551,0,2,0
+chicago,West Lawn,graffiti,560,38,0.9,0.9,0.9,2.8,,0,0,,557,0,7,550,0,3,0
 chicago,West Lawn,dead-animal,145,60,1.9,1.6,2.0,4.1,,0,0,,145,0,0,145,0,0,0
 chicago,West Pullman,pothole,335,103,6.7,5.2,7.2,39.1,,0,0,,314,0,0,314,0,21,0
-chicago,West Pullman,street-light,567,131,3.0,2.7,3.6,21.8,,0,0,,561,0,1,560,0,6,0
+chicago,West Pullman,street-light,567,131,3.0,2.7,3.6,21.8,,0,0,,560,0,1,559,0,7,0
 chicago,West Pullman,missed-trash,168,6,4.4,2.9,5.0,15.6,,0,0,,166,0,0,166,0,2,0
 chicago,West Pullman,yard-waste,101,3,19.7,14.9,24.0,82.6,,0,0,,83,0,0,83,0,18,0
 chicago,West Pullman,trash-cart,1495,31,30.9,29.7,33.1,57.8,,0,0,,1338,0,10,1328,0,157,0
@@ -1567,16 +1567,16 @@ chicago,West Pullman,high-grass,483,32,3.8,3.4,4.6,12.6,,0,0,,483,0,0,483,0,0,0
 chicago,West Pullman,rats,253,4,3.9,3.1,5.2,12.8,,0,0,,248,0,1,247,0,5,0
 chicago,West Pullman,water-leak,300,82,1.9,1.5,2.5,116.6,,0,0,,275,0,14,261,0,25,0
 chicago,West Pullman,no-water,90,2,0.1,0.1,0.2,1.0,,0,0,,90,0,13,77,0,0,0
-chicago,West Pullman,sewer-in-basement,259,12,0.5,0.4,0.7,2.7,,0,0,,254,0,16,238,0,5,0
+chicago,West Pullman,sewer-in-basement,259,12,0.5,0.4,0.7,2.7,,0,0,,253,0,16,237,0,6,0
 chicago,West Pullman,storm-drain,135,15,13.9,7.1,32.6,,,0,0,,97,0,2,95,0,38,0
 chicago,West Pullman,vacant-building,268,8,34.8,30.9,41.0,115.8,,0,0,,227,0,0,227,0,41,0
 chicago,West Pullman,property-condition,240,30,22.9,19.1,26.7,72.7,,0,0,,203,0,0,203,0,37,0
-chicago,West Pullman,abandoned-vehicle,553,0,13.1,10.9,15.0,41.9,,0,0,,524,0,0,524,0,29,0
+chicago,West Pullman,abandoned-vehicle,553,0,13.1,10.9,15.0,42.0,,0,0,,523,0,0,523,0,30,0
 chicago,West Pullman,traffic-signal,118,23,0.2,0.0,0.3,6.0,,0,0,,117,0,0,117,0,1,0
 chicago,West Pullman,damaged-sign,101,9,71.1,0.8,253.0,,,0,0,,56,0,0,56,0,45,0
 chicago,West Pullman,sidewalk,144,18,,267.2,,,,0,0,,17,0,0,17,0,127,0
 chicago,West Pullman,tree-maintenance,453,60,,,,,,0,0,,85,0,78,7,0,368,0
-chicago,West Pullman,fallen-tree,1844,113,5.8,5.0,6.3,66.1,,0,0,,1723,0,171,1552,0,121,0
+chicago,West Pullman,fallen-tree,1844,113,5.8,5.1,6.4,66.1,,0,0,,1722,0,170,1552,0,122,0
 chicago,West Pullman,dead-animal,261,23,2.0,1.9,2.3,4.8,,0,0,,261,0,1,260,0,0,0
 chicago,West Ridge,pothole,776,303,8.0,7.2,9.0,50.2,,0,0,,724,0,0,724,0,52,0
 chicago,West Ridge,street-light,427,66,2.2,1.7,2.7,30.1,,0,0,,406,0,0,406,0,21,0
@@ -1584,7 +1584,7 @@ chicago,West Ridge,missed-trash,143,3,1.7,1.4,1.8,4.5,,0,0,,142,0,0,142,0,1,0
 chicago,West Ridge,yard-waste,443,16,2.4,2.0,2.7,5.6,,0,0,,440,0,0,440,0,3,0
 chicago,West Ridge,trash-cart,1321,56,44.5,42.6,46.1,68.0,,0,0,,1171,0,22,1149,0,150,0
 chicago,West Ridge,dirty-alley,293,111,15.2,12.2,18.9,168.0,,0,0,,246,0,0,246,0,47,0
-chicago,West Ridge,dirty-street,93,1,1.6,1.2,1.8,3.6,,0,0,,93,0,0,93,0,0,0
+chicago,West Ridge,dirty-street,93,1,1.6,1.2,1.8,3.6,,0,0,,92,0,0,92,0,1,0
 chicago,West Ridge,illegal-dumping,256,11,1.8,1.7,2.0,4.6,,0,0,,254,0,0,254,0,2,0
 chicago,West Ridge,high-grass,100,8,1.7,1.0,2.0,4.7,,0,0,,100,0,0,100,0,0,0
 chicago,West Ridge,rats,989,21,4.9,4.5,5.7,13.2,,0,0,,978,0,1,977,0,11,0
@@ -1598,32 +1598,32 @@ chicago,West Ridge,traffic-signal,194,86,0.2,0.1,0.3,11.6,,0,0,,190,0,0,190,0,4,
 chicago,West Ridge,damaged-sign,338,98,193.7,183.9,202.6,,,0,0,,178,0,2,176,0,160,0
 chicago,West Ridge,sidewalk,193,44,,265.9,,,,0,0,,24,0,0,24,0,169,0
 chicago,West Ridge,tree-maintenance,475,48,,,,,,0,0,,68,0,45,23,0,407,0
-chicago,West Ridge,fallen-tree,2403,124,3.0,2.8,3.2,20.0,,0,0,,2381,0,139,2242,0,22,0
+chicago,West Ridge,fallen-tree,2403,124,3.0,2.8,3.2,20.0,,0,0,,2380,0,139,2241,0,23,0
 chicago,West Ridge,graffiti,327,17,1.4,1.2,1.8,4.7,,0,0,,307,0,0,307,0,20,0
-chicago,West Ridge,dead-animal,400,60,2.1,1.9,2.6,5.7,,0,0,,398,0,4,394,0,2,0
+chicago,West Ridge,dead-animal,400,60,2.1,1.9,2.6,5.7,,0,0,,396,0,4,392,0,4,0
 chicago,West Town,pothole,1026,968,23.5,21.6,25.0,92.9,,0,0,,979,0,0,979,0,47,0
-chicago,West Town,street-light,626,89,1.7,1.6,1.8,10.4,,0,0,,610,0,0,610,0,16,0
-chicago,West Town,missed-trash,343,8,2.7,2.0,2.9,16.7,,0,0,,342,0,5,337,0,1,0
-chicago,West Town,yard-waste,1357,15,1.0,1.0,1.0,3.2,,0,0,,1354,0,2,1352,0,3,0
+chicago,West Town,street-light,626,89,1.7,1.6,1.8,10.4,,0,0,,608,0,0,608,0,18,0
+chicago,West Town,missed-trash,343,8,2.7,2.0,2.9,16.7,,0,0,,341,0,5,336,0,2,0
+chicago,West Town,yard-waste,1357,15,1.0,1.0,1.0,3.3,,0,0,,1347,0,2,1345,0,10,0
 chicago,West Town,trash-cart,1747,95,47.1,45.0,48.7,71.9,,0,0,,1451,0,13,1438,0,296,0
 chicago,West Town,dirty-alley,451,381,40.7,36.6,43.9,151.9,,0,0,,409,0,2,407,0,42,0
 chicago,West Town,dirty-street,211,8,2.8,1.7,4.0,38.2,,0,0,,208,0,18,190,0,3,0
 chicago,West Town,illegal-dumping,672,32,2.0,1.9,2.7,64.8,,0,0,,663,0,16,647,0,9,0
 chicago,West Town,high-grass,221,10,2.1,1.5,2.9,24.9,,0,0,,221,0,7,214,0,0,0
-chicago,West Town,rats,1861,104,6.1,5.6,6.7,13.5,,0,0,,1848,0,2,1846,0,13,0
+chicago,West Town,rats,1861,104,6.1,5.6,6.7,13.5,,0,0,,1846,0,2,1844,0,15,0
 chicago,West Town,water-leak,968,558,1.3,1.1,1.5,74.8,,0,0,,925,0,116,809,0,43,0
 chicago,West Town,no-water,123,16,0.1,0.0,0.1,2.0,,0,0,,122,0,34,88,0,1,0
 chicago,West Town,sewer-in-basement,103,11,0.4,0.2,0.8,1.8,,0,0,,103,0,17,86,0,0,0
 chicago,West Town,storm-drain,273,83,41.6,29.7,73.0,,,0,0,,192,0,33,159,0,81,0
 chicago,West Town,vacant-building,52,3,28.6,17.8,30.8,46.9,,0,0,,51,0,0,51,0,1,0
-chicago,West Town,property-condition,636,59,9.1,6.1,14.6,85.2,,0,0,,552,0,0,552,0,84,0
+chicago,West Town,property-condition,636,59,9.5,6.7,14.6,85.2,,0,0,,551,0,0,551,0,85,0
 chicago,West Town,abandoned-vehicle,1085,0,13.7,12.4,14.7,35.3,,0,0,,1048,0,0,1048,0,37,0
 chicago,West Town,traffic-signal,626,275,0.1,0.0,0.1,7.8,,0,0,,612,0,1,611,0,14,0
 chicago,West Town,damaged-sign,619,120,132.8,110.6,155.6,,,0,0,,388,0,1,387,0,231,0
 chicago,West Town,sidewalk,346,97,266.0,250.1,,,,0,0,,48,0,0,48,0,298,0
 chicago,West Town,tree-maintenance,409,45,,,,,,0,0,,39,0,30,9,0,370,0
 chicago,West Town,fallen-tree,1602,101,2.8,2.2,3.1,26.1,,0,0,,1542,0,58,1484,0,60,0
-chicago,West Town,graffiti,3664,223,1.0,1.0,1.0,3.1,,0,0,,3620,0,0,3620,0,44,0
+chicago,West Town,graffiti,3664,223,1.0,1.0,1.0,3.1,,0,0,,3613,0,0,3613,0,51,0
 chicago,West Town,dead-animal,507,61,3.0,2.8,3.7,9.4,,0,0,,503,0,1,502,0,4,0
 chicago,Woodlawn,pothole,245,116,16.1,10.1,24.8,110.0,,0,0,,207,0,0,207,0,38,0
 chicago,Woodlawn,street-light,218,39,4.0,3.4,4.8,44.3,,0,0,,206,0,0,206,0,12,0
