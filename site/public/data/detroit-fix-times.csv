@@ -1,282 +1,281 @@
 city,area,service,requests,duplicates,median_days,median_low,median_high,p90_days,city_due_days,judged_against_due_date,met_due_date,share_on_time,closed,fixed,closed_without_work,closed_no_detail,transferred,still_open,open_past_due
-detroit,(citywide),pothole,3503,0,2.1,2.0,2.1,5.1,,0,0,,3478,0,1,3477,0,25,0
-detroit,(citywide),street-light,1330,0,2.4,2.1,2.5,6.7,,0,0,,1323,0,56,1267,0,7,0
-detroit,(citywide),missed-trash,5821,0,18.3,17.3,18.3,31.4,,0,0,,5727,0,617,5110,0,94,0
-detroit,(citywide),illegal-dumping,7654,0,21.3,20.9,21.3,33.0,,0,0,,7512,0,671,6841,0,142,0
-detroit,(citywide),high-grass,7625,0,24.6,24.3,25.3,35.4,,0,0,,7599,0,656,6943,0,26,0
-detroit,(citywide),rats,1649,0,25.3,24.3,26.3,37.2,,0,0,,1636,0,103,1533,0,13,0
-detroit,(citywide),water-leak,4995,0,0.1,0.1,0.1,0.9,,0,0,,4988,0,2,4986,0,7,0
-detroit,(citywide),sewer-in-basement,4005,0,0.9,0.9,1.0,3.1,,0,0,,3982,0,7,3975,0,23,0
-detroit,(citywide),storm-drain,3220,0,2.1,1.9,2.2,26.8,,0,0,,3211,0,46,3165,0,9,0
-detroit,(citywide),abandoned-vehicle,5707,0,2.9,2.8,3.0,11.1,,0,0,,5610,0,107,5503,0,97,0
-detroit,(citywide),traffic-signal,712,0,0.7,0.6,0.8,5.6,,0,0,,708,0,3,705,0,4,0
-detroit,(citywide),damaged-sign,2033,0,1.0,1.0,1.0,3.3,,0,0,,2031,0,2,2029,0,2,0
-detroit,(citywide),tree-maintenance,6346,0,3.7,3.4,3.8,19.3,,0,0,,6317,0,44,6273,0,29,0
-detroit,(citywide),graffiti,253,0,3.5,2.5,4.0,12.7,,0,0,,252,0,0,252,0,1,0
-detroit,(citywide),dead-animal,936,0,2.9,2.8,3.0,6.1,,0,0,,933,0,1,932,0,3,0
+detroit,(citywide),pothole,3512,0,2.1,2.0,2.1,5.1,,0,0,,3503,0,1,3502,0,9,0
+detroit,(citywide),street-light,1337,0,2.4,2.1,2.5,6.7,,0,0,,1323,0,55,1268,0,14,0
+detroit,(citywide),missed-trash,5817,0,18.3,17.3,18.3,31.4,,0,0,,5746,0,616,5130,0,71,0
+detroit,(citywide),illegal-dumping,7702,0,21.3,20.3,21.3,32.8,,0,0,,7579,0,674,6905,0,123,0
+detroit,(citywide),high-grass,7711,0,24.3,24.3,25.3,35.4,,0,0,,7684,0,656,7028,0,27,0
+detroit,(citywide),rats,1651,0,25.3,24.3,26.3,37.2,,0,0,,1638,0,102,1536,0,13,0
+detroit,(citywide),water-leak,4987,0,0.1,0.1,0.1,0.9,,0,0,,4980,0,2,4978,0,7,0
+detroit,(citywide),sewer-in-basement,3992,0,0.9,0.9,1.0,3.1,,0,0,,3979,0,7,3972,0,13,0
+detroit,(citywide),storm-drain,3207,0,2.1,1.9,2.2,26.8,,0,0,,3200,0,46,3154,0,7,0
+detroit,(citywide),abandoned-vehicle,5710,0,2.9,2.8,2.9,11.1,,0,0,,5604,0,107,5497,0,106,0
+detroit,(citywide),traffic-signal,708,0,0.7,0.6,0.8,5.3,,0,0,,706,0,3,703,0,2,0
+detroit,(citywide),damaged-sign,2034,0,1.0,1.0,1.0,3.3,,0,0,,2030,0,2,2028,0,4,0
+detroit,(citywide),tree-maintenance,6343,0,3.7,3.4,3.8,19.3,,0,0,,6322,0,44,6278,0,21,0
+detroit,(citywide),graffiti,254,0,3.5,2.5,4.0,12.7,,0,0,,252,0,0,252,0,2,0
+detroit,(citywide),dead-animal,942,0,2.9,2.8,3.0,6.1,,0,0,,936,0,1,935,0,6,0
 detroit,Airport Sub,pothole,54,0,3.0,2.4,3.8,6.9,,0,0,,54,0,0,54,0,0,0
 detroit,Airport Sub,missed-trash,30,0,15.1,10.2,22.3,33.4,,0,0,,30,0,3,27,0,0,0
-detroit,Airport Sub,illegal-dumping,76,0,22.4,15.2,25.3,33.4,,0,0,,75,0,4,71,0,1,0
-detroit,Airport Sub,high-grass,108,0,18.3,4.2,23.2,34.4,,0,0,,107,0,2,105,0,1,0
-detroit,Airport Sub,water-leak,101,0,0.1,0.1,0.2,1.0,,0,0,,100,0,0,100,0,1,0
+detroit,Airport Sub,illegal-dumping,74,0,22.4,16.8,25.3,33.4,,0,0,,74,0,4,70,0,0,0
+detroit,Airport Sub,high-grass,108,0,18.2,4.2,23.2,34.4,,0,0,,108,0,2,106,0,0,0
+detroit,Airport Sub,water-leak,101,0,0.1,0.1,0.2,0.9,,0,0,,101,0,0,101,0,0,0
 detroit,Airport Sub,sewer-in-basement,62,0,0.9,0.8,1.0,3.7,,0,0,,62,0,0,62,0,0,0
 detroit,Airport Sub,storm-drain,81,0,1.8,0.9,2.8,15.3,,0,0,,81,0,4,77,0,0,0
 detroit,Airport Sub,abandoned-vehicle,51,0,2.0,0.8,3.0,5.0,,0,0,,51,0,0,51,0,0,0
-detroit,Airport Sub,tree-maintenance,65,0,1.8,0.9,3.8,17.2,,0,0,,64,0,1,63,0,1,0
-detroit,Aviation Sub,missed-trash,35,0,16.3,9.5,23.3,31.4,,0,0,,35,0,3,32,0,0,0
+detroit,Airport Sub,tree-maintenance,66,0,1.8,0.9,3.8,17.2,,0,0,,65,0,1,64,0,1,0
+detroit,Aviation Sub,missed-trash,34,0,16.3,9.5,24.4,31.4,,0,0,,34,0,3,31,0,0,0
 detroit,Aviation Sub,high-grass,30,0,26.3,23.3,31.4,36.4,,0,0,,30,0,2,28,0,0,0
+detroit,Aviation Sub,sewer-in-basement,30,0,1.4,0.9,2.2,4.9,,0,0,,29,0,0,29,0,1,0
 detroit,Aviation Sub,tree-maintenance,87,0,8.0,4.0,9.9,23.9,,0,0,,87,0,0,87,0,0,0
-detroit,Bagley,missed-trash,82,0,18.3,7.8,24.2,30.4,,0,0,,76,0,11,65,0,6,0
-detroit,Bagley,illegal-dumping,142,0,17.4,14.7,23.1,33.1,,0,0,,139,0,14,125,0,3,0
+detroit,Bagley,missed-trash,82,0,19.3,8.1,24.3,30.4,,0,0,,76,0,11,65,0,6,0
+detroit,Bagley,illegal-dumping,142,0,17.3,14.3,22.3,32.7,,0,0,,141,0,14,127,0,1,0
 detroit,Bagley,high-grass,178,0,26.3,24.3,28.3,33.4,,0,0,,178,0,8,170,0,0,0
 detroit,Bagley,water-leak,32,0,0.1,0.1,0.2,1.0,,0,0,,32,0,0,32,0,0,0
-detroit,Bagley,sewer-in-basement,49,0,0.9,0.7,1.2,2.7,,0,0,,48,0,0,48,0,1,0
-detroit,Bagley,storm-drain,50,0,1.2,0.7,3.9,30.4,,0,0,,50,0,1,49,0,0,0
-detroit,Bagley,abandoned-vehicle,156,0,4.0,2.9,5.1,13.1,,0,0,,152,0,0,152,0,4,0
+detroit,Bagley,sewer-in-basement,47,0,0.9,0.7,1.2,2.7,,0,0,,47,0,0,47,0,0,0
+detroit,Bagley,storm-drain,48,0,2.0,0.7,4.0,33.8,,0,0,,48,0,1,47,0,0,0
+detroit,Bagley,abandoned-vehicle,158,0,4.0,2.9,5.1,13.1,,0,0,,152,0,0,152,0,6,0
 detroit,Bagley,tree-maintenance,102,0,4.0,2.8,6.8,19.7,,0,0,,102,0,0,102,0,0,0
 detroit,Barton-McFarland,missed-trash,67,0,18.3,10.2,20.3,28.3,,0,0,,67,0,5,62,0,0,0
-detroit,Barton-McFarland,illegal-dumping,148,0,22.3,19.3,24.3,33.1,,0,0,,145,0,11,134,0,3,0
-detroit,Barton-McFarland,high-grass,102,0,24.3,21.3,26.3,35.0,,0,0,,102,0,4,98,0,0,0
-detroit,Barton-McFarland,rats,71,0,23.3,18.3,26.9,35.1,,0,0,,70,0,2,68,0,1,0
+detroit,Barton-McFarland,illegal-dumping,150,0,21.6,18.3,24.2,33.1,,0,0,,148,0,11,137,0,2,0
+detroit,Barton-McFarland,high-grass,103,0,24.3,21.3,26.3,35.0,,0,0,,102,0,4,98,0,1,0
+detroit,Barton-McFarland,rats,71,0,22.3,17.3,26.9,35.1,,0,0,,71,0,2,69,0,0,0
 detroit,Barton-McFarland,water-leak,89,0,0.1,0.1,0.2,1.1,,0,0,,89,0,0,89,0,0,0
-detroit,Barton-McFarland,sewer-in-basement,78,0,1.0,0.9,1.0,3.8,,0,0,,78,0,0,78,0,0,0
+detroit,Barton-McFarland,sewer-in-basement,77,0,1.0,0.9,1.0,3.8,,0,0,,77,0,0,77,0,0,0
 detroit,Barton-McFarland,storm-drain,53,0,2.8,1.0,3.0,30.4,,0,0,,53,0,2,51,0,0,0
 detroit,Barton-McFarland,abandoned-vehicle,63,0,4.4,2.4,4.9,9.3,,0,0,,63,0,0,63,0,0,0
 detroit,Barton-McFarland,tree-maintenance,60,0,4.7,1.7,8.6,22.0,,0,0,,60,0,0,60,0,0,0
 detroit,Berg-Lahser,storm-drain,33,0,1.8,0.9,2.9,66.5,,0,0,,33,0,0,33,0,0,0
-detroit,Berg-Lahser,tree-maintenance,30,0,5.0,2.0,11.9,16.0,,0,0,,30,0,0,30,0,0,0
-detroit,Bethune Community,missed-trash,107,0,10.8,7.4,14.2,29.3,,0,0,,106,0,8,98,0,1,0
-detroit,Bethune Community,illegal-dumping,101,0,24.3,22.3,25.3,32.4,,0,0,,99,0,8,91,0,2,0
-detroit,Bethune Community,high-grass,195,0,23.5,21.3,24.5,33.9,,0,0,,192,0,10,182,0,3,0
+detroit,Bethune Community,missed-trash,107,0,10.8,7.1,14.2,29.3,,0,0,,107,0,8,99,0,0,0
+detroit,Bethune Community,illegal-dumping,100,0,24.3,22.3,25.3,32.4,,0,0,,99,0,8,91,0,1,0
+detroit,Bethune Community,high-grass,196,0,23.3,21.3,24.3,33.9,,0,0,,195,0,10,185,0,1,0
 detroit,Bethune Community,water-leak,41,0,0.2,0.1,0.2,0.6,,0,0,,41,0,0,41,0,0,0
 detroit,Bethune Community,sewer-in-basement,75,0,0.8,0.7,1.0,2.9,,0,0,,75,0,0,75,0,0,0
-detroit,Bethune Community,storm-drain,37,0,2.0,1.0,3.2,14.3,,0,0,,37,0,0,37,0,0,0
+detroit,Bethune Community,storm-drain,38,0,2.0,1.0,3.2,14.3,,0,0,,37,0,0,37,0,1,0
 detroit,Bethune Community,abandoned-vehicle,86,0,3.4,2.2,4.4,11.7,,0,0,,86,0,0,86,0,0,0
 detroit,Bethune Community,tree-maintenance,86,0,3.6,1.7,4.9,21.9,,0,0,,85,0,0,85,0,1,0
 detroit,Boston Edison,abandoned-vehicle,58,0,6.0,4.8,7.0,15.9,,0,0,,58,0,8,50,0,0,0
-detroit,Boston Edison,tree-maintenance,42,0,7.4,2.0,13.9,23.4,,0,0,,42,0,1,41,0,0,0
-detroit,Boynton,missed-trash,41,0,19.3,14.8,29.1,33.8,,0,0,,41,0,0,41,0,0,0
+detroit,Boston Edison,tree-maintenance,41,0,7.7,2.0,14.0,23.4,,0,0,,41,0,1,40,0,0,0
+detroit,Boynton,missed-trash,42,0,19.3,14.8,29.1,33.8,,0,0,,41,0,0,41,0,1,0
 detroit,Boynton,high-grass,70,0,29.3,27.3,31.4,36.7,,0,0,,70,0,6,64,0,0,0
 detroit,Boynton,water-leak,38,0,0.2,0.1,0.2,0.4,,0,0,,38,0,0,38,0,0,0
-detroit,Boynton,abandoned-vehicle,41,0,4.0,2.5,5.5,12.0,,0,0,,40,0,0,40,0,1,0
-detroit,Boynton,tree-maintenance,45,0,5.7,2.7,9.8,23.3,,0,0,,45,0,1,44,0,0,0
-detroit,Brightmoor,pothole,31,0,2.0,1.1,3.2,5.0,,0,0,,30,0,0,30,0,1,0
-detroit,Brightmoor,missed-trash,111,0,19.3,14.0,21.1,31.4,,0,0,,110,0,10,100,0,1,0
-detroit,Brightmoor,illegal-dumping,183,0,19.8,16.3,22.3,31.1,,0,0,,182,0,12,170,0,1,0
-detroit,Brightmoor,high-grass,112,0,26.8,21.3,28.3,35.4,,0,0,,112,0,20,92,0,0,0
-detroit,Brightmoor,water-leak,80,0,0.2,0.1,0.2,0.9,,0,0,,80,0,0,80,0,0,0
-detroit,Brightmoor,sewer-in-basement,41,0,1.0,0.2,1.7,6.0,,0,0,,40,0,0,40,0,1,0
-detroit,Brightmoor,storm-drain,36,0,1.0,0.9,3.8,25.0,,0,0,,36,0,0,36,0,0,0
+detroit,Boynton,abandoned-vehicle,42,0,4.0,2.5,5.7,12.0,,0,0,,40,0,0,40,0,2,0
+detroit,Boynton,tree-maintenance,44,0,4.7,2.6,9.8,23.0,,0,0,,44,0,1,43,0,0,0
+detroit,Brightmoor,pothole,31,0,2.0,1.1,3.2,4.9,,0,0,,31,0,0,31,0,0,0
+detroit,Brightmoor,missed-trash,111,0,18.9,13.6,21.1,31.1,,0,0,,111,0,10,101,0,0,0
+detroit,Brightmoor,illegal-dumping,184,0,19.8,16.1,22.3,31.1,,0,0,,183,0,12,171,0,1,0
+detroit,Brightmoor,high-grass,114,0,27.1,21.3,28.3,35.4,,0,0,,112,0,20,92,0,2,0
+detroit,Brightmoor,water-leak,81,0,0.2,0.1,0.2,0.9,,0,0,,81,0,0,81,0,0,0
+detroit,Brightmoor,sewer-in-basement,41,0,1.0,0.2,1.3,5.2,,0,0,,41,0,0,41,0,0,0
+detroit,Brightmoor,storm-drain,37,0,1.0,0.9,3.8,25.0,,0,0,,37,0,0,37,0,0,0
 detroit,Brightmoor,abandoned-vehicle,74,0,3.9,2.5,5.0,11.0,,0,0,,74,0,2,72,0,0,0
 detroit,Brightmoor,tree-maintenance,144,0,3.1,2.3,3.9,15.3,,0,0,,144,0,0,144,0,0,0
-detroit,Butler,missed-trash,32,0,22.3,17.3,27.3,37.4,,0,0,,31,0,6,25,0,1,0
+detroit,Butler,missed-trash,32,0,21.3,16.6,27.3,37.4,,0,0,,32,0,6,26,0,0,0
 detroit,Butler,high-grass,42,0,26.1,23.3,27.3,31.4,,0,0,,42,0,3,39,0,0,0
-detroit,Cadillac Heights,illegal-dumping,58,0,25.3,11.1,28.2,36.3,,0,0,,55,0,3,52,0,3,0
+detroit,Cadillac Heights,illegal-dumping,57,0,23.3,11.1,27.3,36.3,,0,0,,57,0,3,54,0,0,0
 detroit,Cadillac Heights,high-grass,33,0,21.3,17.3,24.3,38.4,,0,0,,33,0,3,30,0,0,0
 detroit,Cadillac Heights,sewer-in-basement,30,0,1.0,0.8,1.8,2.1,,0,0,,30,0,0,30,0,0,0
 detroit,Campau/Banglatown,illegal-dumping,36,0,9.5,4.9,18.3,34.4,,0,0,,36,0,5,31,0,0,0
 detroit,Castle Rouge,water-leak,47,0,0.1,0.1,0.2,0.4,,0,0,,47,0,0,47,0,0,0
 detroit,Castle Rouge,tree-maintenance,48,0,3.6,1.8,9.1,17.9,,0,0,,48,0,3,45,0,0,0
 detroit,Central Southwest,pothole,40,0,2.6,1.8,2.9,5.8,,0,0,,40,0,0,40,0,0,0
-detroit,Central Southwest,missed-trash,66,0,15.2,12.2,20.0,30.4,,0,0,,66,0,2,64,0,0,0
-detroit,Central Southwest,illegal-dumping,70,0,17.9,13.2,21.3,30.4,,0,0,,69,0,8,61,0,1,0
-detroit,Central Southwest,high-grass,48,0,27.3,21.3,28.3,33.4,,0,0,,47,0,1,46,0,1,0
+detroit,Central Southwest,missed-trash,64,0,15.3,12.2,20.3,30.4,,0,0,,64,0,2,62,0,0,0
+detroit,Central Southwest,illegal-dumping,69,0,17.9,13.2,21.3,30.4,,0,0,,69,0,8,61,0,0,0
+detroit,Central Southwest,high-grass,47,0,27.3,21.3,28.3,33.4,,0,0,,47,0,1,46,0,0,0
 detroit,Central Southwest,water-leak,82,0,0.2,0.1,0.2,1.3,,0,0,,82,0,0,82,0,0,0
 detroit,Central Southwest,sewer-in-basement,32,0,1.2,0.9,1.8,2.9,,0,0,,32,0,0,32,0,0,0
-detroit,Central Southwest,storm-drain,61,0,2.9,1.0,3.8,30.4,,0,0,,61,0,0,61,0,0,0
-detroit,Central Southwest,abandoned-vehicle,119,0,3.8,2.8,4.6,11.8,,0,0,,116,0,0,116,0,3,0
-detroit,Central Southwest,tree-maintenance,130,0,2.9,1.8,4.6,23.1,,0,0,,127,0,2,125,0,3,0
+detroit,Central Southwest,storm-drain,59,0,2.9,1.0,3.9,30.4,,0,0,,59,0,0,59,0,0,0
+detroit,Central Southwest,abandoned-vehicle,118,0,3.8,2.8,4.6,11.1,,0,0,,115,0,0,115,0,3,0
+detroit,Central Southwest,tree-maintenance,128,0,2.9,1.8,4.6,22.8,,0,0,,126,0,2,124,0,2,0
 detroit,Chadsey Condon,pothole,35,0,2.0,1.0,3.0,5.8,,0,0,,35,0,0,35,0,0,0
-detroit,Chadsey Condon,illegal-dumping,54,0,17.3,13.2,23.3,31.4,,0,0,,52,0,1,51,0,2,0
+detroit,Chadsey Condon,illegal-dumping,54,0,17.3,13.2,23.3,31.4,,0,0,,53,0,1,52,0,1,0
 detroit,Chadsey Condon,high-grass,35,0,21.3,7.0,25.3,31.4,,0,0,,35,0,0,35,0,0,0
 detroit,Chadsey Condon,water-leak,77,0,0.2,0.1,0.2,1.8,,0,0,,77,0,0,77,0,0,0
 detroit,Chadsey Condon,sewer-in-basement,36,0,0.8,0.5,0.9,2.1,,0,0,,36,0,0,36,0,0,0
 detroit,Chadsey Condon,tree-maintenance,70,0,1.9,1.2,5.1,22.0,,0,0,,69,0,0,69,0,1,0
-detroit,Chalfonte,illegal-dumping,32,0,18.3,12.8,25.3,29.3,,0,0,,31,0,2,29,0,1,0
+detroit,Chalfonte,illegal-dumping,34,0,18.3,11.2,25.3,29.3,,0,0,,32,0,2,30,0,2,0
 detroit,Chalfonte,sewer-in-basement,38,0,0.9,0.8,1.3,3.0,,0,0,,38,0,0,38,0,0,0
-detroit,Chandler Park,abandoned-vehicle,45,0,3.8,1.1,5.8,11.8,,0,0,,45,0,0,45,0,0,0
+detroit,Chandler Park,abandoned-vehicle,43,0,3.0,1.0,5.7,8.0,,0,0,,43,0,0,43,0,0,0
 detroit,Chandler Park-Chalmers,high-grass,41,0,0.0,0.0,2.0,34.3,,0,0,,41,0,3,38,0,0,0
 detroit,Claytown,pothole,40,0,2.3,1.9,3.1,4.9,,0,0,,40,0,0,40,0,0,0
-detroit,Claytown,missed-trash,49,0,17.3,13.2,20.3,31.4,,0,0,,48,0,3,45,0,1,0
-detroit,Claytown,illegal-dumping,92,0,22.3,20.0,24.4,31.4,,0,0,,92,0,11,81,0,0,0
+detroit,Claytown,missed-trash,50,0,16.4,13.2,20.1,31.4,,0,0,,49,0,3,46,0,1,0
+detroit,Claytown,illegal-dumping,94,0,23.0,20.0,24.4,31.4,,0,0,,92,0,11,81,0,2,0
 detroit,Claytown,high-grass,98,0,28.3,26.2,30.4,36.1,,0,0,,98,0,4,94,0,0,0
 detroit,Claytown,water-leak,60,0,0.2,0.2,0.3,1.3,,0,0,,60,0,0,60,0,0,0
 detroit,Claytown,sewer-in-basement,46,0,1.2,0.8,1.3,2.5,,0,0,,46,0,0,46,0,0,0
-detroit,Claytown,storm-drain,74,0,2.9,2.1,4.1,34.7,,0,0,,74,0,0,74,0,0,0
-detroit,Claytown,abandoned-vehicle,168,0,3.3,2.9,4.6,13.0,,0,0,,165,0,1,164,0,3,0
+detroit,Claytown,storm-drain,76,0,2.8,1.9,3.7,34.7,,0,0,,76,0,0,76,0,0,0
+detroit,Claytown,abandoned-vehicle,169,0,3.7,3.0,4.8,13.0,,0,0,,164,0,1,163,0,5,0
 detroit,Claytown,damaged-sign,36,0,0.9,0.2,1.1,4.2,,0,0,,36,0,0,36,0,0,0
-detroit,Claytown,tree-maintenance,67,0,7.9,3.2,14.0,28.3,,0,0,,67,0,1,66,0,0,0
-detroit,College Park,missed-trash,56,0,16.3,8.9,20.3,28.3,,0,0,,55,0,4,51,0,1,0
-detroit,College Park,illegal-dumping,52,0,22.2,16.3,26.0,30.7,,0,0,,51,0,1,50,0,1,0
+detroit,Claytown,tree-maintenance,65,0,7.9,3.4,14.0,24.8,,0,0,,65,0,1,64,0,0,0
+detroit,College Park,missed-trash,56,0,15.2,8.9,20.3,28.3,,0,0,,56,0,4,52,0,0,0
+detroit,College Park,illegal-dumping,52,0,20.4,16.3,24.3,30.7,,0,0,,52,0,1,51,0,0,0
 detroit,College Park,high-grass,63,0,24.3,18.3,28.3,30.4,,0,0,,63,0,9,54,0,0,0
 detroit,College Park,water-leak,30,0,0.1,0.1,0.1,0.3,,0,0,,30,0,0,30,0,0,0
-detroit,College Park,sewer-in-basement,43,0,1.0,0.9,1.2,4.1,,0,0,,42,0,0,42,0,1,0
-detroit,College Park,abandoned-vehicle,52,0,2.0,1.1,2.7,10.0,,0,0,,51,0,5,46,0,1,0
+detroit,College Park,sewer-in-basement,42,0,1.0,0.9,1.2,4.1,,0,0,,42,0,0,42,0,0,0
+detroit,College Park,abandoned-vehicle,52,0,2.0,1.1,2.7,9.8,,0,0,,52,0,5,47,0,0,0
 detroit,College Park,tree-maintenance,43,0,4.1,2.4,5.1,15.3,,0,0,,43,0,0,43,0,0,0
 detroit,Conant Gardens,high-grass,43,0,27.3,23.3,29.3,39.4,,0,0,,43,0,4,39,0,0,0
 detroit,Conner Creek,missed-trash,32,0,21.3,13.4,25.3,33.4,,0,0,,32,0,3,29,0,0,0
-detroit,Conner Creek,illegal-dumping,52,0,20.3,13.2,24.3,32.4,,0,0,,52,0,4,48,0,0,0
+detroit,Conner Creek,illegal-dumping,53,0,21.1,13.2,24.3,32.4,,0,0,,52,0,4,48,0,1,0
 detroit,Conner Creek,abandoned-vehicle,40,0,1.0,0.6,2.0,4.2,,0,0,,40,0,0,40,0,0,0
 detroit,Corktown,high-grass,31,0,23.3,19.3,23.3,29.4,,0,0,,31,0,1,30,0,0,0
 detroit,Corktown,water-leak,38,0,0.2,0.1,0.3,1.4,,0,0,,38,0,0,38,0,0,0
 detroit,Corktown,abandoned-vehicle,30,0,1.7,0.8,3.1,5.2,,0,0,,30,0,1,29,0,0,0
 detroit,Corktown,tree-maintenance,35,0,4.7,2.8,7.7,22.0,,0,0,,35,0,0,35,0,0,0
 detroit,Cornerstone Village,pothole,36,0,1.9,1.2,2.8,4.1,,0,0,,36,0,0,36,0,0,0
-detroit,Cornerstone Village,missed-trash,102,0,17.3,12.7,20.8,30.4,,0,0,,102,0,15,87,0,0,0
-detroit,Cornerstone Village,illegal-dumping,92,0,20.3,15.3,22.3,35.3,,0,0,,90,0,18,72,0,2,0
+detroit,Cornerstone Village,missed-trash,101,0,18.2,13.1,20.8,30.4,,0,0,,101,0,15,86,0,0,0
+detroit,Cornerstone Village,illegal-dumping,92,0,19.2,14.4,22.3,33.4,,0,0,,92,0,18,74,0,0,0
 detroit,Cornerstone Village,high-grass,90,0,29.1,25.3,31.4,38.4,,0,0,,89,0,9,80,0,1,0
-detroit,Cornerstone Village,water-leak,46,0,0.1,0.1,0.2,1.0,,0,0,,45,0,0,45,0,1,0
-detroit,Cornerstone Village,sewer-in-basement,60,0,0.9,0.8,1.2,3.0,,0,0,,60,0,0,60,0,0,0
-detroit,Cornerstone Village,storm-drain,53,0,1.1,0.7,2.6,5.9,,0,0,,53,0,2,51,0,0,0
+detroit,Cornerstone Village,water-leak,46,0,0.1,0.1,0.2,1.0,,0,0,,46,0,0,46,0,0,0
+detroit,Cornerstone Village,sewer-in-basement,60,0,0.9,0.8,1.2,3.1,,0,0,,59,0,0,59,0,1,0
+detroit,Cornerstone Village,storm-drain,52,0,1.1,0.8,2.6,5.9,,0,0,,52,0,2,50,0,0,0
 detroit,Cornerstone Village,abandoned-vehicle,97,0,3.9,2.6,5.7,14.2,,0,0,,96,0,2,94,0,1,0
 detroit,Cornerstone Village,tree-maintenance,101,0,3.0,1.7,3.7,16.0,,0,0,,101,0,1,100,0,0,0
 detroit,Crary/St Marys,missed-trash,92,0,19.3,16.0,23.0,29.4,,0,0,,92,0,5,87,0,0,0
-detroit,Crary/St Marys,illegal-dumping,50,0,25.2,19.0,27.4,30.4,,0,0,,50,0,3,47,0,0,0
+detroit,Crary/St Marys,illegal-dumping,52,0,25.3,19.0,27.4,32.4,,0,0,,50,0,3,47,0,2,0
 detroit,Crary/St Marys,high-grass,98,0,22.3,18.3,27.3,32.4,,0,0,,98,0,7,91,0,0,0
 detroit,Crary/St Marys,rats,45,0,7.1,7.0,10.1,30.3,,0,0,,45,0,2,43,0,0,0
-detroit,Crary/St Marys,water-leak,43,0,0.1,0.1,0.2,0.4,,0,0,,43,0,0,43,0,0,0
+detroit,Crary/St Marys,water-leak,44,0,0.1,0.1,0.2,0.4,,0,0,,44,0,0,44,0,0,0
 detroit,Crary/St Marys,sewer-in-basement,64,0,0.8,0.7,0.9,2.1,,0,0,,64,0,1,63,0,0,0
-detroit,Crary/St Marys,storm-drain,33,0,2.8,0.8,6.9,36.8,,0,0,,33,0,0,33,0,0,0
+detroit,Crary/St Marys,storm-drain,32,0,2.8,0.8,7.0,36.8,,0,0,,32,0,0,32,0,0,0
 detroit,Crary/St Marys,abandoned-vehicle,48,0,3.0,1.2,4.0,6.8,,0,0,,48,0,2,46,0,0,0
-detroit,Crary/St Marys,tree-maintenance,62,0,5.4,3.0,9.6,13.7,,0,0,,61,0,0,61,0,1,0
+detroit,Crary/St Marys,tree-maintenance,63,0,5.0,2.6,9.5,13.7,,0,0,,63,0,0,63,0,0,0
 detroit,Davison,illegal-dumping,33,0,14.5,6.3,23.8,29.3,,0,0,,32,0,5,27,0,1,0
 detroit,Davison,high-grass,39,0,19.1,8.0,20.3,32.9,,0,0,,39,0,2,37,0,0,0
-detroit,Davison-Schoolcraft,illegal-dumping,39,0,19.3,11.2,23.3,29.8,,0,0,,39,0,2,37,0,0,0
-detroit,Davison-Schoolcraft,high-grass,33,0,19.3,0.0,23.3,31.0,,0,0,,32,0,2,30,0,1,0
+detroit,Davison-Schoolcraft,illegal-dumping,39,0,19.3,11.5,23.3,29.8,,0,0,,38,0,2,36,0,1,0
+detroit,Davison-Schoolcraft,high-grass,33,0,17.3,0.0,22.3,31.0,,0,0,,33,0,2,31,0,0,0
 detroit,Denby,missed-trash,94,0,16.2,9.8,22.3,33.4,,0,0,,88,0,16,72,0,6,0
-detroit,Denby,illegal-dumping,49,0,15.4,8.1,20.3,31.4,,0,0,,49,0,6,43,0,0,0
+detroit,Denby,illegal-dumping,53,0,15.4,8.1,20.3,31.4,,0,0,,49,0,6,43,0,4,0
 detroit,Denby,high-grass,32,0,23.3,20.5,29.3,35.4,,0,0,,32,0,3,29,0,0,0
 detroit,Denby,tree-maintenance,39,0,3.7,3.2,5.8,25.0,,0,0,,39,0,1,38,0,0,0
 detroit,Dexter-Linwood,pothole,43,0,2.3,1.5,3.2,4.1,,0,0,,43,0,0,43,0,0,0
-detroit,Dexter-Linwood,missed-trash,61,0,23.3,18.3,26.3,32.4,,0,0,,60,0,2,58,0,1,0
-detroit,Dexter-Linwood,illegal-dumping,192,0,19.3,17.3,21.3,31.4,,0,0,,185,0,10,175,0,7,0
+detroit,Dexter-Linwood,missed-trash,62,0,22.3,17.3,26.2,31.7,,0,0,,62,0,2,60,0,0,0
+detroit,Dexter-Linwood,illegal-dumping,190,0,19.0,17.2,21.3,31.4,,0,0,,188,0,10,178,0,2,0
 detroit,Dexter-Linwood,high-grass,117,0,28.0,26.3,28.7,38.4,,0,0,,116,0,8,108,0,1,0
-detroit,Dexter-Linwood,rats,50,0,22.1,21.2,25.3,42.5,,0,0,,48,0,3,45,0,2,0
-detroit,Dexter-Linwood,water-leak,62,0,0.2,0.1,0.2,1.3,,0,0,,62,0,0,62,0,0,0
+detroit,Dexter-Linwood,rats,50,0,22.1,21.2,23.3,42.5,,0,0,,49,0,3,46,0,1,0
+detroit,Dexter-Linwood,water-leak,60,0,0.2,0.1,0.2,1.3,,0,0,,60,0,0,60,0,0,0
 detroit,Dexter-Linwood,sewer-in-basement,70,0,1.2,0.8,1.3,3.3,,0,0,,70,0,0,70,0,0,0
-detroit,Dexter-Linwood,storm-drain,49,0,2.9,1.0,3.9,36.4,,0,0,,49,0,0,49,0,0,0
+detroit,Dexter-Linwood,storm-drain,48,0,2.9,1.0,4.1,36.4,,0,0,,48,0,0,48,0,0,0
 detroit,Dexter-Linwood,abandoned-vehicle,74,0,4.1,3.1,5.8,12.8,,0,0,,74,0,2,72,0,0,0
 detroit,Dexter-Linwood,tree-maintenance,54,0,1.5,0.9,2.1,14.8,,0,0,,54,0,0,54,0,0,0
 detroit,Downtown,pothole,48,0,1.8,1.2,2.8,5.3,,0,0,,48,0,0,48,0,0,0
 detroit,Downtown,missed-trash,110,0,8.1,6.8,8.6,28.8,,0,0,,110,0,8,102,0,0,0
 detroit,Downtown,illegal-dumping,35,0,22.4,15.2,24.2,34.9,,0,0,,35,0,2,33,0,0,0
-detroit,Downtown,abandoned-vehicle,45,0,0.6,0.1,0.9,4.0,,0,0,,45,0,2,43,0,0,0
+detroit,Downtown,abandoned-vehicle,44,0,0.6,0.1,0.9,3.5,,0,0,,44,0,2,42,0,0,0
 detroit,Downtown,damaged-sign,55,0,1.0,0.6,1.2,3.3,,0,0,,55,0,0,55,0,0,0
-detroit,East English Village,missed-trash,50,0,9.3,6.3,17.3,30.3,,0,0,,48,0,9,39,0,2,0
-detroit,East English Village,illegal-dumping,30,0,25.3,15.2,27.2,35.4,,0,0,,29,0,4,25,0,1,0
+detroit,East English Village,missed-trash,49,0,9.3,6.3,17.3,30.3,,0,0,,48,0,9,39,0,1,0
 detroit,East English Village,high-grass,91,0,26.7,25.3,28.3,37.4,,0,0,,91,0,24,67,0,0,0
-detroit,East English Village,abandoned-vehicle,58,0,3.9,2.8,5.0,15.6,,0,0,,56,0,1,55,0,2,0
-detroit,East English Village,tree-maintenance,57,0,5.7,2.5,8.9,27.9,,0,0,,57,0,0,57,0,0,0
+detroit,East English Village,abandoned-vehicle,58,0,3.9,2.8,5.7,15.6,,0,0,,56,0,1,55,0,2,0
+detroit,East English Village,tree-maintenance,56,0,5.7,3.1,8.9,27.9,,0,0,,56,0,0,56,0,0,0
 detroit,East Village,pothole,44,0,1.8,1.1,2.7,4.9,,0,0,,44,0,0,44,0,0,0
-detroit,East Village,missed-trash,38,0,17.3,11.2,25.1,29.3,,0,0,,38,0,7,31,0,0,0
+detroit,East Village,missed-trash,37,0,18.3,11.2,25.1,29.3,,0,0,,37,0,7,30,0,0,0
 detroit,East Village,illegal-dumping,73,0,24.3,22.3,27.3,36.2,,0,0,,73,0,3,70,0,0,0
-detroit,East Village,high-grass,85,0,22.3,10.2,23.3,32.4,,0,0,,85,0,5,80,0,0,0
+detroit,East Village,high-grass,86,0,22.3,13.2,23.3,32.4,,0,0,,85,0,5,80,0,1,0
 detroit,East Village,water-leak,73,0,0.1,0.1,0.2,0.7,,0,0,,73,0,0,73,0,0,0
 detroit,East Village,abandoned-vehicle,79,0,4.9,2.9,6.0,18.8,,0,0,,75,0,1,74,0,4,0
 detroit,East Village,tree-maintenance,71,0,1.9,1.2,3.0,19.0,,0,0,,71,0,0,71,0,0,0
-detroit,Eden Gardens,illegal-dumping,34,0,26.5,18.3,30.4,43.5,,0,0,,34,0,2,32,0,0,0
+detroit,Eden Gardens,illegal-dumping,35,0,26.5,18.3,30.4,43.5,,0,0,,34,0,2,32,0,1,0
 detroit,Elmwood Park,water-leak,35,0,0.1,0.1,0.2,2.1,,0,0,,35,0,0,35,0,0,0
 detroit,Evergreen Lahser 7/8,missed-trash,105,0,12.9,9.1,14.3,29.3,,0,0,,105,0,12,93,0,0,0
 detroit,Evergreen Lahser 7/8,illegal-dumping,40,0,21.3,14.2,26.3,29.4,,0,0,,40,0,6,34,0,0,0
-detroit,Evergreen Lahser 7/8,high-grass,45,0,27.4,21.3,31.0,34.4,,0,0,,44,0,3,41,0,1,0
-detroit,Evergreen Lahser 7/8,sewer-in-basement,32,0,1.3,0.9,1.8,3.5,,0,0,,31,0,0,31,0,1,0
-detroit,Evergreen Lahser 7/8,abandoned-vehicle,49,0,3.0,1.7,3.7,19.1,,0,0,,49,0,4,45,0,0,0
+detroit,Evergreen Lahser 7/8,high-grass,45,0,28.4,21.3,31.0,34.4,,0,0,,44,0,3,41,0,1,0
+detroit,Evergreen Lahser 7/8,sewer-in-basement,32,0,1.3,0.9,1.8,3.5,,0,0,,32,0,0,32,0,0,0
+detroit,Evergreen Lahser 7/8,abandoned-vehicle,51,0,3.0,1.7,3.7,19.1,,0,0,,50,0,4,46,0,1,0
 detroit,Evergreen Lahser 7/8,tree-maintenance,56,0,3.0,1.8,5.9,18.1,,0,0,,56,0,1,55,0,0,0
-detroit,Evergreen-Outer Drive,missed-trash,65,0,14.1,7.8,21.3,28.4,,0,0,,63,0,12,51,0,2,0
-detroit,Evergreen-Outer Drive,illegal-dumping,33,0,15.9,7.0,20.3,33.4,,0,0,,33,0,11,22,0,0,0
+detroit,Evergreen-Outer Drive,missed-trash,64,0,12.1,7.1,19.3,28.4,,0,0,,64,0,12,52,0,0,0
+detroit,Evergreen-Outer Drive,illegal-dumping,35,0,15.9,7.0,20.3,33.4,,0,0,,33,0,11,22,0,2,0
 detroit,Evergreen-Outer Drive,high-grass,103,0,25.3,21.3,27.8,34.7,,0,0,,103,0,18,85,0,0,0
 detroit,Evergreen-Outer Drive,water-leak,60,0,0.1,0.1,0.2,0.3,,0,0,,60,0,0,60,0,0,0
 detroit,Evergreen-Outer Drive,sewer-in-basement,52,0,0.9,0.8,1.0,3.4,,0,0,,52,0,0,52,0,0,0
 detroit,Evergreen-Outer Drive,storm-drain,37,0,1.2,0.7,3.9,24.3,,0,0,,37,0,0,37,0,0,0
 detroit,Evergreen-Outer Drive,abandoned-vehicle,43,0,2.9,1.7,3.9,12.7,,0,0,,43,0,2,41,0,0,0
 detroit,Evergreen-Outer Drive,tree-maintenance,84,0,0.9,0.6,2.2,13.6,,0,0,,84,0,0,84,0,0,0
-detroit,Far West Detroit,missed-trash,52,0,21.3,15.3,25.3,32.1,,0,0,,49,0,7,42,0,3,0
-detroit,Far West Detroit,illegal-dumping,30,0,20.3,9.1,23.3,31.4,,0,0,,29,0,3,26,0,1,0
+detroit,Far West Detroit,missed-trash,51,0,20.4,15.2,24.9,30.4,,0,0,,51,0,7,44,0,0,0
+detroit,Far West Detroit,illegal-dumping,30,0,16.3,9.1,23.3,31.3,,0,0,,30,0,3,27,0,0,0
 detroit,Far West Detroit,high-grass,106,0,28.3,26.3,29.3,35.4,,0,0,,106,0,9,97,0,0,0
-detroit,Far West Detroit,abandoned-vehicle,110,0,5.0,4.1,8.2,20.2,,0,0,,104,0,0,104,0,6,0
+detroit,Far West Detroit,abandoned-vehicle,108,0,4.9,4.1,7.2,18.9,,0,0,,102,0,0,102,0,6,0
 detroit,Far West Detroit,tree-maintenance,43,0,4.6,1.3,5.9,16.2,,0,0,,43,0,0,43,0,0,0
-detroit,Farwell,missed-trash,128,0,19.3,14.0,22.2,30.4,,0,0,,124,0,22,102,0,4,0
-detroit,Farwell,illegal-dumping,69,0,20.3,12.2,24.2,38.4,,0,0,,69,0,4,65,0,0,0
+detroit,Farwell,missed-trash,126,0,19.1,13.2,21.3,30.4,,0,0,,126,0,22,104,0,0,0
+detroit,Farwell,illegal-dumping,70,0,20.3,12.2,24.2,38.4,,0,0,,69,0,4,65,0,1,0
 detroit,Farwell,high-grass,91,0,24.1,22.3,26.3,37.1,,0,0,,91,0,7,84,0,0,0
 detroit,Farwell,water-leak,30,0,0.1,0.1,0.2,0.5,,0,0,,30,0,0,30,0,0,0
 detroit,Farwell,sewer-in-basement,39,0,0.9,0.8,1.2,2.9,,0,0,,39,0,0,39,0,0,0
 detroit,Farwell,abandoned-vehicle,36,0,0.9,0.7,1.6,4.8,,0,0,,36,0,0,36,0,0,0
 detroit,Farwell,tree-maintenance,56,0,3.1,1.8,5.7,19.7,,0,0,,55,0,0,55,0,1,0
 detroit,Fitzgerald/Marygrove,missed-trash,56,0,21.3,11.9,26.3,32.4,,0,0,,55,0,7,48,0,1,0
-detroit,Fitzgerald/Marygrove,illegal-dumping,106,0,21.3,18.3,24.3,33.1,,0,0,,105,0,15,90,0,1,0
+detroit,Fitzgerald/Marygrove,illegal-dumping,106,0,21.3,18.0,24.3,33.1,,0,0,,106,0,15,91,0,0,0
 detroit,Fitzgerald/Marygrove,high-grass,126,0,18.1,8.5,22.3,31.0,,0,0,,126,0,2,124,0,0,0
-detroit,Fitzgerald/Marygrove,sewer-in-basement,47,0,1.0,0.8,1.2,2.2,,0,0,,47,0,0,47,0,0,0
+detroit,Fitzgerald/Marygrove,sewer-in-basement,48,0,1.0,0.8,1.2,2.2,,0,0,,47,0,0,47,0,1,0
 detroit,Fitzgerald/Marygrove,storm-drain,38,0,3.1,1.0,3.9,13.2,,0,0,,38,0,1,37,0,0,0
 detroit,Fitzgerald/Marygrove,abandoned-vehicle,87,0,4.0,3.2,5.0,21.3,,0,0,,86,0,0,86,0,1,0
 detroit,Fitzgerald/Marygrove,tree-maintenance,98,0,2.7,1.5,4.9,18.6,,0,0,,96,0,1,95,0,2,0
-detroit,Fox Creek,illegal-dumping,46,0,22.3,17.3,25.3,34.4,,0,0,,42,0,1,41,0,4,0
-detroit,Fox Creek,high-grass,35,0,25.3,22.3,28.3,33.4,,0,0,,35,0,3,32,0,0,0
-detroit,Fox Creek,abandoned-vehicle,37,0,5.6,3.1,9.9,16.1,,0,0,,34,0,0,34,0,3,0
+detroit,Fox Creek,illegal-dumping,48,0,20.3,14.3,24.4,34.4,,0,0,,46,0,1,45,0,2,0
+detroit,Fox Creek,high-grass,36,0,25.3,22.3,28.3,33.4,,0,0,,35,0,3,32,0,1,0
+detroit,Fox Creek,abandoned-vehicle,37,0,5.6,3.1,9.9,18.0,,0,0,,34,0,0,34,0,3,0
 detroit,Fox Creek,tree-maintenance,34,0,1.7,0.8,2.9,12.9,,0,0,,34,0,0,34,0,0,0
 detroit,Franklin,illegal-dumping,35,0,22.4,13.2,24.3,35.4,,0,0,,35,0,3,32,0,0,0
 detroit,Franklin Park,missed-trash,89,0,5.4,3.1,8.8,25.8,,0,0,,87,0,4,83,0,2,0
-detroit,Franklin Park,illegal-dumping,105,0,16.1,11.2,19.6,29.4,,0,0,,104,0,4,100,0,1,0
+detroit,Franklin Park,illegal-dumping,106,0,15.3,11.2,19.6,29.4,,0,0,,105,0,4,101,0,1,0
 detroit,Franklin Park,high-grass,101,0,28.0,26.3,29.3,36.4,,0,0,,101,0,3,98,0,0,0
 detroit,Franklin Park,water-leak,48,0,0.1,0.1,0.2,0.8,,0,0,,48,0,0,48,0,0,0
-detroit,Franklin Park,sewer-in-basement,84,0,0.9,0.7,1.2,3.0,,0,0,,82,0,0,82,0,2,0
-detroit,Franklin Park,storm-drain,49,0,1.3,1.0,3.6,20.3,,0,0,,47,0,0,47,0,2,0
-detroit,Franklin Park,abandoned-vehicle,53,0,7.9,5.8,9.1,19.0,,0,0,,49,0,0,49,0,4,0
-detroit,Franklin Park,tree-maintenance,74,0,2.8,1.6,4.0,17.7,,0,0,,73,0,0,73,0,1,0
+detroit,Franklin Park,sewer-in-basement,82,0,1.0,0.7,1.2,3.0,,0,0,,82,0,0,82,0,0,0
+detroit,Franklin Park,storm-drain,49,0,1.3,1.0,3.4,20.3,,0,0,,48,0,0,48,0,1,0
+detroit,Franklin Park,abandoned-vehicle,52,0,7.9,5.4,9.2,19.0,,0,0,,48,0,0,48,0,4,0
+detroit,Franklin Park,tree-maintenance,74,0,2.8,1.7,4.0,17.7,,0,0,,73,0,0,73,0,1,0
 detroit,Gateway Community,storm-drain,31,0,1.9,0.8,3.1,8.8,,0,0,,31,0,0,31,0,0,0
-detroit,Gateway Community,abandoned-vehicle,34,0,6.0,3.9,7.9,12.7,,0,0,,32,0,0,32,0,2,0
+detroit,Gateway Community,abandoned-vehicle,34,0,6.0,3.9,7.9,14.8,,0,0,,32,0,0,32,0,2,0
 detroit,Grand River-I96,illegal-dumping,61,0,21.3,16.8,24.3,31.4,,0,0,,58,0,4,54,0,3,0
 detroit,Grand River-I96,sewer-in-basement,40,0,0.9,0.6,1.2,3.1,,0,0,,40,0,0,40,0,0,0
-detroit,Grand River-I96,tree-maintenance,33,0,2.1,1.0,10.7,21.8,,0,0,,33,0,0,33,0,0,0
-detroit,Grand River-St Marys,high-grass,39,0,21.3,14.2,29.3,34.5,,0,0,,39,0,6,33,0,0,0
-detroit,Grandmont,missed-trash,38,0,17.1,5.0,21.3,28.3,,0,0,,36,0,1,35,0,2,0
-detroit,Grandmont,high-grass,61,0,30.4,27.3,31.9,35.4,,0,0,,61,0,7,54,0,0,0
-detroit,Grandmont,abandoned-vehicle,39,0,2.9,2.0,4.2,5.8,,0,0,,39,0,3,36,0,0,0
+detroit,Grand River-I96,tree-maintenance,34,0,2.1,1.0,10.7,21.8,,0,0,,33,0,0,33,0,1,0
+detroit,Grand River-St Marys,high-grass,40,0,21.3,14.2,29.3,34.5,,0,0,,39,0,6,33,0,1,0
+detroit,Grandmont,missed-trash,37,0,15.2,5.0,21.3,28.3,,0,0,,37,0,1,36,0,0,0
+detroit,Grandmont,high-grass,62,0,30.4,27.3,31.9,35.4,,0,0,,61,0,7,54,0,1,0
+detroit,Grandmont,abandoned-vehicle,38,0,2.9,2.0,3.9,5.8,,0,0,,38,0,3,35,0,0,0
 detroit,Grandmont,tree-maintenance,93,0,6.1,4.7,9.0,15.7,,0,0,,93,0,4,89,0,0,0
 detroit,Grandmont #1,tree-maintenance,35,0,2.9,2.0,8.0,14.8,,0,0,,35,0,0,35,0,0,0
-detroit,Grant,illegal-dumping,53,0,25.3,23.3,28.3,34.0,,0,0,,53,0,9,44,0,0,0
+detroit,Grant,illegal-dumping,54,0,25.3,23.3,28.3,34.0,,0,0,,53,0,9,44,0,1,0
 detroit,Grant,high-grass,36,0,26.3,22.3,29.4,37.4,,0,0,,36,0,1,35,0,0,0
 detroit,Grant,water-leak,35,0,0.1,0.1,0.2,0.9,,0,0,,35,0,0,35,0,0,0
-detroit,Grant,abandoned-vehicle,36,0,1.0,0.8,1.7,2.9,,0,0,,36,0,0,36,0,0,0
+detroit,Grant,abandoned-vehicle,35,0,1.1,0.8,1.7,2.9,,0,0,,35,0,0,35,0,0,0
 detroit,Gratiot Town/Kettering,illegal-dumping,33,0,23.3,8.5,26.3,36.4,,0,0,,33,0,0,33,0,0,0
-detroit,Gratiot Town/Kettering,sewer-in-basement,31,0,0.8,0.2,0.9,2.6,,0,0,,31,0,0,31,0,0,0
+detroit,Gratiot Town/Kettering,sewer-in-basement,32,0,0.8,0.2,0.9,2.6,,0,0,,32,0,0,32,0,0,0
 detroit,Gratiot Town/Kettering,tree-maintenance,35,0,3.7,1.5,11.2,18.8,,0,0,,35,0,0,35,0,0,0
-detroit,Gratiot Woods,illegal-dumping,40,0,19.3,14.3,23.3,30.4,,0,0,,39,0,2,37,0,1,0
+detroit,Gratiot Woods,illegal-dumping,40,0,19.3,14.3,22.3,30.1,,0,0,,40,0,2,38,0,0,0
 detroit,Gratiot Woods,tree-maintenance,32,0,3.0,1.0,7.8,19.0,,0,0,,32,0,0,32,0,0,0
-detroit,Gratiot-Findlay,illegal-dumping,37,0,24.3,12.9,27.4,34.3,,0,0,,36,0,1,35,0,1,0
+detroit,Gratiot-Findlay,illegal-dumping,38,0,22.3,12.9,27.4,34.3,,0,0,,37,0,1,36,0,1,0
 detroit,Gratiot-Findlay,high-grass,35,0,23.3,15.2,29.3,38.3,,0,0,,35,0,1,34,0,0,0
 detroit,Gratiot-Findlay,abandoned-vehicle,54,0,1.0,0.7,1.2,3.1,,0,0,,54,0,0,54,0,0,0
 detroit,Gratiot-Grand,illegal-dumping,52,0,25.3,21.3,27.3,34.4,,0,0,,52,0,4,48,0,0,0
-detroit,Gratiot-Grand,high-grass,47,0,28.3,24.3,32.4,41.4,,0,0,,47,0,2,45,0,0,0
+detroit,Gratiot-Grand,high-grass,48,0,28.3,24.3,32.4,41.4,,0,0,,47,0,2,45,0,1,0
 detroit,Gratiot-Grand,water-leak,36,0,0.2,0.1,0.3,1.4,,0,0,,36,0,0,36,0,0,0
-detroit,Gratiot-Grand,abandoned-vehicle,30,0,4.0,2.1,5.9,15.1,,0,0,,29,0,1,28,0,1,0
+detroit,Gratiot-Grand,abandoned-vehicle,30,0,4.0,2.3,5.9,15.1,,0,0,,29,0,1,28,0,1,0
 detroit,Gratiot-Grand,tree-maintenance,71,0,4.1,2.7,6.7,16.0,,0,0,,71,0,1,70,0,0,0
 detroit,Green Acres,missed-trash,34,0,10.2,5.0,15.5,28.3,,0,0,,34,0,5,29,0,0,0
 detroit,Green Acres,tree-maintenance,40,0,3.0,1.5,8.9,13.6,,0,0,,40,0,2,38,0,0,0
 detroit,Greenfield,missed-trash,48,0,13.0,8.1,17.3,32.0,,0,0,,48,0,2,46,0,0,0
-detroit,Greenfield,illegal-dumping,49,0,14.1,6.3,19.3,30.4,,0,0,,48,0,9,39,0,1,0
+detroit,Greenfield,illegal-dumping,51,0,13.9,6.3,19.3,30.4,,0,0,,49,0,9,40,0,2,0
 detroit,Greenfield,high-grass,83,0,26.3,20.3,27.3,33.0,,0,0,,83,0,7,76,0,0,0
-detroit,Greenfield,sewer-in-basement,61,0,0.9,0.7,1.2,3.3,,0,0,,60,0,2,58,0,1,0
+detroit,Greenfield,sewer-in-basement,60,0,0.9,0.7,1.2,3.1,,0,0,,60,0,2,58,0,0,0
 detroit,Greenfield,storm-drain,30,0,1.0,0.8,3.8,21.3,,0,0,,30,0,0,30,0,0,0
-detroit,Greenfield,abandoned-vehicle,57,0,3.2,2.1,4.0,11.1,,0,0,,55,0,2,53,0,2,0
+detroit,Greenfield,abandoned-vehicle,58,0,3.2,2.1,4.0,11.1,,0,0,,57,0,2,55,0,1,0
 detroit,Greenfield,tree-maintenance,53,0,3.6,2.0,5.8,18.1,,0,0,,53,0,0,53,0,0,0
 detroit,Greenfield-Grand River,missed-trash,67,0,0.1,0.0,8.1,26.9,,0,0,,67,0,3,64,0,0,0
-detroit,Greenfield-Grand River,tree-maintenance,34,0,3.4,0.8,7.6,13.5,,0,0,,34,0,1,33,0,0,0
+detroit,Greenfield-Grand River,tree-maintenance,35,0,3.4,0.8,7.6,13.5,,0,0,,34,0,1,33,0,1,0
 detroit,Greenwich,high-grass,71,0,19.3,16.3,23.3,30.4,,0,0,,71,0,10,61,0,0,0
 detroit,Greenwich,abandoned-vehicle,43,0,2.9,1.7,3.8,11.9,,0,0,,42,0,0,42,0,1,0
 detroit,Harmony Village,missed-trash,38,0,27.3,18.3,28.3,32.4,,0,0,,38,0,3,35,0,0,0
-detroit,Harmony Village,abandoned-vehicle,30,0,3.3,1.8,4.2,9.0,,0,0,,28,0,0,28,0,2,0
+detroit,Harmony Village,abandoned-vehicle,30,0,2.5,1.8,4.2,7.0,,0,0,,30,0,0,30,0,0,0
 detroit,Hawthorne Park,high-grass,44,0,19.3,6.1,23.2,31.1,,0,0,,44,0,4,40,0,0,0
 detroit,Hawthorne Park,water-leak,33,0,0.2,0.1,0.2,0.7,,0,0,,33,0,0,33,0,0,0
 detroit,Hawthorne Park,sewer-in-basement,37,0,0.9,0.8,1.0,1.9,,0,0,,37,0,0,37,0,0,0
-detroit,Holcomb Community,missed-trash,55,0,7.1,4.9,8.9,21.3,,0,0,,55,0,6,49,0,0,0
-detroit,Holcomb Community,illegal-dumping,59,0,16.3,8.1,20.3,32.4,,0,0,,58,0,7,51,0,1,0
+detroit,Holcomb Community,missed-trash,56,0,7.1,4.9,8.9,21.3,,0,0,,55,0,6,49,0,1,0
+detroit,Holcomb Community,illegal-dumping,58,0,15.2,8.1,20.3,32.4,,0,0,,58,0,7,51,0,0,0
 detroit,Holcomb Community,high-grass,70,0,19.2,15.3,22.3,32.4,,0,0,,70,0,6,64,0,0,0
 detroit,Holcomb Community,water-leak,58,0,0.1,0.1,0.2,0.4,,0,0,,58,0,0,58,0,0,0
 detroit,Holcomb Community,sewer-in-basement,45,0,0.9,0.7,1.0,5.0,,0,0,,45,0,0,45,0,0,0
-detroit,Holcomb Community,abandoned-vehicle,35,0,2.0,0.9,4.0,7.8,,0,0,,35,0,2,33,0,0,0
+detroit,Holcomb Community,abandoned-vehicle,34,0,1.7,0.8,4.0,7.8,,0,0,,34,0,2,32,0,0,0
 detroit,Holcomb Community,tree-maintenance,63,0,2.8,1.8,3.8,17.7,,0,0,,63,0,0,63,0,0,0
-detroit,Hubbell-Lyndon,missed-trash,52,0,7.0,5.0,7.2,22.3,,0,0,,51,0,9,42,0,1,0
-detroit,Hubbell-Lyndon,illegal-dumping,45,0,21.3,11.2,23.3,30.4,,0,0,,41,0,4,37,0,4,0
+detroit,Hubbell-Lyndon,missed-trash,51,0,7.0,4.9,7.2,22.3,,0,0,,51,0,9,42,0,0,0
+detroit,Hubbell-Lyndon,illegal-dumping,45,0,19.3,8.5,23.1,30.4,,0,0,,44,0,5,39,0,1,0
 detroit,Hubbell-Lyndon,high-grass,76,0,22.3,17.3,26.3,38.4,,0,0,,76,0,2,74,0,0,0
 detroit,Hubbell-Lyndon,abandoned-vehicle,31,0,4.1,1.9,5.5,9.1,,0,0,,31,0,0,31,0,0,0
 detroit,Hubbell-Lyndon,tree-maintenance,38,0,2.0,0.8,4.9,13.6,,0,0,,38,0,0,38,0,0,0
@@ -287,157 +286,155 @@ detroit,Indian Village,high-grass,30,0,27.3,26.3,28.3,32.4,,0,0,,30,0,2,28,0,0,0
 detroit,Indian Village,storm-drain,41,0,3.9,2.1,4.2,30.4,,0,0,,41,0,3,38,0,0,0
 detroit,Indian Village,tree-maintenance,30,0,6.1,1.8,10.1,19.0,,0,0,,30,0,1,29,0,0,0
 detroit,Islandview,pothole,37,0,3.1,2.1,3.9,6.7,,0,0,,37,0,0,37,0,0,0
-detroit,Islandview,missed-trash,47,0,23.3,16.3,25.3,33.4,,0,0,,45,0,4,41,0,2,0
-detroit,Islandview,illegal-dumping,167,0,21.8,20.3,23.4,38.4,,0,0,,166,0,17,149,0,1,0
-detroit,Islandview,high-grass,82,0,23.3,20.3,25.3,34.4,,0,0,,81,0,2,79,0,1,0
-detroit,Islandview,water-leak,58,0,0.2,0.1,0.3,2.4,,0,0,,58,0,0,58,0,0,0
+detroit,Islandview,missed-trash,46,0,23.3,16.3,25.3,33.4,,0,0,,45,0,4,41,0,1,0
+detroit,Islandview,illegal-dumping,167,0,21.8,20.3,23.3,38.4,,0,0,,167,0,17,150,0,0,0
+detroit,Islandview,high-grass,82,0,23.3,20.3,25.3,34.4,,0,0,,82,0,2,80,0,0,0
+detroit,Islandview,water-leak,56,0,0.2,0.1,0.3,2.4,,0,0,,56,0,0,56,0,0,0
 detroit,Islandview,storm-drain,36,0,3.1,1.1,6.8,44.1,,0,0,,36,0,1,35,0,0,0
 detroit,Islandview,abandoned-vehicle,35,0,1.7,0.7,2.6,6.0,,0,0,,35,0,0,35,0,0,0
 detroit,Islandview,tree-maintenance,119,0,3.6,1.8,4.5,19.4,,0,0,,119,0,0,119,0,0,0
-detroit,Jamison,illegal-dumping,70,0,12.2,8.9,17.2,30.4,,0,0,,69,0,9,60,0,1,0
+detroit,Jamison,illegal-dumping,67,0,14.1,8.9,17.3,30.4,,0,0,,67,0,9,58,0,0,0
 detroit,Jamison,high-grass,39,0,22.3,18.2,24.3,34.4,,0,0,,39,0,0,39,0,0,0
-detroit,Jefferson Chalmers,pothole,30,0,2.7,2.2,4.0,8.0,,0,0,,26,0,0,26,0,4,0
-detroit,Jefferson Chalmers,missed-trash,158,0,20.3,14.8,22.3,32.0,,0,0,,154,0,19,135,0,4,0
-detroit,Jefferson Chalmers,illegal-dumping,39,0,23.3,20.3,28.2,40.4,,0,0,,38,0,1,37,0,1,0
+detroit,Jefferson Chalmers,pothole,32,0,2.7,2.2,4.0,6.3,,0,0,,30,0,0,30,0,2,0
+detroit,Jefferson Chalmers,missed-trash,159,0,20.3,14.7,22.3,32.0,,0,0,,155,0,19,136,0,4,0
+detroit,Jefferson Chalmers,illegal-dumping,40,0,22.3,18.3,28.2,40.4,,0,0,,39,0,1,38,0,1,0
 detroit,Jefferson Chalmers,high-grass,51,0,25.3,23.3,28.3,37.4,,0,0,,51,0,5,46,0,0,0
 detroit,Jefferson Chalmers,water-leak,36,0,0.1,0.1,0.4,1.9,,0,0,,36,0,0,36,0,0,0
-detroit,Jefferson Chalmers,abandoned-vehicle,65,0,2.9,2.2,4.0,14.9,,0,0,,62,0,3,59,0,3,0
+detroit,Jefferson Chalmers,abandoned-vehicle,65,0,2.9,2.6,4.0,14.9,,0,0,,62,0,3,59,0,3,0
 detroit,Jefferson Chalmers,tree-maintenance,54,0,3.0,1.8,4.7,17.7,,0,0,,54,0,0,54,0,0,0
-detroit,Joy Community,missed-trash,55,0,20.3,15.2,21.3,28.3,,0,0,,53,0,1,52,0,2,0
-detroit,Joy Community,illegal-dumping,73,0,16.3,12.2,21.3,30.3,,0,0,,70,0,3,67,0,3,0
-detroit,Joy Community,high-grass,42,0,23.3,19.3,27.3,36.9,,0,0,,41,0,4,37,0,1,0
-detroit,Joy Community,water-leak,32,0,0.2,0.1,0.2,1.0,,0,0,,32,0,0,32,0,0,0
+detroit,Joy Community,missed-trash,54,0,19.3,12.2,21.3,28.3,,0,0,,54,0,1,53,0,0,0
+detroit,Joy Community,illegal-dumping,71,0,16.3,12.2,21.3,30.3,,0,0,,70,0,3,67,0,1,0
+detroit,Joy Community,high-grass,42,0,23.3,19.3,25.3,36.9,,0,0,,42,0,4,38,0,0,0
+detroit,Joy Community,water-leak,33,0,0.2,0.1,0.2,1.0,,0,0,,33,0,0,33,0,0,0
 detroit,Joy Community,sewer-in-basement,36,0,0.8,0.6,1.0,2.1,,0,0,,36,0,0,36,0,0,0
 detroit,Joy Community,tree-maintenance,53,0,9.3,5.8,13.1,24.5,,0,0,,53,0,1,52,0,0,0
-detroit,Krainz Woods,high-grass,61,0,0.0,0.0,4.9,34.4,,0,0,,61,0,3,58,0,0,0
+detroit,Krainz Woods,high-grass,76,0,0.0,0.0,0.0,34.4,,0,0,,76,0,3,73,0,0,0
 detroit,LaSalle Gardens,missed-trash,36,0,19.6,14.1,24.2,36.4,,0,0,,35,0,4,31,0,1,0
-detroit,LaSalle Gardens,illegal-dumping,37,0,21.3,12.2,23.3,34.4,,0,0,,35,0,4,31,0,2,0
+detroit,LaSalle Gardens,illegal-dumping,39,0,20.4,12.2,23.3,34.4,,0,0,,37,0,4,33,0,2,0
 detroit,LaSalle Gardens,high-grass,34,0,25.3,23.1,27.3,34.0,,0,0,,34,0,4,30,0,0,0
 detroit,LaSalle Gardens,tree-maintenance,30,0,6.0,1.9,13.9,24.0,,0,0,,30,0,0,30,0,0,0
 detroit,Littlefield Community,illegal-dumping,36,0,23.2,16.3,25.2,30.4,,0,0,,35,0,2,33,0,1,0
-detroit,Littlefield Community,sewer-in-basement,30,0,0.9,0.4,1.2,2.2,,0,0,,28,0,0,28,0,2,0
-detroit,Mapleridge,illegal-dumping,80,0,22.3,18.3,26.3,33.4,,0,0,,75,0,3,72,0,5,0
+detroit,Littlefield Community,sewer-in-basement,30,0,0.8,0.4,1.2,2.1,,0,0,,30,0,0,30,0,0,0
+detroit,Mapleridge,illegal-dumping,80,0,22.3,18.3,24.3,33.4,,0,0,,79,0,3,76,0,1,0
 detroit,Mapleridge,high-grass,35,0,27.3,23.3,28.4,35.4,,0,0,,35,0,1,34,0,0,0
 detroit,Mapleridge,water-leak,36,0,0.1,0.1,0.2,0.4,,0,0,,36,0,0,36,0,0,0
-detroit,Mapleridge,sewer-in-basement,42,0,1.0,0.8,1.2,2.9,,0,0,,42,0,0,42,0,0,0
+detroit,Mapleridge,sewer-in-basement,41,0,1.0,0.8,1.2,2.9,,0,0,,41,0,0,41,0,0,0
 detroit,Mapleridge,abandoned-vehicle,39,0,1.1,0.9,1.6,3.2,,0,0,,39,0,0,39,0,0,0
 detroit,Mapleridge,tree-maintenance,54,0,3.7,1.8,7.1,19.4,,0,0,,54,0,0,54,0,0,0
-detroit,Martin Park,illegal-dumping,31,0,24.3,15.2,26.3,30.4,,0,0,,29,0,4,25,0,2,0
+detroit,Martin Park,illegal-dumping,31,0,24.3,15.2,26.3,30.4,,0,0,,30,0,4,26,0,1,0
 detroit,Martin Park,high-grass,35,0,26.3,22.3,28.3,34.3,,0,0,,35,0,3,32,0,0,0
 detroit,McDougall-Hunt,illegal-dumping,44,0,23.4,15.9,26.3,39.0,,0,0,,43,0,3,40,0,1,0
 detroit,McDougall-Hunt,water-leak,45,0,0.1,0.1,0.2,0.8,,0,0,,45,0,0,45,0,0,0
 detroit,McDougall-Hunt,sewer-in-basement,30,0,0.9,0.7,1.9,5.4,,0,0,,30,0,0,30,0,0,0
 detroit,McDougall-Hunt,tree-maintenance,64,0,6.8,3.6,11.7,19.0,,0,0,,64,0,0,64,0,0,0
-detroit,Midtown,pothole,100,0,2.7,2.1,2.9,5.5,,0,0,,99,0,0,99,0,1,0
+detroit,Midtown,pothole,100,0,2.7,2.1,2.9,5.4,,0,0,,100,0,0,100,0,0,0
 detroit,Midtown,illegal-dumping,40,0,22.3,19.3,27.3,32.4,,0,0,,40,0,0,40,0,0,0
 detroit,Midtown,high-grass,41,0,24.3,17.4,29.2,33.4,,0,0,,41,0,9,32,0,0,0
-detroit,Midtown,water-leak,49,0,0.1,0.1,0.1,0.3,,0,0,,49,0,0,49,0,0,0
-detroit,Midtown,abandoned-vehicle,45,0,2.8,1.7,3.0,5.0,,0,0,,44,0,5,39,0,1,0
+detroit,Midtown,water-leak,50,0,0.1,0.1,0.1,0.3,,0,0,,50,0,0,50,0,0,0
+detroit,Midtown,abandoned-vehicle,45,0,2.8,1.7,3.0,5.0,,0,0,,45,0,5,40,0,0,0
 detroit,Midtown,damaged-sign,34,0,1.0,0.7,2.1,3.3,,0,0,,34,0,0,34,0,0,0
 detroit,Midwest,pothole,66,0,1.9,1.2,3.1,5.7,,0,0,,66,0,0,66,0,0,0
-detroit,Midwest,missed-trash,200,0,17.3,16.3,18.3,28.3,,0,0,,198,0,28,170,0,2,0
-detroit,Midwest,illegal-dumping,220,0,20.3,17.3,21.3,33.2,,0,0,,219,0,8,211,0,1,0
+detroit,Midwest,missed-trash,201,0,17.3,16.3,18.3,28.3,,0,0,,200,0,28,172,0,1,0
+detroit,Midwest,illegal-dumping,221,0,20.3,17.3,21.3,33.2,,0,0,,220,0,8,212,0,1,0
 detroit,Midwest,high-grass,162,0,22.3,18.3,23.3,33.1,,0,0,,162,0,8,154,0,0,0
 detroit,Midwest,rats,35,0,25.6,14.2,28.3,40.0,,0,0,,35,0,2,33,0,0,0
-detroit,Midwest,water-leak,109,0,0.2,0.1,0.2,1.0,,0,0,,109,0,0,109,0,0,0
-detroit,Midwest,sewer-in-basement,97,0,1.2,1.0,1.7,3.9,,0,0,,94,0,0,94,0,3,0
+detroit,Midwest,water-leak,108,0,0.2,0.1,0.2,1.0,,0,0,,108,0,0,108,0,0,0
+detroit,Midwest,sewer-in-basement,96,0,1.2,1.0,1.7,3.9,,0,0,,95,0,0,95,0,1,0
 detroit,Midwest,storm-drain,71,0,2.1,0.9,3.0,27.3,,0,0,,71,0,2,69,0,0,0
 detroit,Midwest,abandoned-vehicle,118,0,5.3,3.8,6.2,23.7,,0,0,,111,0,12,99,0,7,0
 detroit,Midwest,damaged-sign,37,0,1.0,0.8,1.1,2.2,,0,0,,37,0,0,37,0,0,0
 detroit,Midwest,tree-maintenance,67,0,3.2,2.0,6.9,21.8,,0,0,,67,0,1,66,0,0,0
 detroit,Mohican Regent,high-grass,41,0,24.2,5.1,35.4,44.5,,0,0,,41,0,9,32,0,0,0
 detroit,Morningside,pothole,36,0,1.9,1.1,2.7,5.2,,0,0,,36,0,0,36,0,0,0
-detroit,Morningside,missed-trash,238,0,21.3,16.3,22.3,31.6,,0,0,,230,0,38,192,0,8,0
-detroit,Morningside,illegal-dumping,179,0,22.1,21.3,23.2,32.4,,0,0,,177,0,24,153,0,2,0
+detroit,Morningside,missed-trash,237,0,21.3,16.3,22.3,31.6,,0,0,,230,0,38,192,0,7,0
+detroit,Morningside,illegal-dumping,180,0,22.1,21.3,22.8,32.4,,0,0,,178,0,24,154,0,2,0
 detroit,Morningside,high-grass,161,0,25.3,24.3,27.3,39.4,,0,0,,161,0,17,144,0,0,0
 detroit,Morningside,rats,43,0,30.1,28.3,33.1,39.4,,0,0,,43,0,0,43,0,0,0
 detroit,Morningside,water-leak,60,0,0.1,0.1,0.2,1.5,,0,0,,60,0,1,59,0,0,0
 detroit,Morningside,sewer-in-basement,110,0,1.0,0.8,1.2,3.8,,0,0,,110,0,0,110,0,0,0
-detroit,Morningside,storm-drain,47,0,0.9,0.9,1.2,3.9,,0,0,,47,0,4,43,0,0,0
-detroit,Morningside,abandoned-vehicle,214,0,4.8,3.9,5.8,16.2,,0,0,,209,0,3,206,0,5,0
+detroit,Morningside,storm-drain,46,0,0.9,0.9,2.2,3.9,,0,0,,46,0,4,42,0,0,0
+detroit,Morningside,abandoned-vehicle,212,0,4.7,3.9,5.8,17.0,,0,0,,206,0,3,203,0,6,0
 detroit,Morningside,tree-maintenance,133,0,1.6,0.9,2.5,20.1,,0,0,,133,0,2,131,0,0,0
-detroit,Moross-Morang,missed-trash,76,0,23.2,20.3,23.3,33.4,,0,0,,75,0,13,62,0,1,0
-detroit,Moross-Morang,illegal-dumping,69,0,21.3,19.3,24.3,32.4,,0,0,,69,0,9,60,0,0,0
+detroit,Moross-Morang,missed-trash,75,0,23.2,20.3,23.3,33.4,,0,0,,75,0,13,62,0,0,0
+detroit,Moross-Morang,illegal-dumping,70,0,21.3,19.3,24.3,32.4,,0,0,,69,0,9,60,0,1,0
 detroit,Moross-Morang,high-grass,107,0,29.5,27.3,31.4,44.1,,0,0,,107,0,19,88,0,0,0
-detroit,Moross-Morang,water-leak,39,0,0.1,0.1,0.2,0.9,,0,0,,39,0,0,39,0,0,0
-detroit,Moross-Morang,sewer-in-basement,36,0,1.2,0.9,1.9,3.1,,0,0,,36,0,0,36,0,0,0
-detroit,Moross-Morang,abandoned-vehicle,45,0,1.0,1.0,1.2,3.9,,0,0,,45,0,0,45,0,0,0
-detroit,Moross-Morang,tree-maintenance,74,0,4.7,2.4,7.9,19.4,,0,0,,73,0,1,72,0,1,0
+detroit,Moross-Morang,water-leak,38,0,0.1,0.1,0.2,0.9,,0,0,,38,0,0,38,0,0,0
+detroit,Moross-Morang,sewer-in-basement,35,0,1.2,0.9,1.9,3.1,,0,0,,35,0,0,35,0,0,0
+detroit,Moross-Morang,abandoned-vehicle,46,0,1.0,1.0,1.2,3.9,,0,0,,45,0,0,45,0,1,0
+detroit,Moross-Morang,tree-maintenance,74,0,4.7,2.4,7.9,19.4,,0,0,,74,0,1,73,0,0,0
 detroit,NW Goldberg,illegal-dumping,30,0,27.3,19.3,29.0,32.3,,0,0,,30,0,1,29,0,0,0
 detroit,Nardin Park,illegal-dumping,71,0,19.3,13.2,22.3,34.4,,0,0,,68,0,11,57,0,3,0
 detroit,Nardin Park,high-grass,63,0,22.3,19.7,25.3,39.4,,0,0,,63,0,3,60,0,0,0
 detroit,Nardin Park,water-leak,36,0,0.2,0.1,0.3,1.0,,0,0,,36,0,0,36,0,0,0
-detroit,Nardin Park,sewer-in-basement,37,0,1.0,0.9,1.6,3.1,,0,0,,37,0,0,37,0,0,0
+detroit,Nardin Park,sewer-in-basement,35,0,1.0,0.9,1.6,3.1,,0,0,,35,0,0,35,0,0,0
 detroit,Nardin Park,abandoned-vehicle,37,0,2.8,1.5,3.7,8.3,,0,0,,37,0,0,37,0,0,0
-detroit,Nolan,missed-trash,59,0,19.3,11.9,24.3,32.3,,0,0,,58,0,2,56,0,1,0
-detroit,Nolan,illegal-dumping,135,0,14.0,8.1,19.3,27.3,,0,0,,133,0,20,113,0,2,0
-detroit,Nolan,high-grass,110,0,22.3,20.2,25.3,40.3,,0,0,,109,0,12,97,0,1,0
+detroit,Nolan,missed-trash,59,0,19.3,9.1,21.3,32.3,,0,0,,59,0,2,57,0,0,0
+detroit,Nolan,illegal-dumping,135,0,14.0,8.1,19.3,27.3,,0,0,,134,0,20,114,0,1,0
+detroit,Nolan,high-grass,110,0,22.3,20.2,25.3,40.0,,0,0,,110,0,12,98,0,0,0
 detroit,Nolan,water-leak,38,0,0.1,0.1,0.3,0.9,,0,0,,38,0,0,38,0,0,0
-detroit,Nolan,sewer-in-basement,47,0,1.0,0.7,1.0,2.9,,0,0,,47,0,0,47,0,0,0
-detroit,Nolan,storm-drain,41,0,3.0,0.9,4.2,18.2,,0,0,,41,0,3,38,0,0,0
+detroit,Nolan,sewer-in-basement,46,0,1.0,0.6,1.1,2.9,,0,0,,46,0,0,46,0,0,0
+detroit,Nolan,storm-drain,43,0,2.9,0.8,3.8,18.2,,0,0,,43,0,3,40,0,0,0
 detroit,Nolan,abandoned-vehicle,42,0,0.9,0.7,1.6,4.6,,0,0,,42,0,0,42,0,0,0
-detroit,Nolan,tree-maintenance,63,0,1.7,1.2,3.7,18.9,,0,0,,61,0,1,60,0,2,0
+detroit,Nolan,tree-maintenance,63,0,1.7,1.2,3.0,18.8,,0,0,,63,0,1,62,0,0,0
 detroit,North End,missed-trash,46,0,23.3,18.3,28.3,34.2,,0,0,,46,0,11,35,0,0,0
 detroit,North End,illegal-dumping,81,0,21.2,15.2,22.3,34.4,,0,0,,80,0,7,73,0,1,0
-detroit,North End,high-grass,66,0,24.3,22.3,26.3,36.4,,0,0,,65,0,3,62,0,1,0
-detroit,North End,sewer-in-basement,30,0,1.0,0.8,1.7,2.6,,0,0,,30,0,0,30,0,0,0
+detroit,North End,high-grass,66,0,23.3,22.3,26.3,36.4,,0,0,,66,0,3,63,0,0,0
 detroit,North End,abandoned-vehicle,42,0,2.7,2.0,4.1,6.3,,0,0,,42,0,2,40,0,0,0
-detroit,North End,tree-maintenance,49,0,2.8,1.2,7.0,21.6,,0,0,,47,0,0,47,0,2,0
+detroit,North End,tree-maintenance,49,0,2.8,1.2,6.2,21.6,,0,0,,48,0,0,48,0,1,0
 detroit,North Rosedale Park,tree-maintenance,63,0,5.2,4.1,7.0,17.6,,0,0,,63,0,2,61,0,0,0
-detroit,Nortown,missed-trash,30,0,11.5,6.3,19.3,29.3,,0,0,,29,0,5,24,0,1,0
-detroit,O'Hair Park,missed-trash,79,0,22.0,17.6,26.3,32.3,,0,0,,78,0,11,67,0,1,0
+detroit,O'Hair Park,missed-trash,81,0,21.9,17.6,26.2,32.3,,0,0,,79,0,11,68,0,2,0
 detroit,O'Hair Park,illegal-dumping,34,0,16.3,11.2,27.4,31.0,,0,0,,34,0,3,31,0,0,0
 detroit,O'Hair Park,high-grass,42,0,30.0,27.3,32.3,38.2,,0,0,,42,0,12,30,0,0,0
-detroit,O'Hair Park,sewer-in-basement,38,0,1.0,0.7,1.2,2.5,,0,0,,37,0,0,37,0,1,0
+detroit,O'Hair Park,sewer-in-basement,38,0,1.0,0.7,1.2,2.5,,0,0,,38,0,0,38,0,0,0
 detroit,O'Hair Park,abandoned-vehicle,41,0,2.8,1.1,3.7,7.8,,0,0,,41,0,2,39,0,0,0
 detroit,O'Hair Park,tree-maintenance,54,0,1.9,0.9,4.0,16.7,,0,0,,53,0,0,53,0,1,0
-detroit,Oakman Blvd Community,missed-trash,80,0,9.0,5.4,14.2,27.3,,0,0,,78,0,10,68,0,2,0
-detroit,Oakman Blvd Community,illegal-dumping,130,0,21.3,19.3,24.8,34.5,,0,0,,128,0,3,125,0,2,0
+detroit,Oakman Blvd Community,missed-trash,79,0,9.0,5.4,14.2,27.3,,0,0,,77,0,10,67,0,2,0
+detroit,Oakman Blvd Community,illegal-dumping,131,0,21.3,19.3,24.8,34.5,,0,0,,129,0,3,126,0,2,0
 detroit,Oakman Blvd Community,high-grass,98,0,21.3,20.3,24.4,36.4,,0,0,,98,0,5,93,0,0,0
-detroit,Oakman Blvd Community,rats,31,0,26.9,14.2,26.9,30.7,,0,0,,31,0,1,30,0,0,0
+detroit,Oakman Blvd Community,rats,32,0,26.9,14.2,26.9,30.7,,0,0,,31,0,1,30,0,1,0
 detroit,Oakman Blvd Community,water-leak,48,0,0.2,0.1,0.2,0.8,,0,0,,48,0,0,48,0,0,0
-detroit,Oakman Blvd Community,sewer-in-basement,83,0,0.8,0.6,1.0,2.6,,0,0,,83,0,0,83,0,0,0
-detroit,Oakman Blvd Community,storm-drain,58,0,2.7,1.2,6.7,45.5,,0,0,,58,0,0,58,0,0,0
-detroit,Oakman Blvd Community,abandoned-vehicle,49,0,1.6,1.1,2.5,5.5,,0,0,,48,0,1,47,0,1,0
+detroit,Oakman Blvd Community,sewer-in-basement,85,0,0.8,0.6,1.0,2.6,,0,0,,83,0,0,83,0,2,0
+detroit,Oakman Blvd Community,storm-drain,57,0,2.8,1.2,6.7,45.5,,0,0,,57,0,0,57,0,0,0
+detroit,Oakman Blvd Community,abandoned-vehicle,48,0,1.6,1.1,2.5,5.5,,0,0,,47,0,1,46,0,1,0
 detroit,Oakman Blvd Community,tree-maintenance,30,0,2.0,0.9,3.6,9.1,,0,0,,30,0,0,30,0,0,0
-detroit,Outer Drive-Hayes,missed-trash,90,0,20.3,15.3,22.3,31.4,,0,0,,88,0,12,76,0,2,0
+detroit,Outer Drive-Hayes,missed-trash,88,0,20.3,15.3,22.3,31.4,,0,0,,88,0,12,76,0,0,0
 detroit,Outer Drive-Hayes,illegal-dumping,119,0,21.3,13.3,23.3,32.2,,0,0,,118,0,14,104,0,1,0
-detroit,Outer Drive-Hayes,high-grass,114,0,22.3,21.3,25.3,36.3,,0,0,,114,0,7,107,0,0,0
-detroit,Outer Drive-Hayes,water-leak,51,0,0.2,0.1,0.2,0.9,,0,0,,51,0,0,51,0,0,0
-detroit,Outer Drive-Hayes,sewer-in-basement,63,0,0.8,0.6,1.0,3.9,,0,0,,63,0,0,63,0,0,0
-detroit,Outer Drive-Hayes,abandoned-vehicle,90,0,1.0,0.9,1.2,3.4,,0,0,,90,0,0,90,0,0,0
+detroit,Outer Drive-Hayes,high-grass,116,0,22.3,20.3,25.3,36.3,,0,0,,115,0,7,108,0,1,0
+detroit,Outer Drive-Hayes,water-leak,50,0,0.2,0.1,0.2,0.9,,0,0,,50,0,0,50,0,0,0
+detroit,Outer Drive-Hayes,sewer-in-basement,64,0,0.8,0.6,1.0,3.9,,0,0,,64,0,0,64,0,0,0
+detroit,Outer Drive-Hayes,abandoned-vehicle,95,0,1.0,0.9,1.2,4.0,,0,0,,90,0,0,90,0,5,0
 detroit,Outer Drive-Hayes,tree-maintenance,58,0,1.9,1.5,3.8,13.2,,0,0,,58,0,0,58,0,0,0
-detroit,Petoskey-Otsego,illegal-dumping,45,0,22.1,13.3,26.3,34.4,,0,0,,42,0,3,39,0,3,0
-detroit,Petoskey-Otsego,sewer-in-basement,30,0,0.9,0.3,1.2,2.0,,0,0,,30,0,0,30,0,0,0
+detroit,Petoskey-Otsego,illegal-dumping,45,0,19.3,11.1,25.3,34.4,,0,0,,43,0,3,40,0,2,0
+detroit,Petoskey-Otsego,sewer-in-basement,31,0,0.9,0.3,1.2,2.0,,0,0,,30,0,0,30,0,1,0
 detroit,Pilgrim Village,missed-trash,30,0,18.1,9.2,24.3,30.3,,0,0,,30,0,7,23,0,0,0
-detroit,Pilgrim Village,illegal-dumping,73,0,21.3,15.2,25.3,30.7,,0,0,,72,0,3,69,0,1,0
+detroit,Pilgrim Village,illegal-dumping,74,0,21.3,15.2,25.3,30.7,,0,0,,72,0,3,69,0,2,0
 detroit,Pilgrim Village,high-grass,57,0,2.9,0.1,16.3,35.4,,0,0,,57,0,3,54,0,0,0
-detroit,Pilgrim Village,sewer-in-basement,34,0,0.9,0.7,1.2,3.3,,0,0,,34,0,0,34,0,0,0
+detroit,Pilgrim Village,sewer-in-basement,35,0,0.9,0.7,1.0,3.3,,0,0,,35,0,0,35,0,0,0
 detroit,Pingree Park,tree-maintenance,36,0,2.5,0.9,2.8,16.9,,0,0,,36,0,0,36,0,0,0
-detroit,Plymouth-Hubbell,illegal-dumping,39,0,24.3,16.3,28.3,31.4,,0,0,,37,0,0,37,0,2,0
+detroit,Plymouth-Hubbell,illegal-dumping,39,0,24.2,15.2,27.3,31.4,,0,0,,39,0,0,39,0,0,0
 detroit,Plymouth-Hubbell,high-grass,76,0,14.0,0.1,21.3,32.9,,0,0,,75,0,7,68,0,1,0
 detroit,Plymouth-Hubbell,tree-maintenance,43,0,5.2,3.7,7.5,17.3,,0,0,,43,0,0,43,0,0,0
 detroit,Plymouth-I96,illegal-dumping,38,0,17.0,13.9,21.2,32.4,,0,0,,38,0,1,37,0,0,0
 detroit,Poletown East,pothole,32,0,2.6,1.0,3.8,6.6,,0,0,,32,0,0,32,0,0,0
-detroit,Poletown East,illegal-dumping,38,0,24.3,20.3,26.1,34.3,,0,0,,37,0,2,35,0,1,0
-detroit,Poletown East,water-leak,34,0,0.2,0.1,0.3,1.2,,0,0,,34,0,0,34,0,0,0
+detroit,Poletown East,illegal-dumping,38,0,24.3,18.3,26.1,34.3,,0,0,,38,0,2,36,0,0,0
+detroit,Poletown East,water-leak,33,0,0.2,0.1,0.3,1.2,,0,0,,33,0,0,33,0,0,0
 detroit,Poletown East,tree-maintenance,35,0,3.7,1.8,7.5,18.9,,0,0,,35,0,1,34,0,0,0
 detroit,Pulaski,illegal-dumping,59,0,23.1,21.3,25.3,35.4,,0,0,,59,0,7,52,0,0,0
-detroit,Pulaski,high-grass,48,0,25.3,23.3,29.3,40.4,,0,0,,48,0,2,46,0,0,0
-detroit,Pulaski,tree-maintenance,40,0,4.8,1.8,7.9,16.6,,0,0,,40,0,0,40,0,0,0
+detroit,Pulaski,high-grass,49,0,25.3,23.3,29.3,40.4,,0,0,,48,0,2,46,0,1,0
+detroit,Pulaski,tree-maintenance,39,0,5.1,1.8,8.8,18.9,,0,0,,39,0,0,39,0,0,0
 detroit,Regent Park,missed-trash,67,0,21.3,13.9,26.9,36.4,,0,0,,67,0,6,61,0,0,0
-detroit,Regent Park,illegal-dumping,136,0,23.3,20.3,24.3,33.9,,0,0,,135,0,15,120,0,1,0
+detroit,Regent Park,illegal-dumping,137,0,23.3,20.3,24.3,33.9,,0,0,,136,0,15,121,0,1,0
 detroit,Regent Park,high-grass,106,0,26.3,23.3,27.3,39.4,,0,0,,106,0,8,98,0,0,0
 detroit,Regent Park,water-leak,38,0,0.1,0.1,0.2,0.4,,0,0,,38,0,0,38,0,0,0
-detroit,Regent Park,sewer-in-basement,43,0,1.0,0.8,1.9,3.9,,0,0,,43,0,0,43,0,0,0
-detroit,Regent Park,abandoned-vehicle,81,0,1.1,0.9,1.1,2.2,,0,0,,81,0,0,81,0,0,0
+detroit,Regent Park,sewer-in-basement,42,0,1.0,0.8,1.9,3.9,,0,0,,42,0,0,42,0,0,0
+detroit,Regent Park,abandoned-vehicle,81,0,1.1,0.9,1.1,2.1,,0,0,,81,0,0,81,0,0,0
 detroit,Regent Park,tree-maintenance,68,0,2.8,1.7,5.9,22.2,,0,0,,68,0,0,68,0,0,0
-detroit,Riverbend,pothole,48,0,2.7,2.1,4.0,5.6,,0,0,,44,0,0,44,0,4,0
+detroit,Riverbend,pothole,49,0,2.7,2.1,4.0,5.2,,0,0,,48,0,0,48,0,1,0
 detroit,Riverbend,missed-trash,32,0,20.3,12.2,23.4,29.3,,0,0,,32,0,2,30,0,0,0
-detroit,Riverbend,illegal-dumping,84,0,23.0,22.0,25.3,35.4,,0,0,,83,0,3,80,0,1,0
-detroit,Riverbend,abandoned-vehicle,37,0,4.0,2.8,6.8,13.9,,0,0,,35,0,3,32,0,2,0
+detroit,Riverbend,illegal-dumping,83,0,23.0,22.0,25.3,35.4,,0,0,,83,0,3,80,0,0,0
+detroit,Riverbend,abandoned-vehicle,37,0,3.7,2.8,6.8,13.9,,0,0,,36,0,3,33,0,1,0
 detroit,Riverdale,tree-maintenance,32,0,8.5,2.9,10.5,14.1,,0,0,,32,0,0,32,0,0,0
-detroit,Rosedale Park,missed-trash,67,0,15.0,9.5,18.3,29.3,,0,0,,66,0,3,63,0,1,0
+detroit,Rosedale Park,missed-trash,69,0,14.2,9.5,18.3,29.3,,0,0,,67,0,3,64,0,2,0
 detroit,Rosedale Park,high-grass,44,0,28.3,24.3,29.4,36.4,,0,0,,44,0,3,41,0,0,0
 detroit,Rosedale Park,water-leak,40,0,0.1,0.1,0.1,0.2,,0,0,,39,0,0,39,0,1,0
 detroit,Rosedale Park,abandoned-vehicle,45,0,2.9,1.1,4.1,12.2,,0,0,,45,0,5,40,0,0,0
@@ -445,90 +442,89 @@ detroit,Rosedale Park,tree-maintenance,92,0,2.9,1.8,3.7,13.6,,0,0,,92,0,2,90,0,0
 detroit,Russell Woods,high-grass,47,0,27.9,25.3,28.3,37.0,,0,0,,47,0,4,43,0,0,0
 detroit,Russell Woods,abandoned-vehicle,31,0,1.9,0.9,3.0,5.9,,0,0,,30,0,0,30,0,1,0
 detroit,Russell Woods,tree-maintenance,35,0,1.1,0.8,2.3,15.1,,0,0,,35,0,0,35,0,0,0
-detroit,San Bernardo,missed-trash,122,0,17.3,14.2,20.3,30.5,,0,0,,122,0,28,94,0,0,0
+detroit,San Bernardo,missed-trash,125,0,17.6,14.2,20.3,30.5,,0,0,,122,0,28,94,0,3,0
 detroit,San Bernardo,high-grass,34,0,27.3,22.3,27.3,30.7,,0,0,,34,0,4,30,0,0,0
-detroit,Schaefer 7/8 Lodge,missed-trash,41,0,18.3,7.8,22.9,30.4,,0,0,,41,0,5,36,0,0,0
+detroit,Schaefer 7/8 Lodge,missed-trash,40,0,18.3,7.8,22.9,30.4,,0,0,,40,0,5,35,0,0,0
 detroit,Schaefer 7/8 Lodge,high-grass,37,0,27.3,20.9,31.4,41.9,,0,0,,37,0,5,32,0,0,0
-detroit,Schaefer 7/8 Lodge,abandoned-vehicle,45,0,2.7,1.6,3.9,6.9,,0,0,,45,0,0,45,0,0,0
-detroit,Schoolcraft Southfield,missed-trash,77,0,14.2,9.1,19.3,29.9,,0,0,,76,0,3,73,0,1,0
-detroit,Schoolcraft Southfield,illegal-dumping,72,0,23.2,17.6,25.3,32.4,,0,0,,69,0,6,63,0,3,0
+detroit,Schaefer 7/8 Lodge,abandoned-vehicle,44,0,2.7,1.4,4.1,6.9,,0,0,,44,0,0,44,0,0,0
+detroit,Schoolcraft Southfield,missed-trash,76,0,12.5,8.8,19.3,29.9,,0,0,,76,0,3,73,0,0,0
+detroit,Schoolcraft Southfield,illegal-dumping,73,0,23.2,17.3,25.3,32.4,,0,0,,70,0,6,64,0,3,0
 detroit,Schoolcraft Southfield,high-grass,66,0,27.3,19.3,28.3,39.4,,0,0,,66,0,9,57,0,0,0
-detroit,Schoolcraft Southfield,sewer-in-basement,40,0,0.9,0.7,1.0,2.9,,0,0,,40,0,0,40,0,0,0
-detroit,Schoolcraft Southfield,abandoned-vehicle,53,0,3.6,2.2,4.5,12.1,,0,0,,51,0,0,51,0,2,0
+detroit,Schoolcraft Southfield,sewer-in-basement,42,0,0.9,0.7,1.0,2.9,,0,0,,42,0,0,42,0,0,0
+detroit,Schoolcraft Southfield,abandoned-vehicle,54,0,3.6,2.2,4.6,12.1,,0,0,,51,0,0,51,0,3,0
 detroit,Schoolcraft Southfield,tree-maintenance,68,0,2.1,1.0,3.8,16.0,,0,0,,67,0,0,67,0,1,0
 detroit,Schulze,missed-trash,45,0,9.1,6.8,23.3,29.3,,0,0,,44,0,3,41,0,1,0
-detroit,Schulze,illegal-dumping,33,0,16.3,7.4,27.3,32.4,,0,0,,33,0,6,27,0,0,0
-detroit,Schulze,high-grass,61,0,22.3,17.3,27.3,32.4,,0,0,,59,0,6,53,0,2,0
-detroit,Schulze,sewer-in-basement,39,0,0.9,0.8,1.2,2.1,,0,0,,39,0,0,39,0,0,0
+detroit,Schulze,illegal-dumping,34,0,16.3,7.4,27.3,32.4,,0,0,,33,0,6,27,0,1,0
+detroit,Schulze,high-grass,68,0,20.3,15.0,24.3,32.4,,0,0,,66,0,6,60,0,2,0
+detroit,Schulze,sewer-in-basement,37,0,1.0,0.8,1.3,2.1,,0,0,,36,0,0,36,0,1,0
 detroit,Schulze,storm-drain,42,0,1.0,0.8,2.9,11.0,,0,0,,42,0,0,42,0,0,0
 detroit,Schulze,abandoned-vehicle,66,0,3.2,2.1,4.6,12.9,,0,0,,66,0,1,65,0,0,0
 detroit,Schulze,tree-maintenance,65,0,3.6,1.3,7.0,18.0,,0,0,,65,0,0,65,0,0,0
-detroit,Seven Mile Lodge,missed-trash,64,0,20.3,17.3,22.3,29.3,,0,0,,64,0,12,52,0,0,0
-detroit,Seven Mile-Rouge,missed-trash,38,0,15.2,8.4,17.3,24.3,,0,0,,38,0,3,35,0,0,0
-detroit,Sherwood,illegal-dumping,30,0,24.3,14.6,29.4,36.2,,0,0,,28,0,6,22,0,2,0
-detroit,Sherwood,high-grass,87,0,0.1,0.0,22.3,30.4,,0,0,,87,0,2,85,0,0,0
-detroit,South of Six,missed-trash,55,0,18.1,12.2,21.0,29.3,,0,0,,55,0,6,49,0,0,0
+detroit,Seven Mile Lodge,missed-trash,66,0,20.3,17.3,22.3,29.3,,0,0,,64,0,12,52,0,2,0
+detroit,Seven Mile-Rouge,missed-trash,37,0,15.2,9.1,17.3,24.3,,0,0,,37,0,3,34,0,0,0
+detroit,Sherwood,high-grass,131,0,0.0,0.0,0.1,29.3,,0,0,,131,0,2,129,0,0,0
+detroit,South of Six,missed-trash,57,0,18.1,12.2,21.0,29.3,,0,0,,55,0,6,49,0,2,0
 detroit,South of Six,high-grass,64,0,26.3,22.3,29.1,36.4,,0,0,,64,0,4,60,0,0,0
 detroit,South of Six,abandoned-vehicle,40,0,3.8,2.2,5.0,7.8,,0,0,,40,0,2,38,0,0,0
 detroit,South of Six,tree-maintenance,32,0,3.5,0.8,6.7,12.8,,0,0,,32,0,0,32,0,0,0
 detroit,Springwells,pothole,39,0,3.0,1.4,3.8,6.0,,0,0,,39,0,0,39,0,0,0
-detroit,Springwells,illegal-dumping,82,0,21.4,19.3,25.3,35.4,,0,0,,77,0,16,61,0,5,0
+detroit,Springwells,illegal-dumping,83,0,21.4,19.3,25.3,35.4,,0,0,,78,0,17,61,0,5,0
 detroit,Springwells,high-grass,34,0,26.3,22.3,28.1,36.4,,0,0,,34,0,3,31,0,0,0
 detroit,Springwells,water-leak,51,0,0.1,0.1,0.1,0.8,,0,0,,51,0,0,51,0,0,0
-detroit,Springwells,storm-drain,54,0,2.9,1.9,4.1,20.8,,0,0,,54,0,4,50,0,0,0
+detroit,Springwells,storm-drain,53,0,2.9,1.9,4.1,20.8,,0,0,,53,0,4,49,0,0,0
 detroit,Springwells,abandoned-vehicle,121,0,3.7,2.8,4.5,11.1,,0,0,,119,0,0,119,0,2,0
 detroit,Springwells,tree-maintenance,74,0,3.1,1.8,4.9,21.4,,0,0,,74,0,0,74,0,0,0
-detroit,The Eye,missed-trash,54,0,22.3,22.0,22.3,34.1,,0,0,,53,0,5,48,0,1,0
+detroit,The Eye,missed-trash,54,0,22.3,22.0,22.3,34.1,,0,0,,54,0,5,49,0,0,0
 detroit,University District,tree-maintenance,59,0,5.6,2.7,8.8,19.9,,0,0,,59,0,1,58,0,0,0
 detroit,Virginia Park Community,missed-trash,38,0,17.3,10.9,22.3,31.4,,0,0,,38,0,5,33,0,0,0
-detroit,Virginia Park Community,illegal-dumping,82,0,20.3,18.3,22.4,33.4,,0,0,,80,0,8,72,0,2,0
-detroit,Virginia Park Community,high-grass,71,0,22.3,21.3,27.3,39.1,,0,0,,70,0,4,66,0,1,0
-detroit,Virginia Park Community,abandoned-vehicle,49,0,5.9,3.7,8.2,17.7,,0,0,,48,0,2,46,0,1,0
-detroit,Virginia Park Community,tree-maintenance,42,0,2.9,1.7,8.1,21.1,,0,0,,42,0,0,42,0,0,0
-detroit,Von Steuben,missed-trash,30,0,23.3,16.3,29.4,40.9,,0,0,,27,0,2,25,0,3,0
-detroit,Von Steuben,illegal-dumping,52,0,22.9,21.1,26.4,36.4,,0,0,,51,0,4,47,0,1,0
+detroit,Virginia Park Community,illegal-dumping,82,0,20.3,18.3,22.3,32.4,,0,0,,81,0,8,73,0,1,0
+detroit,Virginia Park Community,high-grass,71,0,22.3,21.3,27.3,39.0,,0,0,,71,0,4,67,0,0,0
+detroit,Virginia Park Community,abandoned-vehicle,48,0,5.0,3.7,8.2,17.7,,0,0,,47,0,2,45,0,1,0
+detroit,Virginia Park Community,tree-maintenance,43,0,2.9,1.7,8.1,21.1,,0,0,,43,0,0,43,0,0,0
+detroit,Von Steuben,missed-trash,30,0,21.2,12.2,29.3,36.4,,0,0,,30,0,2,28,0,0,0
+detroit,Von Steuben,illegal-dumping,52,0,22.3,19.3,26.3,36.4,,0,0,,52,0,4,48,0,0,0
 detroit,Von Steuben,high-grass,36,0,27.3,24.3,30.3,36.4,,0,0,,36,0,1,35,0,0,0
 detroit,Von Steuben,sewer-in-basement,44,0,0.9,0.3,1.0,3.8,,0,0,,44,0,0,44,0,0,0
-detroit,Von Steuben,abandoned-vehicle,34,0,1.0,1.0,1.8,3.9,,0,0,,33,0,0,33,0,1,0
+detroit,Von Steuben,abandoned-vehicle,34,0,1.0,1.0,1.8,3.9,,0,0,,34,0,0,34,0,0,0
 detroit,Von Steuben,tree-maintenance,35,0,2.7,0.8,4.9,12.0,,0,0,,35,0,0,35,0,0,0
+detroit,Wade,illegal-dumping,30,0,20.3,8.1,24.3,30.4,,0,0,,29,0,1,28,0,1,0
 detroit,Wade,high-grass,44,0,25.3,22.3,29.2,35.4,,0,0,,44,0,5,39,0,0,0
-detroit,Warren Ave Community,missed-trash,37,0,13.2,5.9,18.0,27.3,,0,0,,34,0,3,31,0,3,0
-detroit,Warren Ave Community,illegal-dumping,75,0,19.3,15.2,22.3,29.9,,0,0,,73,0,3,70,0,2,0
+detroit,Warren Ave Community,missed-trash,37,0,12.9,5.9,17.3,27.3,,0,0,,36,0,3,33,0,1,0
+detroit,Warren Ave Community,illegal-dumping,72,0,19.3,15.8,22.3,29.9,,0,0,,72,0,3,69,0,0,0
 detroit,Warren Ave Community,high-grass,69,0,26.3,23.3,27.3,34.4,,0,0,,68,0,4,64,0,1,0
 detroit,Warren Ave Community,water-leak,44,0,0.1,0.1,0.3,1.6,,0,0,,44,0,0,44,0,0,0
 detroit,Warren Ave Community,sewer-in-basement,47,0,1.1,0.8,1.7,3.0,,0,0,,47,0,0,47,0,0,0
-detroit,Warren Ave Community,storm-drain,30,0,2.7,0.8,3.6,8.1,,0,0,,30,0,0,30,0,0,0
-detroit,Warren Ave Community,abandoned-vehicle,52,0,5.0,3.9,5.8,10.7,,0,0,,51,0,0,51,0,1,0
+detroit,Warren Ave Community,abandoned-vehicle,54,0,5.0,3.9,5.6,10.7,,0,0,,52,0,0,52,0,2,0
 detroit,Warren Ave Community,tree-maintenance,68,0,6.9,3.2,10.3,16.3,,0,0,,68,0,0,68,0,0,0
 detroit,Warrendale,pothole,38,0,1.8,1.0,2.9,4.1,,0,0,,38,0,0,38,0,0,0
-detroit,Warrendale,missed-trash,186,0,16.3,15.2,18.3,30.4,,0,0,,185,0,13,172,0,1,0
-detroit,Warrendale,illegal-dumping,267,0,18.3,15.3,21.3,31.4,,0,0,,263,0,18,245,0,4,0
-detroit,Warrendale,high-grass,351,0,27.3,25.3,28.4,35.4,,0,0,,351,0,101,250,0,0,0
-detroit,Warrendale,rats,41,0,26.0,20.2,28.2,34.4,,0,0,,40,0,3,37,0,1,0
-detroit,Warrendale,water-leak,172,0,0.1,0.1,0.1,0.5,,0,0,,172,0,0,172,0,0,0
-detroit,Warrendale,sewer-in-basement,138,0,1.2,1.0,1.4,4.1,,0,0,,136,0,0,136,0,2,0
-detroit,Warrendale,storm-drain,86,0,1.8,1.0,3.0,12.5,,0,0,,86,0,0,86,0,0,0
-detroit,Warrendale,abandoned-vehicle,178,0,2.8,2.1,3.1,6.7,,0,0,,178,0,1,177,0,0,0
+detroit,Warrendale,missed-trash,185,0,16.5,15.2,18.3,30.4,,0,0,,184,0,13,171,0,1,0
+detroit,Warrendale,illegal-dumping,272,0,17.7,15.3,21.3,31.4,,0,0,,266,0,18,248,0,6,0
+detroit,Warrendale,high-grass,352,0,27.3,25.3,28.4,35.4,,0,0,,351,0,101,250,0,1,0
+detroit,Warrendale,rats,43,0,24.8,20.2,28.2,34.0,,0,0,,40,0,3,37,0,3,0
+detroit,Warrendale,water-leak,173,0,0.1,0.1,0.1,0.5,,0,0,,173,0,0,173,0,0,0
+detroit,Warrendale,sewer-in-basement,138,0,1.2,1.0,1.4,4.1,,0,0,,138,0,0,138,0,0,0
+detroit,Warrendale,storm-drain,87,0,1.8,1.0,3.0,12.5,,0,0,,87,0,0,87,0,0,0
+detroit,Warrendale,abandoned-vehicle,180,0,2.8,2.1,3.1,6.7,,0,0,,178,0,1,177,0,2,0
 detroit,Warrendale,damaged-sign,31,0,0.8,0.3,1.1,2.9,,0,0,,31,0,0,31,0,0,0
 detroit,Warrendale,tree-maintenance,161,0,5.0,2.9,7.2,18.9,,0,0,,161,0,0,161,0,0,0
 detroit,We Care Community,high-grass,67,0,0.1,0.0,0.1,28.3,,0,0,,67,0,1,66,0,0,0
 detroit,West End,illegal-dumping,85,0,22.3,18.1,25.3,34.3,,0,0,,85,0,9,76,0,0,0
 detroit,West End,high-grass,51,0,25.3,21.2,28.4,34.4,,0,0,,51,0,6,45,0,0,0
-detroit,West End,water-leak,38,0,0.1,0.1,0.2,0.9,,0,0,,38,0,0,38,0,0,0
+detroit,West End,water-leak,39,0,0.2,0.1,0.2,0.9,,0,0,,38,0,0,38,0,1,0
 detroit,West End,sewer-in-basement,45,0,0.9,0.6,1.0,2.2,,0,0,,45,0,0,45,0,0,0
 detroit,West End,abandoned-vehicle,73,0,4.3,3.1,6.0,18.1,,0,0,,72,0,0,72,0,1,0
 detroit,West End,tree-maintenance,51,0,2.7,1.7,4.9,18.8,,0,0,,51,0,0,51,0,0,0
 detroit,West Village,missed-trash,34,0,14.2,9.8,24.3,29.3,,0,0,,34,0,7,27,0,0,0
-detroit,Westwood Park,abandoned-vehicle,31,0,4.6,2.2,5.8,11.6,,0,0,,31,0,1,30,0,0,0
-detroit,Wildemere Park,illegal-dumping,55,0,21.3,16.1,23.3,33.4,,0,0,,54,0,10,44,0,1,0
+detroit,Westwood Park,abandoned-vehicle,30,0,4.5,2.2,5.8,11.6,,0,0,,30,0,1,29,0,0,0
+detroit,Wildemere Park,illegal-dumping,58,0,21.3,16.1,23.3,33.4,,0,0,,54,0,10,44,0,4,0
 detroit,Wildemere Park,high-grass,47,0,26.0,22.1,28.5,37.0,,0,0,,47,0,1,46,0,0,0
-detroit,Winship,missed-trash,42,0,14.2,7.8,18.3,28.4,,0,0,,41,0,2,39,0,1,0
+detroit,Winship,missed-trash,42,0,14.2,7.8,18.3,28.4,,0,0,,42,0,2,40,0,0,0
 detroit,Winship,high-grass,39,0,23.3,19.3,28.3,33.4,,0,0,,39,0,3,36,0,0,0
 detroit,Winship,abandoned-vehicle,32,0,2.6,1.4,3.8,9.7,,0,0,,32,0,0,32,0,0,0
 detroit,Woodbridge,storm-drain,31,0,1.0,0.7,2.1,11.2,,0,0,,31,0,1,30,0,0,0
 detroit,Yorkshire Woods,pothole,31,0,2.8,1.3,3.0,4.0,,0,0,,31,0,0,31,0,0,0
-detroit,Yorkshire Woods,missed-trash,60,0,22.3,15.0,25.3,37.4,,0,0,,60,0,5,55,0,0,0
-detroit,Yorkshire Woods,illegal-dumping,49,0,20.3,9.8,23.3,32.4,,0,0,,49,0,3,46,0,0,0
+detroit,Yorkshire Woods,missed-trash,59,0,22.8,18.2,25.3,38.4,,0,0,,59,0,5,54,0,0,0
+detroit,Yorkshire Woods,illegal-dumping,54,0,20.3,9.8,23.3,32.4,,0,0,,49,0,3,46,0,5,0
 detroit,Yorkshire Woods,sewer-in-basement,32,0,0.9,0.4,1.7,3.4,,0,0,,32,0,0,32,0,0,0
-detroit,Yorkshire Woods,abandoned-vehicle,42,0,1.2,1.0,1.8,6.1,,0,0,,41,0,1,40,0,1,0
+detroit,Yorkshire Woods,abandoned-vehicle,39,0,1.3,1.0,1.8,3.9,,0,0,,38,0,1,37,0,1,0
 detroit,Yorkshire Woods,tree-maintenance,43,0,4.1,1.7,5.9,19.0,,0,0,,43,0,0,43,0,0,0

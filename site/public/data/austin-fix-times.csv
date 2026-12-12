@@ -1,144 +1,144 @@
 city,area,service,requests,duplicates,median_days,median_low,median_high,p90_days,city_due_days,judged_against_due_date,met_due_date,share_on_time,closed,fixed,closed_without_work,closed_no_detail,transferred,still_open,open_past_due
-austin,(citywide),street-light,4796,82,0.9,0.9,0.9,4.7,,0,0,,4728,0,0,4728,0,68,0
-austin,(citywide),missed-trash,24790,95,1.0,1.0,1.0,4.0,,0,0,,24576,0,0,24576,0,214,0
-austin,(citywide),missed-recycling,11431,93,1.8,1.8,1.8,4.1,,0,0,,11345,0,0,11345,0,86,0
-austin,(citywide),bulk-pickup,11526,53,8.9,8.8,9.0,23.4,,0,0,,11263,0,0,11263,0,263,0
-austin,(citywide),yard-waste,19122,198,3.0,3.0,3.0,9.7,,0,0,,18876,0,0,18876,0,246,0
-austin,(citywide),dirty-street,4343,180,0.7,0.7,0.8,3.0,,0,0,,4328,0,0,4328,0,15,0
-austin,(citywide),dead-animal,5713,504,0.5,0.5,0.5,0.9,,0,0,,5673,0,0,5673,0,40,0
-austin,(citywide),property-condition,24086,0,4.9,4.8,5.0,62.4,,0,0,,22471,0,0,22471,0,1615,0
-austin,(citywide),abandoned-vehicle,7515,1563,21.6,20.8,22.2,72.1,,0,0,,7095,0,3,7092,0,420,0
-austin,(citywide),graffiti,1579,132,6.0,5.7,6.8,126.8,,0,0,,1465,0,0,1465,0,114,0
-austin,(citywide),damaged-sign,3866,399,3.6,3.1,3.8,19.7,,0,0,,3801,0,0,3801,0,65,0
-austin,(citywide),storm-drain,789,0,0.7,0.6,0.7,2.8,,0,0,,788,0,0,788,0,1,0
-austin,(citywide),tree-maintenance,3677,149,1.9,1.8,2.0,18.1,,0,0,,3646,0,0,3646,0,31,0
-austin,District 1,street-light,455,15,0.9,0.8,1.0,4.6,,0,0,,447,0,0,447,0,8,0
-austin,District 1,missed-trash,3200,11,1.0,1.0,1.0,3.6,,0,0,,3182,0,0,3182,0,18,0
-austin,District 1,missed-recycling,1255,6,2.1,2.0,2.2,4.0,,0,0,,1246,0,0,1246,0,9,0
-austin,District 1,bulk-pickup,1680,12,8.1,7.9,8.9,21.1,,0,0,,1637,0,0,1637,0,43,0
-austin,District 1,yard-waste,2291,18,3.7,3.5,3.7,10.2,,0,0,,2252,0,0,2252,0,39,0
-austin,District 1,dirty-street,618,31,0.7,0.6,0.7,2.9,,0,0,,618,0,0,618,0,0,0
-austin,District 1,dead-animal,683,58,0.3,0.2,0.5,0.9,,0,0,,678,0,0,678,0,5,0
-austin,District 1,property-condition,3172,0,4.1,3.9,4.8,57.9,,0,0,,2986,0,0,2986,0,186,0
-austin,District 1,abandoned-vehicle,1273,264,23.6,21.8,26.3,70.9,,0,0,,1179,0,1,1178,0,94,0
-austin,District 1,graffiti,140,6,4.0,3.1,5.9,53.1,,0,0,,131,0,0,131,0,9,0
-austin,District 1,damaged-sign,389,17,3.6,2.5,4.2,22.0,,0,0,,381,0,0,381,0,8,0
+austin,(citywide),street-light,4788,79,0.9,0.9,0.9,4.7,,0,0,,4726,0,0,4726,0,62,0
+austin,(citywide),missed-trash,24787,96,1.0,1.0,1.0,4.0,,0,0,,24571,0,0,24571,0,216,0
+austin,(citywide),missed-recycling,11441,91,1.8,1.8,1.8,4.1,,0,0,,11303,0,0,11303,0,138,0
+austin,(citywide),bulk-pickup,11506,54,8.9,8.8,9.0,23.6,,0,0,,11223,0,0,11223,0,283,0
+austin,(citywide),yard-waste,19115,198,3.0,3.0,3.0,9.7,,0,0,,18861,0,0,18861,0,254,0
+austin,(citywide),dirty-street,4343,180,0.7,0.7,0.8,3.0,,0,0,,4327,0,0,4327,0,16,0
+austin,(citywide),dead-animal,5714,504,0.5,0.5,0.5,0.9,,0,0,,5676,0,0,5676,0,38,0
+austin,(citywide),property-condition,24124,0,4.9,4.8,5.0,62.4,,0,0,,22494,0,0,22494,0,1630,0
+austin,(citywide),abandoned-vehicle,7509,1561,21.6,20.8,22.3,72.5,,0,0,,7069,0,3,7066,0,440,0
+austin,(citywide),graffiti,1576,132,6.0,5.7,6.8,126.8,,0,0,,1465,0,0,1465,0,111,0
+austin,(citywide),damaged-sign,3862,397,3.6,3.1,3.8,19.6,,0,0,,3809,0,0,3809,0,53,0
+austin,(citywide),storm-drain,794,0,0.7,0.6,0.7,2.8,,0,0,,791,0,0,791,0,3,0
+austin,(citywide),tree-maintenance,3677,149,1.9,1.8,2.0,18.1,,0,0,,3649,0,0,3649,0,28,0
+austin,District 1,street-light,457,15,0.9,0.8,1.0,4.6,,0,0,,450,0,0,450,0,7,0
+austin,District 1,missed-trash,3215,12,1.0,1.0,1.0,3.6,,0,0,,3186,0,0,3186,0,29,0
+austin,District 1,missed-recycling,1266,6,2.1,2.0,2.2,4.0,,0,0,,1244,0,0,1244,0,22,0
+austin,District 1,bulk-pickup,1676,13,8.2,7.9,8.9,21.1,,0,0,,1630,0,0,1630,0,46,0
+austin,District 1,yard-waste,2298,18,3.7,3.5,3.7,10.2,,0,0,,2251,0,0,2251,0,47,0
+austin,District 1,dirty-street,620,31,0.7,0.6,0.7,2.9,,0,0,,619,0,0,619,0,1,0
+austin,District 1,dead-animal,684,58,0.4,0.2,0.5,0.9,,0,0,,679,0,0,679,0,5,0
+austin,District 1,property-condition,3175,0,4.1,3.9,4.7,57.9,,0,0,,2996,0,0,2996,0,179,0
+austin,District 1,abandoned-vehicle,1280,264,23.7,21.8,26.4,70.9,,0,0,,1179,0,1,1178,0,101,0
+austin,District 1,graffiti,139,6,4.0,3.1,5.7,53.1,,0,0,,130,0,0,130,0,9,0
+austin,District 1,damaged-sign,387,16,3.6,2.5,4.2,22.6,,0,0,,380,0,0,380,0,7,0
 austin,District 1,storm-drain,101,0,0.8,0.4,0.9,2.8,,0,0,,101,0,0,101,0,0,0
 austin,District 1,tree-maintenance,407,15,2.2,1.3,3.1,19.9,,0,0,,401,0,0,401,0,6,0
-austin,District 10,street-light,340,2,0.8,0.7,0.9,4.8,,0,0,,335,0,0,335,0,5,0
-austin,District 10,missed-trash,3664,18,1.1,1.1,1.1,3.9,,0,0,,3649,0,0,3649,0,15,0
-austin,District 10,missed-recycling,1801,16,2.2,2.1,2.2,4.6,,0,0,,1792,0,0,1792,0,9,0
-austin,District 10,bulk-pickup,941,8,7.8,7.1,8.1,20.1,,0,0,,918,0,0,918,0,23,0
-austin,District 10,yard-waste,1898,40,3.2,3.1,3.4,9.2,,0,0,,1883,0,0,1883,0,15,0
-austin,District 10,dirty-street,360,18,0.8,0.7,0.9,3.3,,0,0,,358,0,0,358,0,2,0
-austin,District 10,dead-animal,807,109,0.5,0.3,0.6,0.9,,0,0,,801,0,0,801,0,6,0
-austin,District 10,property-condition,1318,0,4.1,3.9,4.4,69.9,,0,0,,1228,0,0,1228,0,90,0
-austin,District 10,abandoned-vehicle,326,70,12.9,11.7,16.4,42.3,,0,0,,314,0,0,314,0,12,0
-austin,District 10,graffiti,103,9,3.7,2.2,5.1,35.9,,0,0,,101,0,0,101,0,2,0
-austin,District 10,damaged-sign,273,22,4.8,3.1,6.0,21.1,,0,0,,266,0,0,266,0,7,0
+austin,District 10,street-light,341,2,0.8,0.7,0.9,4.8,,0,0,,336,0,0,336,0,5,0
+austin,District 10,missed-trash,3669,18,1.1,1.1,1.1,3.9,,0,0,,3646,0,0,3646,0,23,0
+austin,District 10,missed-recycling,1812,16,2.2,2.1,2.2,4.6,,0,0,,1792,0,0,1792,0,20,0
+austin,District 10,bulk-pickup,941,8,7.8,7.1,8.1,20.1,,0,0,,917,0,0,917,0,24,0
+austin,District 10,yard-waste,1901,40,3.2,3.1,3.4,9.2,,0,0,,1881,0,0,1881,0,20,0
+austin,District 10,dirty-street,363,18,0.8,0.7,0.9,3.3,,0,0,,360,0,0,360,0,3,0
+austin,District 10,dead-animal,805,109,0.5,0.3,0.6,0.9,,0,0,,800,0,0,800,0,5,0
+austin,District 10,property-condition,1321,0,4.1,3.9,4.4,69.3,,0,0,,1232,0,0,1232,0,89,0
+austin,District 10,abandoned-vehicle,326,70,12.9,11.7,16.4,42.3,,0,0,,313,0,0,313,0,13,0
+austin,District 10,graffiti,103,9,3.7,2.2,5.2,35.9,,0,0,,101,0,0,101,0,2,0
+austin,District 10,damaged-sign,273,22,4.8,3.6,6.0,21.1,,0,0,,268,0,0,268,0,5,0
 austin,District 10,storm-drain,85,0,0.8,0.7,1.0,3.8,,0,0,,85,0,0,85,0,0,0
 austin,District 10,tree-maintenance,388,21,1.1,1.0,1.7,18.2,,0,0,,385,0,0,385,0,3,0
-austin,District 2,street-light,367,3,0.8,0.7,0.8,3.6,,0,0,,365,0,0,365,0,2,0
-austin,District 2,missed-trash,2874,10,1.0,1.0,1.0,3.9,,0,0,,2852,0,0,2852,0,22,0
-austin,District 2,missed-recycling,1297,8,1.3,1.2,1.3,3.9,,0,0,,1284,0,0,1284,0,13,0
-austin,District 2,bulk-pickup,1845,4,11.2,9.8,12.0,25.8,,0,0,,1810,0,0,1810,0,35,0
-austin,District 2,yard-waste,2720,21,2.2,2.1,2.3,9.7,,0,0,,2694,0,0,2694,0,26,0
+austin,District 2,street-light,366,3,0.8,0.7,0.8,3.6,,0,0,,364,0,0,364,0,2,0
+austin,District 2,missed-trash,2868,10,1.0,1.0,1.0,3.9,,0,0,,2849,0,0,2849,0,19,0
+austin,District 2,missed-recycling,1293,8,1.3,1.2,1.3,3.9,,0,0,,1280,0,0,1280,0,13,0
+austin,District 2,bulk-pickup,1839,4,11.2,9.9,12.1,25.9,,0,0,,1803,0,0,1803,0,36,0
+austin,District 2,yard-waste,2711,21,2.2,2.1,2.3,9.7,,0,0,,2690,0,0,2690,0,21,0
 austin,District 2,dirty-street,328,17,0.8,0.7,0.9,3.5,,0,0,,326,0,0,326,0,2,0
-austin,District 2,dead-animal,687,59,0.5,0.5,0.6,0.9,,0,0,,682,0,0,682,0,5,0
-austin,District 2,property-condition,2743,0,3.2,3.1,3.8,49.2,,0,0,,2578,0,0,2578,0,165,0
-austin,District 2,abandoned-vehicle,1174,242,26.8,24.6,28.6,79.6,,0,0,,1114,0,0,1114,0,60,0
+austin,District 2,dead-animal,688,59,0.5,0.5,0.6,0.9,,0,0,,682,0,0,682,0,6,0
+austin,District 2,property-condition,2751,0,3.3,3.1,3.8,49.2,,0,0,,2584,0,0,2584,0,167,0
+austin,District 2,abandoned-vehicle,1167,241,26.8,24.8,28.8,79.2,,0,0,,1106,0,0,1106,0,61,0
 austin,District 2,graffiti,81,13,2.7,2.5,3.2,16.0,,0,0,,81,0,0,81,0,0,0
-austin,District 2,damaged-sign,224,8,2.8,1.8,3.9,21.1,,0,0,,223,0,0,223,0,1,0
-austin,District 2,storm-drain,73,0,0.6,0.3,0.8,2.1,,0,0,,73,0,0,73,0,0,0
-austin,District 2,tree-maintenance,282,8,1.7,1.1,1.9,14.1,,0,0,,281,0,0,281,0,1,0
-austin,District 3,street-light,379,8,0.9,0.8,1.3,4.4,,0,0,,374,0,0,374,0,5,0
-austin,District 3,missed-trash,2069,6,1.0,1.0,1.1,4.9,,0,0,,2052,0,0,2052,0,17,0
-austin,District 3,missed-recycling,889,20,1.4,1.3,1.7,4.1,,0,0,,883,0,0,883,0,6,0
-austin,District 3,bulk-pickup,904,5,8.0,7.6,8.2,18.7,,0,0,,893,0,0,893,0,11,0
-austin,District 3,yard-waste,1800,19,2.8,2.7,2.9,9.0,,0,0,,1785,0,0,1785,0,15,0
-austin,District 3,dirty-street,607,30,0.7,0.7,0.8,3.0,,0,0,,606,0,0,606,0,1,0
-austin,District 3,dead-animal,603,41,0.3,0.2,0.5,0.9,,0,0,,599,0,0,599,0,4,0
-austin,District 3,property-condition,3414,0,5.9,5.2,6.1,90.2,,0,0,,3106,0,0,3106,0,308,0
-austin,District 3,abandoned-vehicle,1101,314,28.9,26.7,31.4,83.8,,0,0,,1046,0,1,1045,0,55,0
+austin,District 2,damaged-sign,225,8,2.8,1.8,3.9,21.1,,0,0,,223,0,0,223,0,2,0
+austin,District 2,storm-drain,74,0,0.6,0.3,0.8,2.1,,0,0,,73,0,0,73,0,1,0
+austin,District 2,tree-maintenance,281,8,1.7,1.1,1.9,14.0,,0,0,,281,0,0,281,0,0,0
+austin,District 3,street-light,379,8,0.9,0.8,1.3,4.4,,0,0,,373,0,0,373,0,6,0
+austin,District 3,missed-trash,2065,6,1.0,1.0,1.1,4.9,,0,0,,2054,0,0,2054,0,11,0
+austin,District 3,missed-recycling,883,18,1.4,1.3,1.7,4.1,,0,0,,876,0,0,876,0,7,0
+austin,District 3,bulk-pickup,908,5,8.0,7.6,8.2,18.7,,0,0,,893,0,0,893,0,15,0
+austin,District 3,yard-waste,1792,19,2.8,2.8,2.9,9.1,,0,0,,1777,0,0,1777,0,15,0
+austin,District 3,dirty-street,607,30,0.7,0.7,0.8,3.0,,0,0,,605,0,0,605,0,2,0
+austin,District 3,dead-animal,600,41,0.3,0.2,0.5,0.9,,0,0,,597,0,0,597,0,3,0
+austin,District 3,property-condition,3420,0,5.9,5.2,6.1,90.2,,0,0,,3110,0,0,3110,0,310,0
+austin,District 3,abandoned-vehicle,1103,314,28.9,26.7,31.6,83.3,,0,0,,1043,0,1,1042,0,60,0
 austin,District 3,graffiti,257,25,3.8,2.8,5.0,53.3,,0,0,,241,0,0,241,0,16,0
-austin,District 3,damaged-sign,479,47,2.7,2.1,3.1,15.1,,0,0,,474,0,0,474,0,5,0
-austin,District 3,storm-drain,115,0,0.6,0.3,0.7,1.3,,0,0,,115,0,0,115,0,0,0
-austin,District 3,tree-maintenance,421,22,1.9,1.6,2.1,14.6,,0,0,,420,0,0,420,0,1,0
-austin,District 4,street-light,350,9,0.9,0.9,1.1,8.0,,0,0,,340,0,0,340,0,10,0
-austin,District 4,missed-trash,1398,3,1.0,1.0,1.1,4.2,,0,0,,1390,0,0,1390,0,8,0
-austin,District 4,missed-recycling,676,4,2.2,2.1,2.6,4.1,,0,0,,675,0,0,675,0,1,0
-austin,District 4,bulk-pickup,1131,5,8.8,7.9,9.2,22.0,,0,0,,1103,0,0,1103,0,28,0
-austin,District 4,yard-waste,1649,15,3.8,3.7,3.9,10.9,,0,0,,1618,0,0,1618,0,31,0
-austin,District 4,dirty-street,455,12,0.7,0.6,0.8,2.9,,0,0,,450,0,0,450,0,5,0
-austin,District 4,dead-animal,571,37,0.4,0.2,0.5,0.9,,0,0,,568,0,0,568,0,3,0
-austin,District 4,property-condition,3729,0,5.0,4.9,5.1,55.7,,0,0,,3490,0,0,3490,0,239,0
-austin,District 4,abandoned-vehicle,1059,219,18.4,16.5,19.6,57.7,,0,0,,997,0,0,997,0,62,0
-austin,District 4,graffiti,148,11,5.8,3.9,7.1,35.9,,0,0,,145,0,0,145,0,3,0
-austin,District 4,damaged-sign,245,11,3.1,2.6,4.7,21.7,,0,0,,241,0,0,241,0,4,0
+austin,District 3,damaged-sign,474,47,2.7,2.1,3.1,15.1,,0,0,,470,0,0,470,0,4,0
+austin,District 3,storm-drain,117,0,0.6,0.3,0.7,1.3,,0,0,,117,0,0,117,0,0,0
+austin,District 3,tree-maintenance,422,22,1.9,1.6,2.1,14.6,,0,0,,420,0,0,420,0,2,0
+austin,District 4,street-light,347,6,0.9,0.9,1.1,8.0,,0,0,,338,0,0,338,0,9,0
+austin,District 4,missed-trash,1409,3,1.0,1.0,1.1,4.2,,0,0,,1392,0,0,1392,0,17,0
+austin,District 4,missed-recycling,678,4,2.2,2.1,2.6,4.1,,0,0,,672,0,0,672,0,6,0
+austin,District 4,bulk-pickup,1127,5,8.8,7.9,9.6,22.0,,0,0,,1098,0,0,1098,0,29,0
+austin,District 4,yard-waste,1653,15,3.8,3.7,3.9,10.9,,0,0,,1613,0,0,1613,0,40,0
+austin,District 4,dirty-street,454,12,0.7,0.6,0.8,2.9,,0,0,,451,0,0,451,0,3,0
+austin,District 4,dead-animal,570,37,0.4,0.2,0.5,0.9,,0,0,,567,0,0,567,0,3,0
+austin,District 4,property-condition,3736,0,5.0,4.9,5.1,55.7,,0,0,,3493,0,0,3493,0,243,0
+austin,District 4,abandoned-vehicle,1056,219,18.5,16.6,19.9,58.7,,0,0,,991,0,0,991,0,65,0
+austin,District 4,graffiti,148,11,5.0,3.9,7.1,35.9,,0,0,,146,0,0,146,0,2,0
+austin,District 4,damaged-sign,245,11,3.1,2.6,4.7,21.7,,0,0,,242,0,0,242,0,3,0
 austin,District 4,storm-drain,61,0,0.8,0.3,0.9,1.6,,0,0,,60,0,0,60,0,1,0
 austin,District 4,tree-maintenance,254,9,3.0,1.8,4.1,16.5,,0,0,,253,0,0,253,0,1,0
-austin,District 5,street-light,354,2,0.8,0.8,0.9,3.8,,0,0,,352,0,0,352,0,2,0
-austin,District 5,missed-trash,3345,10,1.0,1.0,1.0,4.7,,0,0,,3318,0,0,3318,0,27,0
-austin,District 5,missed-recycling,1323,9,1.3,1.3,1.3,3.8,,0,0,,1315,0,0,1315,0,8,0
-austin,District 5,bulk-pickup,1466,5,12.0,10.4,12.9,27.2,,0,0,,1430,0,0,1430,0,36,0
-austin,District 5,yard-waste,2501,25,2.1,2.0,2.2,9.8,,0,0,,2465,0,0,2465,0,36,0
-austin,District 5,dirty-street,430,27,0.7,0.7,0.8,2.9,,0,0,,429,0,0,429,0,1,0
+austin,District 5,street-light,355,2,0.8,0.8,0.9,3.8,,0,0,,352,0,0,352,0,3,0
+austin,District 5,missed-trash,3332,10,1.0,1.0,1.0,4.7,,0,0,,3317,0,0,3317,0,15,0
+austin,District 5,missed-recycling,1321,9,1.3,1.3,1.3,3.8,,0,0,,1313,0,0,1313,0,8,0
+austin,District 5,bulk-pickup,1458,5,12.0,10.5,12.9,27.2,,0,0,,1421,0,0,1421,0,37,0
+austin,District 5,yard-waste,2496,25,2.1,2.0,2.2,9.8,,0,0,,2470,0,0,2470,0,26,0
+austin,District 5,dirty-street,429,27,0.7,0.7,0.8,2.9,,0,0,,428,0,0,428,0,1,0
 austin,District 5,dead-animal,550,61,0.5,0.4,0.6,0.9,,0,0,,546,0,0,546,0,4,0
-austin,District 5,property-condition,2294,0,4.9,4.4,5.1,41.3,,0,0,,2181,0,0,2181,0,113,0
-austin,District 5,abandoned-vehicle,708,123,22.5,19.9,25.0,82.6,,0,0,,686,0,1,685,0,22,0
+austin,District 5,property-condition,2297,0,4.9,4.4,5.1,41.3,,0,0,,2179,0,0,2179,0,118,0
+austin,District 5,abandoned-vehicle,707,123,22.6,20.0,25.1,82.6,,0,0,,684,0,1,683,0,23,0
 austin,District 5,graffiti,83,3,5.7,3.8,5.9,27.9,,0,0,,77,0,0,77,0,6,0
-austin,District 5,damaged-sign,270,28,3.8,2.8,4.8,22.9,,0,0,,264,0,0,264,0,6,0
-austin,District 5,storm-drain,76,0,0.6,0.2,0.8,2.8,,0,0,,76,0,0,76,0,0,0
-austin,District 5,tree-maintenance,432,15,1.2,1.0,1.8,11.0,,0,0,,431,0,0,431,0,1,0
-austin,District 6,street-light,327,5,1.0,0.9,1.2,4.3,,0,0,,325,0,0,325,0,2,0
-austin,District 6,missed-trash,1407,4,1.1,1.1,1.2,4.7,,0,0,,1382,0,0,1382,0,25,0
-austin,District 6,missed-recycling,607,4,1.9,1.8,2.1,4.9,,0,0,,592,0,0,592,0,15,0
-austin,District 6,bulk-pickup,778,1,8.8,8.0,9.4,23.8,,0,0,,761,0,0,761,0,17,0
-austin,District 6,yard-waste,801,5,3.7,3.2,3.9,10.8,,0,0,,780,0,0,780,0,21,0
+austin,District 5,damaged-sign,271,28,3.7,2.8,4.8,22.8,,0,0,,266,0,0,266,0,5,0
+austin,District 5,storm-drain,77,0,0.6,0.2,0.8,2.8,,0,0,,76,0,0,76,0,1,0
+austin,District 5,tree-maintenance,433,15,1.2,1.0,1.8,11.0,,0,0,,432,0,0,432,0,1,0
+austin,District 6,street-light,322,5,1.0,0.9,1.3,4.3,,0,0,,319,0,0,319,0,3,0
+austin,District 6,missed-trash,1398,4,1.1,1.1,1.2,4.7,,0,0,,1379,0,0,1379,0,19,0
+austin,District 6,missed-recycling,611,4,1.9,1.8,2.0,5.0,,0,0,,583,0,0,583,0,28,0
+austin,District 6,bulk-pickup,781,1,8.8,8.0,9.4,23.8,,0,0,,760,0,0,760,0,21,0
+austin,District 6,yard-waste,801,5,3.7,3.2,3.9,11.0,,0,0,,777,0,0,777,0,24,0
 austin,District 6,dirty-street,190,3,0.9,0.8,1.0,4.0,,0,0,,190,0,0,190,0,0,0
-austin,District 6,dead-animal,409,42,0.5,0.4,0.6,0.9,,0,0,,407,0,0,407,0,2,0
-austin,District 6,property-condition,1236,0,4.9,4.0,5.8,60.9,,0,0,,1181,0,0,1181,0,55,0
-austin,District 6,abandoned-vehicle,362,51,13.7,11.6,16.7,46.2,,0,0,,342,0,0,342,0,20,0
+austin,District 6,dead-animal,410,42,0.5,0.4,0.6,0.9,,0,0,,407,0,0,407,0,3,0
+austin,District 6,property-condition,1236,0,4.9,4.0,5.8,61.0,,0,0,,1181,0,0,1181,0,55,0
+austin,District 6,abandoned-vehicle,361,51,14.3,11.6,16.9,46.3,,0,0,,340,0,0,340,0,21,0
 austin,District 6,graffiti,35,1,6.8,3.0,8.0,136.8,,0,0,,34,0,0,34,0,1,0
 austin,District 6,damaged-sign,104,2,3.9,2.2,5.9,14.0,,0,0,,104,0,0,104,0,0,0
 austin,District 6,storm-drain,38,0,1.2,0.7,2.7,4.7,,0,0,,38,0,0,38,0,0,0
 austin,District 6,tree-maintenance,113,1,3.3,2.0,5.8,26.1,,0,0,,112,0,0,112,0,1,0
-austin,District 7,street-light,456,8,1.1,1.0,1.5,16.7,,0,0,,446,0,0,446,0,10,0
-austin,District 7,missed-trash,2219,7,1.0,1.0,1.0,3.9,,0,0,,2184,0,0,2184,0,35,0
-austin,District 7,missed-recycling,1006,6,2.1,2.0,2.2,4.0,,0,0,,998,0,0,998,0,8,0
-austin,District 7,bulk-pickup,1069,6,8.5,7.9,9.0,24.0,,0,0,,1036,0,0,1036,0,33,0
-austin,District 7,yard-waste,1763,12,3.3,3.2,3.6,9.8,,0,0,,1735,0,0,1735,0,28,0
-austin,District 7,dirty-street,450,17,0.7,0.6,0.8,2.8,,0,0,,449,0,0,449,0,1,0
-austin,District 7,dead-animal,488,48,0.5,0.4,0.6,0.9,,0,0,,484,0,0,484,0,4,0
-austin,District 7,property-condition,2010,0,5.3,4.9,6.0,57.9,,0,0,,1899,0,0,1899,0,111,0
-austin,District 7,abandoned-vehicle,581,136,14.6,12.9,17.2,46.8,,0,0,,555,0,0,555,0,26,0
-austin,District 7,graffiti,196,9,4.8,3.7,5.7,33.3,,0,0,,186,0,0,186,0,10,0
-austin,District 7,damaged-sign,225,10,4.2,3.6,6.1,18.2,,0,0,,222,0,0,222,0,3,0
+austin,District 7,street-light,456,8,1.1,0.9,1.5,16.7,,0,0,,449,0,0,449,0,7,0
+austin,District 7,missed-trash,2225,7,1.0,1.0,1.0,3.9,,0,0,,2184,0,0,2184,0,41,0
+austin,District 7,missed-recycling,1012,6,2.1,2.0,2.2,4.0,,0,0,,997,0,0,997,0,15,0
+austin,District 7,bulk-pickup,1068,6,8.6,7.9,9.1,24.0,,0,0,,1032,0,0,1032,0,36,0
+austin,District 7,yard-waste,1767,12,3.3,3.2,3.6,9.8,,0,0,,1734,0,0,1734,0,33,0
+austin,District 7,dirty-street,449,17,0.7,0.7,0.8,2.9,,0,0,,448,0,0,448,0,1,0
+austin,District 7,dead-animal,488,48,0.5,0.4,0.6,0.9,,0,0,,486,0,0,486,0,2,0
+austin,District 7,property-condition,2016,0,5.3,4.9,6.0,57.9,,0,0,,1901,0,0,1901,0,115,0
+austin,District 7,abandoned-vehicle,581,135,14.7,12.9,17.4,46.8,,0,0,,554,0,0,554,0,27,0
+austin,District 7,graffiti,195,9,4.8,3.7,5.7,33.3,,0,0,,185,0,0,185,0,10,0
+austin,District 7,damaged-sign,225,10,4.3,3.6,6.6,18.1,,0,0,,222,0,0,222,0,3,0
 austin,District 7,storm-drain,49,0,0.6,0.2,0.8,2.8,,0,0,,49,0,0,49,0,0,0
-austin,District 7,tree-maintenance,337,21,1.8,1.3,2.9,21.1,,0,0,,333,0,0,333,0,4,0
-austin,District 8,street-light,331,4,0.8,0.7,0.9,4.5,,0,0,,325,0,0,325,0,6,0
-austin,District 8,missed-trash,2850,13,1.0,1.0,1.0,3.8,,0,0,,2818,0,0,2818,0,32,0
-austin,District 8,missed-recycling,1541,6,1.4,1.3,1.4,4.8,,0,0,,1528,0,0,1528,0,13,0
-austin,District 8,bulk-pickup,1130,2,11.2,9.9,12.8,25.9,,0,0,,1103,0,0,1103,0,27,0
-austin,District 8,yard-waste,1619,20,2.1,2.0,2.2,9.6,,0,0,,1598,0,0,1598,0,21,0
-austin,District 8,dirty-street,268,2,0.8,0.8,0.9,2.9,,0,0,,267,0,0,267,0,1,0
-austin,District 8,dead-animal,375,14,0.5,0.5,0.6,0.9,,0,0,,369,0,0,369,0,6,0
-austin,District 8,property-condition,1083,0,3.9,3.1,4.1,37.1,,0,0,,1029,0,0,1029,0,54,0
-austin,District 8,abandoned-vehicle,349,57,17.8,14.0,21.5,66.6,,0,0,,342,0,0,342,0,7,0
+austin,District 7,tree-maintenance,336,21,1.8,1.3,2.9,20.1,,0,0,,335,0,0,335,0,1,0
+austin,District 8,street-light,330,4,0.8,0.7,0.9,4.2,,0,0,,325,0,0,325,0,5,0
+austin,District 8,missed-trash,2840,13,1.0,1.0,1.0,3.9,,0,0,,2805,0,0,2805,0,35,0
+austin,District 8,missed-recycling,1533,6,1.4,1.3,1.4,4.8,,0,0,,1519,0,0,1519,0,14,0
+austin,District 8,bulk-pickup,1130,2,11.5,9.9,12.8,25.9,,0,0,,1101,0,0,1101,0,29,0
+austin,District 8,yard-waste,1616,20,2.1,2.0,2.2,9.6,,0,0,,1600,0,0,1600,0,16,0
+austin,District 8,dirty-street,268,2,0.8,0.7,0.9,2.9,,0,0,,267,0,0,267,0,1,0
+austin,District 8,dead-animal,375,14,0.5,0.5,0.6,0.9,,0,0,,371,0,0,371,0,4,0
+austin,District 8,property-condition,1084,0,3.9,3.2,4.1,37.2,,0,0,,1026,0,0,1026,0,58,0
+austin,District 8,abandoned-vehicle,348,57,17.8,14.0,21.5,66.7,,0,0,,341,0,0,341,0,7,0
 austin,District 8,graffiti,60,6,3.9,1.9,5.5,12.6,,0,0,,60,0,0,60,0,0,0
-austin,District 8,damaged-sign,266,14,3.8,2.9,5.2,23.8,,0,0,,259,0,0,259,0,7,0
+austin,District 8,damaged-sign,269,14,3.8,2.9,5.2,23.0,,0,0,,263,0,0,263,0,6,0
 austin,District 8,storm-drain,32,0,0.4,0.2,0.8,1.7,,0,0,,32,0,0,32,0,0,0
 austin,District 8,tree-maintenance,232,7,2.1,1.4,3.2,15.9,,0,0,,230,0,0,230,0,2,0
-austin,District 9,street-light,611,13,0.9,0.8,1.1,4.4,,0,0,,606,0,0,606,0,5,0
-austin,District 9,missed-trash,1759,13,1.0,1.0,1.0,3.9,,0,0,,1744,0,0,1744,0,15,0
-austin,District 9,missed-recycling,1035,14,2.0,2.0,2.1,4.1,,0,0,,1031,0,0,1031,0,4,0
-austin,District 9,bulk-pickup,580,5,6.8,6.0,7.0,17.7,,0,0,,570,0,0,570,0,10,0
-austin,District 9,yard-waste,2079,23,3.0,2.9,3.1,7.6,,0,0,,2065,0,0,2065,0,14,0
-austin,District 9,dirty-street,614,22,0.7,0.6,0.7,3.0,,0,0,,612,0,0,612,0,2,0
-austin,District 9,dead-animal,527,35,0.5,0.4,0.6,0.9,,0,0,,526,0,0,526,0,1,0
-austin,District 9,property-condition,3052,0,6.1,5.8,6.5,95.0,,0,0,,2760,0,0,2760,0,292,0
-austin,District 9,abandoned-vehicle,576,87,22.6,18.8,25.6,104.9,,0,0,,516,0,0,516,0,60,0
-austin,District 9,graffiti,467,49,76.0,62.6,84.8,151.0,,0,0,,403,0,0,403,0,64,0
-austin,District 9,damaged-sign,1379,239,3.6,3.0,3.9,16.0,,0,0,,1355,0,0,1355,0,24,0
-austin,District 9,storm-drain,158,0,0.6,0.4,0.8,2.8,,0,0,,158,0,0,158,0,0,0
-austin,District 9,tree-maintenance,802,30,2.0,1.7,2.5,24.9,,0,0,,791,0,0,791,0,11,0
+austin,District 9,street-light,610,12,0.9,0.8,1.1,4.4,,0,0,,606,0,0,606,0,4,0
+austin,District 9,missed-trash,1761,13,1.0,1.0,1.0,3.9,,0,0,,1754,0,0,1754,0,7,0
+austin,District 9,missed-recycling,1031,14,2.0,1.9,2.1,4.1,,0,0,,1026,0,0,1026,0,5,0
+austin,District 9,bulk-pickup,576,5,6.7,6.0,7.0,17.7,,0,0,,566,0,0,566,0,10,0
+austin,District 9,yard-waste,2079,23,3.0,2.9,3.1,7.6,,0,0,,2067,0,0,2067,0,12,0
+austin,District 9,dirty-street,612,22,0.7,0.6,0.7,3.0,,0,0,,610,0,0,610,0,2,0
+austin,District 9,dead-animal,531,35,0.5,0.4,0.6,0.9,,0,0,,528,0,0,528,0,3,0
+austin,District 9,property-condition,3053,0,6.1,5.8,6.5,95.0,,0,0,,2759,0,0,2759,0,294,0
+austin,District 9,abandoned-vehicle,574,87,22.7,18.8,25.7,110.6,,0,0,,514,0,0,514,0,60,0
+austin,District 9,graffiti,466,49,76.0,62.6,84.8,151.0,,0,0,,404,0,0,404,0,62,0
+austin,District 9,damaged-sign,1377,238,3.6,3.0,3.9,16.0,,0,0,,1359,0,0,1359,0,18,0
+austin,District 9,storm-drain,159,0,0.6,0.4,0.8,2.8,,0,0,,159,0,0,159,0,0,0
+austin,District 9,tree-maintenance,802,30,2.0,1.7,2.4,24.9,,0,0,,791,0,0,791,0,11,0
