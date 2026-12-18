@@ -1,383 +1,383 @@
 city,area,service,requests,duplicates,median_days,median_low,median_high,p90_days,city_due_days,judged_against_due_date,met_due_date,share_on_time,closed,fixed,closed_without_work,closed_no_detail,transferred,still_open,open_past_due
-san-francisco,(citywide),dirty-street,318952,0,0.4,0.4,0.4,5.2,,0,0,,312913,0,0,312913,0,6039,0
-san-francisco,(citywide),graffiti,89209,0,9.1,8.9,9.3,,,0,0,,76207,0,0,76207,0,13002,0
-san-francisco,(citywide),pothole,3856,0,4.5,4.0,4.8,228.4,,0,0,,3368,0,0,3368,0,488,0
-san-francisco,(citywide),sidewalk,10565,0,4.5,4.4,4.6,83.5,,0,0,,9737,0,0,9737,0,828,0
-san-francisco,(citywide),street-light,4978,0,2.4,2.2,2.6,14.1,,0,0,,4776,0,0,4776,0,202,0
-san-francisco,(citywide),tree-maintenance,12567,0,221.1,185.2,287.5,,,0,0,,5771,0,0,5771,0,6796,0
-san-francisco,(citywide),sewer-backup,5337,0,0.2,0.1,0.2,4.0,,0,0,,5281,0,0,5281,0,56,0
-san-francisco,(citywide),storm-drain,1154,0,1.1,1.1,1.2,14.8,,0,0,,1104,0,0,1104,0,50,0
-san-francisco,(citywide),traffic-signal,2254,0,1.7,1.7,1.8,9.0,,0,0,,2192,0,0,2192,0,62,0
-san-francisco,(citywide),damaged-sign,6097,0,6.0,5.8,6.5,85.8,,0,0,,5614,0,0,5614,0,483,0
-san-francisco,(citywide),abandoned-vehicle,21870,0,3.0,3.0,3.0,9.3,,0,0,,21553,0,0,21553,0,317,0
-san-francisco,Bayview Hunters Point,dirty-street,16034,0,0.6,0.6,0.7,10.9,,0,0,,15520,0,0,15520,0,514,0
-san-francisco,Bayview Hunters Point,graffiti,1763,0,14.3,12.9,16.0,,,0,0,,1427,0,0,1427,0,336,0
-san-francisco,Bayview Hunters Point,pothole,218,0,3.0,2.2,4.2,104.3,,0,0,,204,0,0,204,0,14,0
-san-francisco,Bayview Hunters Point,sidewalk,577,0,2.5,1.9,2.9,37.1,,0,0,,545,0,0,545,0,32,0
+san-francisco,(citywide),dirty-street,319244,0,0.4,0.4,0.4,5.2,,0,0,,313089,0,0,313089,0,6155,0
+san-francisco,(citywide),graffiti,89216,0,9.0,8.9,9.2,,,0,0,,76291,0,0,76291,0,12925,0
+san-francisco,(citywide),pothole,3864,0,4.5,4.0,4.8,228.4,,0,0,,3379,0,0,3379,0,485,0
+san-francisco,(citywide),sidewalk,10585,0,4.5,4.4,4.6,84.5,,0,0,,9740,0,0,9740,0,845,0
+san-francisco,(citywide),street-light,4975,0,2.4,2.2,2.6,14.0,,0,0,,4784,0,0,4784,0,191,0
+san-francisco,(citywide),tree-maintenance,12567,0,230.0,193.2,355.2,,,0,0,,5756,0,0,5756,0,6811,0
+san-francisco,(citywide),sewer-backup,5334,0,0.2,0.1,0.2,4.1,,0,0,,5274,0,0,5274,0,60,0
+san-francisco,(citywide),storm-drain,1148,0,1.1,1.1,1.2,14.8,,0,0,,1105,0,0,1105,0,43,0
+san-francisco,(citywide),traffic-signal,2256,0,1.7,1.7,1.8,8.9,,0,0,,2199,0,0,2199,0,57,0
+san-francisco,(citywide),damaged-sign,6103,0,6.0,5.8,6.5,85.6,,0,0,,5614,0,0,5614,0,489,0
+san-francisco,(citywide),abandoned-vehicle,21905,0,3.0,3.0,3.0,9.3,,0,0,,21561,0,0,21561,0,344,0
+san-francisco,Bayview Hunters Point,dirty-street,16062,0,0.6,0.6,0.7,10.9,,0,0,,15529,0,0,15529,0,533,0
+san-francisco,Bayview Hunters Point,graffiti,1757,0,14.3,12.7,15.9,,,0,0,,1427,0,0,1427,0,330,0
+san-francisco,Bayview Hunters Point,pothole,218,0,2.9,2.2,4.2,82.0,,0,0,,208,0,0,208,0,10,0
+san-francisco,Bayview Hunters Point,sidewalk,575,0,2.5,1.9,2.9,37.1,,0,0,,543,0,0,543,0,32,0
 san-francisco,Bayview Hunters Point,street-light,269,0,2.3,1.9,2.8,14.7,,0,0,,262,0,0,262,0,7,0
-san-francisco,Bayview Hunters Point,tree-maintenance,547,0,,203.1,,,,0,0,,229,0,0,229,0,318,0
-san-francisco,Bayview Hunters Point,sewer-backup,344,0,0.1,0.1,0.2,2.8,,0,0,,340,0,0,340,0,4,0
-san-francisco,Bayview Hunters Point,storm-drain,98,0,1.9,1.1,3.0,,,0,0,,77,0,0,77,0,21,0
-san-francisco,Bayview Hunters Point,traffic-signal,127,0,1.0,1.0,1.2,3.8,,0,0,,125,0,0,125,0,2,0
-san-francisco,Bayview Hunters Point,damaged-sign,166,0,7.1,2.9,12.0,106.9,,0,0,,150,0,0,150,0,16,0
-san-francisco,Bayview Hunters Point,abandoned-vehicle,2259,0,5.8,5.5,5.9,14.9,,0,0,,2220,0,0,2220,0,39,0
-san-francisco,Bernal Heights,dirty-street,6921,0,0.5,0.5,0.5,10.2,,0,0,,6768,0,0,6768,0,153,0
-san-francisco,Bernal Heights,graffiti,2045,0,13.0,11.1,15.0,206.3,,0,0,,1755,0,0,1755,0,290,0
+san-francisco,Bayview Hunters Point,tree-maintenance,545,0,,206.3,,,,0,0,,228,0,0,228,0,317,0
+san-francisco,Bayview Hunters Point,sewer-backup,345,0,0.1,0.1,0.2,2.8,,0,0,,343,0,0,343,0,2,0
+san-francisco,Bayview Hunters Point,storm-drain,97,0,1.9,1.1,3.0,,,0,0,,83,0,0,83,0,14,0
+san-francisco,Bayview Hunters Point,traffic-signal,128,0,1.0,1.0,1.2,3.8,,0,0,,125,0,0,125,0,3,0
+san-francisco,Bayview Hunters Point,damaged-sign,166,0,7.3,2.9,12.0,110.2,,0,0,,149,0,0,149,0,17,0
+san-francisco,Bayview Hunters Point,abandoned-vehicle,2257,0,5.8,5.4,5.9,14.9,,0,0,,2222,0,0,2222,0,35,0
+san-francisco,Bernal Heights,dirty-street,6918,0,0.5,0.5,0.5,10.2,,0,0,,6771,0,0,6771,0,147,0
+san-francisco,Bernal Heights,graffiti,2043,0,13.0,11.0,15.0,206.3,,0,0,,1758,0,0,1758,0,285,0
 san-francisco,Bernal Heights,pothole,98,0,3.7,2.6,4.8,,,0,0,,86,0,0,86,0,12,0
-san-francisco,Bernal Heights,sidewalk,456,0,4.5,4.0,5.0,106.4,,0,0,,413,0,0,413,0,43,0
-san-francisco,Bernal Heights,street-light,195,0,2.6,2.1,3.1,26.8,,0,0,,186,0,0,186,0,9,0
-san-francisco,Bernal Heights,tree-maintenance,505,0,,149.0,,,,0,0,,221,0,0,221,0,284,0
+san-francisco,Bernal Heights,sidewalk,457,0,4.5,3.9,5.0,106.4,,0,0,,415,0,0,415,0,42,0
+san-francisco,Bernal Heights,street-light,195,0,2.6,2.0,3.1,26.8,,0,0,,189,0,0,189,0,6,0
+san-francisco,Bernal Heights,tree-maintenance,502,0,,170.2,,,,0,0,,218,0,0,218,0,284,0
 san-francisco,Bernal Heights,sewer-backup,259,0,0.1,0.1,0.1,2.6,,0,0,,256,0,0,256,0,3,0
-san-francisco,Bernal Heights,storm-drain,42,0,1.1,0.9,3.0,12.1,,0,0,,41,0,0,41,0,1,0
+san-francisco,Bernal Heights,storm-drain,41,0,1.2,0.9,3.1,12.1,,0,0,,40,0,0,40,0,1,0
 san-francisco,Bernal Heights,traffic-signal,62,0,1.6,1.0,1.8,6.9,,0,0,,59,0,0,59,0,3,0
-san-francisco,Bernal Heights,damaged-sign,154,0,5.4,2.9,7.1,34.8,,0,0,,151,0,0,151,0,3,0
-san-francisco,Bernal Heights,abandoned-vehicle,2203,0,3.3,3.1,3.7,9.0,,0,0,,2179,0,0,2179,0,24,0
-san-francisco,Castro/Upper Market,dirty-street,11262,0,0.2,0.2,0.2,4.0,,0,0,,11114,0,0,11114,0,148,0
-san-francisco,Castro/Upper Market,graffiti,5289,0,9.1,8.4,10.0,225.9,,0,0,,4664,0,0,4664,0,625,0
-san-francisco,Castro/Upper Market,pothole,94,0,4.9,3.0,12.1,272.0,,0,0,,85,0,0,85,0,9,0
-san-francisco,Castro/Upper Market,sidewalk,341,0,4.3,3.6,4.6,48.2,,0,0,,315,0,0,315,0,26,0
-san-francisco,Castro/Upper Market,street-light,283,0,2.4,1.8,2.9,19.8,,0,0,,272,0,0,272,0,11,0
+san-francisco,Bernal Heights,damaged-sign,153,0,5.4,2.8,7.1,32.8,,0,0,,150,0,0,150,0,3,0
+san-francisco,Bernal Heights,abandoned-vehicle,2208,0,3.3,3.1,3.7,9.0,,0,0,,2175,0,0,2175,0,33,0
+san-francisco,Castro/Upper Market,dirty-street,11276,0,0.2,0.2,0.2,4.0,,0,0,,11125,0,0,11125,0,151,0
+san-francisco,Castro/Upper Market,graffiti,5292,0,9.0,8.3,9.9,225.9,,0,0,,4669,0,0,4669,0,623,0
+san-francisco,Castro/Upper Market,pothole,96,0,4.9,2.9,11.2,272.0,,0,0,,86,0,0,86,0,10,0
+san-francisco,Castro/Upper Market,sidewalk,341,0,4.3,3.6,4.6,48.2,,0,0,,316,0,0,316,0,25,0
+san-francisco,Castro/Upper Market,street-light,284,0,2.4,1.8,2.9,19.8,,0,0,,272,0,0,272,0,12,0
 san-francisco,Castro/Upper Market,tree-maintenance,565,0,91.7,55.6,176.8,,,0,0,,293,0,0,293,0,272,0
-san-francisco,Castro/Upper Market,sewer-backup,171,0,0.1,0.1,0.2,4.2,,0,0,,170,0,0,170,0,1,0
+san-francisco,Castro/Upper Market,sewer-backup,173,0,0.1,0.1,0.2,4.2,,0,0,,171,0,0,171,0,2,0
 san-francisco,Castro/Upper Market,storm-drain,33,0,1.1,0.1,1.3,4.0,,0,0,,32,0,0,32,0,1,0
 san-francisco,Castro/Upper Market,traffic-signal,44,0,2.0,1.1,3.9,26.1,,0,0,,44,0,0,44,0,0,0
-san-francisco,Castro/Upper Market,damaged-sign,376,0,3.8,2.9,4.1,44.8,,0,0,,364,0,0,364,0,12,0
-san-francisco,Castro/Upper Market,abandoned-vehicle,619,0,2.8,2.6,3.1,8.1,,0,0,,602,0,0,602,0,17,0
-san-francisco,Chinatown,dirty-street,6125,0,0.5,0.5,0.5,11.0,,0,0,,5850,0,0,5850,0,275,0
-san-francisco,Chinatown,graffiti,1870,0,10.1,8.9,10.8,258.4,,0,0,,1581,0,0,1581,0,289,0
+san-francisco,Castro/Upper Market,damaged-sign,376,0,3.8,2.9,4.0,44.8,,0,0,,365,0,0,365,0,11,0
+san-francisco,Castro/Upper Market,abandoned-vehicle,625,0,2.8,2.6,3.1,8.1,,0,0,,608,0,0,608,0,17,0
+san-francisco,Chinatown,dirty-street,6120,0,0.5,0.5,0.5,11.0,,0,0,,5851,0,0,5851,0,269,0
+san-francisco,Chinatown,graffiti,1918,0,10.2,9.0,11.1,258.4,,0,0,,1583,0,0,1583,0,335,0
 san-francisco,Chinatown,pothole,64,0,8.1,2.8,49.3,,,0,0,,46,0,0,46,0,18,0
-san-francisco,Chinatown,sidewalk,147,0,7.2,5.4,8.0,86.8,,0,0,,135,0,0,135,0,12,0
-san-francisco,Chinatown,street-light,78,0,2.0,1.6,3.5,143.6,,0,0,,71,0,0,71,0,7,0
+san-francisco,Chinatown,sidewalk,148,0,7.2,5.4,8.0,127.5,,0,0,,135,0,0,135,0,13,0
+san-francisco,Chinatown,street-light,77,0,2.4,1.6,3.5,143.6,,0,0,,70,0,0,70,0,7,0
 san-francisco,Chinatown,tree-maintenance,77,0,,34.0,,,,0,0,,35,0,0,35,0,42,0
 san-francisco,Chinatown,sewer-backup,119,0,0.2,0.2,0.8,4.6,,0,0,,119,0,0,119,0,0,0
 san-francisco,Chinatown,traffic-signal,44,0,1.9,1.7,2.6,6.1,,0,0,,44,0,0,44,0,0,0
-san-francisco,Chinatown,damaged-sign,79,0,9.6,4.6,17.8,100.8,,0,0,,68,0,0,68,0,11,0
+san-francisco,Chinatown,damaged-sign,80,0,9.6,4.6,17.8,100.8,,0,0,,68,0,0,68,0,12,0
 san-francisco,Chinatown,abandoned-vehicle,102,0,1.2,0.9,2.8,7.3,,0,0,,97,0,0,97,0,5,0
-san-francisco,Excelsior,dirty-street,6436,0,0.2,0.1,0.2,5.8,,0,0,,6311,0,0,6311,0,125,0
-san-francisco,Excelsior,graffiti,377,0,27.9,18.7,30.7,149.5,,0,0,,312,0,0,312,0,65,0
+san-francisco,Excelsior,dirty-street,6444,0,0.2,0.1,0.2,5.9,,0,0,,6305,0,0,6305,0,139,0
+san-francisco,Excelsior,graffiti,377,0,26.0,17.6,30.3,148.3,,0,0,,316,0,0,316,0,61,0
 san-francisco,Excelsior,pothole,55,0,3.8,2.4,11.2,111.9,,0,0,,49,0,0,49,0,6,0
-san-francisco,Excelsior,sidewalk,254,0,4.5,3.9,5.1,134.6,,0,0,,224,0,0,224,0,30,0
+san-francisco,Excelsior,sidewalk,254,0,4.5,3.9,5.1,134.6,,0,0,,223,0,0,223,0,31,0
 san-francisco,Excelsior,street-light,114,0,1.9,1.6,2.8,12.4,,0,0,,112,0,0,112,0,2,0
-san-francisco,Excelsior,tree-maintenance,457,0,,72.0,,,,0,0,,210,0,0,210,0,247,0
-san-francisco,Excelsior,sewer-backup,296,0,0.1,0.1,0.1,1.1,,0,0,,294,0,0,294,0,2,0
-san-francisco,Excelsior,traffic-signal,30,0,1.6,1.1,2.5,6.1,,0,0,,29,0,0,29,0,1,0
+san-francisco,Excelsior,tree-maintenance,459,0,,72.0,,,,0,0,,211,0,0,211,0,248,0
+san-francisco,Excelsior,sewer-backup,294,0,0.1,0.1,0.1,1.1,,0,0,,292,0,0,292,0,2,0
+san-francisco,Excelsior,traffic-signal,31,0,1.6,1.1,2.5,6.1,,0,0,,30,0,0,30,0,1,0
 san-francisco,Excelsior,damaged-sign,43,0,4.9,2.8,8.7,36.6,,0,0,,41,0,0,41,0,2,0
-san-francisco,Excelsior,abandoned-vehicle,542,0,1.8,1.5,2.0,6.9,,0,0,,541,0,0,541,0,1,0
-san-francisco,Financial District/South Beach,dirty-street,7520,0,0.4,0.4,0.4,9.3,,0,0,,7207,0,0,7207,0,313,0
-san-francisco,Financial District/South Beach,graffiti,2502,0,5.9,4.8,6.9,,,0,0,,2112,0,0,2112,0,390,0
-san-francisco,Financial District/South Beach,pothole,428,0,7.8,5.0,11.1,258.1,,0,0,,360,0,0,360,0,68,0
-san-francisco,Financial District/South Beach,sidewalk,373,0,5.4,4.5,6.1,120.6,,0,0,,336,0,0,336,0,37,0
-san-francisco,Financial District/South Beach,street-light,420,0,2.2,1.9,2.6,14.6,,0,0,,401,0,0,401,0,19,0
+san-francisco,Excelsior,abandoned-vehicle,544,0,1.8,1.6,2.0,6.9,,0,0,,540,0,0,540,0,4,0
+san-francisco,Financial District/South Beach,dirty-street,7544,0,0.4,0.3,0.4,9.3,,0,0,,7230,0,0,7230,0,314,0
+san-francisco,Financial District/South Beach,graffiti,2505,0,5.9,4.8,6.9,,,0,0,,2116,0,0,2116,0,389,0
+san-francisco,Financial District/South Beach,pothole,430,0,7.8,5.0,11.1,258.1,,0,0,,361,0,0,361,0,69,0
+san-francisco,Financial District/South Beach,sidewalk,375,0,5.4,4.5,6.1,120.6,,0,0,,335,0,0,335,0,40,0
+san-francisco,Financial District/South Beach,street-light,419,0,2.1,1.8,2.6,14.6,,0,0,,403,0,0,403,0,16,0
 san-francisco,Financial District/South Beach,tree-maintenance,255,0,,29.1,,,,0,0,,118,0,0,118,0,137,0
 san-francisco,Financial District/South Beach,sewer-backup,86,0,0.5,0.2,1.1,10.7,,0,0,,84,0,0,84,0,2,0
-san-francisco,Financial District/South Beach,traffic-signal,135,0,1.5,1.0,1.7,6.7,,0,0,,132,0,0,132,0,3,0
-san-francisco,Financial District/South Beach,damaged-sign,303,0,8.4,5.7,10.5,122.0,,0,0,,273,0,0,273,0,30,0
-san-francisco,Financial District/South Beach,abandoned-vehicle,111,0,1.1,0.9,1.9,6.9,,0,0,,107,0,0,107,0,4,0
-san-francisco,Glen Park,dirty-street,1090,0,0.4,0.3,0.5,6.8,,0,0,,1074,0,0,1074,0,16,0
-san-francisco,Glen Park,graffiti,964,0,10.7,10.5,13.1,305.0,,0,0,,842,0,0,842,0,122,0
-san-francisco,Glen Park,pothole,39,0,2.4,1.4,9.3,,,0,0,,30,0,0,30,0,9,0
-san-francisco,Glen Park,sidewalk,85,0,5.2,3.3,7.0,113.5,,0,0,,78,0,0,78,0,7,0
-san-francisco,Glen Park,street-light,58,0,2.1,1.7,3.3,9.3,,0,0,,54,0,0,54,0,4,0
-san-francisco,Glen Park,tree-maintenance,217,0,120.8,41.0,,,,0,0,,110,0,0,110,0,107,0
-san-francisco,Glen Park,sewer-backup,76,0,0.2,0.1,0.2,3.9,,0,0,,74,0,0,74,0,2,0
+san-francisco,Financial District/South Beach,traffic-signal,135,0,1.5,1.0,1.7,6.7,,0,0,,133,0,0,133,0,2,0
+san-francisco,Financial District/South Beach,damaged-sign,303,0,8.0,5.6,10.2,122.0,,0,0,,274,0,0,274,0,29,0
+san-francisco,Financial District/South Beach,abandoned-vehicle,112,0,1.1,0.9,1.9,6.8,,0,0,,108,0,0,108,0,4,0
+san-francisco,Glen Park,dirty-street,1090,0,0.4,0.3,0.5,6.8,,0,0,,1073,0,0,1073,0,17,0
+san-francisco,Glen Park,graffiti,964,0,10.7,10.5,13.1,305.0,,0,0,,841,0,0,841,0,123,0
+san-francisco,Glen Park,pothole,39,0,2.4,1.4,7.6,,,0,0,,31,0,0,31,0,8,0
+san-francisco,Glen Park,sidewalk,86,0,5.2,3.9,7.0,113.5,,0,0,,78,0,0,78,0,8,0
+san-francisco,Glen Park,street-light,58,0,2.0,1.7,3.0,9.3,,0,0,,55,0,0,55,0,3,0
+san-francisco,Glen Park,tree-maintenance,216,0,120.8,42.3,,,,0,0,,109,0,0,109,0,107,0
+san-francisco,Glen Park,sewer-backup,76,0,0.2,0.1,0.2,4.0,,0,0,,73,0,0,73,0,3,0
 san-francisco,Glen Park,traffic-signal,32,0,1.1,0.9,3.0,6.2,,0,0,,32,0,0,32,0,0,0
 san-francisco,Glen Park,damaged-sign,76,0,5.7,4.9,8.7,74.2,,0,0,,71,0,0,71,0,5,0
-san-francisco,Glen Park,abandoned-vehicle,243,0,3.1,2.1,3.8,8.0,,0,0,,241,0,0,241,0,2,0
-san-francisco,Golden Gate Park,dirty-street,1176,0,0.9,0.8,1.0,16.0,,0,0,,1146,0,0,1146,0,30,0
-san-francisco,Golden Gate Park,graffiti,998,0,5.0,4.0,5.9,145.7,,0,0,,861,0,0,861,0,137,0
+san-francisco,Glen Park,abandoned-vehicle,247,0,3.0,2.1,3.8,8.0,,0,0,,242,0,0,242,0,5,0
+san-francisco,Golden Gate Park,dirty-street,1176,0,0.9,0.8,1.0,16.1,,0,0,,1144,0,0,1144,0,32,0
+san-francisco,Golden Gate Park,graffiti,996,0,5.0,4.0,5.9,132.0,,0,0,,860,0,0,860,0,136,0
 san-francisco,Golden Gate Park,pothole,71,0,6.9,4.6,8.8,35.9,,0,0,,69,0,0,69,0,2,0
-san-francisco,Golden Gate Park,sidewalk,65,0,3.7,1.4,6.0,20.9,,0,0,,60,0,0,60,0,5,0
-san-francisco,Golden Gate Park,street-light,122,0,2.8,2.0,3.8,22.5,,0,0,,110,0,0,110,0,12,0
+san-francisco,Golden Gate Park,sidewalk,65,0,3.7,1.5,6.4,20.9,,0,0,,60,0,0,60,0,5,0
+san-francisco,Golden Gate Park,street-light,123,0,2.8,2.0,3.8,22.5,,0,0,,111,0,0,111,0,12,0
 san-francisco,Golden Gate Park,tree-maintenance,102,0,6.6,3.7,9.9,21.9,,0,0,,89,0,0,89,0,13,0
 san-francisco,Golden Gate Park,traffic-signal,67,0,1.6,1.1,2.0,13.1,,0,0,,66,0,0,66,0,1,0
-san-francisco,Golden Gate Park,damaged-sign,224,0,7.0,5.0,9.5,46.9,,0,0,,207,0,0,207,0,17,0
-san-francisco,Golden Gate Park,abandoned-vehicle,76,0,1.7,0.9,2.6,5.8,,0,0,,76,0,0,76,0,0,0
-san-francisco,Haight Ashbury,dirty-street,9158,0,0.3,0.2,0.4,3.0,,0,0,,9096,0,0,9096,0,62,0
-san-francisco,Haight Ashbury,graffiti,7001,0,4.8,4.2,5.2,104.7,,0,0,,6132,0,0,6132,0,869,0
-san-francisco,Haight Ashbury,pothole,32,0,7.1,2.9,17.6,,,0,0,,26,0,0,26,0,6,0
-san-francisco,Haight Ashbury,sidewalk,243,0,4.5,3.5,5.3,123.8,,0,0,,220,0,0,220,0,23,0
-san-francisco,Haight Ashbury,street-light,97,0,1.6,1.0,1.8,6.8,,0,0,,97,0,0,97,0,0,0
-san-francisco,Haight Ashbury,tree-maintenance,415,0,137.1,104.8,237.0,,,0,0,,203,0,0,203,0,212,0
+san-francisco,Golden Gate Park,damaged-sign,221,0,7.2,5.5,9.5,48.8,,0,0,,204,0,0,204,0,17,0
+san-francisco,Golden Gate Park,abandoned-vehicle,76,0,1.8,1.0,2.6,5.8,,0,0,,75,0,0,75,0,1,0
+san-francisco,Haight Ashbury,dirty-street,9152,0,0.3,0.2,0.4,3.0,,0,0,,9097,0,0,9097,0,55,0
+san-francisco,Haight Ashbury,graffiti,6953,0,4.7,4.1,5.1,104.6,,0,0,,6103,0,0,6103,0,850,0
+san-francisco,Haight Ashbury,pothole,32,0,5.2,2.9,17.6,,,0,0,,27,0,0,27,0,5,0
+san-francisco,Haight Ashbury,sidewalk,244,0,4.5,3.5,5.8,133.5,,0,0,,220,0,0,220,0,24,0
+san-francisco,Haight Ashbury,street-light,97,0,1.6,1.0,1.8,6.8,,0,0,,96,0,0,96,0,1,0
+san-francisco,Haight Ashbury,tree-maintenance,417,0,137.1,104.8,237.0,,,0,0,,204,0,0,204,0,213,0
 san-francisco,Haight Ashbury,sewer-backup,114,0,0.1,0.1,0.2,3.6,,0,0,,113,0,0,113,0,1,0
-san-francisco,Haight Ashbury,traffic-signal,43,0,1.2,0.9,2.2,15.8,,0,0,,39,0,0,39,0,4,0
-san-francisco,Haight Ashbury,damaged-sign,273,0,8.6,6.9,13.5,65.2,,0,0,,253,0,0,253,0,20,0
-san-francisco,Haight Ashbury,abandoned-vehicle,643,0,2.7,2.4,2.9,6.9,,0,0,,633,0,0,633,0,10,0
-san-francisco,Hayes Valley,dirty-street,15359,0,0.2,0.2,0.2,3.1,,0,0,,15234,0,0,15234,0,125,0
-san-francisco,Hayes Valley,graffiti,5216,0,6.6,5.7,7.2,117.7,,0,0,,4563,0,0,4563,0,653,0
-san-francisco,Hayes Valley,pothole,163,0,5.5,3.6,6.7,197.8,,0,0,,139,0,0,139,0,24,0
-san-francisco,Hayes Valley,sidewalk,303,0,4.5,3.8,5.2,55.6,,0,0,,280,0,0,280,0,23,0
-san-francisco,Hayes Valley,street-light,126,0,2.1,1.8,2.9,19.5,,0,0,,120,0,0,120,0,6,0
-san-francisco,Hayes Valley,tree-maintenance,494,0,95.0,52.3,,,,0,0,,246,0,0,246,0,248,0
-san-francisco,Hayes Valley,sewer-backup,77,0,0.1,0.1,0.2,3.9,,0,0,,77,0,0,77,0,0,0
+san-francisco,Haight Ashbury,traffic-signal,43,0,1.2,0.9,2.0,15.8,,0,0,,40,0,0,40,0,3,0
+san-francisco,Haight Ashbury,damaged-sign,274,0,9.5,7.0,13.5,65.2,,0,0,,253,0,0,253,0,21,0
+san-francisco,Haight Ashbury,abandoned-vehicle,642,0,2.7,2.4,2.9,6.9,,0,0,,635,0,0,635,0,7,0
+san-francisco,Hayes Valley,dirty-street,15376,0,0.2,0.2,0.2,3.1,,0,0,,15258,0,0,15258,0,118,0
+san-francisco,Hayes Valley,graffiti,5231,0,6.4,5.7,7.1,118.9,,0,0,,4581,0,0,4581,0,650,0
+san-francisco,Hayes Valley,pothole,163,0,5.5,3.6,6.8,197.8,,0,0,,139,0,0,139,0,24,0
+san-francisco,Hayes Valley,sidewalk,307,0,4.5,3.8,5.1,55.6,,0,0,,282,0,0,282,0,25,0
+san-francisco,Hayes Valley,street-light,126,0,2.1,1.8,2.9,15.8,,0,0,,121,0,0,121,0,5,0
+san-francisco,Hayes Valley,tree-maintenance,495,0,96.9,52.3,,,,0,0,,246,0,0,246,0,249,0
+san-francisco,Hayes Valley,sewer-backup,76,0,0.1,0.1,0.2,3.9,,0,0,,76,0,0,76,0,0,0
 san-francisco,Hayes Valley,storm-drain,36,0,0.9,0.2,1.1,3.1,,0,0,,36,0,0,36,0,0,0
-san-francisco,Hayes Valley,traffic-signal,71,0,1.7,1.1,2.0,5.1,,0,0,,71,0,0,71,0,0,0
-san-francisco,Hayes Valley,damaged-sign,298,0,11.4,7.1,15.1,73.8,,0,0,,261,0,0,261,0,37,0
-san-francisco,Hayes Valley,abandoned-vehicle,304,0,0.9,0.8,1.1,6.7,,0,0,,302,0,0,302,0,2,0
-san-francisco,Inner Richmond,dirty-street,5541,0,0.5,0.5,0.5,4.1,,0,0,,5513,0,0,5513,0,28,0
-san-francisco,Inner Richmond,graffiti,1215,0,7.5,6.0,10.4,136.8,,0,0,,1048,0,0,1048,0,167,0
+san-francisco,Hayes Valley,traffic-signal,70,0,1.7,1.1,2.0,5.1,,0,0,,70,0,0,70,0,0,0
+san-francisco,Hayes Valley,damaged-sign,301,0,11.4,7.4,15.1,73.8,,0,0,,262,0,0,262,0,39,0
+san-francisco,Hayes Valley,abandoned-vehicle,305,0,0.9,0.8,1.1,6.7,,0,0,,302,0,0,302,0,3,0
+san-francisco,Inner Richmond,dirty-street,5550,0,0.5,0.5,0.5,4.1,,0,0,,5513,0,0,5513,0,37,0
+san-francisco,Inner Richmond,graffiti,1215,0,7.7,6.0,10.4,136.8,,0,0,,1049,0,0,1049,0,166,0
 san-francisco,Inner Richmond,pothole,53,0,5.0,2.6,7.8,,,0,0,,44,0,0,44,0,9,0
-san-francisco,Inner Richmond,sidewalk,185,0,5.3,4.2,6.3,101.2,,0,0,,167,0,0,167,0,18,0
+san-francisco,Inner Richmond,sidewalk,185,0,5.3,4.3,6.6,101.2,,0,0,,167,0,0,167,0,18,0
 san-francisco,Inner Richmond,street-light,65,0,2.3,1.6,2.8,6.7,,0,0,,64,0,0,64,0,1,0
 san-francisco,Inner Richmond,tree-maintenance,252,0,114.1,59.0,,,,0,0,,124,0,0,124,0,128,0
 san-francisco,Inner Richmond,sewer-backup,125,0,0.2,0.1,0.2,3.9,,0,0,,124,0,0,124,0,1,0
 san-francisco,Inner Richmond,traffic-signal,41,0,1.1,0.9,1.7,26.8,,0,0,,38,0,0,38,0,3,0
 san-francisco,Inner Richmond,damaged-sign,103,0,8.1,4.0,12.7,89.9,,0,0,,99,0,0,99,0,4,0
-san-francisco,Inner Richmond,abandoned-vehicle,355,0,2.0,1.8,2.6,6.9,,0,0,,352,0,0,352,0,3,0
-san-francisco,Inner Sunset,dirty-street,4441,0,0.2,0.2,0.3,3.1,,0,0,,4379,0,0,4379,0,62,0
-san-francisco,Inner Sunset,graffiti,2452,0,9.7,7.8,10.2,140.0,,0,0,,2151,0,0,2151,0,301,0
+san-francisco,Inner Richmond,abandoned-vehicle,357,0,2.1,1.8,2.6,6.9,,0,0,,353,0,0,353,0,4,0
+san-francisco,Inner Sunset,dirty-street,4452,0,0.2,0.2,0.3,3.1,,0,0,,4396,0,0,4396,0,56,0
+san-francisco,Inner Sunset,graffiti,2449,0,9.1,7.8,10.2,139.9,,0,0,,2162,0,0,2162,0,287,0
 san-francisco,Inner Sunset,pothole,115,0,5.1,3.9,7.6,182.1,,0,0,,104,0,0,104,0,11,0
-san-francisco,Inner Sunset,sidewalk,295,0,5.0,4.3,5.6,98.7,,0,0,,267,0,0,267,0,28,0
+san-francisco,Inner Sunset,sidewalk,294,0,4.7,4.2,5.6,98.7,,0,0,,267,0,0,267,0,27,0
 san-francisco,Inner Sunset,street-light,74,0,2.8,1.9,3.9,14.0,,0,0,,71,0,0,71,0,3,0
 san-francisco,Inner Sunset,tree-maintenance,376,0,106.2,38.3,,,,0,0,,191,0,0,191,0,185,0
-san-francisco,Inner Sunset,sewer-backup,170,0,0.2,0.1,0.2,4.1,,0,0,,167,0,0,167,0,3,0
-san-francisco,Inner Sunset,storm-drain,34,0,1.0,0.7,1.2,13.2,,0,0,,34,0,0,34,0,0,0
+san-francisco,Inner Sunset,sewer-backup,170,0,0.2,0.1,0.2,4.3,,0,0,,167,0,0,167,0,3,0
+san-francisco,Inner Sunset,storm-drain,33,0,1.0,0.7,1.1,13.2,,0,0,,33,0,0,33,0,0,0
 san-francisco,Inner Sunset,traffic-signal,49,0,1.8,0.9,2.1,7.6,,0,0,,49,0,0,49,0,0,0
-san-francisco,Inner Sunset,damaged-sign,194,0,4.0,3.2,5.6,50.9,,0,0,,180,0,0,180,0,14,0
-san-francisco,Inner Sunset,abandoned-vehicle,807,0,3.9,3.8,4.4,9.8,,0,0,,796,0,0,796,0,11,0
-san-francisco,Japantown,dirty-street,2013,0,0.3,0.2,0.4,3.8,,0,0,,1989,0,0,1989,0,24,0
-san-francisco,Japantown,graffiti,400,0,3.9,2.4,6.9,,,0,0,,341,0,0,341,0,59,0
+san-francisco,Inner Sunset,damaged-sign,193,0,4.0,3.2,5.3,50.9,,0,0,,179,0,0,179,0,14,0
+san-francisco,Inner Sunset,abandoned-vehicle,810,0,3.9,3.8,4.4,9.8,,0,0,,795,0,0,795,0,15,0
+san-francisco,Japantown,dirty-street,2016,0,0.3,0.2,0.4,3.8,,0,0,,1996,0,0,1996,0,20,0
+san-francisco,Japantown,graffiti,401,0,3.9,2.4,6.9,,,0,0,,341,0,0,341,0,60,0
 san-francisco,Japantown,pothole,37,0,35.4,4.7,96.7,,,0,0,,32,0,0,32,0,5,0
 san-francisco,Japantown,sidewalk,117,0,5.2,4.5,6.7,16.5,,0,0,,109,0,0,109,0,8,0
-san-francisco,Japantown,tree-maintenance,50,0,,,,,,0,0,,16,0,0,16,0,34,0
-san-francisco,Japantown,damaged-sign,31,0,7.8,2.5,21.9,,,0,0,,26,0,0,26,0,5,0
-san-francisco,Lakeshore,dirty-street,625,0,0.9,0.7,0.9,13.8,,0,0,,609,0,0,609,0,16,0
+san-francisco,Japantown,tree-maintenance,49,0,,,,,,0,0,,15,0,0,15,0,34,0
+san-francisco,Japantown,damaged-sign,31,0,7.8,2.5,21.9,,,0,0,,27,0,0,27,0,4,0
+san-francisco,Lakeshore,dirty-street,623,0,0.9,0.7,0.9,14.0,,0,0,,608,0,0,608,0,15,0
 san-francisco,Lakeshore,graffiti,497,0,9.0,6.2,15.0,,,0,0,,384,0,0,384,0,113,0
 san-francisco,Lakeshore,pothole,89,0,3.3,1.5,4.9,,,0,0,,78,0,0,78,0,11,0
 san-francisco,Lakeshore,sidewalk,47,0,11.3,7.0,14.5,72.3,,0,0,,42,0,0,42,0,5,0
-san-francisco,Lakeshore,street-light,41,0,2.8,1.2,4.1,38.1,,0,0,,39,0,0,39,0,2,0
+san-francisco,Lakeshore,street-light,42,0,2.4,1.2,4.0,28.7,,0,0,,41,0,0,41,0,1,0
 san-francisco,Lakeshore,tree-maintenance,48,0,16.1,7.7,,,,0,0,,28,0,0,28,0,20,0
 san-francisco,Lakeshore,traffic-signal,54,0,1.8,1.6,2.7,34.3,,0,0,,52,0,0,52,0,2,0
 san-francisco,Lakeshore,damaged-sign,97,0,8.4,4.6,11.8,96.8,,0,0,,89,0,0,89,0,8,0
-san-francisco,Lakeshore,abandoned-vehicle,260,0,3.0,2.0,3.9,12.9,,0,0,,258,0,0,258,0,2,0
-san-francisco,Lincoln Park,dirty-street,84,0,1.2,0.7,2.1,42.3,,0,0,,81,0,0,81,0,3,0
+san-francisco,Lakeshore,abandoned-vehicle,255,0,3.1,2.0,4.0,13.2,,0,0,,253,0,0,253,0,2,0
+san-francisco,Lincoln Park,dirty-street,86,0,1.2,0.9,2.1,42.3,,0,0,,81,0,0,81,0,5,0
 san-francisco,Lincoln Park,graffiti,37,0,4.5,0.7,6.2,15.3,,0,0,,35,0,0,35,0,2,0
-san-francisco,Lone Mountain/USF,dirty-street,4465,0,0.2,0.1,0.2,3.0,,0,0,,4427,0,0,4427,0,38,0
-san-francisco,Lone Mountain/USF,graffiti,2811,0,6.0,4.9,7.0,,,0,0,,2367,0,0,2367,0,444,0
+san-francisco,Lone Mountain/USF,dirty-street,4468,0,0.2,0.2,0.2,3.0,,0,0,,4428,0,0,4428,0,40,0
+san-francisco,Lone Mountain/USF,graffiti,2821,0,6.0,4.9,7.0,276.0,,0,0,,2379,0,0,2379,0,442,0
 san-francisco,Lone Mountain/USF,pothole,35,0,5.4,1.9,10.6,,,0,0,,29,0,0,29,0,6,0
 san-francisco,Lone Mountain/USF,sidewalk,147,0,4.4,3.6,5.5,43.4,,0,0,,138,0,0,138,0,9,0
-san-francisco,Lone Mountain/USF,street-light,43,0,1.9,1.8,2.8,5.8,,0,0,,42,0,0,42,0,1,0
-san-francisco,Lone Mountain/USF,tree-maintenance,170,0,,97.7,,,,0,0,,71,0,0,71,0,99,0
+san-francisco,Lone Mountain/USF,street-light,43,0,1.8,1.8,2.3,5.8,,0,0,,43,0,0,43,0,0,0
+san-francisco,Lone Mountain/USF,tree-maintenance,170,0,,97.7,,,,0,0,,72,0,0,72,0,98,0
 san-francisco,Lone Mountain/USF,sewer-backup,55,0,0.1,0.1,0.3,6.1,,0,0,,54,0,0,54,0,1,0
-san-francisco,Lone Mountain/USF,traffic-signal,36,0,2.1,1.1,3.0,15.1,,0,0,,33,0,0,33,0,3,0
+san-francisco,Lone Mountain/USF,traffic-signal,36,0,1.7,1.1,3.0,15.1,,0,0,,35,0,0,35,0,1,0
 san-francisco,Lone Mountain/USF,damaged-sign,135,0,8.7,5.8,18.9,81.8,,0,0,,125,0,0,125,0,10,0
-san-francisco,Lone Mountain/USF,abandoned-vehicle,163,0,2.0,1.6,2.9,7.0,,0,0,,160,0,0,160,0,3,0
-san-francisco,Marina,dirty-street,7359,0,0.2,0.1,0.2,4.9,,0,0,,7277,0,0,7277,0,82,0
-san-francisco,Marina,graffiti,1094,0,23.8,18.8,30.1,,,0,0,,838,0,0,838,0,256,0
+san-francisco,Lone Mountain/USF,abandoned-vehicle,162,0,2.0,1.7,2.9,7.0,,0,0,,159,0,0,159,0,3,0
+san-francisco,Marina,dirty-street,7373,0,0.2,0.1,0.2,4.9,,0,0,,7277,0,0,7277,0,96,0
+san-francisco,Marina,graffiti,1094,0,23.8,18.8,30.1,,,0,0,,840,0,0,840,0,254,0
 san-francisco,Marina,pothole,104,0,4.6,3.3,9.1,,,0,0,,89,0,0,89,0,15,0
-san-francisco,Marina,sidewalk,635,0,7.1,6.5,7.7,129.1,,0,0,,581,0,0,581,0,54,0
+san-francisco,Marina,sidewalk,636,0,7.1,6.5,7.7,129.1,,0,0,,579,0,0,579,0,57,0
 san-francisco,Marina,street-light,83,0,3.1,2.1,3.8,8.8,,0,0,,81,0,0,81,0,2,0
-san-francisco,Marina,tree-maintenance,401,0,,214.3,,,,0,0,,164,0,0,164,0,237,0
+san-francisco,Marina,tree-maintenance,403,0,,214.3,,,,0,0,,163,0,0,163,0,240,0
 san-francisco,Marina,sewer-backup,145,0,0.2,0.1,0.4,10.7,,0,0,,143,0,0,143,0,2,0
-san-francisco,Marina,storm-drain,52,0,2.0,1.0,2.9,22.9,,0,0,,46,0,0,46,0,6,0
+san-francisco,Marina,storm-drain,52,0,2.0,1.0,2.9,,,0,0,,46,0,0,46,0,6,0
 san-francisco,Marina,traffic-signal,32,0,1.5,1.0,2.8,10.6,,0,0,,31,0,0,31,0,1,0
-san-francisco,Marina,damaged-sign,130,0,7.0,4.3,7.5,47.0,,0,0,,124,0,0,124,0,6,0
-san-francisco,Marina,abandoned-vehicle,408,0,3.3,2.9,4.0,7.6,,0,0,,401,0,0,401,0,7,0
-san-francisco,McLaren Park,dirty-street,433,0,0.7,0.6,0.9,11.9,,0,0,,422,0,0,422,0,11,0
+san-francisco,Marina,damaged-sign,130,0,6.9,4.3,7.2,47.0,,0,0,,125,0,0,125,0,5,0
+san-francisco,Marina,abandoned-vehicle,409,0,3.3,2.9,4.0,7.6,,0,0,,401,0,0,401,0,8,0
+san-francisco,McLaren Park,dirty-street,435,0,0.7,0.6,0.9,11.9,,0,0,,423,0,0,423,0,12,0
 san-francisco,McLaren Park,tree-maintenance,37,0,14.3,2.9,58.9,264.8,,0,0,,27,0,0,27,0,10,0
-san-francisco,McLaren Park,abandoned-vehicle,91,0,3.9,2.2,7.0,12.1,,0,0,,88,0,0,88,0,3,0
-san-francisco,Mission,dirty-street,61027,0,0.4,0.4,0.4,5.2,,0,0,,59907,0,0,59907,0,1120,0
-san-francisco,Mission,graffiti,22929,0,10.5,10.4,10.6,,,0,0,,19500,0,0,19500,0,3429,0
-san-francisco,Mission,pothole,278,0,3.5,2.5,4.9,187.7,,0,0,,239,0,0,239,0,39,0
-san-francisco,Mission,sidewalk,930,0,4.0,3.6,4.4,56.2,,0,0,,869,0,0,869,0,61,0
-san-francisco,Mission,street-light,426,0,2.6,2.1,2.8,11.3,,0,0,,407,0,0,407,0,19,0
-san-francisco,Mission,tree-maintenance,1268,0,274.9,161.1,,,,0,0,,557,0,0,557,0,711,0
-san-francisco,Mission,sewer-backup,437,0,0.1,0.1,0.2,3.0,,0,0,,435,0,0,435,0,2,0
+san-francisco,McLaren Park,abandoned-vehicle,91,0,3.9,2.2,7.0,12.1,,0,0,,89,0,0,89,0,2,0
+san-francisco,Mission,dirty-street,61103,0,0.4,0.4,0.4,5.2,,0,0,,59958,0,0,59958,0,1145,0
+san-francisco,Mission,graffiti,22896,0,10.5,10.4,10.6,,,0,0,,19507,0,0,19507,0,3389,0
+san-francisco,Mission,pothole,281,0,3.3,2.5,4.8,187.7,,0,0,,241,0,0,241,0,40,0
+san-francisco,Mission,sidewalk,935,0,3.9,3.6,4.3,56.2,,0,0,,873,0,0,873,0,62,0
+san-francisco,Mission,street-light,427,0,2.6,2.1,2.8,11.3,,0,0,,406,0,0,406,0,21,0
+san-francisco,Mission,tree-maintenance,1270,0,274.9,176.0,,,,0,0,,558,0,0,558,0,712,0
+san-francisco,Mission,sewer-backup,436,0,0.1,0.1,0.2,3.0,,0,0,,432,0,0,432,0,4,0
 san-francisco,Mission,storm-drain,131,0,1.0,0.9,1.4,5.5,,0,0,,130,0,0,130,0,1,0
-san-francisco,Mission,traffic-signal,283,0,1.8,1.6,2.5,18.8,,0,0,,272,0,0,272,0,11,0
-san-francisco,Mission,damaged-sign,851,0,4.8,4.0,5.2,77.2,,0,0,,783,0,0,783,0,68,0
-san-francisco,Mission,abandoned-vehicle,1317,0,2.6,2.1,2.9,10.0,,0,0,,1301,0,0,1301,0,16,0
-san-francisco,Mission Bay,dirty-street,3141,0,1.1,1.0,1.1,34.4,,0,0,,2892,0,0,2892,0,249,0
-san-francisco,Mission Bay,graffiti,1852,0,10.4,9.1,11.0,270.1,,0,0,,1575,0,0,1575,0,277,0
+san-francisco,Mission,traffic-signal,284,0,1.8,1.6,2.5,15.9,,0,0,,273,0,0,273,0,11,0
+san-francisco,Mission,damaged-sign,851,0,4.8,4.0,5.2,76.1,,0,0,,781,0,0,781,0,70,0
+san-francisco,Mission,abandoned-vehicle,1322,0,2.6,2.1,2.9,10.0,,0,0,,1307,0,0,1307,0,15,0
+san-francisco,Mission Bay,dirty-street,3142,0,1.1,1.0,1.1,34.4,,0,0,,2900,0,0,2900,0,242,0
+san-francisco,Mission Bay,graffiti,1847,0,10.4,9.1,11.1,270.2,,0,0,,1568,0,0,1568,0,279,0
 san-francisco,Mission Bay,pothole,61,0,12.0,4.5,16.7,,,0,0,,48,0,0,48,0,13,0
-san-francisco,Mission Bay,sidewalk,187,0,5.3,4.4,6.2,61.6,,0,0,,173,0,0,173,0,14,0
-san-francisco,Mission Bay,street-light,102,0,3.2,2.6,5.4,204.0,,0,0,,92,0,0,92,0,10,0
+san-francisco,Mission Bay,sidewalk,187,0,5.2,4.4,6.1,61.6,,0,0,,174,0,0,174,0,13,0
+san-francisco,Mission Bay,street-light,101,0,3.2,2.5,4.9,141.4,,0,0,,94,0,0,94,0,7,0
 san-francisco,Mission Bay,tree-maintenance,120,0,,185.3,,,,0,0,,45,0,0,45,0,75,0
 san-francisco,Mission Bay,traffic-signal,81,0,1.8,1.2,2.1,6.7,,0,0,,79,0,0,79,0,2,0
 san-francisco,Mission Bay,damaged-sign,154,0,8.1,4.9,11.1,119.0,,0,0,,137,0,0,137,0,17,0
-san-francisco,Mission Bay,abandoned-vehicle,147,0,0.9,0.7,1.0,6.9,,0,0,,145,0,0,145,0,2,0
-san-francisco,Nob Hill,dirty-street,18168,0,0.5,0.5,0.5,5.2,,0,0,,17839,0,0,17839,0,329,0
-san-francisco,Nob Hill,graffiti,2748,0,10.3,8.9,11.1,,,0,0,,2301,0,0,2301,0,447,0
+san-francisco,Mission Bay,abandoned-vehicle,147,0,0.9,0.7,1.0,6.9,,0,0,,144,0,0,144,0,3,0
+san-francisco,Nob Hill,dirty-street,18183,0,0.5,0.5,0.5,5.3,,0,0,,17837,0,0,17837,0,346,0
+san-francisco,Nob Hill,graffiti,2749,0,10.3,8.9,11.1,256.1,,0,0,,2321,0,0,2321,0,428,0
 san-francisco,Nob Hill,pothole,147,0,4.9,2.7,9.9,337.9,,0,0,,122,0,0,122,0,25,0
-san-francisco,Nob Hill,sidewalk,363,0,4.1,3.6,4.5,61.5,,0,0,,343,0,0,343,0,20,0
-san-francisco,Nob Hill,street-light,91,0,1.9,1.6,2.7,8.9,,0,0,,86,0,0,86,0,5,0
-san-francisco,Nob Hill,tree-maintenance,267,0,,,,,,0,0,,95,0,0,95,0,172,0
+san-francisco,Nob Hill,sidewalk,363,0,4.1,3.6,4.5,73.1,,0,0,,342,0,0,342,0,21,0
+san-francisco,Nob Hill,street-light,89,0,1.9,1.7,2.7,9.8,,0,0,,84,0,0,84,0,5,0
+san-francisco,Nob Hill,tree-maintenance,266,0,,,,,,0,0,,94,0,0,94,0,172,0
 san-francisco,Nob Hill,sewer-backup,111,0,0.2,0.1,0.4,4.0,,0,0,,111,0,0,111,0,0,0
-san-francisco,Nob Hill,traffic-signal,49,0,1.6,1.1,2.9,7.3,,0,0,,47,0,0,47,0,2,0
-san-francisco,Nob Hill,damaged-sign,128,0,7.9,5.9,14.6,134.9,,0,0,,109,0,0,109,0,19,0
-san-francisco,Nob Hill,abandoned-vehicle,411,0,1.8,1.2,2.9,7.8,,0,0,,399,0,0,399,0,12,0
-san-francisco,Noe Valley,dirty-street,3341,0,0.1,0.1,0.1,3.9,,0,0,,3311,0,0,3311,0,30,0
-san-francisco,Noe Valley,graffiti,1003,0,10.5,10.1,12.8,,,0,0,,854,0,0,854,0,149,0
-san-francisco,Noe Valley,pothole,93,0,7.9,4.1,62.7,241.2,,0,0,,80,0,0,80,0,13,0
-san-francisco,Noe Valley,sidewalk,261,0,4.0,3.5,4.6,98.3,,0,0,,237,0,0,237,0,24,0
+san-francisco,Nob Hill,traffic-signal,49,0,1.6,1.4,2.9,7.3,,0,0,,47,0,0,47,0,2,0
+san-francisco,Nob Hill,damaged-sign,127,0,7.4,5.9,14.6,134.9,,0,0,,109,0,0,109,0,18,0
+san-francisco,Nob Hill,abandoned-vehicle,414,0,1.8,1.2,2.9,7.8,,0,0,,401,0,0,401,0,13,0
+san-francisco,Noe Valley,dirty-street,3347,0,0.1,0.1,0.1,3.9,,0,0,,3311,0,0,3311,0,36,0
+san-francisco,Noe Valley,graffiti,1003,0,10.5,10.1,12.7,,,0,0,,860,0,0,860,0,143,0
+san-francisco,Noe Valley,pothole,93,0,7.8,4.0,62.7,241.2,,0,0,,81,0,0,81,0,12,0
+san-francisco,Noe Valley,sidewalk,262,0,4.0,3.5,4.6,98.3,,0,0,,237,0,0,237,0,25,0
 san-francisco,Noe Valley,street-light,89,0,2.6,1.9,3.2,14.8,,0,0,,88,0,0,88,0,1,0
-san-francisco,Noe Valley,tree-maintenance,581,0,124.0,105.9,167.9,,,0,0,,290,0,0,290,0,291,0
+san-francisco,Noe Valley,tree-maintenance,584,0,124.0,105.9,175.9,,,0,0,,290,0,0,290,0,294,0
 san-francisco,Noe Valley,sewer-backup,169,0,0.1,0.1,0.1,3.8,,0,0,,168,0,0,168,0,1,0
 san-francisco,Noe Valley,storm-drain,45,0,1.9,1.1,2.2,17.4,,0,0,,44,0,0,44,0,1,0
 san-francisco,Noe Valley,damaged-sign,111,0,6.6,5.5,9.1,65.5,,0,0,,101,0,0,101,0,10,0
-san-francisco,Noe Valley,abandoned-vehicle,857,0,4.0,3.7,4.9,10.5,,0,0,,847,0,0,847,0,10,0
-san-francisco,North Beach,dirty-street,5560,0,0.6,0.6,0.7,9.3,,0,0,,5439,0,0,5439,0,121,0
-san-francisco,North Beach,graffiti,990,0,9.7,7.1,11.1,130.5,,0,0,,859,0,0,859,0,131,0
+san-francisco,Noe Valley,abandoned-vehicle,857,0,4.0,3.7,4.8,10.5,,0,0,,846,0,0,846,0,11,0
+san-francisco,North Beach,dirty-street,5574,0,0.6,0.6,0.7,9.3,,0,0,,5455,0,0,5455,0,119,0
+san-francisco,North Beach,graffiti,992,0,9.7,7.4,11.6,130.6,,0,0,,858,0,0,858,0,134,0
 san-francisco,North Beach,pothole,53,0,3.0,1.0,6.2,313.6,,0,0,,47,0,0,47,0,6,0
 san-francisco,North Beach,sidewalk,154,0,4.5,3.9,5.5,85.7,,0,0,,145,0,0,145,0,9,0
-san-francisco,North Beach,street-light,81,0,2.5,2.3,2.9,26.1,,0,0,,80,0,0,80,0,1,0
-san-francisco,North Beach,tree-maintenance,212,0,148.3,43.2,,,,0,0,,102,0,0,102,0,110,0
-san-francisco,North Beach,sewer-backup,86,0,0.3,0.1,0.6,6.8,,0,0,,86,0,0,86,0,0,0
-san-francisco,North Beach,damaged-sign,102,0,11.2,6.7,20.0,115.0,,0,0,,90,0,0,90,0,12,0
-san-francisco,North Beach,abandoned-vehicle,258,0,3.1,2.8,3.9,7.8,,0,0,,256,0,0,256,0,2,0
-san-francisco,Oceanview/Merced/Ingleside,dirty-street,4448,0,0.1,0.1,0.2,2.8,,0,0,,4424,0,0,4424,0,24,0
-san-francisco,Oceanview/Merced/Ingleside,graffiti,695,0,5.8,4.2,6.8,,,0,0,,593,0,0,593,0,102,0
+san-francisco,North Beach,street-light,82,0,2.5,2.3,2.9,26.1,,0,0,,80,0,0,80,0,2,0
+san-francisco,North Beach,tree-maintenance,213,0,148.3,43.2,,,,0,0,,102,0,0,102,0,111,0
+san-francisco,North Beach,sewer-backup,85,0,0.3,0.1,0.8,6.8,,0,0,,85,0,0,85,0,0,0
+san-francisco,North Beach,damaged-sign,102,0,11.0,6.7,20.0,115.0,,0,0,,91,0,0,91,0,11,0
+san-francisco,North Beach,abandoned-vehicle,258,0,3.2,2.8,3.9,7.8,,0,0,,255,0,0,255,0,3,0
+san-francisco,Oceanview/Merced/Ingleside,dirty-street,4457,0,0.1,0.1,0.2,2.8,,0,0,,4426,0,0,4426,0,31,0
+san-francisco,Oceanview/Merced/Ingleside,graffiti,696,0,5.9,4.3,6.8,,,0,0,,595,0,0,595,0,101,0
 san-francisco,Oceanview/Merced/Ingleside,pothole,80,0,2.8,2.2,4.1,97.1,,0,0,,74,0,0,74,0,6,0
-san-francisco,Oceanview/Merced/Ingleside,sidewalk,147,0,5.5,3.8,7.6,100.9,,0,0,,128,0,0,128,0,19,0
-san-francisco,Oceanview/Merced/Ingleside,street-light,98,0,3.5,2.1,4.0,10.8,,0,0,,94,0,0,94,0,4,0
-san-francisco,Oceanview/Merced/Ingleside,tree-maintenance,334,0,95.8,45.7,,,,0,0,,166,0,0,166,0,168,0
-san-francisco,Oceanview/Merced/Ingleside,sewer-backup,133,0,0.2,0.1,0.2,5.1,,0,0,,132,0,0,132,0,1,0
+san-francisco,Oceanview/Merced/Ingleside,sidewalk,147,0,5.5,3.8,7.6,100.9,,0,0,,127,0,0,127,0,20,0
+san-francisco,Oceanview/Merced/Ingleside,street-light,97,0,3.5,2.4,4.0,10.8,,0,0,,93,0,0,93,0,4,0
+san-francisco,Oceanview/Merced/Ingleside,tree-maintenance,333,0,104.9,45.7,,,,0,0,,165,0,0,165,0,168,0
+san-francisco,Oceanview/Merced/Ingleside,sewer-backup,132,0,0.1,0.1,0.2,5.1,,0,0,,131,0,0,131,0,1,0
 san-francisco,Oceanview/Merced/Ingleside,damaged-sign,77,0,6.7,2.7,10.6,94.1,,0,0,,71,0,0,71,0,6,0
-san-francisco,Oceanview/Merced/Ingleside,abandoned-vehicle,940,0,4.1,3.8,4.7,11.9,,0,0,,918,0,0,918,0,22,0
-san-francisco,Outer Mission,dirty-street,5095,0,0.2,0.2,0.3,4.9,,0,0,,5028,0,0,5028,0,67,0
-san-francisco,Outer Mission,graffiti,1556,0,10.6,9.6,11.2,181.6,,0,0,,1330,0,0,1330,0,226,0
+san-francisco,Oceanview/Merced/Ingleside,abandoned-vehicle,936,0,4.0,3.7,4.7,11.9,,0,0,,921,0,0,921,0,15,0
+san-francisco,Outer Mission,dirty-street,5098,0,0.2,0.2,0.3,4.9,,0,0,,5034,0,0,5034,0,64,0
+san-francisco,Outer Mission,graffiti,1563,0,10.5,9.2,11.2,181.6,,0,0,,1336,0,0,1336,0,227,0
 san-francisco,Outer Mission,pothole,54,0,4.8,2.0,8.7,153.2,,0,0,,48,0,0,48,0,6,0
-san-francisco,Outer Mission,sidewalk,286,0,4.4,3.6,5.4,107.0,,0,0,,253,0,0,253,0,33,0
-san-francisco,Outer Mission,street-light,98,0,2.9,1.6,3.8,32.8,,0,0,,90,0,0,90,0,8,0
-san-francisco,Outer Mission,tree-maintenance,329,0,,75.9,,,,0,0,,152,0,0,152,0,177,0
-san-francisco,Outer Mission,sewer-backup,232,0,0.1,0.1,0.2,3.7,,0,0,,229,0,0,229,0,3,0
-san-francisco,Outer Mission,traffic-signal,50,0,1.6,0.8,1.9,7.1,,0,0,,49,0,0,49,0,1,0
-san-francisco,Outer Mission,damaged-sign,102,0,5.0,3.5,8.7,67.0,,0,0,,96,0,0,96,0,6,0
-san-francisco,Outer Mission,abandoned-vehicle,533,0,1.8,1.5,2.1,7.9,,0,0,,526,0,0,526,0,7,0
-san-francisco,Outer Richmond,dirty-street,8034,0,0.4,0.3,0.4,3.1,,0,0,,7978,0,0,7978,0,56,0
-san-francisco,Outer Richmond,graffiti,1627,0,6.0,4.8,7.1,,,0,0,,1343,0,0,1343,0,284,0
+san-francisco,Outer Mission,sidewalk,288,0,4.4,3.7,5.4,120.6,,0,0,,253,0,0,253,0,35,0
+san-francisco,Outer Mission,street-light,99,0,2.9,1.6,3.8,32.8,,0,0,,91,0,0,91,0,8,0
+san-francisco,Outer Mission,tree-maintenance,330,0,,75.9,,,,0,0,,152,0,0,152,0,178,0
+san-francisco,Outer Mission,sewer-backup,234,0,0.1,0.1,0.2,3.9,,0,0,,230,0,0,230,0,4,0
+san-francisco,Outer Mission,traffic-signal,50,0,1.1,0.8,1.9,6.5,,0,0,,50,0,0,50,0,0,0
+san-francisco,Outer Mission,damaged-sign,105,0,5.3,3.5,8.7,67.0,,0,0,,96,0,0,96,0,9,0
+san-francisco,Outer Mission,abandoned-vehicle,532,0,1.8,1.5,2.1,7.9,,0,0,,528,0,0,528,0,4,0
+san-francisco,Outer Richmond,dirty-street,8034,0,0.4,0.3,0.4,3.1,,0,0,,7981,0,0,7981,0,53,0
+san-francisco,Outer Richmond,graffiti,1630,0,6.0,4.8,7.1,,,0,0,,1344,0,0,1344,0,286,0
 san-francisco,Outer Richmond,pothole,111,0,4.8,3.8,6.1,198.9,,0,0,,99,0,0,99,0,12,0
-san-francisco,Outer Richmond,sidewalk,317,0,4.4,3.8,5.5,64.1,,0,0,,290,0,0,290,0,27,0
-san-francisco,Outer Richmond,street-light,150,0,2.5,1.9,2.8,6.1,,0,0,,148,0,0,148,0,2,0
-san-francisco,Outer Richmond,tree-maintenance,402,0,141.8,93.0,194.8,,,0,0,,197,0,0,197,0,205,0
-san-francisco,Outer Richmond,sewer-backup,301,0,0.2,0.1,0.2,4.8,,0,0,,295,0,0,295,0,6,0
+san-francisco,Outer Richmond,sidewalk,317,0,4.5,3.8,5.5,64.1,,0,0,,292,0,0,292,0,25,0
+san-francisco,Outer Richmond,street-light,149,0,2.5,1.9,2.8,6.1,,0,0,,146,0,0,146,0,3,0
+san-francisco,Outer Richmond,tree-maintenance,401,0,141.9,93.0,210.8,,,0,0,,196,0,0,196,0,205,0
+san-francisco,Outer Richmond,sewer-backup,300,0,0.2,0.1,0.2,4.8,,0,0,,294,0,0,294,0,6,0
 san-francisco,Outer Richmond,traffic-signal,78,0,1.8,1.5,1.9,11.6,,0,0,,76,0,0,76,0,2,0
-san-francisco,Outer Richmond,damaged-sign,187,0,6.7,5.0,8.7,117.0,,0,0,,175,0,0,175,0,12,0
-san-francisco,Outer Richmond,abandoned-vehicle,1194,0,2.6,2.1,2.8,6.1,,0,0,,1187,0,0,1187,0,7,0
-san-francisco,Pacific Heights,dirty-street,4630,0,0.6,0.5,0.6,7.1,,0,0,,4562,0,0,4562,0,68,0
-san-francisco,Pacific Heights,graffiti,1341,0,22.6,17.8,28.4,,,0,0,,1115,0,0,1115,0,226,0
+san-francisco,Outer Richmond,damaged-sign,188,0,6.9,5.0,8.7,115.2,,0,0,,176,0,0,176,0,12,0
+san-francisco,Outer Richmond,abandoned-vehicle,1190,0,2.6,2.1,2.8,6.1,,0,0,,1183,0,0,1183,0,7,0
+san-francisco,Pacific Heights,dirty-street,4626,0,0.6,0.5,0.6,7.1,,0,0,,4558,0,0,4558,0,68,0
+san-francisco,Pacific Heights,graffiti,1345,0,22.7,18.0,28.7,,,0,0,,1115,0,0,1115,0,230,0
 san-francisco,Pacific Heights,pothole,112,0,5.2,3.7,10.9,,,0,0,,94,0,0,94,0,18,0
-san-francisco,Pacific Heights,sidewalk,206,0,3.9,3.4,4.6,91.4,,0,0,,189,0,0,189,0,17,0
-san-francisco,Pacific Heights,street-light,37,0,2.1,1.6,4.1,112.8,,0,0,,33,0,0,33,0,4,0
-san-francisco,Pacific Heights,tree-maintenance,430,0,,153.7,,,,0,0,,184,0,0,184,0,246,0
-san-francisco,Pacific Heights,sewer-backup,74,0,0.2,0.1,0.4,3.6,,0,0,,72,0,0,72,0,2,0
+san-francisco,Pacific Heights,sidewalk,206,0,3.8,3.4,4.6,91.4,,0,0,,191,0,0,191,0,15,0
+san-francisco,Pacific Heights,street-light,38,0,2.1,1.6,4.1,34.8,,0,0,,35,0,0,35,0,3,0
+san-francisco,Pacific Heights,tree-maintenance,430,0,,168.5,,,,0,0,,184,0,0,184,0,246,0
+san-francisco,Pacific Heights,sewer-backup,74,0,0.2,0.1,0.4,4.1,,0,0,,72,0,0,72,0,2,0
 san-francisco,Pacific Heights,storm-drain,57,0,2.8,1.0,4.1,18.9,,0,0,,54,0,0,54,0,3,0
-san-francisco,Pacific Heights,traffic-signal,53,0,1.8,1.1,2.2,6.8,,0,0,,52,0,0,52,0,1,0
-san-francisco,Pacific Heights,damaged-sign,131,0,7.0,4.6,10.7,70.7,,0,0,,122,0,0,122,0,9,0
-san-francisco,Pacific Heights,abandoned-vehicle,391,0,2.8,2.2,3.1,7.6,,0,0,,389,0,0,389,0,2,0
-san-francisco,Portola,dirty-street,6418,0,0.5,0.4,0.5,5.9,,0,0,,6307,0,0,6307,0,111,0
-san-francisco,Portola,graffiti,527,0,18.2,14.8,22.4,192.6,,0,0,,465,0,0,465,0,62,0
-san-francisco,Portola,pothole,59,0,4.6,1.8,8.0,155.7,,0,0,,52,0,0,52,0,7,0
-san-francisco,Portola,sidewalk,97,0,3.6,3.2,5.3,16.3,,0,0,,95,0,0,95,0,2,0
+san-francisco,Pacific Heights,traffic-signal,54,0,1.6,1.1,2.2,6.8,,0,0,,53,0,0,53,0,1,0
+san-francisco,Pacific Heights,damaged-sign,132,0,7.0,4.6,10.7,70.7,,0,0,,122,0,0,122,0,10,0
+san-francisco,Pacific Heights,abandoned-vehicle,393,0,2.8,2.2,3.1,7.6,,0,0,,389,0,0,389,0,4,0
+san-francisco,Portola,dirty-street,6418,0,0.5,0.4,0.5,5.9,,0,0,,6299,0,0,6299,0,119,0
+san-francisco,Portola,graffiti,526,0,18.2,14.8,22.7,192.6,,0,0,,464,0,0,464,0,62,0
+san-francisco,Portola,pothole,60,0,4.6,1.8,8.0,155.7,,0,0,,52,0,0,52,0,8,0
+san-francisco,Portola,sidewalk,96,0,3.6,3.0,5.3,16.3,,0,0,,94,0,0,94,0,2,0
 san-francisco,Portola,street-light,99,0,1.6,1.4,1.9,6.1,,0,0,,98,0,0,98,0,1,0
-san-francisco,Portola,tree-maintenance,215,0,,,,,,0,0,,80,0,0,80,0,135,0
-san-francisco,Portola,sewer-backup,108,0,0.1,0.1,0.2,4.0,,0,0,,107,0,0,107,0,1,0
+san-francisco,Portola,tree-maintenance,213,0,,,,,,0,0,,78,0,0,78,0,135,0
+san-francisco,Portola,sewer-backup,109,0,0.1,0.1,0.2,4.0,,0,0,,108,0,0,108,0,1,0
 san-francisco,Portola,damaged-sign,73,0,6.2,2.9,15.0,128.8,,0,0,,65,0,0,65,0,8,0
-san-francisco,Portola,abandoned-vehicle,453,0,4.8,3.9,5.1,12.5,,0,0,,446,0,0,446,0,7,0
-san-francisco,Potrero Hill,dirty-street,3334,0,0.7,0.6,0.8,10.0,,0,0,,3215,0,0,3215,0,119,0
-san-francisco,Potrero Hill,graffiti,1878,0,13.0,10.9,14.0,199.7,,0,0,,1595,0,0,1595,0,283,0
+san-francisco,Portola,abandoned-vehicle,455,0,4.8,3.9,5.1,12.3,,0,0,,446,0,0,446,0,9,0
+san-francisco,Potrero Hill,dirty-street,3338,0,0.7,0.6,0.8,10.0,,0,0,,3223,0,0,3223,0,115,0
+san-francisco,Potrero Hill,graffiti,1875,0,12.9,10.8,13.9,234.4,,0,0,,1597,0,0,1597,0,278,0
 san-francisco,Potrero Hill,pothole,93,0,2.6,1.5,4.9,117.4,,0,0,,85,0,0,85,0,8,0
-san-francisco,Potrero Hill,sidewalk,246,0,3.4,3.2,4.0,93.5,,0,0,,224,0,0,224,0,22,0
-san-francisco,Potrero Hill,street-light,73,0,1.9,1.8,3.0,13.7,,0,0,,69,0,0,69,0,4,0
+san-francisco,Potrero Hill,sidewalk,246,0,3.4,3.1,4.0,93.5,,0,0,,224,0,0,224,0,22,0
+san-francisco,Potrero Hill,street-light,72,0,2.0,1.8,3.0,14.8,,0,0,,67,0,0,67,0,5,0
 san-francisco,Potrero Hill,tree-maintenance,296,0,162.3,97.0,,,,0,0,,134,0,0,134,0,162,0
-san-francisco,Potrero Hill,sewer-backup,136,0,0.1,0.1,0.2,3.0,,0,0,,136,0,0,136,0,0,0
+san-francisco,Potrero Hill,sewer-backup,137,0,0.1,0.1,0.2,3.0,,0,0,,136,0,0,136,0,1,0
 san-francisco,Potrero Hill,traffic-signal,43,0,1.8,1.1,2.6,8.1,,0,0,,41,0,0,41,0,2,0
-san-francisco,Potrero Hill,damaged-sign,185,0,6.6,4.8,8.8,155.5,,0,0,,160,0,0,160,0,25,0
-san-francisco,Potrero Hill,abandoned-vehicle,334,0,4.8,3.5,5.5,18.9,,0,0,,329,0,0,329,0,5,0
-san-francisco,Presidio,dirty-street,182,0,0.6,0.4,0.9,29.3,,0,0,,172,0,0,172,0,10,0
+san-francisco,Potrero Hill,damaged-sign,185,0,6.6,4.8,8.7,155.5,,0,0,,161,0,0,161,0,24,0
+san-francisco,Potrero Hill,abandoned-vehicle,337,0,4.8,3.5,5.5,18.9,,0,0,,329,0,0,329,0,8,0
+san-francisco,Presidio,dirty-street,183,0,0.6,0.3,0.9,29.3,,0,0,,173,0,0,173,0,10,0
 san-francisco,Presidio,graffiti,115,0,5.1,1.8,8.2,185.8,,0,0,,100,0,0,100,0,15,0
 san-francisco,Presidio,abandoned-vehicle,30,0,0.9,0.8,3.9,6.9,,0,0,,27,0,0,27,0,3,0
-san-francisco,Presidio Heights,dirty-street,1739,0,0.3,0.2,0.5,4.1,,0,0,,1725,0,0,1725,0,14,0
-san-francisco,Presidio Heights,graffiti,667,0,7.9,6.0,10.5,85.0,,0,0,,590,0,0,590,0,77,0
+san-francisco,Presidio Heights,dirty-street,1742,0,0.3,0.2,0.5,4.1,,0,0,,1723,0,0,1723,0,19,0
+san-francisco,Presidio Heights,graffiti,669,0,7.9,6.0,10.5,85.0,,0,0,,591,0,0,591,0,78,0
 san-francisco,Presidio Heights,pothole,47,0,16.2,2.1,59.1,163.1,,0,0,,42,0,0,42,0,5,0
-san-francisco,Presidio Heights,sidewalk,135,0,3.5,3.0,4.4,84.7,,0,0,,123,0,0,123,0,12,0
+san-francisco,Presidio Heights,sidewalk,135,0,3.5,3.0,4.5,75.4,,0,0,,124,0,0,124,0,11,0
 san-francisco,Presidio Heights,street-light,33,0,2.4,1.8,3.3,14.0,,0,0,,30,0,0,30,0,3,0
-san-francisco,Presidio Heights,tree-maintenance,205,0,,174.9,,,,0,0,,82,0,0,82,0,123,0
-san-francisco,Presidio Heights,sewer-backup,57,0,0.2,0.2,0.4,2.9,,0,0,,57,0,0,57,0,0,0
-san-francisco,Presidio Heights,damaged-sign,82,0,5.3,3.1,7.8,88.3,,0,0,,75,0,0,75,0,7,0
-san-francisco,Presidio Heights,abandoned-vehicle,212,0,1.8,1.1,2.2,5.8,,0,0,,211,0,0,211,0,1,0
-san-francisco,Russian Hill,dirty-street,5643,0,0.2,0.1,0.2,4.2,,0,0,,5581,0,0,5581,0,62,0
-san-francisco,Russian Hill,graffiti,996,0,11.8,10.5,14.6,,,0,0,,854,0,0,854,0,142,0
+san-francisco,Presidio Heights,tree-maintenance,205,0,,183.7,,,,0,0,,82,0,0,82,0,123,0
+san-francisco,Presidio Heights,sewer-backup,58,0,0.2,0.2,0.4,2.9,,0,0,,58,0,0,58,0,0,0
+san-francisco,Presidio Heights,damaged-sign,81,0,5.7,3.1,7.8,88.3,,0,0,,74,0,0,74,0,7,0
+san-francisco,Presidio Heights,abandoned-vehicle,212,0,1.8,1.1,2.2,5.8,,0,0,,212,0,0,212,0,0,0
+san-francisco,Russian Hill,dirty-street,5648,0,0.2,0.1,0.2,4.2,,0,0,,5582,0,0,5582,0,66,0
+san-francisco,Russian Hill,graffiti,997,0,11.8,10.5,14.6,,,0,0,,854,0,0,854,0,143,0
 san-francisco,Russian Hill,pothole,59,0,7.5,3.0,16.7,,,0,0,,49,0,0,49,0,10,0
-san-francisco,Russian Hill,sidewalk,373,0,4.9,4.5,5.3,110.5,,0,0,,351,0,0,351,0,22,0
+san-francisco,Russian Hill,sidewalk,373,0,4.9,4.5,5.3,115.5,,0,0,,351,0,0,351,0,22,0
 san-francisco,Russian Hill,street-light,69,0,2.4,1.8,3.0,7.6,,0,0,,69,0,0,69,0,0,0
-san-francisco,Russian Hill,tree-maintenance,323,0,,,,,,0,0,,121,0,0,121,0,202,0
+san-francisco,Russian Hill,tree-maintenance,325,0,,,,,,0,0,,121,0,0,121,0,204,0
 san-francisco,Russian Hill,sewer-backup,83,0,0.8,0.2,1.1,7.0,,0,0,,83,0,0,83,0,0,0
 san-francisco,Russian Hill,traffic-signal,30,0,1.5,1.0,2.6,8.1,,0,0,,30,0,0,30,0,0,0
-san-francisco,Russian Hill,damaged-sign,110,0,10.7,5.9,11.9,100.5,,0,0,,99,0,0,99,0,11,0
-san-francisco,Russian Hill,abandoned-vehicle,486,0,3.9,3.2,4.9,8.2,,0,0,,477,0,0,477,0,9,0
-san-francisco,Seacliff,dirty-street,177,0,0.6,0.6,0.7,14.2,,0,0,,175,0,0,175,0,2,0
+san-francisco,Russian Hill,damaged-sign,110,0,10.7,5.9,11.9,100.5,,0,0,,100,0,0,100,0,10,0
+san-francisco,Russian Hill,abandoned-vehicle,488,0,3.9,3.2,4.9,8.2,,0,0,,477,0,0,477,0,11,0
+san-francisco,Seacliff,dirty-street,178,0,0.6,0.6,0.7,14.2,,0,0,,176,0,0,176,0,2,0
 san-francisco,Seacliff,graffiti,47,0,3.8,1.8,6.1,81.0,,0,0,,39,0,0,39,0,8,0
-san-francisco,Seacliff,sidewalk,34,0,4.3,2.3,7.3,37.4,,0,0,,33,0,0,33,0,1,0
-san-francisco,Seacliff,tree-maintenance,40,0,253.5,24.0,,,,0,0,,18,0,0,18,0,22,0
+san-francisco,Seacliff,sidewalk,33,0,4.3,2.3,6.9,37.4,,0,0,,32,0,0,32,0,1,0
+san-francisco,Seacliff,tree-maintenance,41,0,253.5,24.0,,,,0,0,,18,0,0,18,0,23,0
 san-francisco,Seacliff,abandoned-vehicle,167,0,2.9,2.3,3.2,6.8,,0,0,,166,0,0,166,0,1,0
-san-francisco,South of Market,dirty-street,24548,0,0.6,0.6,0.6,6.1,,0,0,,23806,0,0,23806,0,742,0
-san-francisco,South of Market,graffiti,3697,0,5.6,5.0,6.5,,,0,0,,2908,0,0,2908,0,789,0
-san-francisco,South of Market,pothole,198,0,4.3,3.0,6.1,254.3,,0,0,,170,0,0,170,0,28,0
-san-francisco,South of Market,sidewalk,427,0,4.6,4.1,4.8,55.8,,0,0,,408,0,0,408,0,19,0
-san-francisco,South of Market,street-light,230,0,2.9,2.1,3.2,24.9,,0,0,,218,0,0,218,0,12,0
-san-francisco,South of Market,tree-maintenance,437,0,,,,,,0,0,,159,0,0,159,0,278,0
-san-francisco,South of Market,sewer-backup,129,0,0.2,0.1,0.4,4.2,,0,0,,128,0,0,128,0,1,0
-san-francisco,South of Market,storm-drain,64,0,1.0,0.5,1.2,7.0,,0,0,,63,0,0,63,0,1,0
-san-francisco,South of Market,traffic-signal,129,0,2.3,1.8,2.7,7.6,,0,0,,125,0,0,125,0,4,0
-san-francisco,South of Market,damaged-sign,210,0,5.9,4.9,10.7,101.1,,0,0,,191,0,0,191,0,19,0
-san-francisco,South of Market,abandoned-vehicle,594,0,1.2,1.0,1.7,7.1,,0,0,,581,0,0,581,0,13,0
-san-francisco,Sunset/Parkside,dirty-street,8923,0,0.1,0.1,0.1,2.8,,0,0,,8870,0,0,8870,0,53,0
-san-francisco,Sunset/Parkside,graffiti,2362,0,6.4,5.8,7.0,88.2,,0,0,,2099,0,0,2099,0,263,0
-san-francisco,Sunset/Parkside,pothole,174,0,3.5,2.9,4.1,37.9,,0,0,,168,0,0,168,0,6,0
-san-francisco,Sunset/Parkside,sidewalk,587,0,5.2,4.6,6.0,103.4,,0,0,,544,0,0,544,0,43,0
-san-francisco,Sunset/Parkside,street-light,411,0,2.0,1.8,2.5,8.5,,0,0,,404,0,0,404,0,7,0
-san-francisco,Sunset/Parkside,tree-maintenance,597,0,90.0,48.1,130.1,,,0,0,,314,0,0,314,0,283,0
-san-francisco,Sunset/Parkside,sewer-backup,465,0,0.1,0.1,0.2,3.0,,0,0,,461,0,0,461,0,4,0
+san-francisco,South of Market,dirty-street,24568,0,0.6,0.6,0.6,6.1,,0,0,,23811,0,0,23811,0,757,0
+san-francisco,South of Market,graffiti,3698,0,5.6,5.0,6.4,,,0,0,,2916,0,0,2916,0,782,0
+san-francisco,South of Market,pothole,199,0,4.3,3.0,6.1,254.3,,0,0,,170,0,0,170,0,29,0
+san-francisco,South of Market,sidewalk,429,0,4.6,4.1,4.8,55.8,,0,0,,409,0,0,409,0,20,0
+san-francisco,South of Market,street-light,229,0,2.9,2.1,3.2,24.9,,0,0,,217,0,0,217,0,12,0
+san-francisco,South of Market,tree-maintenance,433,0,,,,,,0,0,,154,0,0,154,0,279,0
+san-francisco,South of Market,sewer-backup,128,0,0.2,0.1,0.4,4.2,,0,0,,127,0,0,127,0,1,0
+san-francisco,South of Market,storm-drain,63,0,1.0,0.8,1.2,7.0,,0,0,,62,0,0,62,0,1,0
+san-francisco,South of Market,traffic-signal,128,0,2.3,1.8,2.7,7.6,,0,0,,125,0,0,125,0,3,0
+san-francisco,South of Market,damaged-sign,212,0,5.9,4.9,10.7,101.3,,0,0,,191,0,0,191,0,21,0
+san-francisco,South of Market,abandoned-vehicle,594,0,1.2,1.0,1.7,7.1,,0,0,,580,0,0,580,0,14,0
+san-francisco,Sunset/Parkside,dirty-street,8930,0,0.1,0.1,0.2,2.8,,0,0,,8870,0,0,8870,0,60,0
+san-francisco,Sunset/Parkside,graffiti,2371,0,6.4,5.8,7.0,89.0,,0,0,,2109,0,0,2109,0,262,0
+san-francisco,Sunset/Parkside,pothole,173,0,3.5,2.9,4.1,38.7,,0,0,,167,0,0,167,0,6,0
+san-francisco,Sunset/Parkside,sidewalk,587,0,5.2,4.6,6.0,103.4,,0,0,,543,0,0,543,0,44,0
+san-francisco,Sunset/Parkside,street-light,411,0,2.0,1.8,2.5,8.5,,0,0,,405,0,0,405,0,6,0
+san-francisco,Sunset/Parkside,tree-maintenance,596,0,90.0,48.1,130.1,,,0,0,,314,0,0,314,0,282,0
+san-francisco,Sunset/Parkside,sewer-backup,462,0,0.1,0.1,0.2,3.1,,0,0,,458,0,0,458,0,4,0
 san-francisco,Sunset/Parkside,storm-drain,74,0,1.1,0.9,2.0,8.7,,0,0,,74,0,0,74,0,0,0
 san-francisco,Sunset/Parkside,traffic-signal,176,0,1.1,0.9,1.7,8.0,,0,0,,176,0,0,176,0,0,0
-san-francisco,Sunset/Parkside,damaged-sign,239,0,5.7,3.8,7.1,64.9,,0,0,,227,0,0,227,0,12,0
-san-francisco,Sunset/Parkside,abandoned-vehicle,1953,0,3.6,3.1,3.8,11.0,,0,0,,1919,0,0,1919,0,34,0
-san-francisco,Tenderloin,dirty-street,28622,0,0.4,0.4,0.4,3.9,,0,0,,28062,0,0,28062,0,560,0
-san-francisco,Tenderloin,graffiti,2170,0,1.9,1.7,2.0,115.5,,0,0,,1901,0,0,1901,0,269,0
-san-francisco,Tenderloin,pothole,234,0,2.5,1.7,3.2,205.6,,0,0,,203,0,0,203,0,31,0
-san-francisco,Tenderloin,sidewalk,574,0,4.2,3.6,4.7,46.8,,0,0,,537,0,0,537,0,37,0
+san-francisco,Sunset/Parkside,damaged-sign,238,0,5.1,3.8,7.1,64.9,,0,0,,226,0,0,226,0,12,0
+san-francisco,Sunset/Parkside,abandoned-vehicle,1958,0,3.6,3.1,3.8,11.0,,0,0,,1921,0,0,1921,0,37,0
+san-francisco,Tenderloin,dirty-street,28617,0,0.4,0.4,0.4,3.9,,0,0,,28051,0,0,28051,0,566,0
+san-francisco,Tenderloin,graffiti,2167,0,1.9,1.7,2.0,114.1,,0,0,,1898,0,0,1898,0,269,0
+san-francisco,Tenderloin,pothole,234,0,2.5,1.7,3.2,205.6,,0,0,,204,0,0,204,0,30,0
+san-francisco,Tenderloin,sidewalk,576,0,4.3,3.6,4.7,46.8,,0,0,,537,0,0,537,0,39,0
 san-francisco,Tenderloin,street-light,158,0,2.1,2.0,2.5,10.3,,0,0,,154,0,0,154,0,4,0
-san-francisco,Tenderloin,tree-maintenance,235,0,,,,,,0,0,,73,0,0,73,0,162,0
-san-francisco,Tenderloin,sewer-backup,141,0,0.3,0.1,0.9,7.2,,0,0,,141,0,0,141,0,0,0
-san-francisco,Tenderloin,traffic-signal,94,0,1.7,1.1,2.1,9.9,,0,0,,90,0,0,90,0,4,0
-san-francisco,Tenderloin,damaged-sign,145,0,5.6,3.8,10.7,103.7,,0,0,,129,0,0,129,0,16,0
-san-francisco,Tenderloin,abandoned-vehicle,194,0,1.2,1.0,1.9,6.3,,0,0,,192,0,0,192,0,2,0
+san-francisco,Tenderloin,tree-maintenance,233,0,,,,,,0,0,,72,0,0,72,0,161,0
+san-francisco,Tenderloin,sewer-backup,142,0,0.3,0.1,0.9,7.8,,0,0,,141,0,0,141,0,1,0
+san-francisco,Tenderloin,traffic-signal,93,0,1.7,1.1,1.9,9.9,,0,0,,90,0,0,90,0,3,0
+san-francisco,Tenderloin,damaged-sign,146,0,5.6,3.8,9.7,103.7,,0,0,,130,0,0,130,0,16,0
+san-francisco,Tenderloin,abandoned-vehicle,195,0,1.2,1.0,1.9,6.3,,0,0,,192,0,0,192,0,3,0
 san-francisco,Treasure Island,dirty-street,67,0,3.7,0.9,5.0,38.2,,0,0,,63,0,0,63,0,4,0
 san-francisco,Treasure Island,street-light,39,0,6.1,2.7,9.8,,,0,0,,35,0,0,35,0,4,0
-san-francisco,Treasure Island,abandoned-vehicle,75,0,1.7,0.8,2.7,16.8,,0,0,,72,0,0,72,0,3,0
-san-francisco,Twin Peaks,dirty-street,782,0,0.6,0.5,0.6,9.2,,0,0,,763,0,0,763,0,19,0
-san-francisco,Twin Peaks,graffiti,545,0,12.9,10.4,15.2,,,0,0,,468,0,0,468,0,77,0
+san-francisco,Treasure Island,abandoned-vehicle,76,0,1.7,0.8,2.7,16.8,,0,0,,72,0,0,72,0,4,0
+san-francisco,Twin Peaks,dirty-street,781,0,0.6,0.5,0.6,9.2,,0,0,,763,0,0,763,0,18,0
+san-francisco,Twin Peaks,graffiti,546,0,13.1,10.4,15.3,,,0,0,,469,0,0,469,0,77,0
 san-francisco,Twin Peaks,sidewalk,82,0,4.5,3.5,7.2,67.8,,0,0,,76,0,0,76,0,6,0
-san-francisco,Twin Peaks,street-light,30,0,3.1,1.5,4.0,32.5,,0,0,,27,0,0,27,0,3,0
+san-francisco,Twin Peaks,street-light,30,0,3.1,1.6,4.0,32.5,,0,0,,27,0,0,27,0,3,0
 san-francisco,Twin Peaks,tree-maintenance,116,0,118.2,17.3,,,,0,0,,61,0,0,61,0,55,0
 san-francisco,Twin Peaks,damaged-sign,50,0,4.8,2.9,9.8,28.7,,0,0,,50,0,0,50,0,0,0
 san-francisco,Twin Peaks,abandoned-vehicle,335,0,2.8,2.6,3.5,7.1,,0,0,,330,0,0,330,0,5,0
-san-francisco,Visitacion Valley,dirty-street,2646,0,0.7,0.6,0.7,13.0,,0,0,,2542,0,0,2542,0,104,0
+san-francisco,Visitacion Valley,dirty-street,2645,0,0.7,0.6,0.7,13.1,,0,0,,2539,0,0,2539,0,106,0
 san-francisco,Visitacion Valley,graffiti,113,0,20.5,11.2,31.3,,,0,0,,90,0,0,90,0,23,0
-san-francisco,Visitacion Valley,sidewalk,108,0,3.7,3.3,4.7,59.5,,0,0,,101,0,0,101,0,7,0
-san-francisco,Visitacion Valley,street-light,54,0,1.3,0.7,2.1,10.8,,0,0,,52,0,0,52,0,2,0
+san-francisco,Visitacion Valley,sidewalk,110,0,3.7,3.3,4.7,59.5,,0,0,,101,0,0,101,0,9,0
+san-francisco,Visitacion Valley,street-light,55,0,1.3,0.6,2.1,10.8,,0,0,,53,0,0,53,0,2,0
 san-francisco,Visitacion Valley,tree-maintenance,83,0,,68.8,,,,0,0,,35,0,0,35,0,48,0
-san-francisco,Visitacion Valley,sewer-backup,114,0,0.1,0.1,0.2,4.8,,0,0,,113,0,0,113,0,1,0
-san-francisco,Visitacion Valley,abandoned-vehicle,275,0,3.7,3.0,4.7,10.2,,0,0,,272,0,0,272,0,3,0
-san-francisco,West of Twin Peaks,dirty-street,3631,0,0.3,0.2,0.4,5.1,,0,0,,3584,0,0,3584,0,47,0
-san-francisco,West of Twin Peaks,graffiti,2403,0,8.8,7.9,9.9,,,0,0,,2044,0,0,2044,0,359,0
+san-francisco,Visitacion Valley,sewer-backup,113,0,0.1,0.1,0.2,4.8,,0,0,,112,0,0,112,0,1,0
+san-francisco,Visitacion Valley,abandoned-vehicle,274,0,3.7,3.0,4.7,10.2,,0,0,,271,0,0,271,0,3,0
+san-francisco,West of Twin Peaks,dirty-street,3626,0,0.3,0.2,0.4,5.1,,0,0,,3580,0,0,3580,0,46,0
+san-francisco,West of Twin Peaks,graffiti,2399,0,8.8,7.9,9.9,,,0,0,,2041,0,0,2041,0,358,0
 san-francisco,West of Twin Peaks,pothole,143,0,4.0,2.9,5.7,83.1,,0,0,,135,0,0,135,0,8,0
-san-francisco,West of Twin Peaks,sidewalk,564,0,4.4,3.9,5.1,135.4,,0,0,,503,0,0,503,0,61,0
-san-francisco,West of Twin Peaks,street-light,339,0,2.8,2.5,3.0,13.5,,0,0,,329,0,0,329,0,10,0
-san-francisco,West of Twin Peaks,tree-maintenance,752,0,118.0,55.0,,,,0,0,,364,0,0,364,0,388,0
-san-francisco,West of Twin Peaks,sewer-backup,293,0,0.2,0.1,0.2,5.0,,0,0,,285,0,0,285,0,8,0
-san-francisco,West of Twin Peaks,storm-drain,45,0,1.0,0.1,1.6,5.9,,0,0,,45,0,0,45,0,0,0
-san-francisco,West of Twin Peaks,traffic-signal,82,0,1.8,1.6,2.5,5.7,,0,0,,81,0,0,81,0,1,0
-san-francisco,West of Twin Peaks,damaged-sign,248,0,3.9,3.2,5.0,48.5,,0,0,,236,0,0,236,0,12,0
-san-francisco,West of Twin Peaks,abandoned-vehicle,1270,0,3.6,3.0,4.0,9.1,,0,0,,1254,0,0,1254,0,16,0
-san-francisco,Western Addition,dirty-street,9286,0,0.4,0.4,0.5,4.8,,0,0,,9192,0,0,9192,0,94,0
-san-francisco,Western Addition,graffiti,2315,0,4.8,4.0,6.0,96.1,,0,0,,2083,0,0,2083,0,232,0
+san-francisco,West of Twin Peaks,sidewalk,563,0,4.4,3.9,5.1,135.4,,0,0,,501,0,0,501,0,62,0
+san-francisco,West of Twin Peaks,street-light,341,0,2.8,2.4,3.0,12.8,,0,0,,334,0,0,334,0,7,0
+san-francisco,West of Twin Peaks,tree-maintenance,753,0,118.0,61.6,,,,0,0,,363,0,0,363,0,390,0
+san-francisco,West of Twin Peaks,sewer-backup,293,0,0.2,0.1,0.2,4.7,,0,0,,286,0,0,286,0,7,0
+san-francisco,West of Twin Peaks,storm-drain,46,0,1.0,0.1,1.6,5.9,,0,0,,45,0,0,45,0,1,0
+san-francisco,West of Twin Peaks,traffic-signal,82,0,1.8,1.6,2.7,5.7,,0,0,,81,0,0,81,0,1,0
+san-francisco,West of Twin Peaks,damaged-sign,249,0,3.9,3.2,5.0,48.5,,0,0,,236,0,0,236,0,13,0
+san-francisco,West of Twin Peaks,abandoned-vehicle,1275,0,3.6,3.0,4.0,9.1,,0,0,,1256,0,0,1256,0,19,0
+san-francisco,Western Addition,dirty-street,9310,0,0.4,0.4,0.5,4.8,,0,0,,9208,0,0,9208,0,102,0
+san-francisco,Western Addition,graffiti,2321,0,4.8,3.9,5.8,95.9,,0,0,,2088,0,0,2088,0,233,0
 san-francisco,Western Addition,pothole,78,0,4.3,2.0,8.2,,,0,0,,61,0,0,61,0,17,0
-san-francisco,Western Addition,sidewalk,196,0,5.0,4.2,5.6,42.8,,0,0,,187,0,0,187,0,9,0
-san-francisco,Western Addition,street-light,114,0,3.2,2.1,3.8,69.3,,0,0,,103,0,0,103,0,11,0
-san-francisco,Western Addition,tree-maintenance,321,0,,113.0,,,,0,0,,142,0,0,142,0,179,0
+san-francisco,Western Addition,sidewalk,197,0,5.2,4.2,5.6,42.8,,0,0,,187,0,0,187,0,10,0
+san-francisco,Western Addition,street-light,113,0,3.2,2.1,3.8,69.3,,0,0,,102,0,0,102,0,11,0
+san-francisco,Western Addition,tree-maintenance,322,0,,113.0,,,,0,0,,142,0,0,142,0,180,0
 san-francisco,Western Addition,sewer-backup,78,0,0.1,0.1,0.3,4.1,,0,0,,77,0,0,77,0,1,0
 san-francisco,Western Addition,storm-drain,36,0,1.1,0.9,2.2,22.1,,0,0,,35,0,0,35,0,1,0
 san-francisco,Western Addition,traffic-signal,65,0,2.0,1.6,2.9,10.1,,0,0,,62,0,0,62,0,3,0
 san-francisco,Western Addition,damaged-sign,104,0,8.8,6.5,15.4,91.7,,0,0,,97,0,0,97,0,7,0
-san-francisco,Western Addition,abandoned-vehicle,205,0,1.2,1.0,1.9,7.1,,0,0,,204,0,0,204,0,1,0
+san-francisco,Western Addition,abandoned-vehicle,207,0,1.2,1.0,1.9,7.1,,0,0,,204,0,0,204,0,3,0
