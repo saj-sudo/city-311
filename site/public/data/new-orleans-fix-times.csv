@@ -1,112 +1,112 @@
 city,area,service,requests,duplicates,median_days,median_low,median_high,p90_days,city_due_days,judged_against_due_date,met_due_date,share_on_time,closed,fixed,closed_without_work,closed_no_detail,transferred,still_open,open_past_due
-new-orleans,(citywide),pothole,1800,250,,,,,,0,0,,405,402,1,2,341,1054,0
-new-orleans,(citywide),street-light,3529,2489,102.0,98.0,107.0,,,0,0,,2137,659,0,1478,13,1379,0
-new-orleans,(citywide),missed-trash,2723,81,0.0,0.0,0.0,2.0,,0,0,,2702,26,2364,312,0,21,0
-new-orleans,(citywide),missed-recycling,546,13,0.0,0.0,1.0,4.0,,0,0,,542,7,403,132,0,4,0
-new-orleans,(citywide),bulk-pickup,25261,281,3.0,3.0,3.0,7.0,,0,0,,24919,2215,1443,21261,0,342,0
-new-orleans,(citywide),trash-cart,12782,457,6.0,6.0,6.0,75.0,,0,0,,11775,3394,297,8084,0,1007,0
-new-orleans,(citywide),illegal-dumping,3070,182,79.0,78.0,81.0,103.0,,0,0,,2373,1892,478,3,19,678,0
-new-orleans,(citywide),rats,406,22,4.0,3.0,4.0,7.0,,0,0,,322,80,0,242,84,0,0
-new-orleans,(citywide),storm-drain,1402,55,,,,,,0,0,,468,422,14,32,6,928,0
-new-orleans,(citywide),property-condition,5752,68,,,,,,0,0,,337,188,137,12,4194,1221,0
-new-orleans,(citywide),abandoned-vehicle,6415,97,5.0,4.0,5.0,,,0,0,,5179,40,1144,3995,1,1235,0
-new-orleans,(citywide),traffic-signal,1287,0,82.0,73.0,100.0,,,0,0,,748,747,0,1,15,524,0
-new-orleans,(citywide),damaged-sign,1415,4,,,,,,0,0,,448,448,0,0,0,967,0
-new-orleans,(citywide),street-repair,1537,66,,,,,,0,0,,333,279,27,27,158,1046,0
-new-orleans,(citywide),sidewalk,814,69,,,,,,0,0,,64,61,1,2,130,620,0
-new-orleans,(citywide),tree-maintenance,1743,250,,,,,,0,0,,520,481,39,0,173,1050,0
-new-orleans,(citywide),fallen-tree,358,61,28.0,15.0,42.0,,,0,0,,213,203,10,0,38,107,0
+new-orleans,(citywide),pothole,1805,249,,,,,,0,0,,404,402,0,2,341,1060,0
+new-orleans,(citywide),street-light,3519,2497,102.0,98.0,107.0,,,0,0,,2136,655,0,1481,13,1370,0
+new-orleans,(citywide),missed-trash,2718,81,0.0,0.0,0.0,2.0,,0,0,,2699,23,2365,311,0,19,0
+new-orleans,(citywide),missed-recycling,547,13,0.0,0.0,1.0,4.0,,0,0,,542,7,403,132,0,5,0
+new-orleans,(citywide),bulk-pickup,25237,269,3.0,3.0,3.0,7.0,,0,0,,24921,2214,1446,21261,0,316,0
+new-orleans,(citywide),trash-cart,12758,467,6.0,6.0,6.0,75.0,,0,0,,11742,3378,294,8070,0,1016,0
+new-orleans,(citywide),illegal-dumping,3074,182,80.0,78.0,81.0,103.0,,0,0,,2368,1889,476,3,19,687,0
+new-orleans,(citywide),rats,404,22,4.0,3.0,4.0,7.0,,0,0,,320,80,0,240,84,0,0
+new-orleans,(citywide),storm-drain,1402,55,,,,,,0,0,,467,421,14,32,6,929,0
+new-orleans,(citywide),property-condition,5748,68,,,,,,0,0,,336,187,137,12,4203,1209,0
+new-orleans,(citywide),abandoned-vehicle,6408,96,5.0,4.0,5.0,,,0,0,,5164,39,1150,3975,1,1243,0
+new-orleans,(citywide),traffic-signal,1284,0,83.0,75.0,103.0,,,0,0,,744,743,0,1,15,525,0
+new-orleans,(citywide),damaged-sign,1418,4,,,,,,0,0,,448,448,0,0,0,970,0
+new-orleans,(citywide),street-repair,1536,68,,,,,,0,0,,332,278,27,27,158,1046,0
+new-orleans,(citywide),sidewalk,818,69,,,,,,0,0,,64,61,1,2,130,624,0
+new-orleans,(citywide),tree-maintenance,1742,250,,,,,,0,0,,520,481,39,0,172,1050,0
+new-orleans,(citywide),fallen-tree,360,61,28.0,16.0,42.0,,,0,0,,213,203,10,0,38,109,0
 new-orleans,(citywide),graffiti,191,4,,25.0,,,,0,0,,93,0,0,93,0,98,0
-new-orleans,(citywide),dead-animal,527,23,1.0,0.0,1.0,2.0,,0,0,,512,19,114,379,0,15,0
-new-orleans,District A,pothole,510,63,,,,,,0,0,,127,125,0,2,93,290,0
-new-orleans,District A,street-light,769,580,84.0,71.0,92.0,,,0,0,,525,159,0,366,7,237,0
-new-orleans,District A,missed-trash,446,8,0.0,0.0,0.0,1.0,,0,0,,446,0,423,23,0,0,0
-new-orleans,District A,missed-recycling,101,1,0.0,0.0,0.0,1.0,,0,0,,101,0,92,9,0,0,0
-new-orleans,District A,bulk-pickup,3665,45,4.0,3.0,4.0,7.0,,0,0,,3630,1,359,3270,0,35,0
-new-orleans,District A,trash-cart,3413,144,7.0,7.0,7.0,79.0,,0,0,,3100,711,87,2302,0,313,0
-new-orleans,District A,illegal-dumping,292,18,77.0,76.0,81.0,100.0,,0,0,,245,190,55,0,2,45,0
+new-orleans,(citywide),dead-animal,529,24,1.0,0.0,1.0,2.0,,0,0,,513,18,115,380,0,16,0
+new-orleans,District A,pothole,512,63,,,,,,0,0,,128,126,0,2,93,291,0
+new-orleans,District A,street-light,768,579,84.0,71.0,92.0,,,0,0,,524,158,0,366,7,237,0
+new-orleans,District A,missed-trash,442,8,0.0,0.0,0.0,1.0,,0,0,,442,0,420,22,0,0,0
+new-orleans,District A,missed-recycling,102,1,0.0,0.0,0.0,1.0,,0,0,,102,0,93,9,0,0,0
+new-orleans,District A,bulk-pickup,3666,45,4.0,3.0,4.0,7.0,,0,0,,3626,1,358,3267,0,40,0
+new-orleans,District A,trash-cart,3402,148,7.0,7.0,7.0,79.0,,0,0,,3089,705,86,2298,0,313,0
+new-orleans,District A,illegal-dumping,292,18,78.0,76.0,81.0,100.0,,0,0,,244,189,55,0,2,46,0
 new-orleans,District A,rats,54,2,4.0,3.0,5.0,7.0,,0,0,,42,8,0,34,12,0,0
-new-orleans,District A,storm-drain,458,21,,,,,,0,0,,136,116,2,18,3,319,0
-new-orleans,District A,property-condition,736,6,,,,,,0,0,,51,26,24,1,536,149,0
-new-orleans,District A,abandoned-vehicle,1137,21,5.0,4.0,6.0,,,0,0,,923,8,186,729,0,214,0
+new-orleans,District A,storm-drain,459,21,,,,,,0,0,,136,116,2,18,3,320,0
+new-orleans,District A,property-condition,735,6,,,,,,0,0,,51,26,24,1,538,146,0
+new-orleans,District A,abandoned-vehicle,1135,21,5.0,4.0,6.0,,,0,0,,922,8,189,725,0,213,0
 new-orleans,District A,traffic-signal,294,0,70.0,51.0,90.0,,,0,0,,175,174,0,1,7,112,0
-new-orleans,District A,damaged-sign,291,0,,,,,,0,0,,102,102,0,0,0,189,0
-new-orleans,District A,street-repair,428,12,,341.0,,,,0,0,,111,87,11,13,33,284,0
-new-orleans,District A,sidewalk,185,8,,328.0,,,,0,0,,18,16,1,1,28,139,0
-new-orleans,District A,tree-maintenance,458,72,,325.0,,,,0,0,,126,115,11,0,24,308,0
-new-orleans,District A,fallen-tree,102,25,15.0,6.0,43.0,,,0,0,,66,66,0,0,6,30,0
-new-orleans,District A,dead-animal,120,6,0.0,0.0,1.0,2.0,,0,0,,113,1,25,87,0,7,0
-new-orleans,District B,pothole,390,56,,272.0,,,,0,0,,104,104,0,0,69,217,0
-new-orleans,District B,street-light,635,396,86.0,73.0,92.0,,,0,0,,435,125,0,310,5,195,0
-new-orleans,District B,missed-trash,499,5,0.0,0.0,0.0,1.0,,0,0,,498,0,486,12,0,1,0
-new-orleans,District B,missed-recycling,116,1,0.0,0.0,0.0,1.0,,0,0,,115,0,111,4,0,1,0
-new-orleans,District B,bulk-pickup,3242,42,4.0,4.0,4.0,7.0,,0,0,,3205,3,335,2867,0,37,0
-new-orleans,District B,trash-cart,2983,134,7.0,7.0,7.0,77.0,,0,0,,2723,473,80,2170,0,260,0
-new-orleans,District B,illegal-dumping,508,23,77.0,76.0,80.0,99.0,,0,0,,389,309,79,1,4,115,0
+new-orleans,District A,damaged-sign,290,0,,,,,,0,0,,102,102,0,0,0,188,0
+new-orleans,District A,street-repair,429,12,,341.0,,,,0,0,,111,87,11,13,33,285,0
+new-orleans,District A,sidewalk,187,8,,328.0,,,,0,0,,18,16,1,1,28,141,0
+new-orleans,District A,tree-maintenance,456,72,,325.0,,,,0,0,,126,115,11,0,23,307,0
+new-orleans,District A,fallen-tree,102,25,15.0,6.0,56.0,,,0,0,,66,66,0,0,6,30,0
+new-orleans,District A,dead-animal,119,6,0.0,0.0,1.0,2.0,,0,0,,112,0,25,87,0,7,0
+new-orleans,District B,pothole,392,56,,272.0,,,,0,0,,104,104,0,0,69,219,0
+new-orleans,District B,street-light,632,399,86.0,73.0,92.0,,,0,0,,438,125,0,313,5,189,0
+new-orleans,District B,missed-trash,500,5,0.0,0.0,0.0,1.0,,0,0,,499,0,487,12,0,1,0
+new-orleans,District B,missed-recycling,115,1,0.0,0.0,0.0,1.0,,0,0,,114,0,110,4,0,1,0
+new-orleans,District B,bulk-pickup,3235,41,4.0,4.0,4.0,7.0,,0,0,,3203,3,335,2865,0,32,0
+new-orleans,District B,trash-cart,2978,139,7.0,7.0,7.0,77.0,,0,0,,2712,468,80,2164,0,266,0
+new-orleans,District B,illegal-dumping,511,23,77.0,76.0,80.0,99.0,,0,0,,390,310,79,1,4,117,0
 new-orleans,District B,rats,125,11,3.0,3.0,4.0,7.0,,0,0,,109,32,0,77,16,0,0
-new-orleans,District B,storm-drain,343,8,,,,,,0,0,,80,76,2,2,1,262,0
-new-orleans,District B,property-condition,986,6,,,,,,0,0,,56,35,18,3,694,236,0
-new-orleans,District B,abandoned-vehicle,1723,21,7.0,6.0,7.0,,,0,0,,1358,1,275,1082,0,365,0
-new-orleans,District B,traffic-signal,451,0,96.0,77.0,126.0,,,0,0,,263,263,0,0,8,180,0
-new-orleans,District B,damaged-sign,334,2,,,,,,0,0,,136,136,0,0,0,198,0
-new-orleans,District B,street-repair,313,11,,,,,,0,0,,61,54,6,1,43,209,0
-new-orleans,District B,sidewalk,189,6,,,,,,0,0,,18,17,0,1,26,145,0
-new-orleans,District B,tree-maintenance,367,41,,310.0,,,,0,0,,107,104,3,0,21,239,0
-new-orleans,District B,fallen-tree,79,10,35.0,8.0,92.0,,,0,0,,47,46,1,0,4,28,0
+new-orleans,District B,storm-drain,342,8,,,,,,0,0,,79,75,2,2,1,262,0
+new-orleans,District B,property-condition,990,6,,,,,,0,0,,56,35,18,3,698,236,0
+new-orleans,District B,abandoned-vehicle,1728,21,7.0,6.0,7.0,,,0,0,,1358,1,276,1081,0,370,0
+new-orleans,District B,traffic-signal,450,0,97.0,78.0,127.0,,,0,0,,262,262,0,0,8,180,0
+new-orleans,District B,damaged-sign,336,2,,,,,,0,0,,136,136,0,0,0,200,0
+new-orleans,District B,street-repair,315,11,,,,,,0,0,,61,54,6,1,43,211,0
+new-orleans,District B,sidewalk,191,6,,,,,,0,0,,18,17,0,1,26,147,0
+new-orleans,District B,tree-maintenance,368,41,,310.0,,,,0,0,,107,104,3,0,21,240,0
+new-orleans,District B,fallen-tree,80,10,35.0,8.0,92.0,,,0,0,,47,46,1,0,4,29,0
 new-orleans,District B,graffiti,60,2,36.0,7.0,,,,0,0,,32,0,0,32,0,28,0
-new-orleans,District B,dead-animal,104,4,1.0,0.0,1.0,2.0,,0,0,,102,0,15,87,0,2,0
+new-orleans,District B,dead-animal,105,4,1.0,0.0,1.0,2.0,,0,0,,103,0,15,88,0,2,0
 new-orleans,District C,pothole,407,51,,,,,,0,0,,73,73,0,0,83,251,0
-new-orleans,District C,street-light,647,489,101.0,93.0,113.0,,,0,0,,386,120,0,266,1,260,0
-new-orleans,District C,missed-trash,360,8,1.0,0.0,1.0,2.0,,0,0,,359,26,327,6,0,1,0
+new-orleans,District C,street-light,647,489,101.0,93.0,113.0,,,0,0,,385,119,0,266,1,261,0
+new-orleans,District C,missed-trash,357,8,1.0,0.0,1.0,2.0,,0,0,,356,23,327,6,0,1,0
 new-orleans,District C,missed-recycling,75,4,0.0,0.0,1.0,3.0,,0,0,,75,7,65,3,0,0,0
-new-orleans,District C,bulk-pickup,3532,30,3.0,3.0,3.0,7.0,,0,0,,3476,2209,183,1084,0,56,0
-new-orleans,District C,trash-cart,2541,62,4.0,4.0,4.0,74.0,,0,0,,2335,1692,47,596,0,206,0
-new-orleans,District C,illegal-dumping,653,46,81.0,79.0,83.0,108.0,,0,0,,464,377,87,0,8,181,0
-new-orleans,District C,rats,66,2,3.0,3.0,4.0,6.0,,0,0,,49,12,0,37,17,0,0
+new-orleans,District C,bulk-pickup,3524,30,3.0,3.0,3.0,7.0,,0,0,,3477,2208,182,1087,0,47,0
+new-orleans,District C,trash-cart,2537,62,4.0,4.0,4.0,75.0,,0,0,,2331,1691,46,594,0,206,0
+new-orleans,District C,illegal-dumping,654,46,81.0,79.0,83.0,109.0,,0,0,,463,377,86,0,8,183,0
+new-orleans,District C,rats,65,2,3.0,3.0,4.0,6.0,,0,0,,48,12,0,36,17,0,0
 new-orleans,District C,storm-drain,191,7,,,,,,0,0,,62,54,6,2,0,129,0
-new-orleans,District C,property-condition,1078,25,,,,,,0,0,,58,25,33,0,785,235,0
-new-orleans,District C,abandoned-vehicle,1197,22,5.0,4.0,5.0,,,0,0,,958,5,208,745,0,239,0
-new-orleans,District C,traffic-signal,180,0,119.0,76.0,131.0,,,0,0,,97,97,0,0,0,83,0
-new-orleans,District C,damaged-sign,262,0,,,,,,0,0,,81,81,0,0,0,181,0
-new-orleans,District C,street-repair,260,11,,,,,,0,0,,43,39,3,1,35,182,0
+new-orleans,District C,property-condition,1077,25,,,,,,0,0,,58,25,33,0,785,234,0
+new-orleans,District C,abandoned-vehicle,1190,22,5.0,4.0,5.0,,,0,0,,953,4,210,739,0,237,0
+new-orleans,District C,traffic-signal,180,0,119.0,76.0,131.0,,,0,0,,96,96,0,0,0,84,0
+new-orleans,District C,damaged-sign,264,0,,,,,,0,0,,81,81,0,0,0,183,0
+new-orleans,District C,street-repair,259,11,,,,,,0,0,,42,38,3,1,35,182,0
 new-orleans,District C,sidewalk,212,32,,,,,,0,0,,7,7,0,0,36,169,0
 new-orleans,District C,tree-maintenance,287,33,,,,,,0,0,,76,67,9,0,46,165,0
 new-orleans,District C,fallen-tree,56,11,33.0,9.0,,,,0,0,,29,27,2,0,13,14,0
 new-orleans,District C,graffiti,68,0,,26.0,,,,0,0,,30,0,0,30,0,38,0
-new-orleans,District C,dead-animal,97,6,1.0,1.0,1.0,3.0,,0,0,,93,18,32,43,0,4,0
-new-orleans,District D,pothole,327,43,,,,,,0,0,,61,61,0,0,59,207,0
-new-orleans,District D,street-light,792,466,112.0,98.0,120.0,,,0,0,,455,147,0,308,0,337,0
-new-orleans,District D,missed-trash,463,12,0.0,0.0,0.0,1.0,,0,0,,458,0,423,35,0,5,0
+new-orleans,District C,dead-animal,97,6,1.0,1.0,1.0,3.0,,0,0,,94,18,33,43,0,3,0
+new-orleans,District D,pothole,328,43,,,,,,0,0,,60,60,0,0,59,209,0
+new-orleans,District D,street-light,786,472,112.0,99.0,120.0,,,0,0,,454,146,0,308,0,332,0
+new-orleans,District D,missed-trash,463,12,0.0,0.0,0.0,1.0,,0,0,,460,0,425,35,0,3,0
 new-orleans,District D,missed-recycling,72,0,0.0,0.0,0.0,1.0,,0,0,,72,0,67,5,0,0,0
-new-orleans,District D,bulk-pickup,4301,52,3.0,3.0,3.0,7.0,,0,0,,4234,1,167,4066,0,67,0
-new-orleans,District D,trash-cart,2281,75,6.0,6.0,7.0,72.0,,0,0,,2127,351,61,1715,0,154,0
-new-orleans,District D,illegal-dumping,677,45,81.0,78.0,83.0,102.0,,0,0,,529,425,104,0,2,146,0
+new-orleans,District D,bulk-pickup,4298,52,3.0,3.0,3.0,7.0,,0,0,,4245,1,167,4077,0,53,0
+new-orleans,District D,trash-cart,2279,76,6.0,6.0,7.0,72.0,,0,0,,2121,349,60,1712,0,158,0
+new-orleans,District D,illegal-dumping,674,45,81.0,78.0,83.0,102.0,,0,0,,526,422,104,0,2,146,0
 new-orleans,District D,rats,111,4,3.0,3.0,4.0,7.0,,0,0,,85,20,0,65,26,0,0
 new-orleans,District D,storm-drain,295,16,240.0,135.0,,,,0,0,,124,112,3,9,1,170,0
-new-orleans,District D,property-condition,1523,14,,,,,,0,0,,75,45,28,2,1158,290,0
-new-orleans,District D,abandoned-vehicle,1430,19,4.0,3.0,4.0,,,0,0,,1138,13,255,870,0,292,0
-new-orleans,District D,traffic-signal,202,0,71.0,55.0,123.0,186.0,,0,0,,117,117,0,0,0,85,0
+new-orleans,District D,property-condition,1518,14,,,,,,0,0,,75,45,28,2,1158,285,0
+new-orleans,District D,abandoned-vehicle,1429,18,4.0,3.0,4.0,,,0,0,,1134,13,255,866,0,295,0
+new-orleans,District D,traffic-signal,201,0,71.0,59.0,126.0,186.0,,0,0,,116,116,0,0,0,85,0
 new-orleans,District D,damaged-sign,326,1,,,,,,0,0,,80,80,0,0,0,246,0
-new-orleans,District D,street-repair,324,16,,,,,,0,0,,73,61,3,9,31,220,0
+new-orleans,District D,street-repair,322,18,,,,,,0,0,,73,61,3,9,31,218,0
 new-orleans,District D,sidewalk,130,9,,326.0,,,,0,0,,15,15,0,0,21,94,0
-new-orleans,District D,tree-maintenance,388,62,,,,,,0,0,,119,109,10,0,45,224,0
-new-orleans,District D,fallen-tree,74,11,63.0,24.0,133.0,,,0,0,,41,38,3,0,7,26,0
+new-orleans,District D,tree-maintenance,387,62,,,,,,0,0,,119,109,10,0,45,223,0
+new-orleans,District D,fallen-tree,75,11,73.0,24.0,133.0,,,0,0,,41,38,3,0,7,27,0
 new-orleans,District D,dead-animal,110,3,0.0,0.0,0.0,1.0,,0,0,,109,0,32,77,0,1,0
-new-orleans,District E,pothole,165,37,,,,,,0,0,,40,39,1,0,37,88,0
-new-orleans,District E,street-light,680,558,142.0,128.0,153.0,,,0,0,,336,108,0,228,0,344,0
-new-orleans,District E,missed-trash,945,48,1.0,0.0,1.0,3.0,,0,0,,941,0,705,236,0,4,0
-new-orleans,District E,missed-recycling,182,7,3.0,2.0,3.0,6.0,,0,0,,179,0,68,111,0,3,0
-new-orleans,District E,bulk-pickup,10520,112,3.0,3.0,3.0,7.0,,0,0,,10374,1,399,9974,0,146,0
-new-orleans,District E,trash-cart,1564,42,4.0,4.0,5.0,59.0,,0,0,,1490,167,22,1301,0,74,0
-new-orleans,District E,illegal-dumping,939,50,80.0,78.0,82.0,103.0,,0,0,,745,590,153,2,3,191,0
-new-orleans,District E,rats,50,3,4.0,3.0,5.0,8.0,,0,0,,37,8,0,29,13,0,0
+new-orleans,District E,pothole,165,36,,,,,,0,0,,39,39,0,0,37,89,0
+new-orleans,District E,street-light,680,558,142.0,128.0,153.0,,,0,0,,335,107,0,228,0,345,0
+new-orleans,District E,missed-trash,946,48,1.0,0.0,1.0,3.0,,0,0,,942,0,706,236,0,4,0
+new-orleans,District E,missed-recycling,183,7,3.0,2.0,3.0,6.0,,0,0,,179,0,68,111,0,4,0
+new-orleans,District E,bulk-pickup,10513,101,3.0,3.0,3.0,7.0,,0,0,,10370,1,404,9965,0,143,0
+new-orleans,District E,trash-cart,1562,42,4.0,4.0,5.0,59.0,,0,0,,1489,165,22,1302,0,73,0
+new-orleans,District E,illegal-dumping,942,50,80.0,78.0,82.0,103.0,,0,0,,744,590,152,2,3,195,0
+new-orleans,District E,rats,49,3,4.0,3.0,5.0,8.0,,0,0,,36,8,0,28,13,0,0
 new-orleans,District E,storm-drain,114,3,98.0,85.0,160.0,,,0,0,,65,63,1,1,1,48,0
-new-orleans,District E,property-condition,1424,17,,,,,,0,0,,95,56,33,6,1019,310,0
-new-orleans,District E,abandoned-vehicle,926,14,3.0,3.0,4.0,,,0,0,,800,13,219,568,1,125,0
-new-orleans,District E,traffic-signal,159,0,80.0,36.0,130.0,179.0,,0,0,,96,96,0,0,0,63,0
+new-orleans,District E,property-condition,1423,17,,,,,,0,0,,94,55,33,6,1022,307,0
+new-orleans,District E,abandoned-vehicle,924,14,3.0,3.0,4.0,,,0,0,,795,13,219,563,1,128,0
+new-orleans,District E,traffic-signal,158,0,80.0,45.0,130.0,179.0,,0,0,,95,95,0,0,0,63,0
 new-orleans,District E,damaged-sign,202,1,,,,,,0,0,,49,49,0,0,0,153,0
-new-orleans,District E,street-repair,211,16,,,,,,0,0,,45,38,4,3,16,150,0
+new-orleans,District E,street-repair,210,16,,,,,,0,0,,45,38,4,3,16,149,0
 new-orleans,District E,sidewalk,98,14,,,,,,0,0,,6,6,0,0,19,73,0
-new-orleans,District E,tree-maintenance,243,41,240.0,150.0,,,,0,0,,92,86,6,0,37,114,0
+new-orleans,District E,tree-maintenance,244,41,240.0,150.0,,,,0,0,,92,86,6,0,37,115,0
 new-orleans,District E,fallen-tree,47,4,16.0,4.0,34.0,,,0,0,,30,26,4,0,8,9,0
-new-orleans,District E,dead-animal,95,4,1.0,1.0,1.0,3.0,,0,0,,95,0,10,85,0,0,0
+new-orleans,District E,dead-animal,97,5,1.0,1.0,1.0,3.0,,0,0,,95,0,10,85,0,2,0
