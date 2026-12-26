@@ -1,26 +1,26 @@
 city,area,service,requests,duplicates,median_days,median_low,median_high,p90_days,city_due_days,judged_against_due_date,met_due_date,share_on_time,closed,fixed,closed_without_work,closed_no_detail,transferred,still_open,open_past_due
 buffalo,(citywide),pothole,4445,107,0.9,0.9,1.0,7.1,,0,0,,4439,0,0,4439,0,6,0
-buffalo,(citywide),street-light,2768,128,23.0,22.2,24.0,,,0,0,,2173,0,0,2173,0,595,0
-buffalo,(citywide),missed-trash,5784,95,0.8,0.8,0.8,1.8,,0,0,,5772,0,0,5772,0,12,0
+buffalo,(citywide),street-light,2766,128,23.0,22.2,24.0,,,0,0,,2171,0,0,2171,0,595,0
+buffalo,(citywide),missed-trash,5785,95,0.8,0.8,0.8,1.8,,0,0,,5772,0,0,5772,0,13,0
 buffalo,(citywide),missed-recycling,2536,25,0.9,0.9,1.0,5.5,,0,0,,2530,0,0,2530,0,6,0
 buffalo,(citywide),bulk-pickup,3066,20,0.8,0.8,0.8,1.8,,0,0,,3058,0,0,3058,0,8,0
-buffalo,(citywide),yard-waste,2090,19,0.7,0.6,0.7,2.2,,0,0,,2084,0,0,2084,0,6,0
-buffalo,(citywide),trash-cart,9529,4,10.2,9.9,11.0,48.1,,0,0,,9405,0,0,9405,0,124,0
+buffalo,(citywide),yard-waste,2090,19,0.7,0.6,0.7,2.3,,0,0,,2084,0,0,2084,0,6,0
+buffalo,(citywide),trash-cart,9529,4,10.2,10.0,11.0,48.2,,0,0,,9405,0,0,9405,0,124,0
 buffalo,(citywide),high-grass,3131,191,3.2,3.0,3.8,28.0,,0,0,,3099,0,0,3099,0,32,0
-buffalo,(citywide),rats,1703,30,15.2,14.7,16.8,42.1,,0,0,,1550,0,0,1550,0,153,0
+buffalo,(citywide),rats,1703,30,15.2,14.9,16.9,42.1,,0,0,,1550,0,0,1550,0,153,0
 buffalo,(citywide),dead-animal,991,66,6.0,4.8,8.0,75.2,,0,0,,979,0,0,979,0,12,0
-buffalo,(citywide),illegal-dumping,2141,37,0.9,0.8,0.9,17.9,,0,0,,2083,0,0,2083,0,58,0
-buffalo,(citywide),property-condition,5434,0,7.1,7.0,7.8,69.8,,0,0,,5145,0,0,5145,0,289,0
-buffalo,(citywide),traffic-signal,1208,155,13.0,11.8,15.0,,,0,0,,965,0,0,965,0,243,0
+buffalo,(citywide),illegal-dumping,2141,37,0.9,0.8,0.9,18.0,,0,0,,2083,0,0,2083,0,58,0
+buffalo,(citywide),property-condition,5434,0,7.1,7.0,7.8,70.0,,0,0,,5145,0,0,5145,0,289,0
+buffalo,(citywide),traffic-signal,1210,156,13.1,11.8,15.0,,,0,0,,965,0,0,965,0,245,0
 buffalo,(citywide),damaged-sign,1060,56,,,,,,0,0,,150,0,0,150,0,910,0
-buffalo,(citywide),street-repair,586,14,34.1,25.0,44.9,,,0,0,,454,0,0,454,0,132,0
+buffalo,(citywide),street-repair,586,14,34.1,25.9,44.9,,,0,0,,454,0,0,454,0,132,0
 buffalo,(citywide),sidewalk,914,18,17.9,16.8,18.9,47.3,,0,0,,893,0,0,893,0,21,0
 buffalo,(citywide),unshoveled-sidewalk,581,0,3.9,3.6,4.2,16.0,,0,0,,581,0,0,581,0,0,0
-buffalo,(citywide),tree-maintenance,1567,31,9.1,8.2,10.8,48.2,,0,0,,1513,0,0,1513,0,54,0
-buffalo,(citywide),fallen-tree,912,36,2.9,2.7,3.7,30.2,,0,0,,885,0,0,885,0,27,0
+buffalo,(citywide),tree-maintenance,1567,31,9.1,8.4,10.8,48.2,,0,0,,1513,0,0,1513,0,54,0
+buffalo,(citywide),fallen-tree,916,36,2.9,2.7,3.7,30.2,,0,0,,887,0,0,887,0,29,0
 buffalo,(citywide),abandoned-vehicle,533,7,3.8,3.0,4.0,8.9,,0,0,,529,0,0,529,0,4,0
-buffalo,(citywide),parking,5143,0,0.7,0.7,0.8,4.0,,0,0,,5131,0,0,5131,0,12,0
-buffalo,(citywide),graffiti,103,37,3.9,2.5,6.0,43.9,,0,0,,96,0,0,96,0,7,0
+buffalo,(citywide),parking,5144,0,0.7,0.7,0.8,4.0,,0,0,,5130,0,0,5130,0,14,0
+buffalo,(citywide),graffiti,103,37,3.9,2.7,6.0,43.9,,0,0,,96,0,0,96,0,7,0
 buffalo,Allentown,pothole,138,6,0.9,0.5,1.1,5.0,,0,0,,138,0,0,138,0,0,0
 buffalo,Allentown,street-light,61,4,38.9,22.2,,,,0,0,,34,0,0,34,0,27,0
 buffalo,Allentown,missed-trash,83,0,0.8,0.3,0.8,1.8,,0,0,,83,0,0,83,0,0,0
@@ -63,15 +63,15 @@ buffalo,Central,missed-trash,146,2,0.8,0.8,0.9,1.3,,0,0,,146,0,0,146,0,0,0
 buffalo,Central,missed-recycling,39,0,0.9,0.2,1.1,5.8,,0,0,,39,0,0,39,0,0,0
 buffalo,Central,trash-cart,48,0,26.1,15.1,32.0,52.2,,0,0,,48,0,0,48,0,0,0
 buffalo,Central,property-condition,34,0,15.3,10.9,35.9,100.9,,0,0,,27,0,0,27,0,7,0
-buffalo,Central,traffic-signal,89,19,12.0,8.0,19.8,54.9,,0,0,,80,0,0,80,0,9,0
+buffalo,Central,traffic-signal,89,19,12.0,8.0,19.8,55.2,,0,0,,80,0,0,80,0,9,0
 buffalo,Central,damaged-sign,55,5,,,,,,0,0,,8,0,0,8,0,47,0
 buffalo,Central,unshoveled-sidewalk,59,0,5.1,4.2,7.1,12.9,,0,0,,59,0,0,59,0,0,0
 buffalo,Central,parking,239,0,0.6,0.1,0.8,3.0,,0,0,,239,0,0,239,0,0,0
 buffalo,Central Park,pothole,89,1,0.7,0.6,1.1,4.1,,0,0,,89,0,0,89,0,0,0
-buffalo,Central Park,street-light,114,5,25.2,21.1,29.2,,,0,0,,83,0,0,83,0,31,0
-buffalo,Central Park,missed-trash,146,1,0.8,0.7,0.8,1.8,,0,0,,145,0,0,145,0,1,0
+buffalo,Central Park,street-light,114,5,26.0,21.1,29.2,,,0,0,,83,0,0,83,0,31,0
+buffalo,Central Park,missed-trash,147,1,0.8,0.7,0.8,1.8,,0,0,,145,0,0,145,0,2,0
 buffalo,Central Park,missed-recycling,54,1,1.2,0.9,2.9,4.8,,0,0,,53,0,0,53,0,1,0
-buffalo,Central Park,bulk-pickup,63,1,0.7,0.3,0.9,1.9,,0,0,,62,0,0,62,0,1,0
+buffalo,Central Park,bulk-pickup,63,1,0.7,0.3,0.9,2.0,,0,0,,62,0,0,62,0,1,0
 buffalo,Central Park,yard-waste,118,1,0.3,0.2,0.7,2.1,,0,0,,117,0,0,117,0,1,0
 buffalo,Central Park,trash-cart,216,0,8.9,7.5,10.3,49.5,,0,0,,215,0,0,215,0,1,0
 buffalo,Central Park,high-grass,49,12,10.9,7.2,13.7,28.9,,0,0,,49,0,0,49,0,0,0
@@ -82,11 +82,11 @@ buffalo,Central Park,tree-maintenance,49,0,8.1,6.0,14.0,50.1,,0,0,,48,0,0,48,0,1
 buffalo,Central Park,fallen-tree,31,4,3.7,0.9,5.8,44.7,,0,0,,31,0,0,31,0,0,0
 buffalo,Central Park,parking,73,0,1.0,0.6,1.7,3.6,,0,0,,71,0,0,71,0,2,0
 buffalo,Delavan Grider,pothole,94,2,1.1,0.8,1.2,9.7,,0,0,,94,0,0,94,0,0,0
-buffalo,Delavan Grider,street-light,64,4,22.1,17.0,23.9,41.0,,0,0,,56,0,0,56,0,8,0
+buffalo,Delavan Grider,street-light,64,4,22.1,17.0,24.2,41.0,,0,0,,56,0,0,56,0,8,0
 buffalo,Delavan Grider,missed-trash,188,2,0.8,0.7,0.9,2.0,,0,0,,188,0,0,188,0,0,0
 buffalo,Delavan Grider,missed-recycling,41,0,1.1,0.2,2.7,5.0,,0,0,,41,0,0,41,0,0,0
 buffalo,Delavan Grider,bulk-pickup,94,0,0.8,0.3,0.9,2.0,,0,0,,94,0,0,94,0,0,0
-buffalo,Delavan Grider,yard-waste,35,0,0.3,0.2,0.8,1.8,,0,0,,34,0,0,34,0,1,0
+buffalo,Delavan Grider,yard-waste,35,0,0.3,0.2,0.8,2.0,,0,0,,34,0,0,34,0,1,0
 buffalo,Delavan Grider,trash-cart,245,1,9.8,7.9,14.1,48.3,,0,0,,243,0,0,243,0,2,0
 buffalo,Delavan Grider,high-grass,107,0,0.9,0.8,1.0,8.7,,0,0,,105,0,0,105,0,2,0
 buffalo,Delavan Grider,rats,41,1,16.9,9.0,28.1,43.0,,0,0,,39,0,0,39,0,2,0
@@ -98,10 +98,10 @@ buffalo,Ellicott,pothole,76,1,0.6,0.2,1.0,5.1,,0,0,,76,0,0,76,0,0,0
 buffalo,Ellicott,missed-trash,63,0,0.6,0.3,0.8,1.1,,0,0,,63,0,0,63,0,0,0
 buffalo,Ellicott,trash-cart,54,0,8.5,6.2,14.9,56.8,,0,0,,53,0,0,53,0,1,0
 buffalo,Ellicott,high-grass,35,6,11.0,7.5,13.0,34.6,,0,0,,35,0,0,35,0,0,0
-buffalo,Ellicott,traffic-signal,31,2,26.9,7.1,37.8,50.1,,0,0,,28,0,0,28,0,3,0
+buffalo,Ellicott,traffic-signal,31,2,26.9,7.1,37.8,56.8,,0,0,,28,0,0,28,0,3,0
 buffalo,Ellicott,parking,44,0,1.2,0.6,1.7,4.9,,0,0,,44,0,0,44,0,0,0
 buffalo,Elmwood Bidwell,pothole,193,4,1.0,0.9,1.2,5.1,,0,0,,192,0,0,192,0,1,0
-buffalo,Elmwood Bidwell,street-light,216,7,23.9,20.7,28.9,,,0,0,,167,0,0,167,0,49,0
+buffalo,Elmwood Bidwell,street-light,215,7,23.9,20.7,28.9,,,0,0,,166,0,0,166,0,49,0
 buffalo,Elmwood Bidwell,missed-trash,260,4,0.7,0.7,0.8,1.8,,0,0,,260,0,0,260,0,0,0
 buffalo,Elmwood Bidwell,missed-recycling,98,0,1.0,0.8,1.8,6.9,,0,0,,98,0,0,98,0,0,0
 buffalo,Elmwood Bidwell,bulk-pickup,130,0,0.8,0.6,0.9,2.0,,0,0,,130,0,0,130,0,0,0
@@ -127,7 +127,7 @@ buffalo,Elmwood Bryant,yard-waste,151,5,0.7,0.6,0.8,2.9,,0,0,,151,0,0,151,0,0,0
 buffalo,Elmwood Bryant,trash-cart,271,0,8.0,7.4,14.2,47.1,,0,0,,268,0,0,268,0,3,0
 buffalo,Elmwood Bryant,high-grass,34,2,2.2,1.1,4.1,14.2,,0,0,,34,0,0,34,0,0,0
 buffalo,Elmwood Bryant,illegal-dumping,31,1,0.8,0.6,5.0,24.1,,0,0,,30,0,0,30,0,1,0
-buffalo,Elmwood Bryant,property-condition,154,0,3.0,2.2,4.2,22.2,,0,0,,147,0,0,147,0,7,0
+buffalo,Elmwood Bryant,property-condition,154,0,3.0,2.2,4.2,24.1,,0,0,,147,0,0,147,0,7,0
 buffalo,Elmwood Bryant,traffic-signal,58,7,15.9,7.1,26.8,76.1,,0,0,,47,0,0,47,0,11,0
 buffalo,Elmwood Bryant,damaged-sign,33,0,,,,,,0,0,,0,0,0,0,0,33,0
 buffalo,Elmwood Bryant,tree-maintenance,79,6,7.9,6.4,11.9,37.0,,0,0,,78,0,0,78,0,1,0
@@ -135,7 +135,7 @@ buffalo,Elmwood Bryant,fallen-tree,59,2,2.2,0.9,4.9,51.0,,0,0,,58,0,0,58,0,1,0
 buffalo,Elmwood Bryant,parking,364,0,0.6,0.3,0.8,3.8,,0,0,,363,0,0,363,0,1,0
 buffalo,Fillmore-Leroy,pothole,63,1,1.2,0.8,1.2,5.8,,0,0,,63,0,0,63,0,0,0
 buffalo,Fillmore-Leroy,street-light,30,0,27.1,16.0,36.9,,,0,0,,24,0,0,24,0,6,0
-buffalo,Fillmore-Leroy,missed-trash,166,0,0.8,0.8,0.8,1.8,,0,0,,165,0,0,165,0,1,0
+buffalo,Fillmore-Leroy,missed-trash,166,0,0.8,0.8,0.9,1.8,,0,0,,165,0,0,165,0,1,0
 buffalo,Fillmore-Leroy,missed-recycling,58,0,1.0,0.8,2.9,4.9,,0,0,,58,0,0,58,0,0,0
 buffalo,Fillmore-Leroy,bulk-pickup,83,0,0.8,0.7,0.9,1.9,,0,0,,82,0,0,82,0,1,0
 buffalo,Fillmore-Leroy,yard-waste,36,0,0.9,0.3,1.0,3.8,,0,0,,36,0,0,36,0,0,0
@@ -147,7 +147,7 @@ buffalo,Fillmore-Leroy,property-condition,136,0,1.1,0.9,1.8,5.8,,0,0,,136,0,0,13
 buffalo,Fillmore-Leroy,tree-maintenance,40,0,6.8,3.0,13.9,42.2,,0,0,,40,0,0,40,0,0,0
 buffalo,Fillmore-Leroy,parking,68,0,0.9,0.1,1.0,4.9,,0,0,,68,0,0,68,0,0,0
 buffalo,First Ward,pothole,52,1,0.7,0.3,1.0,4.0,,0,0,,52,0,0,52,0,0,0
-buffalo,First Ward,street-light,30,4,22.1,15.1,47.0,,,0,0,,18,0,0,18,0,12,0
+buffalo,First Ward,street-light,30,4,22.1,15.1,249.1,,,0,0,,18,0,0,18,0,12,0
 buffalo,First Ward,missed-trash,82,1,0.7,0.3,0.8,1.1,,0,0,,82,0,0,82,0,0,0
 buffalo,First Ward,missed-recycling,30,0,1.0,0.7,1.1,2.6,,0,0,,30,0,0,30,0,0,0
 buffalo,First Ward,bulk-pickup,37,0,0.8,0.3,0.9,1.2,,0,0,,37,0,0,37,0,0,0
@@ -169,16 +169,16 @@ buffalo,Fruit Belt,damaged-sign,31,3,,,,,,0,0,,1,0,0,1,0,30,0
 buffalo,Fruit Belt,tree-maintenance,30,0,20.8,10.0,26.8,147.1,,0,0,,27,0,0,27,0,3,0
 buffalo,Fruit Belt,parking,148,0,0.6,0.2,0.7,4.8,,0,0,,148,0,0,148,0,0,0
 buffalo,Genesee-Moselle,pothole,194,1,0.8,0.7,1.1,9.2,,0,0,,194,0,0,194,0,0,0
-buffalo,Genesee-Moselle,street-light,83,1,22.0,16.2,26.6,,,0,0,,64,0,0,64,0,19,0
+buffalo,Genesee-Moselle,street-light,83,1,22.0,16.6,26.6,,,0,0,,64,0,0,64,0,19,0
 buffalo,Genesee-Moselle,missed-trash,193,7,0.8,0.7,0.8,1.9,,0,0,,193,0,0,193,0,0,0
 buffalo,Genesee-Moselle,missed-recycling,105,1,1.0,0.9,1.0,5.8,,0,0,,104,0,0,104,0,1,0
 buffalo,Genesee-Moselle,bulk-pickup,116,0,0.8,0.8,0.9,1.8,,0,0,,116,0,0,116,0,0,0
-buffalo,Genesee-Moselle,trash-cart,384,0,8.7,7.8,11.0,36.1,,0,0,,380,0,0,380,0,4,0
+buffalo,Genesee-Moselle,trash-cart,384,0,8.7,7.8,11.2,36.1,,0,0,,380,0,0,380,0,4,0
 buffalo,Genesee-Moselle,high-grass,202,0,3.0,2.7,6.0,49.9,,0,0,,201,0,0,201,0,1,0
 buffalo,Genesee-Moselle,rats,75,3,15.1,10.9,21.0,42.0,,0,0,,69,0,0,69,0,6,0
 buffalo,Genesee-Moselle,dead-animal,50,1,10.1,2.9,33.1,86.4,,0,0,,50,0,0,50,0,0,0
 buffalo,Genesee-Moselle,illegal-dumping,255,5,0.9,0.7,1.3,14.9,,0,0,,251,0,0,251,0,4,0
-buffalo,Genesee-Moselle,property-condition,205,0,6.0,4.7,8.0,60.0,,0,0,,195,0,0,195,0,10,0
+buffalo,Genesee-Moselle,property-condition,205,0,6.0,4.7,8.1,60.0,,0,0,,195,0,0,195,0,10,0
 buffalo,Genesee-Moselle,traffic-signal,33,19,15.1,4.0,21.1,97.9,,0,0,,30,0,0,30,0,3,0
 buffalo,Genesee-Moselle,damaged-sign,32,0,,,,,,0,0,,5,0,0,5,0,27,0
 buffalo,Genesee-Moselle,tree-maintenance,45,0,12.0,5.0,22.1,48.8,,0,0,,42,0,0,42,0,3,0
@@ -211,14 +211,14 @@ buffalo,Hopkins-Tifft,missed-trash,127,2,0.8,0.8,0.9,1.3,,0,0,,127,0,0,127,0,0,0
 buffalo,Hopkins-Tifft,missed-recycling,70,0,0.9,0.8,1.0,3.6,,0,0,,69,0,0,69,0,1,0
 buffalo,Hopkins-Tifft,bulk-pickup,71,0,0.3,0.2,0.8,1.2,,0,0,,71,0,0,71,0,0,0
 buffalo,Hopkins-Tifft,yard-waste,40,0,0.7,0.3,0.9,1.1,,0,0,,40,0,0,40,0,0,0
-buffalo,Hopkins-Tifft,trash-cart,346,1,9.9,7.9,11.9,37.9,,0,0,,343,0,0,343,0,3,0
+buffalo,Hopkins-Tifft,trash-cart,346,1,9.9,8.0,11.9,37.9,,0,0,,343,0,0,343,0,3,0
 buffalo,Hopkins-Tifft,high-grass,124,26,7.1,5.2,11.7,28.3,,0,0,,122,0,0,122,0,2,0
 buffalo,Hopkins-Tifft,rats,57,0,21.8,14.0,29.1,46.0,,0,0,,48,0,0,48,0,9,0
 buffalo,Hopkins-Tifft,dead-animal,41,1,9.2,1.1,18.7,74.3,,0,0,,41,0,0,41,0,0,0
 buffalo,Hopkins-Tifft,illegal-dumping,41,0,1.8,0.3,4.8,26.1,,0,0,,40,0,0,40,0,1,0
 buffalo,Hopkins-Tifft,property-condition,191,0,22.1,15.6,35.1,109.0,,0,0,,181,0,0,181,0,10,0
 buffalo,Hopkins-Tifft,tree-maintenance,42,2,13.9,8.0,22.9,139.1,,0,0,,38,0,0,38,0,4,0
-buffalo,Hopkins-Tifft,fallen-tree,31,1,1.6,0.9,5.7,20.2,,0,0,,29,0,0,29,0,2,0
+buffalo,Hopkins-Tifft,fallen-tree,31,1,1.0,0.9,3.9,16.8,,0,0,,31,0,0,31,0,0,0
 buffalo,Hopkins-Tifft,parking,110,0,0.8,0.6,1.1,4.5,,0,0,,110,0,0,110,0,0,0
 buffalo,Kaisertown,pothole,89,5,1.0,0.7,1.3,5.2,,0,0,,89,0,0,89,0,0,0
 buffalo,Kaisertown,street-light,76,2,22.1,20.2,27.9,,,0,0,,63,0,0,63,0,13,0
@@ -236,7 +236,7 @@ buffalo,Kaisertown,tree-maintenance,39,0,9.9,5.2,15.7,65.8,,0,0,,38,0,0,38,0,1,0
 buffalo,Kaisertown,parking,124,0,0.9,0.6,1.4,5.7,,0,0,,124,0,0,124,0,0,0
 buffalo,Kenfield,pothole,94,1,0.8,0.6,1.2,9.9,,0,0,,94,0,0,94,0,0,0
 buffalo,Kenfield,street-light,56,4,21.1,17.0,28.2,42.0,,0,0,,45,0,0,45,0,11,0
-buffalo,Kenfield,missed-trash,158,1,0.8,0.7,0.9,2.0,,0,0,,156,0,0,156,0,2,0
+buffalo,Kenfield,missed-trash,158,1,0.8,0.8,0.9,2.0,,0,0,,156,0,0,156,0,2,0
 buffalo,Kenfield,missed-recycling,67,0,0.9,0.2,1.0,5.0,,0,0,,67,0,0,67,0,0,0
 buffalo,Kenfield,bulk-pickup,101,0,0.8,0.8,0.9,1.7,,0,0,,100,0,0,100,0,1,0
 buffalo,Kenfield,yard-waste,34,0,0.2,0.1,0.7,0.9,,0,0,,34,0,0,34,0,0,0
@@ -265,14 +265,14 @@ buffalo,Kensington-Bailey,tree-maintenance,85,0,7.8,4.8,9.9,27.1,,0,0,,83,0,0,83
 buffalo,Kensington-Bailey,fallen-tree,48,0,2.0,0.9,4.8,23.9,,0,0,,47,0,0,47,0,1,0
 buffalo,Kensington-Bailey,parking,101,0,0.8,0.6,1.0,4.0,,0,0,,101,0,0,101,0,0,0
 buffalo,Lovejoy,pothole,241,13,0.7,0.6,0.9,11.2,,0,0,,241,0,0,241,0,0,0
-buffalo,Lovejoy,street-light,99,7,22.2,20.2,26.0,190.9,,0,0,,79,0,0,79,0,20,0
+buffalo,Lovejoy,street-light,99,7,22.3,20.4,26.0,190.9,,0,0,,79,0,0,79,0,20,0
 buffalo,Lovejoy,missed-trash,189,0,0.8,0.7,0.9,1.8,,0,0,,188,0,0,188,0,1,0
 buffalo,Lovejoy,missed-recycling,108,0,0.8,0.2,0.9,6.6,,0,0,,108,0,0,108,0,0,0
 buffalo,Lovejoy,bulk-pickup,103,1,0.8,0.3,0.9,1.8,,0,0,,103,0,0,103,0,0,0
 buffalo,Lovejoy,yard-waste,43,0,0.3,0.1,0.7,1.1,,0,0,,43,0,0,43,0,0,0
 buffalo,Lovejoy,trash-cart,357,0,8.0,7.7,10.9,44.5,,0,0,,352,0,0,352,0,5,0
 buffalo,Lovejoy,high-grass,133,7,7.0,6.3,8.0,14.3,,0,0,,133,0,0,133,0,0,0
-buffalo,Lovejoy,rats,65,1,20.9,9.9,26.8,43.0,,0,0,,58,0,0,58,0,7,0
+buffalo,Lovejoy,rats,65,1,20.9,10.0,26.8,43.0,,0,0,,58,0,0,58,0,7,0
 buffalo,Lovejoy,illegal-dumping,96,2,0.9,0.2,1.9,10.7,,0,0,,96,0,0,96,0,0,0
 buffalo,Lovejoy,property-condition,290,0,9.0,7.2,10.2,23.1,,0,0,,289,0,0,289,0,1,0
 buffalo,Lovejoy,traffic-signal,67,15,19.0,9.3,26.7,100.1,,0,0,,60,0,0,60,0,7,0
@@ -290,7 +290,7 @@ buffalo,Lower West Side,illegal-dumping,37,0,0.8,0.1,3.0,12.8,,0,0,,36,0,0,36,0,
 buffalo,Lower West Side,property-condition,95,0,6.8,4.2,8.2,27.0,,0,0,,92,0,0,92,0,3,0
 buffalo,Lower West Side,parking,131,0,0.7,0.5,0.9,4.2,,0,0,,130,0,0,130,0,1,0
 buffalo,MLK Park,pothole,56,0,1.0,0.6,1.2,8.2,,0,0,,56,0,0,56,0,0,0
-buffalo,MLK Park,street-light,41,2,25.2,21.9,30.2,,,0,0,,31,0,0,31,0,10,0
+buffalo,MLK Park,street-light,41,2,26.9,21.9,30.2,,,0,0,,31,0,0,31,0,10,0
 buffalo,MLK Park,missed-trash,178,3,0.6,0.3,0.8,1.7,,0,0,,178,0,0,178,0,0,0
 buffalo,MLK Park,bulk-pickup,55,0,0.7,0.3,0.9,1.7,,0,0,,55,0,0,55,0,0,0
 buffalo,MLK Park,yard-waste,36,0,0.1,0.0,0.6,1.1,,0,0,,36,0,0,36,0,0,0
@@ -302,7 +302,7 @@ buffalo,MLK Park,property-condition,75,0,14.2,7.0,35.0,94.0,,0,0,,69,0,0,69,0,6,
 buffalo,MLK Park,parking,39,0,0.2,0.0,0.7,4.1,,0,0,,39,0,0,39,0,0,0
 buffalo,Masten Park,pothole,130,5,0.9,0.6,1.2,6.2,,0,0,,130,0,0,130,0,0,0
 buffalo,Masten Park,street-light,61,1,16.7,14.0,20.1,35.9,,0,0,,52,0,0,52,0,9,0
-buffalo,Masten Park,missed-trash,194,1,0.8,0.7,0.9,1.7,,0,0,,193,0,0,193,0,1,0
+buffalo,Masten Park,missed-trash,194,1,0.8,0.7,0.9,1.8,,0,0,,193,0,0,193,0,1,0
 buffalo,Masten Park,missed-recycling,76,0,0.8,0.3,1.1,5.0,,0,0,,76,0,0,76,0,0,0
 buffalo,Masten Park,bulk-pickup,76,1,0.8,0.7,0.9,1.2,,0,0,,76,0,0,76,0,0,0
 buffalo,Masten Park,yard-waste,54,0,0.3,0.2,0.8,1.9,,0,0,,54,0,0,54,0,0,0
@@ -310,13 +310,13 @@ buffalo,Masten Park,trash-cart,261,1,16.0,10.8,19.2,66.9,,0,0,,261,0,0,261,0,0,0
 buffalo,Masten Park,high-grass,131,2,2.3,1.0,4.8,34.9,,0,0,,129,0,0,129,0,2,0
 buffalo,Masten Park,rats,63,0,20.6,13.9,24.2,36.1,,0,0,,58,0,0,58,0,5,0
 buffalo,Masten Park,dead-animal,39,1,3.3,1.9,7.1,36.7,,0,0,,39,0,0,39,0,0,0
-buffalo,Masten Park,illegal-dumping,132,1,1.1,0.7,3.0,17.9,,0,0,,130,0,0,130,0,2,0
+buffalo,Masten Park,illegal-dumping,132,1,1.1,0.7,3.0,18.0,,0,0,,130,0,0,130,0,2,0
 buffalo,Masten Park,property-condition,196,0,14.1,10.7,20.7,83.0,,0,0,,178,0,0,178,0,18,0
 buffalo,Masten Park,traffic-signal,59,8,10.0,6.0,20.0,,,0,0,,49,0,0,49,0,10,0
 buffalo,Masten Park,tree-maintenance,32,0,5.1,2.0,17.5,106.0,,0,0,,30,0,0,30,0,2,0
 buffalo,Masten Park,parking,68,0,0.3,0.1,1.0,4.2,,0,0,,68,0,0,68,0,0,0
 buffalo,North Park,pothole,199,2,0.8,0.7,1.0,6.0,,0,0,,198,0,0,198,0,1,0
-buffalo,North Park,street-light,212,13,22.0,20.0,26.0,,,0,0,,173,0,0,173,0,39,0
+buffalo,North Park,street-light,212,13,22.0,20.2,26.0,,,0,0,,173,0,0,173,0,39,0
 buffalo,North Park,missed-trash,198,5,0.8,0.8,0.9,2.0,,0,0,,198,0,0,198,0,0,0
 buffalo,North Park,missed-recycling,145,4,2.6,1.3,2.8,5.0,,0,0,,145,0,0,145,0,0,0
 buffalo,North Park,bulk-pickup,142,1,0.7,0.3,0.8,1.9,,0,0,,142,0,0,142,0,0,0
@@ -334,16 +334,16 @@ buffalo,North Park,sidewalk,86,1,19.9,17.2,22.9,39.9,,0,0,,84,0,0,84,0,2,0
 buffalo,North Park,unshoveled-sidewalk,95,0,7.3,5.7,9.8,19.8,,0,0,,95,0,0,95,0,0,0
 buffalo,North Park,tree-maintenance,115,2,6.8,5.8,9.7,44.0,,0,0,,115,0,0,115,0,0,0
 buffalo,North Park,fallen-tree,44,2,5.1,0.9,9.9,137.0,,0,0,,44,0,0,44,0,0,0
-buffalo,North Park,parking,313,0,0.8,0.7,0.9,4.0,,0,0,,312,0,0,312,0,1,0
+buffalo,North Park,parking,312,0,0.8,0.7,0.9,4.0,,0,0,,311,0,0,311,0,1,0
 buffalo,Parkside,pothole,206,3,0.7,0.6,1.0,6.9,,0,0,,206,0,0,206,0,0,0
-buffalo,Parkside,street-light,164,6,22.1,20.0,27.8,,,0,0,,124,0,0,124,0,40,0
+buffalo,Parkside,street-light,164,6,22.8,20.0,27.8,,,0,0,,124,0,0,124,0,40,0
 buffalo,Parkside,missed-trash,124,3,0.8,0.8,0.9,2.0,,0,0,,123,0,0,123,0,1,0
 buffalo,Parkside,missed-recycling,100,1,1.0,0.9,2.8,3.9,,0,0,,100,0,0,100,0,0,0
 buffalo,Parkside,bulk-pickup,62,0,0.8,0.7,0.9,1.9,,0,0,,62,0,0,62,0,0,0
 buffalo,Parkside,yard-waste,171,4,0.8,0.7,0.9,2.9,,0,0,,170,0,0,170,0,1,0
 buffalo,Parkside,trash-cart,225,0,11.6,9.0,13.9,47.9,,0,0,,222,0,0,222,0,3,0
 buffalo,Parkside,high-grass,59,3,3.7,1.8,5.7,11.7,,0,0,,59,0,0,59,0,0,0
-buffalo,Parkside,rats,31,1,20.9,9.1,25.0,34.1,,0,0,,28,0,0,28,0,3,0
+buffalo,Parkside,rats,31,1,20.9,9.1,27.0,34.1,,0,0,,28,0,0,28,0,3,0
 buffalo,Parkside,dead-animal,30,1,3.3,2.0,19.2,73.3,,0,0,,29,0,0,29,0,1,0
 buffalo,Parkside,property-condition,113,0,3.8,2.9,5.0,18.7,,0,0,,111,0,0,111,0,2,0
 buffalo,Parkside,traffic-signal,44,2,19.0,9.0,49.9,,,0,0,,29,0,0,29,0,15,0
@@ -351,7 +351,7 @@ buffalo,Parkside,damaged-sign,57,5,,,,,,0,0,,0,0,0,0,0,57,0
 buffalo,Parkside,sidewalk,34,0,16.9,12.2,19.0,48.1,,0,0,,34,0,0,34,0,0,0
 buffalo,Parkside,tree-maintenance,56,2,12.9,11.0,20.8,143.0,,0,0,,54,0,0,54,0,2,0
 buffalo,Parkside,fallen-tree,48,2,3.0,0.9,6.7,28.0,,0,0,,47,0,0,47,0,1,0
-buffalo,Parkside,parking,151,0,0.8,0.7,1.6,4.9,,0,0,,151,0,0,151,0,0,0
+buffalo,Parkside,parking,152,0,0.8,0.7,1.6,4.9,,0,0,,151,0,0,151,0,1,0
 buffalo,Pratt-Willert,pothole,35,0,0.7,0.1,1.1,4.1,,0,0,,35,0,0,35,0,0,0
 buffalo,Pratt-Willert,street-light,33,3,28.9,19.8,32.8,,,0,0,,27,0,0,27,0,6,0
 buffalo,Pratt-Willert,missed-trash,65,2,0.8,0.3,0.9,2.0,,0,0,,65,0,0,65,0,0,0
@@ -362,7 +362,7 @@ buffalo,Pratt-Willert,high-grass,63,1,3.0,1.9,3.8,9.0,,0,0,,61,0,0,61,0,2,0
 buffalo,Pratt-Willert,rats,34,2,20.8,14.6,28.1,35.1,,0,0,,30,0,0,30,0,4,0
 buffalo,Pratt-Willert,illegal-dumping,34,0,0.6,0.1,1.0,14.1,,0,0,,34,0,0,34,0,0,0
 buffalo,Pratt-Willert,property-condition,41,0,11.8,5.9,15.2,78.8,,0,0,,38,0,0,38,0,3,0
-buffalo,Pratt-Willert,traffic-signal,38,4,3.9,1.1,6.9,37.0,,0,0,,34,0,0,34,0,4,0
+buffalo,Pratt-Willert,traffic-signal,40,5,4.0,1.1,6.9,49.1,,0,0,,34,0,0,34,0,6,0
 buffalo,Pratt-Willert,tree-maintenance,35,0,11.9,7.9,29.1,149.9,,0,0,,32,0,0,32,0,3,0
 buffalo,Pratt-Willert,parking,38,0,0.6,0.1,1.1,4.9,,0,0,,38,0,0,38,0,0,0
 buffalo,Riverside,pothole,82,2,0.7,0.3,1.2,14.1,,0,0,,80,0,0,80,0,2,0
@@ -371,24 +371,24 @@ buffalo,Riverside,missed-trash,182,5,0.8,0.7,0.9,1.8,,0,0,,182,0,0,182,0,0,0
 buffalo,Riverside,missed-recycling,50,1,2.7,1.0,2.9,4.9,,0,0,,50,0,0,50,0,0,0
 buffalo,Riverside,bulk-pickup,110,0,0.8,0.7,0.8,2.0,,0,0,,110,0,0,110,0,0,0
 buffalo,Riverside,yard-waste,36,0,0.3,0.1,0.8,2.7,,0,0,,35,0,0,35,0,1,0
-buffalo,Riverside,trash-cart,380,1,12.0,10.0,14.9,51.9,,0,0,,370,0,0,370,0,10,0
+buffalo,Riverside,trash-cart,380,1,12.0,10.1,14.9,51.9,,0,0,,370,0,0,370,0,10,0
 buffalo,Riverside,high-grass,89,10,15.5,8.2,21.9,68.3,,0,0,,89,0,0,89,0,0,0
 buffalo,Riverside,rats,46,0,17.8,11.8,27.1,,,0,0,,37,0,0,37,0,9,0
-buffalo,Riverside,dead-animal,37,3,10.9,1.0,33.0,90.2,,0,0,,34,0,0,34,0,3,0
+buffalo,Riverside,dead-animal,37,3,10.9,4.9,33.0,90.2,,0,0,,34,0,0,34,0,3,0
 buffalo,Riverside,illegal-dumping,33,0,1.9,0.8,3.1,22.9,,0,0,,32,0,0,32,0,1,0
 buffalo,Riverside,property-condition,211,0,24.8,20.0,31.9,96.9,,0,0,,206,0,0,206,0,5,0
 buffalo,Riverside,damaged-sign,39,2,,,,,,0,0,,3,0,0,3,0,36,0
 buffalo,Riverside,tree-maintenance,30,0,7.8,3.8,16.9,40.1,,0,0,,30,0,0,30,0,0,0
 buffalo,Riverside,parking,218,0,0.7,0.5,0.9,4.7,,0,0,,217,0,0,217,0,1,0
 buffalo,Schiller Park,pothole,99,3,1.1,0.7,1.2,6.2,,0,0,,99,0,0,99,0,0,0
-buffalo,Schiller Park,street-light,93,2,21.2,15.3,27.9,48.1,,0,0,,77,0,0,77,0,16,0
+buffalo,Schiller Park,street-light,93,2,21.2,15.3,27.9,48.9,,0,0,,77,0,0,77,0,16,0
 buffalo,Schiller Park,missed-trash,274,2,0.8,0.7,0.8,1.8,,0,0,,274,0,0,274,0,0,0
 buffalo,Schiller Park,missed-recycling,83,2,0.9,0.2,1.0,12.0,,0,0,,83,0,0,83,0,0,0
 buffalo,Schiller Park,bulk-pickup,219,3,0.8,0.7,0.8,1.8,,0,0,,219,0,0,219,0,0,0
 buffalo,Schiller Park,yard-waste,60,0,0.3,0.2,0.9,1.9,,0,0,,60,0,0,60,0,0,0
 buffalo,Schiller Park,trash-cart,375,0,8.0,7.7,10.6,48.3,,0,0,,370,0,0,370,0,5,0
 buffalo,Schiller Park,high-grass,147,3,0.7,0.2,0.8,8.0,,0,0,,146,0,0,146,0,1,0
-buffalo,Schiller Park,rats,111,1,15.1,11.7,20.2,42.0,,0,0,,102,0,0,102,0,9,0
+buffalo,Schiller Park,rats,111,1,15.1,12.0,20.2,42.0,,0,0,,102,0,0,102,0,9,0
 buffalo,Schiller Park,illegal-dumping,70,3,0.7,0.2,1.1,9.3,,0,0,,68,0,0,68,0,2,0
 buffalo,Schiller Park,property-condition,256,0,0.9,0.9,1.1,16.0,,0,0,,253,0,0,253,0,3,0
 buffalo,Schiller Park,damaged-sign,33,2,,,,,,0,0,,8,0,0,8,0,25,0
@@ -420,8 +420,8 @@ buffalo,Seneca-Cazenovia,damaged-sign,31,0,,118.2,,,,0,0,,10,0,0,10,0,21,0
 buffalo,Seneca-Cazenovia,street-repair,35,0,16.9,3.1,30.2,121.0,,0,0,,32,0,0,32,0,3,0
 buffalo,Seneca-Cazenovia,sidewalk,35,2,17.0,13.2,21.4,35.1,,0,0,,35,0,0,35,0,0,0
 buffalo,Seneca-Cazenovia,tree-maintenance,43,2,6.1,3.9,11.2,22.0,,0,0,,41,0,0,41,0,2,0
-buffalo,Seneca-Cazenovia,fallen-tree,38,0,12.8,3.0,13.9,14.7,,0,0,,37,0,0,37,0,1,0
-buffalo,Seneca-Cazenovia,parking,144,0,0.7,0.6,0.8,3.8,,0,0,,143,0,0,143,0,1,0
+buffalo,Seneca-Cazenovia,fallen-tree,40,0,12.8,3.0,13.9,14.7,,0,0,,37,0,0,37,0,3,0
+buffalo,Seneca-Cazenovia,parking,145,0,0.7,0.6,0.8,3.8,,0,0,,143,0,0,143,0,2,0
 buffalo,South Park,pothole,189,2,0.9,0.9,1.1,5.7,,0,0,,189,0,0,189,0,0,0
 buffalo,South Park,street-light,183,8,25.0,20.1,29.6,,,0,0,,147,0,0,147,0,36,0
 buffalo,South Park,missed-trash,255,6,0.8,0.8,0.8,1.8,,0,0,,255,0,0,255,0,0,0
@@ -439,12 +439,12 @@ buffalo,South Park,damaged-sign,60,1,,,,,,0,0,,14,0,0,14,0,46,0
 buffalo,South Park,street-repair,46,0,23.1,4.0,64.2,,,0,0,,35,0,0,35,0,11,0
 buffalo,South Park,sidewalk,77,3,16.1,13.3,18.8,31.1,,0,0,,75,0,0,75,0,2,0
 buffalo,South Park,tree-maintenance,150,4,10.8,8.1,14.0,,,0,0,,131,0,0,131,0,19,0
-buffalo,South Park,fallen-tree,114,4,4.0,2.7,8.9,148.1,,0,0,,102,0,0,102,0,12,0
+buffalo,South Park,fallen-tree,115,4,4.1,2.7,8.9,148.1,,0,0,,102,0,0,102,0,13,0
 buffalo,South Park,parking,368,0,0.7,0.6,0.9,4.0,,0,0,,366,0,0,366,0,2,0
 buffalo,University Heights,pothole,252,5,0.8,0.7,1.0,9.0,,0,0,,252,0,0,252,0,0,0
-buffalo,University Heights,street-light,115,2,22.1,21.0,25.8,,,0,0,,94,0,0,94,0,21,0
+buffalo,University Heights,street-light,115,2,22.3,21.0,25.8,,,0,0,,94,0,0,94,0,21,0
 buffalo,University Heights,missed-trash,171,3,0.8,0.7,0.8,2.6,,0,0,,170,0,0,170,0,1,0
-buffalo,University Heights,missed-recycling,81,0,0.9,0.7,1.6,4.8,,0,0,,79,0,0,79,0,2,0
+buffalo,University Heights,missed-recycling,81,0,1.0,0.9,1.6,4.8,,0,0,,79,0,0,79,0,2,0
 buffalo,University Heights,bulk-pickup,101,0,0.9,0.8,0.9,2.0,,0,0,,100,0,0,100,0,1,0
 buffalo,University Heights,yard-waste,74,1,0.8,0.2,1.0,2.6,,0,0,,74,0,0,74,0,0,0
 buffalo,University Heights,trash-cart,346,0,8.9,7.9,11.8,53.0,,0,0,,341,0,0,341,0,5,0
@@ -459,7 +459,7 @@ buffalo,University Heights,tree-maintenance,70,1,5.8,3.9,8.6,34.2,,0,0,,70,0,0,7
 buffalo,University Heights,fallen-tree,46,1,2.7,1.7,5.7,14.0,,0,0,,46,0,0,46,0,0,0
 buffalo,University Heights,parking,118,0,0.6,0.1,0.8,3.8,,0,0,,118,0,0,118,0,0,0
 buffalo,Upper West Side,pothole,69,3,0.9,0.6,1.1,4.1,,0,0,,69,0,0,69,0,0,0
-buffalo,Upper West Side,street-light,64,3,22.6,19.0,25.2,48.8,,0,0,,54,0,0,54,0,10,0
+buffalo,Upper West Side,street-light,63,3,22.6,19.0,25.2,48.8,,0,0,,53,0,0,53,0,10,0
 buffalo,Upper West Side,missed-trash,254,12,0.8,0.8,0.9,2.1,,0,0,,254,0,0,254,0,0,0
 buffalo,Upper West Side,missed-recycling,62,0,1.0,0.3,1.6,6.1,,0,0,,62,0,0,62,0,0,0
 buffalo,Upper West Side,bulk-pickup,187,3,0.7,0.3,0.8,1.3,,0,0,,187,0,0,187,0,0,0
@@ -478,7 +478,7 @@ buffalo,Upper West Side,parking,158,0,0.1,0.1,0.6,3.7,,0,0,,158,0,0,158,0,0,0
 buffalo,West Hertel,pothole,93,4,0.9,0.6,1.3,13.2,,0,0,,93,0,0,93,0,0,0
 buffalo,West Hertel,street-light,45,3,20.0,16.2,25.7,,,0,0,,38,0,0,38,0,7,0
 buffalo,West Hertel,missed-trash,69,1,0.8,0.4,0.8,1.9,,0,0,,69,0,0,69,0,0,0
-buffalo,West Hertel,trash-cart,138,0,10.9,8.0,14.0,44.8,,0,0,,135,0,0,135,0,3,0
+buffalo,West Hertel,trash-cart,138,0,10.9,8.1,14.0,44.8,,0,0,,135,0,0,135,0,3,0
 buffalo,West Hertel,high-grass,49,6,26.8,15.0,27.8,68.0,,0,0,,49,0,0,49,0,0,0
 buffalo,West Hertel,property-condition,64,0,26.7,15.8,37.2,81.9,,0,0,,64,0,0,64,0,0,0
 buffalo,West Hertel,parking,89,0,0.8,0.5,1.4,4.9,,0,0,,89,0,0,89,0,0,0
@@ -488,7 +488,7 @@ buffalo,West Side,missed-trash,234,4,0.8,0.6,0.8,1.6,,0,0,,234,0,0,234,0,0,0
 buffalo,West Side,missed-recycling,111,1,1.0,0.9,1.1,4.8,,0,0,,111,0,0,111,0,0,0
 buffalo,West Side,bulk-pickup,120,3,0.8,0.7,0.8,1.6,,0,0,,120,0,0,120,0,0,0
 buffalo,West Side,yard-waste,108,0,0.8,0.6,0.8,2.7,,0,0,,108,0,0,108,0,0,0
-buffalo,West Side,trash-cart,334,0,13.3,9.1,17.9,54.9,,0,0,,331,0,0,331,0,3,0
+buffalo,West Side,trash-cart,334,0,13.3,9.1,18.0,54.9,,0,0,,331,0,0,331,0,3,0
 buffalo,West Side,high-grass,88,7,1.2,1.0,1.8,6.9,,0,0,,88,0,0,88,0,0,0
 buffalo,West Side,rats,46,8,15.5,7.0,30.0,40.0,,0,0,,41,0,0,41,0,5,0
 buffalo,West Side,dead-animal,36,8,9.1,1.6,19.0,75.2,,0,0,,36,0,0,36,0,0,0
