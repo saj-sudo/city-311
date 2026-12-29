@@ -1,151 +1,151 @@
 city,area,service,requests,duplicates,median_days,median_low,median_high,p90_days,city_due_days,judged_against_due_date,met_due_date,share_on_time,closed,fixed,closed_without_work,closed_no_detail,transferred,still_open,open_past_due
-somerville,(citywide),pothole,1964,0,13.1,11.8,14.9,126.1,,0,0,,1762,0,0,1762,0,202,0
-somerville,(citywide),street-light,382,0,7.1,5.5,9.1,40.0,,0,0,,358,0,0,358,0,24,0
-somerville,(citywide),missed-trash,474,0,0.0,0.0,0.1,2.6,,0,0,,469,0,0,469,0,5,0
+somerville,(citywide),pothole,1966,0,13.1,11.8,14.9,126.2,,0,0,,1762,0,0,1762,0,204,0
+somerville,(citywide),street-light,383,0,7.1,5.5,9.0,38.7,,0,0,,362,0,0,362,0,21,0
+somerville,(citywide),missed-trash,476,0,0.0,0.0,0.1,2.1,,0,0,,476,0,0,476,0,0,0
 somerville,(citywide),missed-recycling,194,0,0.0,0.0,0.0,0.8,,0,0,,194,0,0,194,0,0,0
 somerville,(citywide),yard-waste,384,0,0.0,0.0,0.1,1.9,,0,0,,384,0,0,384,0,0,0
-somerville,(citywide),bulk-pickup,3869,0,0.0,0.0,0.0,2.9,,0,0,,3861,0,0,3861,0,8,0
-somerville,(citywide),trash-cart,2648,0,15.1,14.2,15.9,41.1,,0,0,,2460,0,0,2460,0,188,0
-somerville,(citywide),dirty-street,917,0,1.8,1.3,2.0,107.0,,0,0,,882,0,0,882,0,35,0
-somerville,(citywide),illegal-dumping,1057,0,1.3,1.1,1.7,63.9,,0,0,,1021,0,0,1021,0,36,0
+somerville,(citywide),bulk-pickup,3883,0,0.0,0.0,0.0,2.9,,0,0,,3875,0,0,3875,0,8,0
+somerville,(citywide),trash-cart,2663,0,15.1,14.7,15.9,41.1,,0,0,,2460,0,0,2460,0,203,0
+somerville,(citywide),dirty-street,923,0,1.8,1.3,2.0,107.0,,0,0,,884,0,0,884,0,39,0
+somerville,(citywide),illegal-dumping,1060,0,1.3,1.1,1.7,63.9,,0,0,,1033,0,0,1033,0,27,0
 somerville,(citywide),high-grass,1527,0,0.9,0.9,0.9,,,0,0,,1303,0,0,1303,0,224,0
-somerville,(citywide),rats,747,0,4.1,3.0,5.9,,,0,0,,490,0,0,490,0,257,0
-somerville,(citywide),storm-drain,161,0,75.9,36.8,,,,0,0,,83,0,0,83,0,78,0
-somerville,(citywide),parking,6091,0,0.1,0.1,0.1,7.0,,0,0,,5802,0,0,5802,0,289,0
-somerville,(citywide),traffic-signal,614,0,3.8,3.0,4.7,36.0,,0,0,,553,0,0,553,0,61,0
-somerville,(citywide),damaged-sign,1343,0,10.7,9.0,12.8,,,0,0,,1020,0,0,1020,0,323,0
-somerville,(citywide),sidewalk,660,0,164.1,141.0,205.7,,,0,0,,314,0,0,314,0,346,0
-somerville,(citywide),unshoveled-sidewalk,2996,0,0.8,0.8,0.9,164.6,,0,0,,2996,0,0,2996,0,0,0
-somerville,(citywide),tree-maintenance,429,0,11.9,7.9,20.1,60.0,,0,0,,429,0,0,429,0,0,0
-somerville,(citywide),fallen-tree,541,0,0.8,0.8,1.0,5.8,,0,0,,539,0,0,539,0,2,0
+somerville,(citywide),rats,747,0,4.0,2.9,5.9,,,0,0,,494,0,0,494,0,253,0
+somerville,(citywide),storm-drain,166,0,93.8,38.8,,,,0,0,,83,0,0,83,0,83,0
+somerville,(citywide),parking,6089,0,0.1,0.1,0.1,6.8,,0,0,,5818,0,0,5818,0,271,0
+somerville,(citywide),traffic-signal,618,0,3.7,3.0,4.6,31.8,,0,0,,585,0,0,585,0,33,0
+somerville,(citywide),damaged-sign,1353,0,10.8,9.1,12.8,,,0,0,,1020,0,0,1020,0,333,0
+somerville,(citywide),sidewalk,661,0,164.8,141.0,207.1,,,0,0,,314,0,0,314,0,347,0
+somerville,(citywide),unshoveled-sidewalk,2939,0,0.8,0.8,0.8,164.7,,0,0,,2939,0,0,2939,0,0,0
+somerville,(citywide),tree-maintenance,430,0,11.9,7.9,20.1,60.0,,0,0,,429,0,0,429,0,1,0
+somerville,(citywide),fallen-tree,552,0,0.8,0.8,0.9,5.8,,0,0,,549,0,0,549,0,3,0
 somerville,(citywide),graffiti,199,0,12.8,9.0,16.6,106.6,,0,0,,182,0,0,182,0,17,0
-somerville,(citywide),dead-animal,1390,0,0.8,0.8,0.9,3.8,,0,0,,1386,0,0,1386,0,4,0
+somerville,(citywide),dead-animal,1391,0,0.8,0.8,0.9,3.8,,0,0,,1389,0,0,1389,0,2,0
 somerville,Ward 1,pothole,237,0,20.9,14.9,28.8,196.3,,0,0,,211,0,0,211,0,26,0
 somerville,Ward 1,street-light,62,0,7.1,3.1,12.8,41.7,,0,0,,58,0,0,58,0,4,0
-somerville,Ward 1,missed-trash,58,0,0.6,0.0,1.8,3.0,,0,0,,56,0,0,56,0,2,0
+somerville,Ward 1,missed-trash,58,0,0.6,0.0,1.8,3.0,,0,0,,58,0,0,58,0,0,0
 somerville,Ward 1,yard-waste,33,0,0.0,0.0,0.8,3.7,,0,0,,33,0,0,33,0,0,0
-somerville,Ward 1,bulk-pickup,508,0,0.1,0.0,0.1,3.9,,0,0,,507,0,0,507,0,1,0
-somerville,Ward 1,trash-cart,360,0,13.9,11.1,15.9,39.7,,0,0,,344,0,0,344,0,16,0
-somerville,Ward 1,dirty-street,325,0,1.4,1.1,1.9,108.4,,0,0,,314,0,0,314,0,11,0
-somerville,Ward 1,illegal-dumping,262,0,1.1,1.0,1.7,75.3,,0,0,,254,0,0,254,0,8,0
+somerville,Ward 1,bulk-pickup,511,0,0.1,0.0,0.1,3.8,,0,0,,510,0,0,510,0,1,0
+somerville,Ward 1,trash-cart,363,0,13.9,11.1,15.9,39.7,,0,0,,344,0,0,344,0,19,0
+somerville,Ward 1,dirty-street,326,0,1.4,1.1,1.9,108.4,,0,0,,316,0,0,316,0,10,0
+somerville,Ward 1,illegal-dumping,263,0,1.1,1.0,1.7,72.6,,0,0,,258,0,0,258,0,5,0
 somerville,Ward 1,high-grass,1153,0,0.9,0.9,0.9,,,0,0,,987,0,0,987,0,166,0
 somerville,Ward 1,rats,91,0,3.0,1.8,5.9,,,0,0,,64,0,0,64,0,27,0
-somerville,Ward 1,parking,725,0,0.1,0.1,0.1,29.6,,0,0,,673,0,0,673,0,52,0
-somerville,Ward 1,traffic-signal,141,0,2.9,1.9,4.0,36.9,,0,0,,126,0,0,126,0,15,0
-somerville,Ward 1,damaged-sign,176,0,6.8,4.6,8.4,,,0,0,,135,0,0,135,0,41,0
+somerville,Ward 1,parking,721,0,0.1,0.1,0.1,29.6,,0,0,,669,0,0,669,0,52,0
+somerville,Ward 1,traffic-signal,142,0,2.9,1.9,3.9,29.1,,0,0,,135,0,0,135,0,7,0
+somerville,Ward 1,damaged-sign,176,0,6.8,4.6,10.1,,,0,0,,135,0,0,135,0,41,0
 somerville,Ward 1,sidewalk,85,0,148.8,121.0,217.9,,,0,0,,48,0,0,48,0,37,0
-somerville,Ward 1,unshoveled-sidewalk,917,0,0.8,0.8,0.8,3.0,,0,0,,917,0,0,917,0,0,0
+somerville,Ward 1,unshoveled-sidewalk,884,0,0.8,0.8,0.8,3.0,,0,0,,884,0,0,884,0,0,0
 somerville,Ward 1,tree-maintenance,50,0,13.8,7.7,24.9,56.9,,0,0,,50,0,0,50,0,0,0
-somerville,Ward 1,fallen-tree,115,0,2.0,1.1,3.0,8.1,,0,0,,114,0,0,114,0,1,0
-somerville,Ward 1,dead-animal,189,0,0.9,0.8,1.1,4.7,,0,0,,188,0,0,188,0,1,0
+somerville,Ward 1,fallen-tree,117,0,2.0,1.1,2.9,8.1,,0,0,,116,0,0,116,0,1,0
+somerville,Ward 1,dead-animal,189,0,0.9,0.8,1.0,4.7,,0,0,,189,0,0,189,0,0,0
 somerville,Ward 2,pothole,267,0,21.9,14.9,30.0,138.0,,0,0,,230,0,0,230,0,37,0
 somerville,Ward 2,street-light,94,0,4.1,3.5,7.9,32.6,,0,0,,90,0,0,90,0,4,0
-somerville,Ward 2,missed-trash,80,0,0.0,0.0,0.6,2.6,,0,0,,79,0,0,79,0,1,0
+somerville,Ward 2,missed-trash,80,0,0.0,0.0,0.6,2.6,,0,0,,80,0,0,80,0,0,0
 somerville,Ward 2,yard-waste,71,0,0.0,0.0,0.4,0.9,,0,0,,71,0,0,71,0,0,0
-somerville,Ward 2,bulk-pickup,545,0,0.0,0.0,0.1,2.7,,0,0,,545,0,0,545,0,0,0
-somerville,Ward 2,trash-cart,396,0,14.1,11.9,16.1,42.2,,0,0,,366,0,0,366,0,30,0
+somerville,Ward 2,bulk-pickup,546,0,0.0,0.0,0.1,2.7,,0,0,,546,0,0,546,0,0,0
+somerville,Ward 2,trash-cart,398,0,14.1,11.9,16.1,42.8,,0,0,,366,0,0,366,0,32,0
 somerville,Ward 2,dirty-street,178,0,1.8,1.1,2.8,107.0,,0,0,,169,0,0,169,0,9,0
-somerville,Ward 2,illegal-dumping,203,0,1.7,1.1,2.0,63.9,,0,0,,194,0,0,194,0,9,0
+somerville,Ward 2,illegal-dumping,203,0,1.7,1.1,2.0,63.9,,0,0,,196,0,0,196,0,7,0
 somerville,Ward 2,high-grass,154,0,0.9,0.7,1.0,,,0,0,,134,0,0,134,0,20,0
 somerville,Ward 2,rats,141,0,5.0,2.6,9.6,,,0,0,,99,0,0,99,0,42,0
-somerville,Ward 2,parking,1528,0,0.1,0.1,0.1,3.6,,0,0,,1473,0,0,1473,0,55,0
-somerville,Ward 2,traffic-signal,93,0,6.1,2.8,12.8,65.0,,0,0,,83,0,0,83,0,10,0
-somerville,Ward 2,damaged-sign,249,0,13.0,8.2,16.0,312.9,,0,0,,182,0,0,182,0,67,0
+somerville,Ward 2,parking,1528,0,0.1,0.1,0.1,3.6,,0,0,,1480,0,0,1480,0,48,0
+somerville,Ward 2,traffic-signal,94,0,6.1,2.8,12.8,47.8,,0,0,,85,0,0,85,0,9,0
+somerville,Ward 2,damaged-sign,252,0,13.0,8.2,16.0,312.9,,0,0,,182,0,0,182,0,70,0
 somerville,Ward 2,sidewalk,91,0,,169.0,,,,0,0,,32,0,0,32,0,59,0
-somerville,Ward 2,unshoveled-sidewalk,816,0,0.9,0.8,1.0,165.1,,0,0,,816,0,0,816,0,0,0
+somerville,Ward 2,unshoveled-sidewalk,811,0,0.9,0.8,1.0,165.1,,0,0,,811,0,0,811,0,0,0
 somerville,Ward 2,tree-maintenance,45,0,29.9,8.2,42.0,56.1,,0,0,,45,0,0,45,0,0,0
 somerville,Ward 2,fallen-tree,46,0,0.8,0.6,1.6,5.8,,0,0,,46,0,0,46,0,0,0
 somerville,Ward 2,graffiti,31,0,20.8,12.9,35.2,106.8,,0,0,,29,0,0,29,0,2,0
 somerville,Ward 2,dead-animal,233,0,0.9,0.8,1.0,4.1,,0,0,,232,0,0,232,0,1,0
 somerville,Ward 3,pothole,295,0,9.8,6.3,13.2,121.2,,0,0,,261,0,0,261,0,34,0
-somerville,Ward 3,street-light,74,0,7.5,3.9,11.6,40.0,,0,0,,69,0,0,69,0,5,0
+somerville,Ward 3,street-light,74,0,6.0,3.9,11.6,40.0,,0,0,,71,0,0,71,0,3,0
 somerville,Ward 3,missed-trash,75,0,0.0,0.0,0.1,2.1,,0,0,,75,0,0,75,0,0,0
 somerville,Ward 3,missed-recycling,47,0,0.0,0.0,0.1,1.0,,0,0,,47,0,0,47,0,0,0
 somerville,Ward 3,yard-waste,56,0,0.0,0.0,0.6,2.6,,0,0,,56,0,0,56,0,0,0
-somerville,Ward 3,bulk-pickup,593,0,0.0,0.0,0.1,2.9,,0,0,,591,0,0,591,0,2,0
-somerville,Ward 3,trash-cart,416,0,14.1,13.0,15.9,41.6,,0,0,,390,0,0,390,0,26,0
+somerville,Ward 3,bulk-pickup,596,0,0.0,0.0,0.1,2.9,,0,0,,594,0,0,594,0,2,0
+somerville,Ward 3,trash-cart,417,0,14.1,13.0,15.9,41.6,,0,0,,390,0,0,390,0,27,0
 somerville,Ward 3,dirty-street,134,0,1.2,1.0,1.9,73.5,,0,0,,126,0,0,126,0,8,0
-somerville,Ward 3,illegal-dumping,206,0,1.2,1.0,2.0,63.9,,0,0,,197,0,0,197,0,9,0
+somerville,Ward 3,illegal-dumping,207,0,1.2,1.0,2.0,60.3,,0,0,,200,0,0,200,0,7,0
 somerville,Ward 3,high-grass,102,0,0.8,0.7,1.0,,,0,0,,86,0,0,86,0,16,0
-somerville,Ward 3,rats,116,0,30.0,5.2,,,,0,0,,61,0,0,61,0,55,0
-somerville,Ward 3,parking,962,0,0.1,0.1,0.1,4.1,,0,0,,924,0,0,924,0,38,0
-somerville,Ward 3,traffic-signal,86,0,4.9,3.3,6.9,42.0,,0,0,,79,0,0,79,0,7,0
-somerville,Ward 3,damaged-sign,216,0,13.9,8.1,15.0,,,0,0,,158,0,0,158,0,58,0
-somerville,Ward 3,sidewalk,110,0,229.6,134.9,,,,0,0,,45,0,0,45,0,65,0
-somerville,Ward 3,unshoveled-sidewalk,355,0,0.9,0.8,1.1,165.1,,0,0,,355,0,0,355,0,0,0
+somerville,Ward 3,rats,116,0,14.9,5.2,,,,0,0,,62,0,0,62,0,54,0
+somerville,Ward 3,parking,964,0,0.1,0.1,0.1,4.0,,0,0,,928,0,0,928,0,36,0
+somerville,Ward 3,traffic-signal,86,0,4.5,3.2,5.7,42.0,,0,0,,81,0,0,81,0,5,0
+somerville,Ward 3,damaged-sign,220,0,13.9,8.1,15.0,,,0,0,,158,0,0,158,0,62,0
+somerville,Ward 3,sidewalk,110,0,229.6,137.8,,,,0,0,,45,0,0,45,0,65,0
+somerville,Ward 3,unshoveled-sidewalk,350,0,0.9,0.8,1.1,165.1,,0,0,,350,0,0,350,0,0,0
 somerville,Ward 3,tree-maintenance,36,0,2.1,0.9,13.0,64.8,,0,0,,36,0,0,36,0,0,0
-somerville,Ward 3,fallen-tree,64,0,0.7,0.1,0.9,4.0,,0,0,,64,0,0,64,0,0,0
+somerville,Ward 3,fallen-tree,65,0,0.7,0.1,0.9,4.0,,0,0,,65,0,0,65,0,0,0
 somerville,Ward 3,dead-animal,216,0,0.8,0.7,0.9,3.6,,0,0,,216,0,0,216,0,0,0
 somerville,Ward 4,pothole,221,0,18.0,11.3,24.8,214.2,,0,0,,190,0,0,190,0,31,0
 somerville,Ward 4,street-light,44,0,9.1,1.5,14.0,41.2,,0,0,,40,0,0,40,0,4,0
-somerville,Ward 4,missed-trash,50,0,0.0,0.0,0.6,2.9,,0,0,,48,0,0,48,0,2,0
+somerville,Ward 4,missed-trash,50,0,0.0,0.0,0.6,2.0,,0,0,,50,0,0,50,0,0,0
 somerville,Ward 4,yard-waste,48,0,0.0,0.0,0.1,2.6,,0,0,,48,0,0,48,0,0,0
-somerville,Ward 4,bulk-pickup,553,0,0.0,0.0,0.0,2.7,,0,0,,551,0,0,551,0,2,0
-somerville,Ward 4,trash-cart,265,0,14.2,13.0,18.3,46.7,,0,0,,250,0,0,250,0,15,0
+somerville,Ward 4,bulk-pickup,557,0,0.0,0.0,0.0,2.7,,0,0,,554,0,0,554,0,3,0
+somerville,Ward 4,trash-cart,267,0,14.2,13.0,18.4,46.7,,0,0,,250,0,0,250,0,17,0
 somerville,Ward 4,dirty-street,53,0,2.1,0.9,10.8,89.1,,0,0,,53,0,0,53,0,0,0
-somerville,Ward 4,illegal-dumping,96,0,1.2,0.9,2.0,66.8,,0,0,,93,0,0,93,0,3,0
-somerville,Ward 4,rats,82,0,2.8,1.0,7.7,,,0,0,,54,0,0,54,0,28,0
+somerville,Ward 4,illegal-dumping,96,0,1.2,0.9,2.0,63.1,,0,0,,95,0,0,95,0,1,0
+somerville,Ward 4,rats,82,0,2.7,1.0,5.1,,,0,0,,56,0,0,56,0,26,0
 somerville,Ward 4,parking,630,0,0.2,0.1,0.5,27.9,,0,0,,593,0,0,593,0,37,0
-somerville,Ward 4,traffic-signal,94,0,1.3,0.9,5.9,41.1,,0,0,,83,0,0,83,0,11,0
+somerville,Ward 4,traffic-signal,94,0,1.3,0.9,5.0,23.2,,0,0,,91,0,0,91,0,3,0
 somerville,Ward 4,damaged-sign,107,0,12.8,7.3,33.1,,,0,0,,71,0,0,71,0,36,0
 somerville,Ward 4,sidewalk,79,0,180.2,138.2,241.1,,,0,0,,37,0,0,37,0,42,0
-somerville,Ward 4,unshoveled-sidewalk,172,0,0.9,0.8,1.1,165.2,,0,0,,172,0,0,172,0,0,0
+somerville,Ward 4,unshoveled-sidewalk,170,0,0.9,0.8,1.1,165.2,,0,0,,170,0,0,170,0,0,0
 somerville,Ward 4,tree-maintenance,65,0,4.9,1.7,15.1,57.3,,0,0,,65,0,0,65,0,0,0
-somerville,Ward 4,fallen-tree,71,0,0.7,0.2,1.3,3.7,,0,0,,70,0,0,70,0,1,0
-somerville,Ward 4,dead-animal,152,0,0.8,0.8,0.9,2.8,,0,0,,150,0,0,150,0,2,0
+somerville,Ward 4,fallen-tree,71,0,0.7,0.2,1.3,3.6,,0,0,,71,0,0,71,0,0,0
+somerville,Ward 4,dead-animal,152,0,0.8,0.8,0.9,2.7,,0,0,,152,0,0,152,0,0,0
 somerville,Ward 5,pothole,399,0,11.8,8.0,14.2,102.9,,0,0,,368,0,0,368,0,31,0
-somerville,Ward 5,street-light,53,0,9.9,5.6,15.0,40.8,,0,0,,51,0,0,51,0,2,0
+somerville,Ward 5,street-light,54,0,9.9,5.6,15.0,89.8,,0,0,,51,0,0,51,0,3,0
 somerville,Ward 5,missed-trash,92,0,0.0,0.0,0.4,0.7,,0,0,,92,0,0,92,0,0,0
 somerville,Ward 5,missed-recycling,40,0,0.0,0.0,0.5,0.7,,0,0,,40,0,0,40,0,0,0
 somerville,Ward 5,yard-waste,79,0,0.1,0.0,0.5,0.7,,0,0,,79,0,0,79,0,0,0
-somerville,Ward 5,bulk-pickup,577,0,0.0,0.0,0.0,2.7,,0,0,,577,0,0,577,0,0,0
-somerville,Ward 5,trash-cart,454,0,17.0,15.0,20.1,37.3,,0,0,,413,0,0,413,0,41,0
-somerville,Ward 5,dirty-street,84,0,3.7,1.7,15.2,114.3,,0,0,,83,0,0,83,0,1,0
+somerville,Ward 5,bulk-pickup,576,0,0.0,0.0,0.0,2.6,,0,0,,576,0,0,576,0,0,0
+somerville,Ward 5,trash-cart,459,0,17.0,15.0,20.1,37.3,,0,0,,413,0,0,413,0,46,0
+somerville,Ward 5,dirty-street,86,0,3.8,1.7,15.2,114.3,,0,0,,83,0,0,83,0,3,0
 somerville,Ward 5,illegal-dumping,115,0,1.7,1.1,2.9,60.9,,0,0,,113,0,0,113,0,2,0
 somerville,Ward 5,high-grass,52,0,0.8,0.8,1.9,,,0,0,,42,0,0,42,0,10,0
 somerville,Ward 5,rats,136,0,3.7,1.9,12.7,,,0,0,,81,0,0,81,0,55,0
-somerville,Ward 5,parking,894,0,0.1,0.1,0.1,13.9,,0,0,,845,0,0,845,0,49,0
-somerville,Ward 5,traffic-signal,92,0,5.0,3.3,6.7,35.1,,0,0,,84,0,0,84,0,8,0
-somerville,Ward 5,damaged-sign,280,0,12.3,9.0,18.8,276.1,,0,0,,224,0,0,224,0,56,0
-somerville,Ward 5,sidewalk,84,0,223.8,135.0,274.7,,,0,0,,38,0,0,38,0,46,0
-somerville,Ward 5,unshoveled-sidewalk,340,0,0.9,0.8,1.1,166.9,,0,0,,340,0,0,340,0,0,0
+somerville,Ward 5,parking,893,0,0.1,0.1,0.1,13.9,,0,0,,845,0,0,845,0,48,0
+somerville,Ward 5,traffic-signal,92,0,5.0,3.3,6.7,24.7,,0,0,,89,0,0,89,0,3,0
+somerville,Ward 5,damaged-sign,281,0,13.0,9.0,18.8,276.1,,0,0,,224,0,0,224,0,57,0
+somerville,Ward 5,sidewalk,85,0,223.8,135.0,274.7,,,0,0,,38,0,0,38,0,47,0
+somerville,Ward 5,unshoveled-sidewalk,334,0,0.9,0.8,1.1,169.7,,0,0,,334,0,0,334,0,0,0
 somerville,Ward 5,tree-maintenance,80,0,6.6,3.9,12.2,55.1,,0,0,,80,0,0,80,0,0,0
 somerville,Ward 5,fallen-tree,94,0,0.8,0.8,0.8,3.0,,0,0,,94,0,0,94,0,0,0
 somerville,Ward 5,graffiti,34,0,16.3,7.6,33.4,63.0,,0,0,,34,0,0,34,0,0,0
-somerville,Ward 5,dead-animal,213,0,0.8,0.7,0.9,3.7,,0,0,,213,0,0,213,0,0,0
-somerville,Ward 6,pothole,298,0,8.1,6.3,13.9,96.9,,0,0,,277,0,0,277,0,21,0
-somerville,Ward 6,street-light,39,0,9.6,2.6,15.9,82.2,,0,0,,34,0,0,34,0,5,0
+somerville,Ward 5,dead-animal,214,0,0.8,0.7,0.9,3.7,,0,0,,213,0,0,213,0,1,0
+somerville,Ward 6,pothole,300,0,8.1,6.6,13.9,96.9,,0,0,,277,0,0,277,0,23,0
+somerville,Ward 6,street-light,39,0,9.6,2.6,15.9,38.7,,0,0,,36,0,0,36,0,3,0
 somerville,Ward 6,missed-trash,61,0,0.0,0.0,0.1,1.0,,0,0,,61,0,0,61,0,0,0
 somerville,Ward 6,yard-waste,51,0,0.0,0.0,0.6,1.1,,0,0,,51,0,0,51,0,0,0
-somerville,Ward 6,bulk-pickup,545,0,0.0,0.0,0.1,2.7,,0,0,,544,0,0,544,0,1,0
-somerville,Ward 6,trash-cart,373,0,14.9,13.8,17.0,37.2,,0,0,,342,0,0,342,0,31,0
-somerville,Ward 6,dirty-street,88,0,1.7,1.0,3.4,108.4,,0,0,,87,0,0,87,0,1,0
-somerville,Ward 6,illegal-dumping,98,0,1.6,1.0,2.1,53.9,,0,0,,93,0,0,93,0,5,0
-somerville,Ward 6,rats,87,0,1.6,0.7,5.8,,,0,0,,67,0,0,67,0,20,0
-somerville,Ward 6,storm-drain,31,0,36.8,14.6,,,,0,0,,19,0,0,19,0,12,0
-somerville,Ward 6,parking,872,0,0.1,0.1,0.3,4.0,,0,0,,834,0,0,834,0,38,0
-somerville,Ward 6,traffic-signal,64,0,3.1,1.6,6.9,34.9,,0,0,,57,0,0,57,0,7,0
-somerville,Ward 6,damaged-sign,208,0,8.9,7.0,12.0,,,0,0,,179,0,0,179,0,29,0
+somerville,Ward 6,bulk-pickup,545,0,0.0,0.0,0.0,2.7,,0,0,,544,0,0,544,0,1,0
+somerville,Ward 6,trash-cart,373,0,15.0,13.9,17.0,37.2,,0,0,,342,0,0,342,0,31,0
+somerville,Ward 6,dirty-street,90,0,1.7,1.0,3.4,108.4,,0,0,,87,0,0,87,0,3,0
+somerville,Ward 6,illegal-dumping,98,0,1.6,1.0,2.1,53.9,,0,0,,94,0,0,94,0,4,0
+somerville,Ward 6,rats,88,0,1.5,0.7,3.5,,,0,0,,68,0,0,68,0,20,0
+somerville,Ward 6,storm-drain,32,0,36.8,14.6,,,,0,0,,19,0,0,19,0,13,0
+somerville,Ward 6,parking,872,0,0.1,0.1,0.3,4.0,,0,0,,841,0,0,841,0,31,0
+somerville,Ward 6,traffic-signal,64,0,3.1,1.6,6.5,28.9,,0,0,,62,0,0,62,0,2,0
+somerville,Ward 6,damaged-sign,209,0,8.9,7.0,12.0,,,0,0,,179,0,0,179,0,30,0
 somerville,Ward 6,sidewalk,116,0,205.1,112.1,,,,0,0,,50,0,0,50,0,66,0
-somerville,Ward 6,unshoveled-sidewalk,267,0,0.8,0.7,0.8,165.1,,0,0,,267,0,0,267,0,0,0
+somerville,Ward 6,unshoveled-sidewalk,264,0,0.8,0.7,0.8,165.1,,0,0,,264,0,0,264,0,0,0
 somerville,Ward 6,tree-maintenance,80,0,31.0,17.0,44.0,62.8,,0,0,,80,0,0,80,0,0,0
-somerville,Ward 6,fallen-tree,88,0,0.9,0.6,1.2,7.2,,0,0,,88,0,0,88,0,0,0
+somerville,Ward 6,fallen-tree,91,0,0.9,0.6,1.1,5.8,,0,0,,91,0,0,91,0,0,0
 somerville,Ward 6,graffiti,63,0,4.6,1.9,7.7,35.0,,0,0,,62,0,0,62,0,1,0
 somerville,Ward 6,dead-animal,239,0,0.9,0.8,0.9,4.0,,0,0,,239,0,0,239,0,0,0
-somerville,Ward 7,pothole,247,0,10.0,6.8,15.1,104.2,,0,0,,225,0,0,225,0,22,0
-somerville,Ward 7,missed-trash,58,0,0.0,0.0,0.1,0.8,,0,0,,58,0,0,58,0,0,0
+somerville,Ward 7,pothole,247,0,10.2,6.8,15.1,104.2,,0,0,,225,0,0,225,0,22,0
+somerville,Ward 7,missed-trash,60,0,0.0,0.0,0.1,0.8,,0,0,,60,0,0,60,0,0,0
 somerville,Ward 7,yard-waste,46,0,0.1,0.0,0.5,0.7,,0,0,,46,0,0,46,0,0,0
-somerville,Ward 7,bulk-pickup,545,0,0.1,0.0,0.1,3.9,,0,0,,543,0,0,543,0,2,0
-somerville,Ward 7,trash-cart,376,0,16.8,15.0,19.3,42.0,,0,0,,347,0,0,347,0,29,0
-somerville,Ward 7,dirty-street,55,0,3.2,1.1,21.8,112.2,,0,0,,50,0,0,50,0,5,0
-somerville,Ward 7,illegal-dumping,77,0,1.8,1.0,2.9,68.0,,0,0,,77,0,0,77,0,0,0
+somerville,Ward 7,bulk-pickup,549,0,0.1,0.0,0.1,3.9,,0,0,,548,0,0,548,0,1,0
+somerville,Ward 7,trash-cart,378,0,16.8,15.0,19.3,42.0,,0,0,,347,0,0,347,0,31,0
+somerville,Ward 7,dirty-street,56,0,3.2,1.1,21.8,112.2,,0,0,,50,0,0,50,0,6,0
+somerville,Ward 7,illegal-dumping,78,0,1.8,1.0,2.9,68.0,,0,0,,77,0,0,77,0,1,0
 somerville,Ward 7,high-grass,32,0,0.8,0.2,4.0,,,0,0,,26,0,0,26,0,6,0
-somerville,Ward 7,rats,93,0,5.9,2.4,31.0,,,0,0,,63,0,0,63,0,30,0
-somerville,Ward 7,parking,479,0,0.2,0.1,0.4,19.1,,0,0,,459,0,0,459,0,20,0
-somerville,Ward 7,traffic-signal,44,0,2.0,0.8,4.8,16.0,,0,0,,41,0,0,41,0,3,0
-somerville,Ward 7,damaged-sign,107,0,10.0,6.5,18.7,,,0,0,,71,0,0,71,0,36,0
-somerville,Ward 7,sidewalk,94,0,93.9,73.1,127.9,224.9,,0,0,,63,0,0,63,0,31,0
-somerville,Ward 7,unshoveled-sidewalk,129,0,0.8,0.7,0.8,165.1,,0,0,,129,0,0,129,0,0,0
-somerville,Ward 7,tree-maintenance,73,0,20.1,5.9,35.0,58.3,,0,0,,73,0,0,73,0,0,0
-somerville,Ward 7,fallen-tree,63,0,0.8,0.3,1.0,5.7,,0,0,,63,0,0,63,0,0,0
+somerville,Ward 7,rats,92,0,5.0,2.1,12.1,,,0,0,,63,0,0,63,0,29,0
+somerville,Ward 7,parking,480,0,0.2,0.1,0.4,19.1,,0,0,,461,0,0,461,0,19,0
+somerville,Ward 7,traffic-signal,46,0,2.1,0.9,4.8,18.9,,0,0,,42,0,0,42,0,4,0
+somerville,Ward 7,damaged-sign,108,0,10.0,6.5,18.7,,,0,0,,71,0,0,71,0,37,0
+somerville,Ward 7,sidewalk,94,0,93.9,74.2,127.9,224.9,,0,0,,63,0,0,63,0,31,0
+somerville,Ward 7,unshoveled-sidewalk,126,0,0.8,0.7,0.8,165.1,,0,0,,126,0,0,126,0,0,0
+somerville,Ward 7,tree-maintenance,74,0,20.1,5.9,35.0,58.3,,0,0,,73,0,0,73,0,1,0
+somerville,Ward 7,fallen-tree,68,0,0.7,0.2,1.0,5.7,,0,0,,66,0,0,66,0,2,0
 somerville,Ward 7,dead-animal,148,0,0.7,0.3,0.9,3.7,,0,0,,148,0,0,148,0,0,0
