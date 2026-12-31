@@ -1,97 +1,97 @@
 city,area,service,requests,duplicates,median_days,median_low,median_high,p90_days,city_due_days,judged_against_due_date,met_due_date,share_on_time,closed,fixed,closed_without_work,closed_no_detail,transferred,still_open,open_past_due
-long-beach,(citywide),illegal-dumping,28056,896,11.6,11.1,11.8,72.8,,0,0,,24317,0,208,24109,494,3245,0
-long-beach,(citywide),graffiti,11792,111,1.6,1.5,1.6,28.0,,0,0,,10341,0,6,10335,665,786,0
-long-beach,(citywide),tree-maintenance,3368,119,13.7,8.8,18.4,,,0,0,,2159,0,0,2159,14,1195,0
-long-beach,(citywide),street-light,2901,2,4.1,3.8,4.6,,,0,0,,1849,0,0,1849,53,999,0
-long-beach,(citywide),street-repair,2492,65,9.0,8.0,11.0,,,0,0,,1695,0,0,1695,61,736,0
+long-beach,(citywide),illegal-dumping,28024,904,11.6,11.1,11.8,73.5,,0,0,,24292,0,207,24085,498,3234,0
+long-beach,(citywide),graffiti,11789,109,1.6,1.5,1.7,28.9,,0,0,,10320,0,6,10314,665,804,0
+long-beach,(citywide),tree-maintenance,3360,118,13.8,9.1,18.8,,,0,0,,2151,0,0,2151,14,1195,0
+long-beach,(citywide),street-light,2899,4,4.1,3.8,4.6,,,0,0,,1856,0,0,1856,53,990,0
+long-beach,(citywide),street-repair,2490,67,9.1,8.1,11.1,,,0,0,,1685,0,0,1685,61,744,0
 long-beach,(citywide),dead-animal,2082,0,0.1,0.1,0.1,0.8,,0,0,,2077,0,1,2076,3,2,0
-long-beach,(citywide),sidewalk,1475,51,87.8,66.1,165.9,,,0,0,,738,0,0,738,28,709,0
-long-beach,(citywide),high-grass,824,8,1.8,1.1,2.2,,,0,0,,578,0,0,578,48,198,0
-long-beach,(citywide),dirty-street,600,5,9.6,7.0,12.3,187.5,,0,0,,449,0,13,436,26,125,0
-long-beach,(citywide),traffic-signal,485,0,3.6,2.7,5.9,,,0,0,,365,0,0,365,14,106,0
-long-beach,District 1,illegal-dumping,6749,212,10.0,9.8,10.6,60.1,,0,0,,6061,0,54,6007,75,613,0
-long-beach,District 1,graffiti,3092,22,1.3,1.1,1.6,10.8,,0,0,,2785,0,0,2785,177,130,0
-long-beach,District 1,tree-maintenance,367,7,41.7,29.9,49.0,,,0,0,,224,0,0,224,2,141,0
-long-beach,District 1,street-light,497,1,6.1,5.1,7.6,,,0,0,,309,0,0,309,8,180,0
-long-beach,District 1,street-repair,268,8,7.9,5.9,19.9,,,0,0,,183,0,0,183,15,70,0
+long-beach,(citywide),sidewalk,1476,52,87.8,66.1,165.9,,,0,0,,738,0,0,738,28,710,0
+long-beach,(citywide),high-grass,822,8,1.8,1.1,2.2,,,0,0,,577,0,0,577,48,197,0
+long-beach,(citywide),dirty-street,601,5,9.8,7.0,12.5,187.5,,0,0,,448,0,13,435,26,127,0
+long-beach,(citywide),traffic-signal,485,0,3.6,2.7,6.0,,,0,0,,364,0,0,364,14,107,0
+long-beach,District 1,illegal-dumping,6731,213,10.0,9.8,10.6,60.2,,0,0,,6053,0,54,5999,76,602,0
+long-beach,District 1,graffiti,3087,21,1.4,1.1,1.6,11.0,,0,0,,2775,0,0,2775,177,135,0
+long-beach,District 1,tree-maintenance,366,7,40.9,29.9,49.3,,,0,0,,223,0,0,223,2,141,0
+long-beach,District 1,street-light,490,1,6.1,5.1,7.6,,,0,0,,302,0,0,302,8,180,0
+long-beach,District 1,street-repair,268,8,8.5,5.9,19.9,,,0,0,,183,0,0,183,15,70,0
 long-beach,District 1,dead-animal,190,0,0.1,0.1,0.2,0.8,,0,0,,190,0,0,190,0,0,0
-long-beach,District 1,sidewalk,229,9,21.2,7.1,137.0,,,0,0,,123,0,0,123,6,100,0
+long-beach,District 1,sidewalk,229,9,22.1,7.1,137.0,,,0,0,,123,0,0,123,6,100,0
 long-beach,District 1,high-grass,67,0,3.6,0.9,22.1,,,0,0,,43,0,0,43,3,21,0
-long-beach,District 1,dirty-street,104,0,12.8,6.3,30.8,214.6,,0,0,,70,0,1,69,1,33,0
+long-beach,District 1,dirty-street,104,0,13.2,6.8,37.0,214.6,,0,0,,69,0,1,68,1,34,0
 long-beach,District 1,traffic-signal,63,0,11.8,2.3,18.3,,,0,0,,49,0,0,49,2,12,0
-long-beach,District 2,illegal-dumping,5312,171,12.9,12.0,13.4,62.7,,0,0,,4744,0,34,4710,42,526,0
-long-beach,District 2,graffiti,2637,70,2.0,1.9,2.0,265.2,,0,0,,2251,0,3,2248,108,278,0
-long-beach,District 2,tree-maintenance,296,13,17.2,4.9,42.9,,,0,0,,174,0,0,174,1,121,0
-long-beach,District 2,street-light,268,1,4.7,4.3,17.1,,,0,0,,160,0,0,160,3,105,0
-long-beach,District 2,street-repair,233,5,8.1,5.2,12.7,,,0,0,,165,0,0,165,3,65,0
+long-beach,District 2,illegal-dumping,5301,175,12.8,12.0,13.4,62.9,,0,0,,4735,0,34,4701,42,524,0
+long-beach,District 2,graffiti,2633,69,2.0,1.9,2.0,265.2,,0,0,,2245,0,3,2242,108,280,0
+long-beach,District 2,tree-maintenance,296,14,17.2,4.9,42.9,,,0,0,,174,0,0,174,1,121,0
+long-beach,District 2,street-light,267,1,4.6,4.1,19.8,,,0,0,,161,0,0,161,3,103,0
+long-beach,District 2,street-repair,234,5,8.1,5.2,12.7,,,0,0,,165,0,0,165,3,66,0
 long-beach,District 2,dead-animal,246,0,0.1,0.1,0.1,0.8,,0,0,,246,0,0,246,0,0,0
-long-beach,District 2,sidewalk,191,12,50.8,12.2,165.9,,,0,0,,106,0,0,106,3,82,0
+long-beach,District 2,sidewalk,190,12,50.8,12.2,165.9,,,0,0,,106,0,0,106,3,81,0
 long-beach,District 2,high-grass,102,1,2.4,0.5,12.9,,,0,0,,66,0,0,66,3,33,0
-long-beach,District 2,dirty-street,91,2,11.8,5.0,29.2,101.9,,0,0,,73,0,0,73,0,18,0
-long-beach,District 2,traffic-signal,53,0,15.0,3.2,33.5,,,0,0,,38,0,0,38,3,12,0
-long-beach,District 3,illegal-dumping,2339,95,12.9,11.7,13.9,92.1,,0,0,,1970,0,26,1944,40,329,0
-long-beach,District 3,graffiti,1171,15,2.9,2.6,3.7,,,0,0,,951,0,3,948,49,171,0
-long-beach,District 3,tree-maintenance,414,11,5.9,3.2,17.1,,,0,0,,289,0,0,289,1,124,0
-long-beach,District 3,street-light,339,0,5.5,3.8,25.6,,,0,0,,199,0,0,199,3,137,0
-long-beach,District 3,street-repair,356,12,12.8,8.0,21.0,,,0,0,,229,0,0,229,9,118,0
-long-beach,District 3,dead-animal,257,0,0.1,0.1,0.1,0.8,,0,0,,257,0,0,257,0,0,0
-long-beach,District 3,sidewalk,230,8,94.5,18.5,,,,0,0,,115,0,0,115,3,112,0
-long-beach,District 3,high-grass,116,3,1.6,0.7,2.6,,,0,0,,89,0,0,89,6,21,0
-long-beach,District 3,dirty-street,180,2,16.2,9.6,27.8,136.6,,0,0,,142,0,4,138,7,31,0
+long-beach,District 2,dirty-street,90,2,10.3,5.0,29.2,101.9,,0,0,,72,0,0,72,0,18,0
+long-beach,District 2,traffic-signal,54,0,15.0,3.2,37.1,,,0,0,,38,0,0,38,3,13,0
+long-beach,District 3,illegal-dumping,2340,96,12.9,11.6,13.8,96.1,,0,0,,1966,0,26,1940,40,334,0
+long-beach,District 3,graffiti,1173,15,3.0,2.6,3.7,,,0,0,,950,0,3,947,49,174,0
+long-beach,District 3,tree-maintenance,411,11,5.9,3.2,17.1,,,0,0,,285,0,0,285,1,125,0
+long-beach,District 3,street-light,343,0,5.5,3.8,25.6,,,0,0,,202,0,0,202,3,138,0
+long-beach,District 3,street-repair,358,14,13.6,8.0,22.6,,,0,0,,229,0,0,229,9,120,0
+long-beach,District 3,dead-animal,258,0,0.1,0.1,0.1,0.9,,0,0,,257,0,0,257,0,1,0
+long-beach,District 3,sidewalk,231,8,94.5,18.5,,,,0,0,,115,0,0,115,3,113,0
+long-beach,District 3,high-grass,114,3,1.6,0.7,2.6,,,0,0,,88,0,0,88,6,20,0
+long-beach,District 3,dirty-street,180,2,19.2,9.6,26.8,136.6,,0,0,,143,0,4,139,7,30,0
 long-beach,District 3,traffic-signal,64,0,3.6,1.2,11.7,,,0,0,,51,0,0,51,0,13,0
-long-beach,District 4,illegal-dumping,838,20,8.9,7.7,10.1,53.3,,0,0,,715,0,7,708,44,79,0
-long-beach,District 4,graffiti,535,0,1.7,1.4,1.9,,,0,0,,431,0,0,431,67,37,0
-long-beach,District 4,tree-maintenance,532,16,8.1,6.0,17.9,,,0,0,,350,0,0,350,1,181,0
-long-beach,District 4,street-light,249,0,3.8,2.6,4.7,,,0,0,,152,0,0,152,6,91,0
-long-beach,District 4,street-repair,402,4,5.8,4.2,7.8,,,0,0,,291,0,0,291,10,101,0
+long-beach,District 4,illegal-dumping,838,20,8.9,7.7,10.1,53.3,,0,0,,714,0,7,707,44,80,0
+long-beach,District 4,graffiti,538,0,1.7,1.4,1.9,,,0,0,,432,0,0,432,67,39,0
+long-beach,District 4,tree-maintenance,531,16,8.8,6.0,17.9,,,0,0,,349,0,0,349,1,181,0
+long-beach,District 4,street-light,249,0,3.7,2.6,4.7,,,0,0,,156,0,0,156,6,87,0
+long-beach,District 4,street-repair,400,4,5.8,4.1,7.8,,,0,0,,289,0,0,289,10,101,0
 long-beach,District 4,dead-animal,264,0,0.1,0.1,0.1,0.7,,0,0,,262,0,0,262,2,0,0
 long-beach,District 4,sidewalk,160,4,,278.0,,,,0,0,,61,0,0,61,1,98,0
 long-beach,District 4,high-grass,133,0,2.8,1.5,9.8,,,0,0,,85,0,0,85,10,38,0
 long-beach,District 4,dirty-street,43,0,5.1,3.8,7.1,,,0,0,,28,0,2,26,8,7,0
 long-beach,District 4,traffic-signal,67,0,3.9,2.0,13.0,,,0,0,,48,0,0,48,4,15,0
-long-beach,District 5,illegal-dumping,1472,53,10.9,9.8,11.8,159.3,,0,0,,1205,0,18,1187,34,233,0
-long-beach,District 5,graffiti,418,0,1.7,1.1,1.8,,,0,0,,342,0,0,342,34,42,0
-long-beach,District 5,tree-maintenance,764,27,8.8,5.9,17.8,,,0,0,,482,0,0,482,3,279,0
-long-beach,District 5,street-light,756,0,3.2,2.7,3.6,,,0,0,,547,0,0,547,10,199,0
-long-beach,District 5,street-repair,411,15,9.0,7.9,14.2,,,0,0,,288,0,0,288,5,118,0
-long-beach,District 5,dead-animal,300,0,0.1,0.1,0.1,0.7,,0,0,,300,0,0,300,0,0,0
-long-beach,District 5,sidewalk,261,8,,57.6,,,,0,0,,122,0,0,122,3,136,0
+long-beach,District 5,illegal-dumping,1475,54,10.9,9.8,11.8,159.3,,0,0,,1203,0,18,1185,35,237,0
+long-beach,District 5,graffiti,422,0,1.7,1.1,1.8,,,0,0,,342,0,0,342,34,46,0
+long-beach,District 5,tree-maintenance,764,26,9.1,5.9,17.8,,,0,0,,484,0,0,484,3,277,0
+long-beach,District 5,street-light,757,1,3.2,2.7,3.6,,,0,0,,550,0,0,550,10,197,0
+long-beach,District 5,street-repair,413,15,9.7,7.9,14.6,,,0,0,,286,0,0,286,5,122,0
+long-beach,District 5,dead-animal,299,0,0.1,0.1,0.1,0.7,,0,0,,299,0,0,299,0,0,0
+long-beach,District 5,sidewalk,262,8,,57.6,,,,0,0,,122,0,0,122,3,137,0
 long-beach,District 5,high-grass,110,1,1.0,0.6,1.9,,,0,0,,83,0,0,83,4,23,0
 long-beach,District 5,dirty-street,34,0,4.5,2.0,9.1,,,0,0,,27,0,2,25,2,5,0
-long-beach,District 5,traffic-signal,96,0,2.8,1.1,10.8,,,0,0,,75,0,0,75,1,20,0
-long-beach,District 6,illegal-dumping,3905,146,12.0,11.7,12.9,100.1,,0,0,,3319,0,15,3304,58,528,0
-long-beach,District 6,graffiti,1891,2,1.0,0.9,1.0,5.6,,0,0,,1747,0,0,1747,97,47,0
-long-beach,District 6,tree-maintenance,145,8,29.1,5.7,172.8,,,0,0,,80,0,0,80,2,63,0
-long-beach,District 6,street-light,177,0,4.7,3.1,10.8,,,0,0,,107,0,0,107,4,66,0
-long-beach,District 6,street-repair,214,3,9.2,6.7,18.8,,,0,0,,132,0,0,132,7,75,0
-long-beach,District 6,dead-animal,216,0,0.1,0.1,0.2,0.8,,0,0,,215,0,0,215,0,1,0
+long-beach,District 5,traffic-signal,96,0,2.8,1.1,10.8,,,0,0,,74,0,0,74,1,21,0
+long-beach,District 6,illegal-dumping,3902,146,12.0,11.6,12.9,102.5,,0,0,,3319,0,15,3304,58,525,0
+long-beach,District 6,graffiti,1892,2,1.0,0.9,1.0,5.6,,0,0,,1747,0,0,1747,97,48,0
+long-beach,District 6,tree-maintenance,145,8,30.8,5.7,173.9,,,0,0,,80,0,0,80,2,63,0
+long-beach,District 6,street-light,178,0,4.6,3.1,10.3,,,0,0,,108,0,0,108,4,66,0
+long-beach,District 6,street-repair,214,3,9.8,6.7,19.1,,,0,0,,132,0,0,132,7,75,0
+long-beach,District 6,dead-animal,216,0,0.1,0.1,0.2,0.8,,0,0,,216,0,0,216,0,0,0
 long-beach,District 6,sidewalk,73,2,49.1,3.2,,,,0,0,,38,0,0,38,5,30,0
 long-beach,District 6,high-grass,33,0,2.5,0.9,4.0,,,0,0,,23,0,0,23,3,7,0
-long-beach,District 6,dirty-street,37,0,7.0,3.8,155.6,163.9,,0,0,,24,0,0,24,2,11,0
-long-beach,District 7,illegal-dumping,2712,78,11.9,10.9,12.8,90.7,,0,0,,2295,0,21,2274,60,357,0
-long-beach,District 7,graffiti,768,0,1.0,0.9,1.1,7.0,,0,0,,669,0,0,669,63,36,0
-long-beach,District 7,tree-maintenance,360,10,7.9,4.6,14.9,,,0,0,,259,0,0,259,2,99,0
-long-beach,District 7,street-light,283,0,2.5,1.8,3.0,,,0,0,,198,0,0,198,11,74,0
-long-beach,District 7,street-repair,217,10,8.8,6.1,14.1,306.0,,0,0,,148,0,0,148,5,64,0
-long-beach,District 7,dead-animal,232,0,0.1,0.1,0.1,0.9,,0,0,,231,0,0,231,1,0,0
-long-beach,District 7,sidewalk,101,2,66.1,8.3,216.6,,,0,0,,56,0,0,56,3,42,0
+long-beach,District 6,dirty-street,37,0,7.0,3.8,155.6,187.5,,0,0,,24,0,0,24,2,11,0
+long-beach,District 7,illegal-dumping,2709,79,11.8,10.9,12.7,91.4,,0,0,,2295,0,21,2274,60,354,0
+long-beach,District 7,graffiti,765,0,1.0,0.9,1.1,7.0,,0,0,,668,0,0,668,63,34,0
+long-beach,District 7,tree-maintenance,359,10,7.8,4.6,14.9,,,0,0,,258,0,0,258,2,99,0
+long-beach,District 7,street-light,278,0,2.5,1.8,3.1,,,0,0,,194,0,0,194,11,73,0
+long-beach,District 7,street-repair,216,10,8.8,6.1,17.8,306.0,,0,0,,147,0,0,147,5,64,0
+long-beach,District 7,dead-animal,233,0,0.1,0.1,0.1,0.9,,0,0,,231,0,0,231,1,1,0
+long-beach,District 7,sidewalk,101,2,72.7,8.3,216.6,,,0,0,,56,0,0,56,3,42,0
 long-beach,District 7,high-grass,113,0,0.9,0.6,1.8,,,0,0,,84,0,0,84,9,20,0
-long-beach,District 7,dirty-street,43,1,8.0,3.0,12.6,169.1,,0,0,,34,0,0,34,2,7,0
-long-beach,District 8,illegal-dumping,2393,79,12.1,11.8,12.9,92.8,,0,0,,1966,0,14,1952,79,348,0
-long-beach,District 8,graffiti,695,1,1.5,1.0,1.7,8.3,,0,0,,634,0,0,634,41,20,0
-long-beach,District 8,tree-maintenance,182,6,8.1,3.5,34.0,,,0,0,,119,0,0,119,0,63,0
-long-beach,District 8,street-light,183,0,9.8,3.7,,,,0,0,,98,0,0,98,1,84,0
-long-beach,District 8,street-repair,198,4,10.2,6.5,20.3,,,0,0,,132,0,0,132,2,64,0
-long-beach,District 8,dead-animal,184,0,0.1,0.1,0.1,0.7,,0,0,,183,0,0,183,0,1,0
-long-beach,District 8,sidewalk,85,4,,2.9,,,,0,0,,38,0,0,38,1,46,0
+long-beach,District 7,dirty-street,44,1,8.0,3.0,12.6,169.1,,0,0,,34,0,0,34,2,8,0
+long-beach,District 8,illegal-dumping,2394,79,12.1,11.8,12.9,92.8,,0,0,,1968,0,13,1955,79,347,0
+long-beach,District 8,graffiti,695,1,1.5,1.1,1.7,8.3,,0,0,,633,0,0,633,41,21,0
+long-beach,District 8,tree-maintenance,181,6,8.1,3.3,34.0,,,0,0,,118,0,0,118,0,63,0
+long-beach,District 8,street-light,187,1,9.8,3.7,287.5,,,0,0,,102,0,0,102,1,84,0
+long-beach,District 8,street-repair,194,4,10.2,6.5,20.3,,,0,0,,128,0,0,128,2,64,0
+long-beach,District 8,dead-animal,184,0,0.1,0.1,0.1,0.7,,0,0,,184,0,0,184,0,0,0
+long-beach,District 8,sidewalk,86,5,,2.9,,,,0,0,,38,0,0,38,1,47,0
 long-beach,District 8,high-grass,75,1,0.8,0.6,3.0,,,0,0,,54,0,0,54,4,17,0
-long-beach,District 8,dirty-street,40,0,6.9,3.2,10.0,345.9,,0,0,,31,0,0,31,3,6,0
-long-beach,District 8,traffic-signal,60,0,1.1,0.7,2.6,,,0,0,,49,0,0,49,3,8,0
-long-beach,District 9,illegal-dumping,2336,42,11.9,11.1,12.9,69.0,,0,0,,2042,0,19,2023,62,232,0
-long-beach,District 9,graffiti,585,1,1.0,1.0,1.4,6.1,,0,0,,531,0,0,531,29,25,0
-long-beach,District 9,tree-maintenance,308,21,25.1,5.5,53.0,,,0,0,,182,0,0,182,2,124,0
-long-beach,District 9,street-light,149,0,8.1,2.7,,,,0,0,,79,0,0,79,7,63,0
-long-beach,District 9,street-repair,193,4,14.9,11.0,30.8,,,0,0,,127,0,0,127,5,61,0
-long-beach,District 9,dead-animal,193,0,0.1,0.1,0.1,0.8,,0,0,,193,0,1,192,0,0,0
-long-beach,District 9,sidewalk,145,2,84.9,45.5,280.8,,,0,0,,79,0,0,79,3,63,0
+long-beach,District 8,dirty-street,41,0,6.9,3.2,10.0,345.9,,0,0,,31,0,0,31,3,7,0
+long-beach,District 8,traffic-signal,59,0,1.0,0.7,2.6,,,0,0,,49,0,0,49,3,7,0
+long-beach,District 9,illegal-dumping,2334,42,11.9,11.1,12.9,69.0,,0,0,,2039,0,19,2020,64,231,0
+long-beach,District 9,graffiti,584,1,1.0,1.0,1.5,6.7,,0,0,,528,0,0,528,29,27,0
+long-beach,District 9,tree-maintenance,307,20,26.9,5.6,54.2,,,0,0,,180,0,0,180,2,125,0
+long-beach,District 9,street-light,150,0,8.1,2.7,,,,0,0,,81,0,0,81,7,62,0
+long-beach,District 9,street-repair,193,4,14.9,11.0,30.8,,,0,0,,126,0,0,126,5,62,0
+long-beach,District 9,dead-animal,192,0,0.1,0.1,0.1,0.8,,0,0,,192,0,1,191,0,0,0
+long-beach,District 9,sidewalk,144,2,83.0,45.5,280.8,,,0,0,,79,0,0,79,3,62,0
 long-beach,District 9,high-grass,75,2,2.1,1.6,3.1,,,0,0,,51,0,0,51,6,18,0
