@@ -1,46 +1,46 @@
 city,area,service,requests,duplicates,median_days,median_low,median_high,p90_days,city_due_days,judged_against_due_date,met_due_date,share_on_time,closed,fixed,closed_without_work,closed_no_detail,transferred,still_open,open_past_due
-pittsburgh,(citywide),pothole,5189,752,14.2,13.8,15.0,99.8,,0,0,,4964,0,0,4964,0,225,0
-pittsburgh,(citywide),street-light,2049,189,20.2,16.9,22.9,225.1,,0,0,,1774,0,0,1774,0,275,0
-pittsburgh,(citywide),missed-trash,11450,309,1.1,1.1,1.2,8.1,,0,0,,11384,0,0,11384,0,66,0
-pittsburgh,(citywide),dirty-street,3396,97,14.2,13.5,15.1,,,0,0,,2771,0,0,2771,0,625,0
+pittsburgh,(citywide),pothole,5182,752,14.2,13.8,15.0,99.9,,0,0,,4957,0,0,4957,0,225,0
+pittsburgh,(citywide),street-light,2046,189,20.2,16.9,22.9,225.1,,0,0,,1770,0,0,1770,0,276,0
+pittsburgh,(citywide),missed-trash,11455,308,1.1,1.1,1.2,8.2,,0,0,,11388,0,0,11388,0,67,0
+pittsburgh,(citywide),dirty-street,3397,97,14.2,13.6,15.2,,,0,0,,2769,0,0,2769,0,628,0
 pittsburgh,(citywide),illegal-dumping,879,56,19.9,15.8,26.6,,,0,0,,648,0,0,648,0,231,0
 pittsburgh,(citywide),trash-on-property,569,0,32.8,20.8,68.1,,,0,0,,486,0,0,486,0,83,0
-pittsburgh,(citywide),high-grass,1583,72,71.1,60.3,82.9,,,0,0,,911,0,0,911,0,672,0
-pittsburgh,(citywide),rats,570,0,0.2,0.2,0.2,1.9,,0,0,,570,0,0,570,0,0,0
-pittsburgh,(citywide),water-leak,536,0,3.4,2.7,3.8,51.5,,0,0,,520,0,0,520,0,16,0
-pittsburgh,(citywide),storm-drain,1183,17,4.2,3.6,4.7,18.9,,0,0,,1177,0,0,1177,0,6,0
-pittsburgh,(citywide),property-condition,3271,144,36.4,32.8,39.9,,,0,0,,2437,0,0,2437,0,834,0
-pittsburgh,(citywide),abandoned-vehicle,4246,842,200.2,161.9,230.9,,,0,0,,2047,0,0,2047,0,2199,0
-pittsburgh,(citywide),parking,2929,269,44.9,36.2,55.9,,,0,0,,1715,0,0,1715,0,1214,0
+pittsburgh,(citywide),high-grass,1583,72,71.1,60.3,83.5,,,0,0,,911,0,0,911,0,672,0
+pittsburgh,(citywide),rats,573,0,0.2,0.2,0.2,1.9,,0,0,,570,0,0,570,0,3,0
+pittsburgh,(citywide),water-leak,539,0,3.4,2.8,3.8,51.5,,0,0,,521,0,0,521,0,18,0
+pittsburgh,(citywide),storm-drain,1184,17,4.2,3.6,4.7,18.9,,0,0,,1177,0,0,1177,0,7,0
+pittsburgh,(citywide),property-condition,3267,145,36.7,33.0,39.9,,,0,0,,2433,0,0,2433,0,834,0
+pittsburgh,(citywide),abandoned-vehicle,4244,842,201.0,166.1,232.9,,,0,0,,2046,0,0,2046,0,2198,0
+pittsburgh,(citywide),parking,2930,270,45.1,37.1,56.7,,,0,0,,1713,0,0,1713,0,1217,0
 pittsburgh,(citywide),traffic-signal,1174,49,1.0,0.9,1.0,4.0,,0,0,,1164,0,0,1164,0,10,0
-pittsburgh,(citywide),damaged-sign,1952,36,2.0,1.9,2.2,,,0,0,,1733,0,0,1733,0,219,0
-pittsburgh,(citywide),street-repair,1414,50,48.2,38.2,,,,0,0,,727,0,0,727,0,687,0
-pittsburgh,(citywide),sidewalk,1071,54,54.5,43.9,64.5,,,0,0,,715,0,0,715,0,356,0
-pittsburgh,(citywide),unshoveled-sidewalk,14255,0,14.6,14.2,14.8,17.0,,0,0,,14250,0,0,14250,0,5,0
-pittsburgh,(citywide),tree-maintenance,1844,33,187.9,121.0,,,,0,0,,894,0,0,894,0,950,0
+pittsburgh,(citywide),damaged-sign,1953,36,2.0,1.9,2.2,,,0,0,,1733,0,0,1733,0,220,0
+pittsburgh,(citywide),street-repair,1416,50,48.2,38.3,,,,0,0,,727,0,0,727,0,689,0
+pittsburgh,(citywide),sidewalk,1071,54,54.7,44.0,64.5,,,0,0,,715,0,0,715,0,356,0
+pittsburgh,(citywide),unshoveled-sidewalk,14094,0,14.7,14.3,14.8,17.0,,0,0,,14089,0,0,14089,0,5,0
+pittsburgh,(citywide),tree-maintenance,1847,33,187.9,121.0,,,,0,0,,894,0,0,894,0,953,0
 pittsburgh,(citywide),fallen-tree,451,12,9.6,7.8,10.7,211.0,,0,0,,402,0,0,402,0,49,0
-pittsburgh,(citywide),graffiti,1087,22,8.5,7.1,10.3,135.9,,0,0,,1009,0,0,1009,0,78,0
+pittsburgh,(citywide),graffiti,1089,22,8.6,7.1,10.5,135.9,,0,0,,1008,0,0,1008,0,81,0
 pittsburgh,(citywide),dead-animal,1211,0,0.2,0.2,0.2,1.6,,0,0,,1210,0,0,1210,0,1,0
 pittsburgh,Allegheny Center,unshoveled-sidewalk,32,0,2.7,1.8,7.0,14.2,,0,0,,32,0,0,32,0,0,0
 pittsburgh,Allegheny West,missed-trash,34,2,2.0,0.9,2.9,8.0,,0,0,,34,0,0,34,0,0,0
 pittsburgh,Allentown,missed-trash,100,5,0.2,0.0,1.0,4.8,,0,0,,100,0,0,100,0,0,0
 pittsburgh,Allentown,high-grass,33,2,,,,,,0,0,,10,0,0,10,0,23,0
-pittsburgh,Allentown,property-condition,60,3,101.8,76.3,280.8,,,0,0,,32,0,0,32,0,28,0
+pittsburgh,Allentown,property-condition,59,3,101.8,71.0,,,,0,0,,31,0,0,31,0,28,0
 pittsburgh,Allentown,abandoned-vehicle,77,35,,,,,,0,0,,8,0,0,8,0,69,0
 pittsburgh,Allentown,unshoveled-sidewalk,170,0,14.0,12.2,14.9,17.8,,0,0,,170,0,0,170,0,0,0
 pittsburgh,Arlington,missed-trash,126,2,0.7,0.1,0.8,4.1,,0,0,,125,0,0,125,0,1,0
 pittsburgh,Arlington,property-condition,52,2,124.4,42.2,,,,0,0,,27,0,0,27,0,25,0
 pittsburgh,Arlington,abandoned-vehicle,48,23,,,,,,0,0,,6,0,0,6,0,42,0
-pittsburgh,Arlington,unshoveled-sidewalk,105,0,15.6,14.8,16.1,21.0,,0,0,,104,0,0,104,0,1,0
+pittsburgh,Arlington,unshoveled-sidewalk,103,0,15.7,14.8,16.5,21.0,,0,0,,102,0,0,102,0,1,0
 pittsburgh,Banksville,pothole,62,4,14.0,9.9,32.8,,,0,0,,49,0,0,49,0,13,0
 pittsburgh,Banksville,missed-trash,90,2,1.9,1.2,2.1,7.0,,0,0,,90,0,0,90,0,0,0
 pittsburgh,Banksville,dirty-street,43,0,5.0,2.4,6.9,,,0,0,,34,0,0,34,0,9,0
-pittsburgh,Banksville,unshoveled-sidewalk,68,0,6.9,6.2,7.9,247.0,,0,0,,68,0,0,68,0,0,0
+pittsburgh,Banksville,unshoveled-sidewalk,67,0,7.0,6.2,7.9,247.0,,0,0,,67,0,0,67,0,0,0
 pittsburgh,Bedford Dwellings,missed-trash,36,1,3.0,0.9,6.9,20.1,,0,0,,36,0,0,36,0,0,0
 pittsburgh,Bedford Dwellings,unshoveled-sidewalk,59,0,14.0,13.1,14.2,16.0,,0,0,,59,0,0,59,0,0,0
 pittsburgh,Beechview,pothole,123,25,15.3,12.9,21.9,,,0,0,,86,0,0,86,0,37,0
 pittsburgh,Beechview,street-light,76,6,9.3,6.4,21.1,163.9,,0,0,,73,0,0,73,0,3,0
-pittsburgh,Beechview,missed-trash,346,7,0.8,0.6,0.9,6.9,,0,0,,344,0,0,344,0,2,0
+pittsburgh,Beechview,missed-trash,346,7,0.8,0.6,0.9,6.9,,0,0,,345,0,0,345,0,1,0
 pittsburgh,Beechview,dirty-street,34,0,10.9,5.1,37.0,,,0,0,,26,0,0,26,0,8,0
 pittsburgh,Beechview,high-grass,59,3,20.9,7.9,,,,0,0,,36,0,0,36,0,23,0
 pittsburgh,Beechview,storm-drain,30,1,4.5,2.5,12.6,19.3,,0,0,,30,0,0,30,0,0,0
@@ -49,7 +49,7 @@ pittsburgh,Beechview,abandoned-vehicle,158,0,1.8,1.0,2.3,7.7,,0,0,,155,0,0,155,0
 pittsburgh,Beechview,parking,144,0,3.0,2.5,3.9,14.1,,0,0,,142,0,0,142,0,2,0
 pittsburgh,Beechview,damaged-sign,37,0,1.2,0.9,2.3,10.5,,0,0,,36,0,0,36,0,1,0
 pittsburgh,Beechview,street-repair,39,1,,2.9,,,,0,0,,17,0,0,17,0,22,0
-pittsburgh,Beechview,unshoveled-sidewalk,362,0,8.0,7.8,10.0,16.8,,0,0,,362,0,0,362,0,0,0
+pittsburgh,Beechview,unshoveled-sidewalk,357,0,8.1,7.8,10.1,16.9,,0,0,,357,0,0,357,0,0,0
 pittsburgh,Beechview,tree-maintenance,36,0,,22.9,,,,0,0,,15,0,0,15,0,21,0
 pittsburgh,Beechview,dead-animal,39,0,0.1,0.1,0.2,2.8,,0,0,,39,0,0,39,0,0,0
 pittsburgh,Beltzhoover,street-light,32,0,14.4,6.0,97.8,223.3,,0,0,,28,0,0,28,0,4,0
@@ -62,49 +62,49 @@ pittsburgh,Bloomfield,street-light,106,9,12.7,7.7,19.2,,,0,0,,86,0,0,86,0,20,0
 pittsburgh,Bloomfield,missed-trash,314,7,2.9,2.1,3.7,12.0,,0,0,,312,0,0,312,0,2,0
 pittsburgh,Bloomfield,dirty-street,96,2,82.9,56.9,103.9,,,0,0,,67,0,0,67,0,29,0
 pittsburgh,Bloomfield,storm-drain,31,0,3.5,1.8,6.5,22.3,,0,0,,31,0,0,31,0,0,0
-pittsburgh,Bloomfield,property-condition,68,1,13.7,7.6,21.0,,,0,0,,57,0,0,57,0,11,0
+pittsburgh,Bloomfield,property-condition,67,1,14.1,7.6,21.0,,,0,0,,56,0,0,56,0,11,0
 pittsburgh,Bloomfield,abandoned-vehicle,78,17,,122.8,,,,0,0,,27,0,0,27,0,51,0
 pittsburgh,Bloomfield,parking,98,38,,,,,,0,0,,7,0,0,7,0,91,0
 pittsburgh,Bloomfield,traffic-signal,75,9,0.9,0.7,1.1,3.8,,0,0,,74,0,0,74,0,1,0
 pittsburgh,Bloomfield,damaged-sign,82,0,2.8,1.7,6.1,,,0,0,,68,0,0,68,0,14,0
 pittsburgh,Bloomfield,street-repair,60,2,39.1,4.5,,,,0,0,,35,0,0,35,0,25,0
 pittsburgh,Bloomfield,sidewalk,77,8,49.3,28.8,79.1,,,0,0,,53,0,0,53,0,24,0
-pittsburgh,Bloomfield,unshoveled-sidewalk,461,0,14.6,14.1,14.9,17.1,,0,0,,461,0,0,461,0,0,0
-pittsburgh,Bloomfield,tree-maintenance,59,4,,14.0,,,,0,0,,28,0,0,28,0,31,0
-pittsburgh,Bloomfield,graffiti,168,4,5.8,5.1,18.7,96.8,,0,0,,161,0,0,161,0,7,0
-pittsburgh,Bluff,pothole,52,12,23.8,14.5,27.0,38.9,,0,0,,52,0,0,52,0,0,0
-pittsburgh,Bluff,missed-trash,32,1,8.8,2.9,13.1,21.9,,0,0,,29,0,0,29,0,3,0
+pittsburgh,Bloomfield,unshoveled-sidewalk,457,0,14.5,14.0,14.9,17.1,,0,0,,457,0,0,457,0,0,0
+pittsburgh,Bloomfield,tree-maintenance,61,4,,14.0,,,,0,0,,28,0,0,28,0,33,0
+pittsburgh,Bloomfield,graffiti,169,4,6.4,5.1,18.7,96.8,,0,0,,161,0,0,161,0,8,0
+pittsburgh,Bluff,pothole,51,12,24.2,13.8,27.6,38.9,,0,0,,51,0,0,51,0,0,0
+pittsburgh,Bluff,missed-trash,32,1,8.8,3.5,13.1,21.9,,0,0,,29,0,0,29,0,3,0
 pittsburgh,Bluff,dirty-street,40,0,12.9,8.2,19.9,33.9,,0,0,,40,0,0,40,0,0,0
-pittsburgh,Bluff,unshoveled-sidewalk,37,0,13.1,11.9,14.1,15.7,,0,0,,37,0,0,37,0,0,0
-pittsburgh,Bon Air,unshoveled-sidewalk,48,0,14.2,13.9,15.1,16.9,,0,0,,48,0,0,48,0,0,0
+pittsburgh,Bluff,unshoveled-sidewalk,36,0,13.1,11.9,14.1,15.7,,0,0,,36,0,0,36,0,0,0
+pittsburgh,Bon Air,unshoveled-sidewalk,46,0,14.8,13.9,15.1,16.9,,0,0,,46,0,0,46,0,0,0
 pittsburgh,Brighton Heights,pothole,48,2,5.9,3.8,7.0,15.0,,0,0,,48,0,0,48,0,0,0
 pittsburgh,Brighton Heights,street-light,32,3,12.6,5.6,49.3,139.7,,0,0,,31,0,0,31,0,1,0
 pittsburgh,Brighton Heights,missed-trash,310,12,2.0,1.7,2.1,10.7,,0,0,,309,0,0,309,0,1,0
 pittsburgh,Brighton Heights,dirty-street,66,1,4.1,3.9,5.9,12.8,,0,0,,66,0,0,66,0,0,0
 pittsburgh,Brighton Heights,high-grass,31,0,22.2,10.9,39.4,75.9,,0,0,,31,0,0,31,0,0,0
 pittsburgh,Brighton Heights,storm-drain,33,0,3.2,1.3,7.0,11.5,,0,0,,33,0,0,33,0,0,0
-pittsburgh,Brighton Heights,property-condition,62,1,46.2,15.1,101.1,,,0,0,,41,0,0,41,0,21,0
+pittsburgh,Brighton Heights,property-condition,62,1,46.2,17.4,112.7,,,0,0,,41,0,0,41,0,21,0
 pittsburgh,Brighton Heights,abandoned-vehicle,132,3,14.0,10.1,24.1,,,0,0,,114,0,0,114,0,18,0
 pittsburgh,Brighton Heights,parking,56,1,3.9,1.8,12.8,,,0,0,,46,0,0,46,0,10,0
 pittsburgh,Brighton Heights,damaged-sign,39,2,2.2,1.2,4.2,,,0,0,,32,0,0,32,0,7,0
 pittsburgh,Brighton Heights,street-repair,38,2,,19.7,,,,0,0,,15,0,0,15,0,23,0
-pittsburgh,Brighton Heights,unshoveled-sidewalk,419,0,15.0,14.9,15.0,15.7,,0,0,,419,0,0,419,0,0,0
+pittsburgh,Brighton Heights,unshoveled-sidewalk,413,0,15.0,15.0,15.0,15.7,,0,0,,413,0,0,413,0,0,0
 pittsburgh,Brighton Heights,tree-maintenance,50,0,,109.7,,,,0,0,,17,0,0,17,0,33,0
 pittsburgh,Brighton Heights,dead-animal,36,0,0.2,0.1,0.7,1.2,,0,0,,36,0,0,36,0,0,0
 pittsburgh,Brookline,pothole,222,14,6.9,5.9,9.9,71.1,,0,0,,220,0,0,220,0,2,0
-pittsburgh,Brookline,street-light,130,11,10.4,7.8,14.0,114.6,,0,0,,126,0,0,126,0,4,0
-pittsburgh,Brookline,missed-trash,513,7,0.7,0.2,0.9,6.0,,0,0,,512,0,0,512,0,1,0
-pittsburgh,Brookline,dirty-street,98,10,30.9,20.0,193.9,,,0,0,,64,0,0,64,0,34,0
+pittsburgh,Brookline,street-light,129,11,10.4,7.6,14.0,114.6,,0,0,,125,0,0,125,0,4,0
+pittsburgh,Brookline,missed-trash,513,6,0.7,0.2,0.9,6.0,,0,0,,512,0,0,512,0,1,0
+pittsburgh,Brookline,dirty-street,98,10,40.1,20.0,193.9,,,0,0,,64,0,0,64,0,34,0
 pittsburgh,Brookline,high-grass,91,5,,,,,,0,0,,25,0,0,25,0,66,0
 pittsburgh,Brookline,storm-drain,31,0,2.4,2.1,6.7,20.3,,0,0,,31,0,0,31,0,0,0
 pittsburgh,Brookline,property-condition,99,6,28.9,14.3,48.1,,,0,0,,79,0,0,79,0,20,0
-pittsburgh,Brookline,abandoned-vehicle,209,10,2.0,1.8,2.7,7.2,,0,0,,206,0,0,206,0,3,0
+pittsburgh,Brookline,abandoned-vehicle,209,10,2.0,1.8,2.8,7.2,,0,0,,206,0,0,206,0,3,0
 pittsburgh,Brookline,parking,228,15,3.1,2.6,3.8,14.4,,0,0,,226,0,0,226,0,2,0
 pittsburgh,Brookline,traffic-signal,31,0,1.9,0.8,3.1,5.0,,0,0,,31,0,0,31,0,0,0
 pittsburgh,Brookline,damaged-sign,82,1,3.0,2.0,4.9,,,0,0,,71,0,0,71,0,11,0
 pittsburgh,Brookline,street-repair,46,3,,,,,,0,0,,13,0,0,13,0,33,0
 pittsburgh,Brookline,sidewalk,33,7,141.9,61.5,,,,0,0,,17,0,0,17,0,16,0
-pittsburgh,Brookline,unshoveled-sidewalk,955,0,15.8,15.7,15.8,22.9,,0,0,,955,0,0,955,0,0,0
+pittsburgh,Brookline,unshoveled-sidewalk,939,0,15.8,15.8,15.8,23.0,,0,0,,939,0,0,939,0,0,0
 pittsburgh,Brookline,tree-maintenance,73,0,33.8,17.0,,,,0,0,,42,0,0,42,0,31,0
 pittsburgh,Brookline,dead-animal,35,0,0.1,0.1,0.7,1.0,,0,0,,35,0,0,35,0,0,0
 pittsburgh,California-Kirkbride,missed-trash,42,2,1.8,1.2,3.9,7.9,,0,0,,42,0,0,42,0,0,0
@@ -113,7 +113,7 @@ pittsburgh,California-Kirkbride,unshoveled-sidewalk,53,0,15.0,14.9,15.0,15.7,,0,
 pittsburgh,Carrick,pothole,173,12,7.0,5.2,8.9,45.2,,0,0,,173,0,0,173,0,0,0
 pittsburgh,Carrick,street-light,87,4,15.1,10.5,21.9,169.5,,0,0,,77,0,0,77,0,10,0
 pittsburgh,Carrick,missed-trash,499,15,0.9,0.7,1.0,4.8,,0,0,,499,0,0,499,0,0,0
-pittsburgh,Carrick,dirty-street,104,1,246.8,217.8,,,,0,0,,45,0,0,45,0,59,0
+pittsburgh,Carrick,dirty-street,104,1,247.6,222.0,,,,0,0,,45,0,0,45,0,59,0
 pittsburgh,Carrick,illegal-dumping,41,0,6.1,5.0,19.0,79.6,,0,0,,38,0,0,38,0,3,0
 pittsburgh,Carrick,high-grass,75,5,,,,,,0,0,,18,0,0,18,0,57,0
 pittsburgh,Carrick,rats,37,0,0.1,0.1,0.8,2.7,,0,0,,37,0,0,37,0,0,0
@@ -122,14 +122,14 @@ pittsburgh,Carrick,property-condition,106,6,43.0,22.7,115.0,231.3,,0,0,,81,0,0,8
 pittsburgh,Carrick,abandoned-vehicle,270,94,,,,,,0,0,,23,0,0,23,0,247,0
 pittsburgh,Carrick,parking,90,9,,108.7,,,,0,0,,29,0,0,29,0,61,0
 pittsburgh,Carrick,damaged-sign,71,0,1.9,1.1,2.3,13.2,,0,0,,66,0,0,66,0,5,0
-pittsburgh,Carrick,unshoveled-sidewalk,742,0,15.8,15.7,16.0,21.9,,0,0,,742,0,0,742,0,0,0
+pittsburgh,Carrick,unshoveled-sidewalk,725,0,15.9,15.8,16.0,21.9,,0,0,,725,0,0,725,0,0,0
 pittsburgh,Carrick,tree-maintenance,49,1,19.9,7.7,78.8,,,0,0,,35,0,0,35,0,14,0
 pittsburgh,Carrick,graffiti,38,0,48.1,21.1,85.2,144.7,,0,0,,34,0,0,34,0,4,0
 pittsburgh,Carrick,dead-animal,45,0,0.1,0.0,0.2,2.0,,0,0,,45,0,0,45,0,0,0
-pittsburgh,Central Business District,pothole,122,9,5.7,4.6,6.5,22.8,,0,0,,122,0,0,122,0,0,0
-pittsburgh,Central Business District,street-light,76,7,71.6,41.6,114.1,328.8,,0,0,,51,0,0,51,0,25,0
-pittsburgh,Central Business District,missed-trash,94,3,1.1,0.8,2.0,11.7,,0,0,,93,0,0,93,0,1,0
-pittsburgh,Central Business District,dirty-street,152,5,3.6,2.6,4.4,9.7,,0,0,,151,0,0,151,0,1,0
+pittsburgh,Central Business District,pothole,120,9,5.6,4.5,6.5,22.5,,0,0,,120,0,0,120,0,0,0
+pittsburgh,Central Business District,street-light,76,7,90.4,41.6,118.1,328.8,,0,0,,51,0,0,51,0,25,0
+pittsburgh,Central Business District,missed-trash,94,3,1.1,0.8,2.0,11.7,,0,0,,94,0,0,94,0,0,0
+pittsburgh,Central Business District,dirty-street,151,5,3.6,2.4,4.4,9.7,,0,0,,150,0,0,150,0,1,0
 pittsburgh,Central Business District,storm-drain,35,0,5.1,2.9,7.1,15.3,,0,0,,35,0,0,35,0,0,0
 pittsburgh,Central Business District,property-condition,72,1,9.2,5.8,13.8,,,0,0,,61,0,0,61,0,11,0
 pittsburgh,Central Business District,parking,131,13,,,,,,0,0,,7,0,0,7,0,124,0
@@ -137,13 +137,13 @@ pittsburgh,Central Business District,traffic-signal,81,0,1.5,0.9,1.8,4.8,,0,0,,7
 pittsburgh,Central Business District,damaged-sign,64,1,1.7,1.1,2.0,,,0,0,,54,0,0,54,0,10,0
 pittsburgh,Central Business District,sidewalk,78,6,54.5,35.6,77.9,,,0,0,,48,0,0,48,0,30,0
 pittsburgh,Central Business District,unshoveled-sidewalk,201,0,5.5,3.6,8.0,14.9,,0,0,,200,0,0,200,0,1,0
-pittsburgh,Central Lawrenceville,pothole,101,31,38.7,34.8,43.8,80.1,,0,0,,100,0,0,100,0,1,0
+pittsburgh,Central Lawrenceville,pothole,101,31,38.7,35.0,43.8,80.1,,0,0,,100,0,0,100,0,1,0
 pittsburgh,Central Lawrenceville,street-light,49,7,19.2,8.6,38.6,131.2,,0,0,,42,0,0,42,0,7,0
 pittsburgh,Central Lawrenceville,missed-trash,222,5,3.8,2.9,4.0,23.8,,0,0,,222,0,0,222,0,0,0
 pittsburgh,Central Lawrenceville,dirty-street,49,6,112.1,43.3,153.0,,,0,0,,29,0,0,29,0,20,0
 pittsburgh,Central Lawrenceville,property-condition,49,1,23.0,6.9,37.9,164.8,,0,0,,44,0,0,44,0,5,0
 pittsburgh,Central Lawrenceville,abandoned-vehicle,44,8,230.9,225.0,305.9,,,0,0,,16,0,0,16,0,28,0
-pittsburgh,Central Lawrenceville,parking,131,12,,267.8,,,,0,0,,12,0,0,12,0,119,0
+pittsburgh,Central Lawrenceville,parking,130,12,,267.8,,,,0,0,,11,0,0,11,0,119,0
 pittsburgh,Central Lawrenceville,damaged-sign,39,1,1.2,0.9,2.1,104.0,,0,0,,36,0,0,36,0,3,0
 pittsburgh,Central Lawrenceville,street-repair,37,0,7.8,0.7,49.4,,,0,0,,24,0,0,24,0,13,0
 pittsburgh,Central Lawrenceville,unshoveled-sidewalk,209,0,15.0,14.6,15.2,17.2,,0,0,,209,0,0,209,0,0,0
@@ -163,7 +163,7 @@ pittsburgh,Central Oakland,parking,50,0,2.8,1.1,8.7,121.6,,0,0,,50,0,0,50,0,0,0
 pittsburgh,Central Oakland,traffic-signal,35,1,0.9,0.6,1.7,3.9,,0,0,,35,0,0,35,0,0,0
 pittsburgh,Central Oakland,damaged-sign,45,2,2.9,1.2,4.8,,,0,0,,39,0,0,39,0,6,0
 pittsburgh,Central Oakland,sidewalk,35,0,11.0,7.0,83.3,,,0,0,,24,0,0,24,0,11,0
-pittsburgh,Central Oakland,unshoveled-sidewalk,108,0,13.3,12.8,14.1,15.9,,0,0,,108,0,0,108,0,0,0
+pittsburgh,Central Oakland,unshoveled-sidewalk,107,0,13.5,12.8,14.1,15.9,,0,0,,107,0,0,107,0,0,0
 pittsburgh,Central Oakland,graffiti,55,2,10.2,5.3,38.5,77.1,,0,0,,52,0,0,52,0,3,0
 pittsburgh,Chartiers City,missed-trash,42,0,1.1,0.7,2.1,7.7,,0,0,,42,0,0,42,0,0,0
 pittsburgh,Crafton Heights,pothole,49,2,7.1,5.9,21.9,,,0,0,,40,0,0,40,0,9,0
@@ -171,20 +171,20 @@ pittsburgh,Crafton Heights,missed-trash,193,4,1.9,1.2,2.8,10.0,,0,0,,192,0,0,192
 pittsburgh,Crafton Heights,property-condition,34,3,13.9,4.3,66.9,129.2,,0,0,,32,0,0,32,0,2,0
 pittsburgh,Crafton Heights,abandoned-vehicle,45,1,0.9,0.7,1.7,4.8,,0,0,,45,0,0,45,0,0,0
 pittsburgh,Crafton Heights,parking,35,0,1.9,0.8,3.9,6.0,,0,0,,33,0,0,33,0,2,0
-pittsburgh,Crafton Heights,unshoveled-sidewalk,172,0,7.0,6.5,7.9,16.3,,0,0,,172,0,0,172,0,0,0
+pittsburgh,Crafton Heights,unshoveled-sidewalk,170,0,7.0,6.5,8.0,16.3,,0,0,,170,0,0,170,0,0,0
 pittsburgh,Crafton Heights,tree-maintenance,36,1,30.0,7.0,187.9,,,0,0,,24,0,0,24,0,12,0
 pittsburgh,Crawford-Roberts,pothole,31,2,8.7,3.8,10.1,23.7,,0,0,,31,0,0,31,0,0,0
 pittsburgh,Crawford-Roberts,missed-trash,36,0,2.8,0.2,8.8,20.2,,0,0,,36,0,0,36,0,0,0
 pittsburgh,Crawford-Roberts,property-condition,30,2,23.9,11.0,233.9,282.0,,0,0,,21,0,0,21,0,9,0
-pittsburgh,Crawford-Roberts,unshoveled-sidewalk,92,0,13.2,12.0,14.1,15.9,,0,0,,92,0,0,92,0,0,0
+pittsburgh,Crawford-Roberts,unshoveled-sidewalk,91,0,13.8,12.0,14.1,15.9,,0,0,,91,0,0,91,0,0,0
 pittsburgh,Duquesne Heights,missed-trash,62,0,1.8,0.9,2.8,5.1,,0,0,,62,0,0,62,0,0,0
-pittsburgh,Duquesne Heights,parking,30,1,104.0,14.6,,,,0,0,,15,0,0,15,0,15,0
-pittsburgh,Duquesne Heights,unshoveled-sidewalk,175,0,7.0,6.9,9.4,16.1,,0,0,,175,0,0,175,0,0,0
+pittsburgh,Duquesne Heights,parking,31,1,104.0,14.6,,,,0,0,,15,0,0,15,0,16,0
+pittsburgh,Duquesne Heights,unshoveled-sidewalk,174,0,7.0,6.9,9.4,16.1,,0,0,,174,0,0,174,0,0,0
 pittsburgh,East Allegheny,missed-trash,95,7,2.6,1.9,3.0,8.1,,0,0,,95,0,0,95,0,0,0
 pittsburgh,East Allegheny,dirty-street,92,4,4.8,3.2,6.9,27.5,,0,0,,90,0,0,90,0,2,0
 pittsburgh,East Allegheny,property-condition,47,1,7.2,5.4,27.4,,,0,0,,38,0,0,38,0,9,0
 pittsburgh,East Allegheny,abandoned-vehicle,31,1,15.9,4.9,43.8,,,0,0,,24,0,0,24,0,7,0
-pittsburgh,East Allegheny,unshoveled-sidewalk,57,0,13.8,11.9,14.9,15.6,,0,0,,57,0,0,57,0,0,0
+pittsburgh,East Allegheny,unshoveled-sidewalk,55,0,14.0,12.7,14.9,15.6,,0,0,,55,0,0,55,0,0,0
 pittsburgh,East Hills,missed-trash,66,1,1.0,0.2,1.3,5.2,,0,0,,66,0,0,66,0,0,0
 pittsburgh,East Hills,unshoveled-sidewalk,129,0,15.9,14.9,16.0,17.8,,0,0,,129,0,0,129,0,0,0
 pittsburgh,East Liberty,pothole,167,30,26.9,24.9,32.4,116.1,,0,0,,164,0,0,164,0,3,0
@@ -193,28 +193,28 @@ pittsburgh,East Liberty,missed-trash,186,9,1.2,0.9,2.1,15.0,,0,0,,186,0,0,186,0,
 pittsburgh,East Liberty,dirty-street,67,1,56.4,30.2,70.0,,,0,0,,56,0,0,56,0,11,0
 pittsburgh,East Liberty,property-condition,46,1,42.1,11.1,201.1,,,0,0,,31,0,0,31,0,15,0
 pittsburgh,East Liberty,abandoned-vehicle,90,24,,,,,,0,0,,14,0,0,14,0,76,0
-pittsburgh,East Liberty,parking,47,2,,,,,,0,0,,5,0,0,5,0,42,0
+pittsburgh,East Liberty,parking,48,2,,,,,,0,0,,5,0,0,5,0,43,0
 pittsburgh,East Liberty,traffic-signal,39,3,1.5,0.9,2.0,4.0,,0,0,,39,0,0,39,0,0,0
 pittsburgh,East Liberty,damaged-sign,37,2,4.9,1.7,10.9,,,0,0,,29,0,0,29,0,8,0
 pittsburgh,East Liberty,unshoveled-sidewalk,189,0,14.8,14.1,15.0,16.9,,0,0,,189,0,0,189,0,0,0
 pittsburgh,East Liberty,tree-maintenance,42,1,140.8,30.9,,,,0,0,,21,0,0,21,0,21,0
 pittsburgh,Elliott,pothole,36,1,6.7,4.6,10.4,,,0,0,,30,0,0,30,0,6,0
-pittsburgh,Elliott,missed-trash,201,6,1.9,1.7,2.0,8.7,,0,0,,199,0,0,199,0,2,0
+pittsburgh,Elliott,missed-trash,201,6,1.9,1.8,2.0,8.7,,0,0,,199,0,0,199,0,2,0
 pittsburgh,Elliott,dirty-street,36,2,5.9,3.1,11.8,,,0,0,,26,0,0,26,0,10,0
 pittsburgh,Elliott,high-grass,31,1,16.7,6.6,,,,0,0,,19,0,0,19,0,12,0
-pittsburgh,Elliott,property-condition,53,2,18.9,8.3,41.5,321.2,,0,0,,41,0,0,41,0,12,0
+pittsburgh,Elliott,property-condition,52,3,18.9,8.3,41.5,321.2,,0,0,,40,0,0,40,0,12,0
 pittsburgh,Elliott,abandoned-vehicle,59,0,1.6,0.9,2.5,6.7,,0,0,,58,0,0,58,0,1,0
-pittsburgh,Elliott,unshoveled-sidewalk,184,0,7.0,6.6,8.1,17.7,,0,0,,184,0,0,184,0,0,0
+pittsburgh,Elliott,unshoveled-sidewalk,183,0,7.0,6.6,9.1,17.7,,0,0,,183,0,0,183,0,0,0
 pittsburgh,Fairywood,pothole,32,8,21.8,10.9,148.1,,,0,0,,22,0,0,22,0,10,0
 pittsburgh,Fineview,missed-trash,57,4,2.7,0.7,3.6,9.2,,0,0,,57,0,0,57,0,0,0
 pittsburgh,Fineview,abandoned-vehicle,56,6,24.2,13.4,36.1,,,0,0,,44,0,0,44,0,12,0
-pittsburgh,Fineview,unshoveled-sidewalk,156,0,14.1,13.1,14.8,15.6,,0,0,,156,0,0,156,0,0,0
+pittsburgh,Fineview,unshoveled-sidewalk,155,0,14.1,13.1,14.8,15.6,,0,0,,155,0,0,155,0,0,0
 pittsburgh,Friendship,unshoveled-sidewalk,34,0,14.4,11.7,16.1,28.1,,0,0,,34,0,0,34,0,0,0
 pittsburgh,Garfield,pothole,41,8,66.8,23.0,75.1,207.8,,0,0,,40,0,0,40,0,1,0
-pittsburgh,Garfield,missed-trash,211,5,1.9,1.1,2.1,20.8,,0,0,,210,0,0,210,0,1,0
+pittsburgh,Garfield,missed-trash,210,5,1.9,1.1,2.1,20.8,,0,0,,209,0,0,209,0,1,0
 pittsburgh,Garfield,dirty-street,55,2,119.0,56.8,186.9,,,0,0,,34,0,0,34,0,21,0
 pittsburgh,Garfield,high-grass,35,2,,,,,,0,0,,6,0,0,6,0,29,0
-pittsburgh,Garfield,property-condition,35,0,65.9,37.6,91.1,215.9,,0,0,,26,0,0,26,0,9,0
+pittsburgh,Garfield,property-condition,35,0,68.7,37.6,91.1,215.9,,0,0,,26,0,0,26,0,9,0
 pittsburgh,Garfield,abandoned-vehicle,59,1,,,,,,0,0,,14,0,0,14,0,45,0
 pittsburgh,Garfield,parking,32,4,,,,,,0,0,,4,0,0,4,0,28,0
 pittsburgh,Garfield,unshoveled-sidewalk,98,0,15.0,14.1,16.0,22.0,,0,0,,98,0,0,98,0,0,0
@@ -222,28 +222,28 @@ pittsburgh,Garfield,tree-maintenance,36,0,30.7,10.8,,,,0,0,,21,0,0,21,0,15,0
 pittsburgh,Garfield,graffiti,69,0,7.0,5.5,17.6,129.6,,0,0,,64,0,0,64,0,5,0
 pittsburgh,Greenfield,pothole,110,11,8.8,6.8,12.2,32.8,,0,0,,110,0,0,110,0,0,0
 pittsburgh,Greenfield,street-light,33,0,21.9,7.6,51.7,224.2,,0,0,,31,0,0,31,0,2,0
-pittsburgh,Greenfield,missed-trash,364,21,1.0,0.9,1.9,7.0,,0,0,,361,0,0,361,0,3,0
+pittsburgh,Greenfield,missed-trash,366,21,1.1,0.9,2.1,7.0,,0,0,,362,0,0,362,0,4,0
 pittsburgh,Greenfield,dirty-street,49,0,13.7,12.5,16.6,43.0,,0,0,,47,0,0,47,0,2,0
 pittsburgh,Greenfield,high-grass,59,4,52.1,31.9,69.8,115.7,,0,0,,56,0,0,56,0,3,0
 pittsburgh,Greenfield,storm-drain,35,0,4.6,3.4,7.5,16.5,,0,0,,34,0,0,34,0,1,0
 pittsburgh,Greenfield,property-condition,68,1,42.4,15.7,82.2,203.9,,0,0,,54,0,0,54,0,14,0
-pittsburgh,Greenfield,abandoned-vehicle,115,48,133.0,82.2,210.2,,,0,0,,61,0,0,61,0,54,0
+pittsburgh,Greenfield,abandoned-vehicle,115,48,133.0,99.3,210.2,,,0,0,,61,0,0,61,0,54,0
 pittsburgh,Greenfield,parking,66,1,6.9,3.8,41.8,130.0,,0,0,,66,0,0,66,0,0,0
 pittsburgh,Greenfield,damaged-sign,51,0,2.7,2.0,4.8,,,0,0,,37,0,0,37,0,14,0
-pittsburgh,Greenfield,unshoveled-sidewalk,416,0,12.8,12.0,13.1,15.9,,0,0,,416,0,0,416,0,0,0
+pittsburgh,Greenfield,unshoveled-sidewalk,398,0,13.1,12.0,13.2,15.9,,0,0,,398,0,0,398,0,0,0
 pittsburgh,Greenfield,tree-maintenance,43,6,40.7,21.7,,,,0,0,,25,0,0,25,0,18,0
 pittsburgh,Greenfield,dead-animal,30,0,0.1,0.1,0.2,0.8,,0,0,,30,0,0,30,0,0,0
 pittsburgh,Hays,missed-trash,32,0,0.2,0.0,1.1,6.2,,0,0,,32,0,0,32,0,0,0
 pittsburgh,Hays,unshoveled-sidewalk,32,0,14.8,10.1,15.8,22.9,,0,0,,32,0,0,32,0,0,0
 pittsburgh,Hazelwood,pothole,90,23,8.8,7.0,12.6,29.7,,0,0,,90,0,0,90,0,0,0
-pittsburgh,Hazelwood,missed-trash,239,2,0.9,0.7,1.1,7.8,,0,0,,230,0,0,230,0,9,0
+pittsburgh,Hazelwood,missed-trash,239,2,1.0,0.7,1.8,7.9,,0,0,,230,0,0,230,0,9,0
 pittsburgh,Hazelwood,dirty-street,49,0,16.0,9.7,23.7,48.2,,0,0,,48,0,0,48,0,1,0
 pittsburgh,Hazelwood,high-grass,38,1,69.1,41.9,98.4,,,0,0,,30,0,0,30,0,8,0
 pittsburgh,Hazelwood,property-condition,116,5,27.1,14.7,43.1,162.1,,0,0,,99,0,0,99,0,17,0
 pittsburgh,Hazelwood,abandoned-vehicle,75,15,144.2,102.9,,,,0,0,,35,0,0,35,0,40,0
-pittsburgh,Hazelwood,damaged-sign,72,1,1.7,0.9,3.2,11.6,,0,0,,68,0,0,68,0,4,0
+pittsburgh,Hazelwood,damaged-sign,72,1,1.7,0.9,3.2,15.7,,0,0,,68,0,0,68,0,4,0
 pittsburgh,Hazelwood,street-repair,31,1,38.8,4.4,,,,0,0,,17,0,0,17,0,14,0
-pittsburgh,Hazelwood,unshoveled-sidewalk,311,0,14.0,13.2,14.0,16.0,,0,0,,311,0,0,311,0,0,0
+pittsburgh,Hazelwood,unshoveled-sidewalk,306,0,14.0,13.7,14.0,16.0,,0,0,,306,0,0,306,0,0,0
 pittsburgh,Hazelwood,tree-maintenance,34,0,,24.0,,,,0,0,,15,0,0,15,0,19,0
 pittsburgh,Highland Park,pothole,136,31,33.7,28.0,43.3,107.1,,0,0,,134,0,0,134,0,2,0
 pittsburgh,Highland Park,street-light,63,5,14.2,11.1,31.5,188.7,,0,0,,57,0,0,57,0,6,0
@@ -252,10 +252,10 @@ pittsburgh,Highland Park,dirty-street,50,0,58.0,19.6,87.8,,,0,0,,37,0,0,37,0,13,
 pittsburgh,Highland Park,property-condition,31,2,12.2,6.9,91.4,,,0,0,,25,0,0,25,0,6,0
 pittsburgh,Highland Park,abandoned-vehicle,81,20,,,,,,0,0,,7,0,0,7,0,74,0
 pittsburgh,Highland Park,parking,41,11,,,,,,0,0,,10,0,0,10,0,31,0
-pittsburgh,Highland Park,street-repair,73,5,14.4,5.6,56.6,,,0,0,,45,0,0,45,0,28,0
-pittsburgh,Highland Park,unshoveled-sidewalk,218,0,14.9,14.1,15.2,17.8,,0,0,,218,0,0,218,0,0,0
+pittsburgh,Highland Park,street-repair,74,5,14.4,5.6,56.6,,,0,0,,45,0,0,45,0,29,0
+pittsburgh,Highland Park,unshoveled-sidewalk,217,0,14.9,14.1,15.2,17.8,,0,0,,217,0,0,217,0,0,0
 pittsburgh,Highland Park,tree-maintenance,85,0,121.0,21.7,,,,0,0,,46,0,0,46,0,39,0
-pittsburgh,Homewood North,missed-trash,83,0,1.1,0.9,1.8,7.1,,0,0,,81,0,0,81,0,2,0
+pittsburgh,Homewood North,missed-trash,83,0,1.1,1.0,1.8,7.1,,0,0,,81,0,0,81,0,2,0
 pittsburgh,Homewood North,dirty-street,50,0,158.1,97.8,180.0,191.1,,0,0,,35,0,0,35,0,15,0
 pittsburgh,Homewood North,illegal-dumping,40,26,4.2,3.0,24.8,,,0,0,,30,0,0,30,0,10,0
 pittsburgh,Homewood North,property-condition,138,6,110.1,5.9,252.0,,,0,0,,74,0,0,74,0,64,0
@@ -263,7 +263,7 @@ pittsburgh,Homewood North,abandoned-vehicle,39,3,,,,,,0,0,,0,0,0,0,0,39,0
 pittsburgh,Homewood North,unshoveled-sidewalk,109,0,15.0,14.8,15.9,25.8,,0,0,,109,0,0,109,0,0,0
 pittsburgh,Homewood South,pothole,32,6,39.9,22.9,66.8,116.9,,0,0,,32,0,0,32,0,0,0
 pittsburgh,Homewood South,missed-trash,83,1,0.3,0.1,1.0,3.0,,0,0,,83,0,0,83,0,0,0
-pittsburgh,Homewood South,dirty-street,42,0,161.1,65.7,,,,0,0,,19,0,0,19,0,23,0
+pittsburgh,Homewood South,dirty-street,42,0,181.0,65.7,,,,0,0,,19,0,0,19,0,23,0
 pittsburgh,Homewood South,property-condition,55,1,154.7,68.1,,,,0,0,,26,0,0,26,0,29,0
 pittsburgh,Homewood South,abandoned-vehicle,40,2,,,,,,0,0,,2,0,0,2,0,38,0
 pittsburgh,Homewood South,unshoveled-sidewalk,79,0,14.9,14.0,15.1,17.0,,0,0,,79,0,0,79,0,0,0
@@ -273,10 +273,10 @@ pittsburgh,Knoxville,pothole,46,0,6.7,3.8,11.7,71.2,,0,0,,46,0,0,46,0,0,0
 pittsburgh,Knoxville,missed-trash,154,2,0.6,0.2,0.7,4.8,,0,0,,154,0,0,154,0,0,0
 pittsburgh,Knoxville,dirty-street,37,1,226.7,14.2,245.1,,,0,0,,27,0,0,27,0,10,0
 pittsburgh,Knoxville,illegal-dumping,32,0,7.7,2.9,20.5,143.6,,0,0,,30,0,0,30,0,2,0
-pittsburgh,Knoxville,property-condition,82,9,99.0,69.6,142.2,,,0,0,,56,0,0,56,0,26,0
+pittsburgh,Knoxville,property-condition,82,9,99.0,71.0,142.2,,,0,0,,56,0,0,56,0,26,0
 pittsburgh,Knoxville,abandoned-vehicle,94,53,,,,,,0,0,,6,0,0,6,0,88,0
 pittsburgh,Knoxville,damaged-sign,31,2,1.2,1.0,1.9,4.8,,0,0,,30,0,0,30,0,1,0
-pittsburgh,Knoxville,unshoveled-sidewalk,172,0,15.0,14.2,15.8,22.9,,0,0,,171,0,0,171,0,1,0
+pittsburgh,Knoxville,unshoveled-sidewalk,168,0,15.1,14.6,15.8,23.6,,0,0,,167,0,0,167,0,1,0
 pittsburgh,Larimer,pothole,56,18,29.1,21.7,36.1,108.8,,0,0,,55,0,0,55,0,1,0
 pittsburgh,Larimer,missed-trash,81,1,1.7,0.9,2.0,4.8,,0,0,,80,0,0,80,0,1,0
 pittsburgh,Larimer,dirty-street,42,0,133.0,54.2,175.9,,,0,0,,26,0,0,26,0,16,0
@@ -287,8 +287,8 @@ pittsburgh,Lincoln Place,missed-trash,120,10,0.7,0.1,0.9,4.9,,0,0,,119,0,0,119,0
 pittsburgh,Lincoln Place,high-grass,31,5,,,,,,0,0,,4,0,0,4,0,27,0
 pittsburgh,Lincoln Place,abandoned-vehicle,37,13,102.2,48.3,189.7,,,0,0,,25,0,0,25,0,12,0
 pittsburgh,Lincoln Place,damaged-sign,32,0,1.1,0.7,4.8,11.1,,0,0,,31,0,0,31,0,1,0
-pittsburgh,Lincoln Place,unshoveled-sidewalk,251,0,14.8,14.1,15.1,23.8,,0,0,,251,0,0,251,0,0,0
-pittsburgh,Lincoln-Lemington-Belmar,pothole,41,5,55.6,41.9,104.1,180.9,,0,0,,40,0,0,40,0,1,0
+pittsburgh,Lincoln Place,unshoveled-sidewalk,241,0,14.9,14.1,15.5,23.8,,0,0,,241,0,0,241,0,0,0
+pittsburgh,Lincoln-Lemington-Belmar,pothole,41,5,66.8,41.9,104.1,182.7,,0,0,,40,0,0,40,0,1,0
 pittsburgh,Lincoln-Lemington-Belmar,missed-trash,137,0,1.0,0.7,1.1,8.8,,0,0,,137,0,0,137,0,0,0
 pittsburgh,Lincoln-Lemington-Belmar,dirty-street,41,0,185.9,118.7,241.2,,,0,0,,20,0,0,20,0,21,0
 pittsburgh,Lincoln-Lemington-Belmar,property-condition,64,1,114.2,61.3,185.7,,,0,0,,39,0,0,39,0,25,0
@@ -300,7 +300,7 @@ pittsburgh,Lower Lawrenceville,pothole,47,9,3.8,2.8,6.2,28.7,,0,0,,47,0,0,47,0,0
 pittsburgh,Lower Lawrenceville,missed-trash,155,8,3.0,2.9,3.8,18.9,,0,0,,155,0,0,155,0,0,0
 pittsburgh,Lower Lawrenceville,dirty-street,41,0,6.9,3.0,12.1,22.7,,0,0,,39,0,0,39,0,2,0
 pittsburgh,Lower Lawrenceville,parking,74,12,,,,,,0,0,,2,0,0,2,0,72,0
-pittsburgh,Lower Lawrenceville,unshoveled-sidewalk,103,0,11.7,10.1,13.1,15.1,,0,0,,103,0,0,103,0,0,0
+pittsburgh,Lower Lawrenceville,unshoveled-sidewalk,102,0,11.7,10.1,13.1,15.1,,0,0,,102,0,0,102,0,0,0
 pittsburgh,Lower Lawrenceville,graffiti,37,0,7.7,3.7,32.1,111.7,,0,0,,33,0,0,33,0,4,0
 pittsburgh,Manchester,missed-trash,137,3,2.0,1.9,2.6,8.0,,0,0,,137,0,0,137,0,0,0
 pittsburgh,Manchester,dirty-street,41,0,5.0,3.7,5.9,9.1,,0,0,,40,0,0,40,0,1,0
@@ -309,33 +309,33 @@ pittsburgh,Manchester,abandoned-vehicle,40,2,14.9,7.2,26.7,,,0,0,,29,0,0,29,0,11
 pittsburgh,Manchester,unshoveled-sidewalk,95,0,14.1,13.1,14.8,15.1,,0,0,,95,0,0,95,0,0,0
 pittsburgh,Manchester,tree-maintenance,36,0,,89.9,,,,0,0,,14,0,0,14,0,22,0
 pittsburgh,Marshall-Shadeland,pothole,39,3,6.3,4.6,7.9,18.8,,0,0,,39,0,0,39,0,0,0
-pittsburgh,Marshall-Shadeland,missed-trash,235,2,2.0,1.8,2.2,10.0,,0,0,,233,0,0,233,0,2,0
+pittsburgh,Marshall-Shadeland,missed-trash,236,2,2.1,1.9,2.7,10.0,,0,0,,233,0,0,233,0,3,0
 pittsburgh,Marshall-Shadeland,dirty-street,81,3,4.7,3.7,5.5,16.1,,0,0,,78,0,0,78,0,3,0
 pittsburgh,Marshall-Shadeland,illegal-dumping,34,4,26.5,8.7,48.1,,,0,0,,27,0,0,27,0,7,0
 pittsburgh,Marshall-Shadeland,high-grass,33,0,25.0,13.8,33.9,80.7,,0,0,,33,0,0,33,0,0,0
 pittsburgh,Marshall-Shadeland,property-condition,115,2,13.7,5.0,37.8,,,0,0,,90,0,0,90,0,25,0
 pittsburgh,Marshall-Shadeland,abandoned-vehicle,128,20,29.0,18.1,37.1,,,0,0,,101,0,0,101,0,27,0
 pittsburgh,Marshall-Shadeland,parking,60,7,6.9,1.8,22.8,,,0,0,,45,0,0,45,0,15,0
-pittsburgh,Marshall-Shadeland,unshoveled-sidewalk,304,0,14.8,14.1,14.9,15.1,,0,0,,304,0,0,304,0,0,0
-pittsburgh,Middle Hill,missed-trash,132,1,2.0,1.0,2.9,20.0,,0,0,,131,0,0,131,0,1,0
+pittsburgh,Marshall-Shadeland,unshoveled-sidewalk,298,0,14.8,14.2,14.9,15.1,,0,0,,298,0,0,298,0,0,0
+pittsburgh,Middle Hill,missed-trash,132,1,2.0,1.0,2.9,22.9,,0,0,,131,0,0,131,0,1,0
 pittsburgh,Middle Hill,dirty-street,31,2,13.9,7.9,20.0,36.9,,0,0,,30,0,0,30,0,1,0
-pittsburgh,Middle Hill,unshoveled-sidewalk,122,0,14.0,13.8,14.2,15.9,,0,0,,122,0,0,122,0,0,0
+pittsburgh,Middle Hill,unshoveled-sidewalk,121,0,14.0,13.8,14.2,15.9,,0,0,,121,0,0,121,0,0,0
 pittsburgh,Morningside,pothole,50,9,52.0,36.7,55.9,162.0,,0,0,,50,0,0,50,0,0,0
 pittsburgh,Morningside,street-light,41,3,5.7,5.0,13.5,37.2,,0,0,,41,0,0,41,0,0,0
-pittsburgh,Morningside,missed-trash,195,5,1.1,1.0,2.9,10.8,,0,0,,193,0,0,193,0,2,0
-pittsburgh,Morningside,unshoveled-sidewalk,117,0,14.1,13.8,14.9,22.0,,0,0,,117,0,0,117,0,0,0
+pittsburgh,Morningside,missed-trash,197,5,1.1,1.0,3.0,15.7,,0,0,,193,0,0,193,0,4,0
+pittsburgh,Morningside,unshoveled-sidewalk,116,0,14.1,13.8,14.9,17.2,,0,0,,116,0,0,116,0,0,0
 pittsburgh,Mount Washington,pothole,113,13,9.8,7.5,14.8,,,0,0,,89,0,0,89,0,24,0
 pittsburgh,Mount Washington,street-light,52,12,36.9,16.4,55.2,279.8,,0,0,,40,0,0,40,0,12,0
 pittsburgh,Mount Washington,missed-trash,389,13,2.8,2.1,2.9,6.9,,0,0,,389,0,0,389,0,0,0
-pittsburgh,Mount Washington,dirty-street,70,1,8.1,5.0,13.0,,,0,0,,51,0,0,51,0,19,0
+pittsburgh,Mount Washington,dirty-street,69,1,8.5,5.0,15.6,,,0,0,,50,0,0,50,0,19,0
 pittsburgh,Mount Washington,high-grass,49,5,105.2,8.0,,,,0,0,,25,0,0,25,0,24,0
 pittsburgh,Mount Washington,storm-drain,35,0,4.9,2.4,6.5,15.5,,0,0,,35,0,0,35,0,0,0
 pittsburgh,Mount Washington,property-condition,105,3,61.5,32.8,93.9,,,0,0,,76,0,0,76,0,29,0
 pittsburgh,Mount Washington,abandoned-vehicle,224,104,,,,,,0,0,,23,0,0,23,0,201,0
-pittsburgh,Mount Washington,parking,121,33,,,,,,0,0,,41,0,0,41,0,80,0
+pittsburgh,Mount Washington,parking,120,33,,,,,,0,0,,40,0,0,40,0,80,0
 pittsburgh,Mount Washington,damaged-sign,41,3,1.8,1.1,2.9,17.2,,0,0,,37,0,0,37,0,4,0
 pittsburgh,Mount Washington,street-repair,37,0,4.4,0.7,,,,0,0,,23,0,0,23,0,14,0
-pittsburgh,Mount Washington,unshoveled-sidewalk,463,0,7.9,7.1,9.1,16.7,,0,0,,463,0,0,463,0,0,0
+pittsburgh,Mount Washington,unshoveled-sidewalk,457,0,7.9,7.2,9.3,16.7,,0,0,,457,0,0,457,0,0,0
 pittsburgh,Mount Washington,dead-animal,35,0,0.2,0.1,0.8,2.0,,0,0,,35,0,0,35,0,0,0
 pittsburgh,Mt. Oliver,abandoned-vehicle,35,11,,201.7,,,,0,0,,7,0,0,7,0,28,0
 pittsburgh,New Homestead,missed-trash,42,0,0.4,0.1,0.9,4.9,,0,0,,42,0,0,42,0,0,0
@@ -349,21 +349,21 @@ pittsburgh,North Oakland,traffic-signal,46,5,1.0,0.9,1.6,4.8,,0,0,,46,0,0,46,0,0
 pittsburgh,North Oakland,damaged-sign,47,1,1.6,1.1,3.7,101.1,,0,0,,41,0,0,41,0,6,0
 pittsburgh,North Oakland,street-repair,31,0,6.7,0.6,,,,0,0,,20,0,0,20,0,11,0
 pittsburgh,North Oakland,sidewalk,34,0,9.5,6.8,49.2,96.5,,0,0,,29,0,0,29,0,5,0
-pittsburgh,North Oakland,unshoveled-sidewalk,95,0,13.1,12.0,13.9,15.8,,0,0,,95,0,0,95,0,0,0
+pittsburgh,North Oakland,unshoveled-sidewalk,94,0,13.1,12.0,13.9,15.8,,0,0,,94,0,0,94,0,0,0
 pittsburgh,North Oakland,graffiti,59,1,3.4,2.1,5.5,94.6,,0,0,,56,0,0,56,0,3,0
 pittsburgh,Oakwood,unshoveled-sidewalk,36,0,13.7,7.1,16.1,21.0,,0,0,,36,0,0,36,0,0,0
 pittsburgh,Overbrook,pothole,79,3,9.1,6.0,11.9,65.2,,0,0,,79,0,0,79,0,0,0
 pittsburgh,Overbrook,street-light,39,2,8.2,4.2,18.4,109.0,,0,0,,38,0,0,38,0,1,0
 pittsburgh,Overbrook,missed-trash,174,2,0.9,0.6,1.0,5.9,,0,0,,174,0,0,174,0,0,0
 pittsburgh,Overbrook,high-grass,37,2,,,,,,0,0,,6,0,0,6,0,31,0
-pittsburgh,Overbrook,property-condition,42,4,96.0,31.9,141.2,,,0,0,,32,0,0,32,0,10,0
+pittsburgh,Overbrook,property-condition,42,4,96.0,32.3,141.2,,,0,0,,32,0,0,32,0,10,0
 pittsburgh,Overbrook,abandoned-vehicle,59,20,,,,,,0,0,,7,0,0,7,0,52,0
-pittsburgh,Overbrook,parking,45,46,,105.1,,,,0,0,,16,0,0,16,0,29,0
-pittsburgh,Overbrook,unshoveled-sidewalk,318,0,15.8,15.1,15.9,21.8,,0,0,,318,0,0,318,0,0,0
+pittsburgh,Overbrook,parking,46,47,,105.1,,,,0,0,,16,0,0,16,0,30,0
+pittsburgh,Overbrook,unshoveled-sidewalk,314,0,15.8,15.1,15.9,21.8,,0,0,,314,0,0,314,0,0,0
 pittsburgh,Perry North,pothole,43,5,12.4,4.2,14.3,21.1,,0,0,,43,0,0,43,0,0,0
-pittsburgh,Perry North,missed-trash,194,4,2.9,1.2,3.7,9.9,,0,0,,192,0,0,192,0,2,0
+pittsburgh,Perry North,missed-trash,194,4,2.9,1.1,3.7,9.9,,0,0,,193,0,0,193,0,1,0
 pittsburgh,Perry North,abandoned-vehicle,131,4,27.8,15.1,43.2,,,0,0,,99,0,0,99,0,32,0
-pittsburgh,Perry North,unshoveled-sidewalk,324,0,14.8,14.1,14.9,15.2,,0,0,,324,0,0,324,0,0,0
+pittsburgh,Perry North,unshoveled-sidewalk,318,0,14.8,14.1,14.9,15.2,,0,0,,318,0,0,318,0,0,0
 pittsburgh,Perry South,pothole,54,3,3.1,2.2,6.7,13.9,,0,0,,54,0,0,54,0,0,0
 pittsburgh,Perry South,missed-trash,127,1,3.0,1.0,3.9,20.0,,0,0,,126,0,0,126,0,1,0
 pittsburgh,Perry South,dirty-street,54,0,5.2,3.5,6.5,21.0,,0,0,,54,0,0,54,0,0,0
@@ -371,12 +371,12 @@ pittsburgh,Perry South,high-grass,43,2,26.2,14.5,34.9,63.9,,0,0,,43,0,0,43,0,0,0
 pittsburgh,Perry South,property-condition,57,1,69.1,20.2,190.1,317.1,,0,0,,41,0,0,41,0,16,0
 pittsburgh,Perry South,abandoned-vehicle,123,5,46.1,34.1,68.2,,,0,0,,84,0,0,84,0,39,0
 pittsburgh,Perry South,parking,36,0,9.0,2.0,25.1,,,0,0,,31,0,0,31,0,5,0
-pittsburgh,Perry South,unshoveled-sidewalk,290,0,14.9,14.8,14.9,15.5,,0,0,,290,0,0,290,0,0,0
+pittsburgh,Perry South,unshoveled-sidewalk,289,0,14.9,14.8,14.9,15.5,,0,0,,289,0,0,289,0,0,0
 pittsburgh,Perry South,dead-animal,30,0,0.1,0.1,0.7,0.9,,0,0,,30,0,0,30,0,0,0
 pittsburgh,Point Breeze,pothole,156,26,44.8,35.2,50.0,114.1,,0,0,,155,0,0,155,0,1,0
-pittsburgh,Point Breeze,street-light,51,6,14.8,9.1,32.8,168.0,,0,0,,46,0,0,46,0,5,0
+pittsburgh,Point Breeze,street-light,50,6,14.8,10.1,32.8,168.0,,0,0,,45,0,0,45,0,5,0
 pittsburgh,Point Breeze,missed-trash,248,3,1.0,0.8,1.0,7.8,,0,0,,248,0,0,248,0,0,0
-pittsburgh,Point Breeze,dirty-street,80,1,28.8,18.9,36.6,184.0,,0,0,,68,0,0,68,0,12,0
+pittsburgh,Point Breeze,dirty-street,80,1,28.8,18.9,36.8,184.0,,0,0,,68,0,0,68,0,12,0
 pittsburgh,Point Breeze,storm-drain,35,3,5.0,2.8,7.6,21.3,,0,0,,35,0,0,35,0,0,0
 pittsburgh,Point Breeze,abandoned-vehicle,33,1,90.2,67.0,,,,0,0,,18,0,0,18,0,15,0
 pittsburgh,Point Breeze,traffic-signal,36,3,0.8,0.7,0.9,3.0,,0,0,,36,0,0,36,0,0,0
@@ -385,19 +385,19 @@ pittsburgh,Point Breeze,street-repair,37,3,17.7,1.7,,,,0,0,,19,0,0,19,0,18,0
 pittsburgh,Point Breeze,unshoveled-sidewalk,272,0,15.0,14.9,15.6,17.1,,0,0,,272,0,0,272,0,0,0
 pittsburgh,Point Breeze,tree-maintenance,61,1,,52.7,,,,0,0,,25,0,0,25,0,36,0
 pittsburgh,Point Breeze North,pothole,78,30,28.2,15.8,37.0,84.0,,0,0,,78,0,0,78,0,0,0
-pittsburgh,Point Breeze North,missed-trash,77,0,1.1,0.7,1.9,5.1,,0,0,,76,0,0,76,0,1,0
+pittsburgh,Point Breeze North,missed-trash,77,0,1.1,0.7,1.8,5.1,,0,0,,77,0,0,77,0,0,0
 pittsburgh,Point Breeze North,dirty-street,36,2,49.8,20.2,68.6,,,0,0,,28,0,0,28,0,8,0
 pittsburgh,Point Breeze North,unshoveled-sidewalk,100,0,16.8,15.1,25.6,25.6,,0,0,,100,0,0,100,0,0,0
 pittsburgh,Polish Hill,pothole,37,5,21.0,11.2,28.9,46.7,,0,0,,37,0,0,37,0,0,0
-pittsburgh,Polish Hill,missed-trash,105,8,1.7,1.0,2.1,8.8,,0,0,,103,0,0,103,0,2,0
+pittsburgh,Polish Hill,missed-trash,105,8,1.8,1.0,2.1,8.8,,0,0,,103,0,0,103,0,2,0
 pittsburgh,Polish Hill,abandoned-vehicle,42,8,210.1,169.0,,,,0,0,,22,0,0,22,0,20,0
 pittsburgh,Polish Hill,unshoveled-sidewalk,113,0,14.0,13.2,14.9,16.0,,0,0,,113,0,0,113,0,0,0
 pittsburgh,Regent Square,pothole,46,14,8.2,5.5,23.6,56.6,,0,0,,46,0,0,46,0,0,0
 pittsburgh,Regent Square,missed-trash,33,0,1.9,0.7,2.6,4.7,,0,0,,33,0,0,33,0,0,0
 pittsburgh,Ridgemont,unshoveled-sidewalk,34,0,7.8,7.0,13.7,16.5,,0,0,,34,0,0,34,0,0,0
-pittsburgh,Shadyside,pothole,297,67,27.9,24.8,32.2,117.7,,0,0,,297,0,0,297,0,0,0
+pittsburgh,Shadyside,pothole,294,67,28.0,24.9,32.9,117.7,,0,0,,294,0,0,294,0,0,0
 pittsburgh,Shadyside,street-light,92,9,22.7,12.1,33.8,252.1,,0,0,,77,0,0,77,0,15,0
-pittsburgh,Shadyside,missed-trash,229,3,1.1,0.9,1.7,8.0,,0,0,,229,0,0,229,0,0,0
+pittsburgh,Shadyside,missed-trash,228,3,1.0,0.9,1.7,8.0,,0,0,,228,0,0,228,0,0,0
 pittsburgh,Shadyside,dirty-street,129,2,37.6,26.5,45.3,141.5,,0,0,,116,0,0,116,0,13,0
 pittsburgh,Shadyside,storm-drain,30,0,2.9,1.3,7.5,20.0,,0,0,,30,0,0,30,0,0,0
 pittsburgh,Shadyside,property-condition,64,5,16.7,9.1,30.9,214.9,,0,0,,56,0,0,56,0,8,0
@@ -407,7 +407,7 @@ pittsburgh,Shadyside,traffic-signal,70,8,0.9,0.8,1.0,3.9,,0,0,,69,0,0,69,0,1,0
 pittsburgh,Shadyside,damaged-sign,66,1,2.8,1.2,3.2,111.1,,0,0,,59,0,0,59,0,7,0
 pittsburgh,Shadyside,street-repair,79,0,1.9,0.8,7.4,,,0,0,,61,0,0,61,0,18,0
 pittsburgh,Shadyside,sidewalk,77,1,37.6,6.8,74.5,,,0,0,,60,0,0,60,0,17,0
-pittsburgh,Shadyside,unshoveled-sidewalk,347,0,14.9,14.1,15.0,22.0,,0,0,,347,0,0,347,0,0,0
+pittsburgh,Shadyside,unshoveled-sidewalk,345,0,14.9,14.1,15.0,19.1,,0,0,,345,0,0,345,0,0,0
 pittsburgh,Shadyside,tree-maintenance,53,2,86.0,14.6,,,,0,0,,29,0,0,29,0,24,0
 pittsburgh,Shadyside,graffiti,81,4,7.4,6.5,8.7,44.6,,0,0,,78,0,0,78,0,3,0
 pittsburgh,Shadyside,dead-animal,31,0,0.5,0.1,0.7,1.9,,0,0,,31,0,0,31,0,0,0
@@ -417,11 +417,11 @@ pittsburgh,Sheraden,dirty-street,48,1,6.9,4.7,13.1,,,0,0,,38,0,0,38,0,10,0
 pittsburgh,Sheraden,property-condition,65,0,112.0,36.4,121.4,,,0,0,,40,0,0,40,0,25,0
 pittsburgh,Sheraden,abandoned-vehicle,117,3,1.1,1.0,2.6,4.9,,0,0,,117,0,0,117,0,0,0
 pittsburgh,Sheraden,parking,51,0,1.5,0.9,2.0,5.9,,0,0,,51,0,0,51,0,0,0
-pittsburgh,Sheraden,unshoveled-sidewalk,186,0,6.9,6.2,7.7,16.5,,0,0,,186,0,0,186,0,0,0
+pittsburgh,Sheraden,unshoveled-sidewalk,182,0,7.0,6.2,7.7,16.5,,0,0,,182,0,0,182,0,0,0
 pittsburgh,South Oakland,pothole,54,9,9.4,7.0,14.0,36.5,,0,0,,54,0,0,54,0,0,0
 pittsburgh,South Oakland,missed-trash,128,4,0.9,0.9,1.2,9.0,,0,0,,128,0,0,128,0,0,0
 pittsburgh,South Oakland,dirty-street,49,2,14.6,8.7,20.9,41.9,,0,0,,48,0,0,48,0,1,0
-pittsburgh,South Oakland,parking,63,1,8.8,2.9,52.7,144.0,,0,0,,61,0,0,61,0,2,0
+pittsburgh,South Oakland,parking,63,1,8.8,2.9,52.7,147.0,,0,0,,61,0,0,61,0,2,0
 pittsburgh,South Oakland,unshoveled-sidewalk,131,0,14.0,13.7,14.7,16.0,,0,0,,131,0,0,131,0,0,0
 pittsburgh,South Side Flats,pothole,111,5,5.5,4.7,6.0,16.9,,0,0,,110,0,0,110,0,1,0
 pittsburgh,South Side Flats,street-light,52,0,38.7,15.5,64.8,193.4,,0,0,,46,0,0,46,0,6,0
@@ -429,52 +429,53 @@ pittsburgh,South Side Flats,missed-trash,241,3,0.5,0.1,0.8,5.1,,0,0,,241,0,0,241
 pittsburgh,South Side Flats,dirty-street,143,7,15.6,11.0,21.9,,,0,0,,119,0,0,119,0,24,0
 pittsburgh,South Side Flats,illegal-dumping,56,3,50.0,3.9,,,,0,0,,30,0,0,30,0,26,0
 pittsburgh,South Side Flats,trash-on-property,98,0,18.9,7.1,26.8,,,0,0,,82,0,0,82,0,16,0
-pittsburgh,South Side Flats,property-condition,147,13,49.2,22.7,87.1,,,0,0,,96,0,0,96,0,51,0
+pittsburgh,South Side Flats,water-leak,31,0,1.4,0.5,2.8,39.3,,0,0,,30,0,0,30,0,1,0
+pittsburgh,South Side Flats,property-condition,147,13,49.2,22.7,89.2,,,0,0,,96,0,0,96,0,51,0
 pittsburgh,South Side Flats,abandoned-vehicle,103,37,,,,,,0,0,,14,0,0,14,0,89,0
 pittsburgh,South Side Flats,parking,82,4,105.7,45.9,,,,0,0,,40,0,0,40,0,42,0
 pittsburgh,South Side Flats,damaged-sign,76,3,1.8,1.1,2.6,30.8,,0,0,,70,0,0,70,0,6,0
 pittsburgh,South Side Flats,street-repair,33,0,5.6,1.2,15.7,,,0,0,,27,0,0,27,0,6,0
 pittsburgh,South Side Flats,sidewalk,32,0,54.3,42.0,111.0,,,0,0,,23,0,0,23,0,9,0
-pittsburgh,South Side Flats,unshoveled-sidewalk,190,0,15.1,14.8,15.8,17.9,,0,0,,190,0,0,190,0,0,0
+pittsburgh,South Side Flats,unshoveled-sidewalk,189,0,15.1,14.8,15.8,18.0,,0,0,,189,0,0,189,0,0,0
 pittsburgh,South Side Flats,tree-maintenance,43,1,60.9,9.3,,,,0,0,,24,0,0,24,0,19,0
 pittsburgh,South Side Flats,graffiti,69,1,14.2,7.1,42.6,,,0,0,,57,0,0,57,0,12,0
 pittsburgh,South Side Slopes,pothole,41,4,6.0,2.8,7.7,38.1,,0,0,,41,0,0,41,0,0,0
 pittsburgh,South Side Slopes,street-light,46,5,36.3,15.7,105.7,258.3,,0,0,,34,0,0,34,0,12,0
-pittsburgh,South Side Slopes,missed-trash,255,9,0.7,0.5,0.9,6.6,,0,0,,254,0,0,254,0,1,0
+pittsburgh,South Side Slopes,missed-trash,256,9,0.7,0.5,0.9,6.6,,0,0,,254,0,0,254,0,2,0
 pittsburgh,South Side Slopes,dirty-street,55,1,19.9,9.7,67.0,,,0,0,,42,0,0,42,0,13,0
-pittsburgh,South Side Slopes,illegal-dumping,43,1,,15.0,,,,0,0,,19,0,0,19,0,24,0
+pittsburgh,South Side Slopes,illegal-dumping,43,1,,26.6,,,,0,0,,19,0,0,19,0,24,0
 pittsburgh,South Side Slopes,trash-on-property,142,0,15.1,10.1,27.0,,,0,0,,115,0,0,115,0,27,0
 pittsburgh,South Side Slopes,high-grass,41,2,19.1,10.8,67.9,,,0,0,,30,0,0,30,0,11,0
 pittsburgh,South Side Slopes,property-condition,141,4,40.5,35.2,73.3,,,0,0,,93,0,0,93,0,48,0
 pittsburgh,South Side Slopes,abandoned-vehicle,126,54,,,,,,0,0,,11,0,0,11,0,115,0
 pittsburgh,South Side Slopes,parking,68,8,,104.7,,,,0,0,,27,0,0,27,0,41,0
 pittsburgh,South Side Slopes,damaged-sign,35,0,1.2,0.9,3.1,13.7,,0,0,,34,0,0,34,0,1,0
-pittsburgh,South Side Slopes,unshoveled-sidewalk,308,0,15.1,14.9,15.7,20.9,,0,0,,308,0,0,308,0,0,0
+pittsburgh,South Side Slopes,unshoveled-sidewalk,305,0,15.1,14.9,15.8,20.9,,0,0,,305,0,0,305,0,0,0
 pittsburgh,Spring Garden,missed-trash,52,1,3.0,2.1,4.7,15.8,,0,0,,52,0,0,52,0,0,0
 pittsburgh,Spring Garden,abandoned-vehicle,32,2,36.2,4.2,65.4,,,0,0,,28,0,0,28,0,4,0
-pittsburgh,Spring Garden,unshoveled-sidewalk,51,0,14.1,13.7,14.9,15.1,,0,0,,51,0,0,51,0,0,0
+pittsburgh,Spring Garden,unshoveled-sidewalk,50,0,14.1,13.8,14.9,15.1,,0,0,,50,0,0,50,0,0,0
 pittsburgh,Spring Hill-City View,missed-trash,76,2,3.0,1.2,4.2,14.1,,0,0,,76,0,0,76,0,0,0
 pittsburgh,Spring Hill-City View,dirty-street,35,3,9.0,3.5,14.9,47.3,,0,0,,30,0,0,30,0,5,0
 pittsburgh,Spring Hill-City View,property-condition,40,1,41.0,12.1,161.8,,,0,0,,28,0,0,28,0,12,0
 pittsburgh,Spring Hill-City View,abandoned-vehicle,64,3,30.6,13.1,55.6,,,0,0,,49,0,0,49,0,15,0
 pittsburgh,Spring Hill-City View,parking,31,0,5.9,0.8,36.2,,,0,0,,25,0,0,25,0,6,0
-pittsburgh,Spring Hill-City View,unshoveled-sidewalk,188,0,14.1,13.9,14.8,15.1,,0,0,,188,0,0,188,0,0,0
+pittsburgh,Spring Hill-City View,unshoveled-sidewalk,186,0,14.1,13.9,14.8,15.1,,0,0,,186,0,0,186,0,0,0
 pittsburgh,Squirrel Hill North,pothole,205,18,11.8,9.7,19.0,38.8,,0,0,,205,0,0,205,0,0,0
 pittsburgh,Squirrel Hill North,street-light,66,10,42.9,21.8,67.1,330.0,,0,0,,51,0,0,51,0,15,0
-pittsburgh,Squirrel Hill North,missed-trash,244,9,0.9,0.8,1.0,6.9,,0,0,,243,0,0,243,0,1,0
-pittsburgh,Squirrel Hill North,dirty-street,93,3,13.7,11.0,16.8,40.1,,0,0,,90,0,0,90,0,3,0
+pittsburgh,Squirrel Hill North,missed-trash,244,9,0.9,0.8,1.0,6.9,,0,0,,244,0,0,244,0,0,0
+pittsburgh,Squirrel Hill North,dirty-street,94,3,13.7,11.0,16.8,40.1,,0,0,,90,0,0,90,0,4,0
 pittsburgh,Squirrel Hill North,storm-drain,71,2,4.4,2.9,5.3,14.3,,0,0,,71,0,0,71,0,0,0
 pittsburgh,Squirrel Hill North,parking,51,0,21.6,3.8,56.0,126.1,,0,0,,50,0,0,50,0,1,0
 pittsburgh,Squirrel Hill North,traffic-signal,39,3,0.9,0.8,1.5,2.8,,0,0,,39,0,0,39,0,0,0
-pittsburgh,Squirrel Hill North,damaged-sign,50,0,2.2,1.4,3.9,32.2,,0,0,,46,0,0,46,0,4,0
+pittsburgh,Squirrel Hill North,damaged-sign,51,0,2.2,1.4,3.9,32.2,,0,0,,46,0,0,46,0,5,0
 pittsburgh,Squirrel Hill North,sidewalk,45,4,58.8,32.3,115.0,,,0,0,,33,0,0,33,0,12,0
-pittsburgh,Squirrel Hill North,unshoveled-sidewalk,227,0,11.9,11.9,12.0,16.0,,0,0,,227,0,0,227,0,0,0
-pittsburgh,Squirrel Hill North,tree-maintenance,88,1,283.1,36.8,,,,0,0,,43,0,0,43,0,45,0
+pittsburgh,Squirrel Hill North,unshoveled-sidewalk,226,0,11.9,11.9,12.0,16.0,,0,0,,226,0,0,226,0,0,0
+pittsburgh,Squirrel Hill North,tree-maintenance,89,1,283.1,36.8,,,,0,0,,43,0,0,43,0,46,0
 pittsburgh,Squirrel Hill North,dead-animal,38,0,0.4,0.1,0.7,2.6,,0,0,,38,0,0,38,0,0,0
 pittsburgh,Squirrel Hill South,pothole,210,49,8.8,7.7,10.9,33.1,,0,0,,210,0,0,210,0,0,0
-pittsburgh,Squirrel Hill South,street-light,73,11,74.6,27.3,110.3,,,0,0,,56,0,0,56,0,17,0
+pittsburgh,Squirrel Hill South,street-light,73,11,74.6,27.3,111.0,,,0,0,,56,0,0,56,0,17,0
 pittsburgh,Squirrel Hill South,missed-trash,356,13,1.2,1.0,2.2,6.9,,0,0,,355,0,0,355,0,1,0
-pittsburgh,Squirrel Hill South,dirty-street,148,4,11.5,9.0,14.7,45.8,,0,0,,139,0,0,139,0,9,0
+pittsburgh,Squirrel Hill South,dirty-street,149,4,11.5,9.0,14.7,45.8,,0,0,,139,0,0,139,0,10,0
 pittsburgh,Squirrel Hill South,high-grass,50,0,54.1,34.9,73.9,,,0,0,,38,0,0,38,0,12,0
 pittsburgh,Squirrel Hill South,storm-drain,69,2,3.6,2.4,6.1,20.6,,0,0,,69,0,0,69,0,0,0
 pittsburgh,Squirrel Hill South,property-condition,76,3,20.5,10.7,35.8,,,0,0,,60,0,0,60,0,16,0
@@ -484,17 +485,17 @@ pittsburgh,Squirrel Hill South,traffic-signal,91,7,0.9,0.8,1.0,3.4,,0,0,,90,0,0,
 pittsburgh,Squirrel Hill South,damaged-sign,93,3,1.9,1.4,3.0,40.7,,0,0,,85,0,0,85,0,8,0
 pittsburgh,Squirrel Hill South,street-repair,39,0,,19.9,,,,0,0,,14,0,0,14,0,25,0
 pittsburgh,Squirrel Hill South,sidewalk,84,7,27.3,15.9,54.3,,,0,0,,63,0,0,63,0,21,0
-pittsburgh,Squirrel Hill South,unshoveled-sidewalk,544,0,13.6,13.0,13.9,16.0,,0,0,,544,0,0,544,0,0,0
+pittsburgh,Squirrel Hill South,unshoveled-sidewalk,541,0,13.7,13.0,13.9,16.0,,0,0,,541,0,0,541,0,0,0
 pittsburgh,Squirrel Hill South,tree-maintenance,145,2,255.5,79.2,,,,0,0,,67,0,0,67,0,78,0
-pittsburgh,Squirrel Hill South,graffiti,54,6,22.2,15.4,38.0,144.7,,0,0,,53,0,0,53,0,1,0
+pittsburgh,Squirrel Hill South,graffiti,55,6,22.2,15.4,38.0,144.7,,0,0,,53,0,0,53,0,2,0
 pittsburgh,Squirrel Hill South,dead-animal,52,0,0.2,0.1,0.5,1.0,,0,0,,52,0,0,52,0,0,0
 pittsburgh,St. Clair,unshoveled-sidewalk,30,0,15.8,14.9,16.1,26.7,,0,0,,30,0,0,30,0,0,0
 pittsburgh,Stanton Heights,pothole,88,7,45.7,26.9,56.8,112.7,,0,0,,86,0,0,86,0,2,0
-pittsburgh,Stanton Heights,missed-trash,197,9,3.7,1.8,3.8,16.8,,0,0,,195,0,0,195,0,2,0
+pittsburgh,Stanton Heights,missed-trash,198,9,3.7,1.8,3.8,16.8,,0,0,,195,0,0,195,0,3,0
 pittsburgh,Stanton Heights,dirty-street,51,1,58.9,37.0,67.9,,,0,0,,38,0,0,38,0,13,0
 pittsburgh,Stanton Heights,abandoned-vehicle,52,13,,,,,,0,0,,0,0,0,0,0,52,0
 pittsburgh,Stanton Heights,street-repair,47,7,,,,,,0,0,,15,0,0,15,0,32,0
-pittsburgh,Stanton Heights,unshoveled-sidewalk,312,0,15.8,15.2,16.0,19.8,,0,0,,312,0,0,312,0,0,0
+pittsburgh,Stanton Heights,unshoveled-sidewalk,306,0,15.8,15.1,15.9,18.1,,0,0,,306,0,0,306,0,0,0
 pittsburgh,Stanton Heights,tree-maintenance,44,1,28.9,16.0,,,,0,0,,25,0,0,25,0,19,0
 pittsburgh,Strip District,pothole,59,24,5.4,4.2,8.1,26.2,,0,0,,59,0,0,59,0,0,0
 pittsburgh,Strip District,street-light,35,5,55.4,20.3,118.7,254.7,,0,0,,29,0,0,29,0,6,0
@@ -507,7 +508,7 @@ pittsburgh,Strip District,graffiti,49,0,9.8,4.8,44.8,202.6,,0,0,,39,0,0,39,0,10,
 pittsburgh,Summer Hill,missed-trash,35,2,4.1,3.8,5.8,13.7,,0,0,,35,0,0,35,0,0,0
 pittsburgh,Summer Hill,unshoveled-sidewalk,168,0,14.8,14.1,14.9,15.7,,0,0,,168,0,0,168,0,0,0
 pittsburgh,Swisshelm Park,missed-trash,43,0,2.8,0.1,3.0,6.9,,0,0,,43,0,0,43,0,0,0
-pittsburgh,Swisshelm Park,unshoveled-sidewalk,95,0,13.2,12.6,14.0,15.1,,0,0,,95,0,0,95,0,0,0
+pittsburgh,Swisshelm Park,unshoveled-sidewalk,94,0,13.2,13.0,14.0,15.1,,0,0,,94,0,0,94,0,0,0
 pittsburgh,Terrace Village,missed-trash,40,1,1.7,1.0,2.9,21.0,,0,0,,40,0,0,40,0,0,0
 pittsburgh,Terrace Village,unshoveled-sidewalk,168,0,14.9,14.8,15.0,15.5,,0,0,,166,0,0,166,0,2,0
 pittsburgh,Troy Hill,pothole,48,1,5.6,4.6,9.9,21.1,,0,0,,48,0,0,48,0,0,0
@@ -515,14 +516,14 @@ pittsburgh,Troy Hill,missed-trash,100,1,2.9,2.7,3.6,10.9,,0,0,,100,0,0,100,0,0,0
 pittsburgh,Troy Hill,dirty-street,39,2,5.9,3.8,13.9,41.7,,0,0,,37,0,0,37,0,2,0
 pittsburgh,Troy Hill,abandoned-vehicle,81,9,18.5,9.0,43.8,,,0,0,,68,0,0,68,0,13,0
 pittsburgh,Troy Hill,parking,46,0,1.6,0.7,6.8,,,0,0,,36,0,0,36,0,10,0
-pittsburgh,Troy Hill,unshoveled-sidewalk,174,0,14.9,14.8,15.0,15.6,,0,0,,174,0,0,174,0,0,0
+pittsburgh,Troy Hill,unshoveled-sidewalk,173,0,14.9,14.8,15.0,15.6,,0,0,,173,0,0,173,0,0,0
 pittsburgh,Upper Hill,missed-trash,156,6,1.2,1.0,2.0,13.1,,0,0,,155,0,0,155,0,1,0
 pittsburgh,Upper Hill,abandoned-vehicle,34,6,218.0,141.8,,,,0,0,,16,0,0,16,0,18,0
 pittsburgh,Upper Hill,unshoveled-sidewalk,119,0,14.0,13.1,14.1,16.1,,0,0,,119,0,0,119,0,0,0
 pittsburgh,Upper Lawrenceville,pothole,46,3,60.4,41.9,72.8,133.3,,0,0,,46,0,0,46,0,0,0
 pittsburgh,Upper Lawrenceville,missed-trash,164,7,3.8,3.3,3.9,9.9,,0,0,,164,0,0,164,0,0,0
 pittsburgh,Upper Lawrenceville,abandoned-vehicle,31,6,,193.8,,,,0,0,,7,0,0,7,0,24,0
-pittsburgh,Upper Lawrenceville,unshoveled-sidewalk,81,0,15.2,14.3,16.1,19.8,,0,0,,81,0,0,81,0,0,0
+pittsburgh,Upper Lawrenceville,unshoveled-sidewalk,80,0,15.1,14.2,16.1,19.0,,0,0,,80,0,0,80,0,0,0
 pittsburgh,West Oakland,pothole,31,1,20.1,8.0,25.6,45.9,,0,0,,31,0,0,31,0,0,0
 pittsburgh,West Oakland,missed-trash,37,2,1.6,1.0,3.9,23.0,,0,0,,37,0,0,37,0,0,0
 pittsburgh,West Oakland,unshoveled-sidewalk,103,0,14.0,13.2,14.7,16.0,,0,0,,103,0,0,103,0,0,0
@@ -531,4 +532,4 @@ pittsburgh,Westwood,missed-trash,107,1,1.8,1.1,2.1,7.2,,0,0,,107,0,0,107,0,0,0
 pittsburgh,Westwood,unshoveled-sidewalk,81,0,7.9,7.0,12.0,21.0,,0,0,,81,0,0,81,0,0,0
 pittsburgh,Windgap,pothole,30,11,8.1,6.8,23.9,,,0,0,,23,0,0,23,0,7,0
 pittsburgh,Windgap,missed-trash,75,2,1.1,0.7,2.0,7.9,,0,0,,75,0,0,75,0,0,0
-pittsburgh,Windgap,unshoveled-sidewalk,64,0,9.0,7.7,13.7,16.5,,0,0,,64,0,0,64,0,0,0
+pittsburgh,Windgap,unshoveled-sidewalk,63,0,9.1,7.7,13.7,16.5,,0,0,,63,0,0,63,0,0,0

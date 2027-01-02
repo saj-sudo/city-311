@@ -1,21 +1,21 @@
 city,area,service,requests,duplicates,median_days,median_low,median_high,p90_days,city_due_days,judged_against_due_date,met_due_date,share_on_time,closed,fixed,closed_without_work,closed_no_detail,transferred,still_open,open_past_due
-cleveland,(citywide),pothole,4048,0,15.6,14.6,16.6,247.8,5.0,4031,864,0.214,3361,0,0,3361,0,687,671
-cleveland,(citywide),missed-trash,16007,0,0.8,0.7,0.8,2.8,5.0,15810,15600,0.987,15944,0,0,15944,0,63,33
-cleveland,(citywide),bulk-pickup,3159,0,1.2,1.2,1.3,4.6,5.0,3115,2790,0.896,3138,0,0,3138,0,21,8
-cleveland,(citywide),trash-cart,20503,0,3.1,3.1,3.1,9.1,7.0,20277,16089,0.793,20391,0,0,20391,0,112,55
-cleveland,(citywide),dirty-street,1796,0,3.7,3.4,4.1,136.7,4.0,1780,989,0.556,1625,0,0,1625,0,171,158
-cleveland,(citywide),illegal-dumping,5527,0,5.4,5.2,5.5,11.9,5.0,5470,2526,0.462,5402,0,0,5402,0,125,68
+cleveland,(citywide),pothole,4045,0,15.6,14.6,16.7,248.6,5.0,4028,863,0.214,3358,0,0,3358,0,687,671
+cleveland,(citywide),missed-trash,15997,0,0.8,0.7,0.8,2.8,5.0,15800,15590,0.987,15934,0,0,15934,0,63,33
+cleveland,(citywide),bulk-pickup,3160,0,1.2,1.2,1.3,4.6,5.0,3114,2790,0.896,3137,0,0,3137,0,23,8
+cleveland,(citywide),trash-cart,20498,0,3.1,3.1,3.1,9.1,7.0,20267,16079,0.793,20381,0,0,20381,0,117,55
+cleveland,(citywide),dirty-street,1798,0,3.7,3.4,4.1,137.9,4.0,1780,989,0.556,1625,0,0,1625,0,173,158
+cleveland,(citywide),illegal-dumping,5530,0,5.4,5.2,5.5,12.0,5.0,5470,2526,0.462,5402,0,0,5402,0,128,68
 cleveland,(citywide),high-grass,1982,0,14.2,13.8,15.0,62.1,,0,0,,1900,0,0,1900,0,82,0
-cleveland,(citywide),vacant-building,8020,0,20.5,18.0,21.9,118.8,42.0,7782,4668,0.6,7615,0,0,7615,0,405,284
-cleveland,(citywide),property-condition,4216,0,31.7,30.6,32.8,97.8,30.0,3895,1854,0.476,3840,0,0,3840,0,376,218
-cleveland,(citywide),traffic-signal,1110,0,0.9,0.9,1.0,3.3,2.6,1106,1025,0.927,1106,0,0,1106,0,4,4
+cleveland,(citywide),vacant-building,8021,0,20.7,18.1,21.9,118.8,42.0,7782,4668,0.6,7615,0,0,7615,0,406,284
+cleveland,(citywide),property-condition,4216,0,31.7,30.7,32.9,97.8,30.0,3895,1854,0.476,3840,0,0,3840,0,376,218
+cleveland,(citywide),traffic-signal,1109,0,0.9,0.9,1.0,3.3,2.6,1104,1023,0.927,1104,0,0,1104,0,5,4
 cleveland,(citywide),damaged-sign,732,0,1.8,1.5,1.8,4.7,5.0,727,667,0.917,726,0,0,726,0,6,4
-cleveland,(citywide),tree-maintenance,2884,0,21.2,19.8,23.2,128.0,42.0,2781,1699,0.611,2804,0,0,2804,0,80,66
+cleveland,(citywide),tree-maintenance,2883,0,21.2,19.8,23.2,128.0,42.0,2780,1698,0.611,2803,0,0,2803,0,80,66
 cleveland,(citywide),fallen-tree,2229,0,1.8,1.6,1.9,9.9,1.0,2227,1113,0.5,2218,0,0,2218,0,11,9
-cleveland,(citywide),graffiti,394,0,9.5,7.9,11.1,46.9,5.0,388,117,0.302,365,0,0,365,0,29,23
-cleveland,(citywide),dead-animal,2907,0,1.0,0.9,1.0,2.9,2.6,2896,2774,0.958,2897,0,0,2897,0,10,7
+cleveland,(citywide),graffiti,394,0,9.6,7.9,11.5,46.9,5.0,388,117,0.302,365,0,0,365,0,29,23
+cleveland,(citywide),dead-animal,2911,0,1.0,0.9,1.0,2.9,2.6,2896,2774,0.958,2897,0,0,2897,0,14,7
 cleveland,Bellaire-Puritas,pothole,171,0,27.7,21.8,33.9,247.8,5.0,171,21,0.123,141,0,0,141,0,30,30
-cleveland,Bellaire-Puritas,missed-trash,677,0,0.8,0.7,0.8,2.8,5.0,675,668,0.99,675,0,0,675,0,2,0
+cleveland,Bellaire-Puritas,missed-trash,677,0,0.8,0.7,0.8,2.9,5.0,675,668,0.99,675,0,0,675,0,2,0
 cleveland,Bellaire-Puritas,bulk-pickup,113,0,2.1,1.7,2.8,4.8,5.0,113,104,0.92,113,0,0,113,0,0,0
 cleveland,Bellaire-Puritas,trash-cart,979,0,3.2,3.0,3.8,9.1,7.0,965,778,0.806,977,0,0,977,0,2,0
 cleveland,Bellaire-Puritas,dirty-street,43,0,4.6,1.7,15.0,,5.0,42,21,0.5,33,0,0,33,0,10,9
@@ -30,13 +30,13 @@ cleveland,Broadway-Slavic Village,missed-trash,1441,0,0.9,0.9,0.9,3.0,5.0,1429,1
 cleveland,Broadway-Slavic Village,bulk-pickup,243,0,1.1,1.0,1.2,4.0,5.0,239,225,0.941,240,0,0,240,0,3,0
 cleveland,Broadway-Slavic Village,trash-cart,1400,0,3.2,3.1,3.7,9.2,7.0,1392,1102,0.792,1394,0,0,1394,0,6,2
 cleveland,Broadway-Slavic Village,dirty-street,115,0,3.4,1.6,6.6,92.1,4.0,114,63,0.553,107,0,0,107,0,8,7
-cleveland,Broadway-Slavic Village,illegal-dumping,791,0,5.4,4.8,5.5,11.6,5.0,784,365,0.466,776,0,0,776,0,15,8
+cleveland,Broadway-Slavic Village,illegal-dumping,791,0,5.4,4.8,5.5,11.7,5.0,784,365,0.466,776,0,0,776,0,15,8
 cleveland,Broadway-Slavic Village,high-grass,149,0,14.8,10.4,16.6,68.9,,0,0,,146,0,0,146,0,3,0
-cleveland,Broadway-Slavic Village,vacant-building,1134,0,6.2,5.3,7.3,104.9,30.0,1109,770,0.694,1063,0,0,1063,0,71,56
-cleveland,Broadway-Slavic Village,property-condition,519,0,38.0,34.9,40.0,115.7,30.0,477,179,0.375,448,0,0,448,0,71,57
-cleveland,Broadway-Slavic Village,traffic-signal,35,0,0.6,0.3,1.0,1.9,3.7,32,31,0.969,35,0,0,35,0,0,0
+cleveland,Broadway-Slavic Village,vacant-building,1134,0,6.2,5.3,7.5,104.9,30.0,1109,770,0.694,1063,0,0,1063,0,71,56
+cleveland,Broadway-Slavic Village,property-condition,519,0,38.0,34.9,40.0,115.9,30.0,477,179,0.375,448,0,0,448,0,71,57
+cleveland,Broadway-Slavic Village,traffic-signal,36,0,0.6,0.3,1.0,1.9,3.8,32,31,0.969,35,0,0,35,0,1,0
 cleveland,Broadway-Slavic Village,damaged-sign,30,0,1.2,1.0,1.7,3.0,3.7,30,30,1.0,30,0,0,30,0,0,0
-cleveland,Broadway-Slavic Village,tree-maintenance,200,0,13.0,9.9,17.3,68.1,42.0,193,147,0.762,197,0,0,197,0,3,1
+cleveland,Broadway-Slavic Village,tree-maintenance,199,0,13.0,10.0,17.3,68.1,42.0,192,146,0.76,196,0,0,196,0,3,1
 cleveland,Broadway-Slavic Village,fallen-tree,145,0,2.8,1.8,3.1,7.8,1.0,145,56,0.386,145,0,0,145,0,0,0
 cleveland,Broadway-Slavic Village,graffiti,32,0,6.7,4.9,9.4,45.9,5.0,27,9,,25,0,0,25,0,7,2
 cleveland,Broadway-Slavic Village,dead-animal,176,0,1.0,0.9,1.0,3.0,2.6,176,170,0.966,176,0,0,176,0,0,0
@@ -53,7 +53,7 @@ cleveland,Brooklyn Centre,tree-maintenance,51,0,38.8,6.7,78.1,152.9,42.0,47,22,0
 cleveland,Brooklyn Centre,fallen-tree,60,0,1.1,0.6,2.7,24.7,1.1,60,33,0.55,59,0,0,59,0,1,1
 cleveland,Brooklyn Centre,dead-animal,57,0,1.0,0.9,1.2,2.8,2.5,56,52,0.929,57,0,0,57,0,0,0
 cleveland,Buckeye-Shaker Square,pothole,40,0,6.0,4.5,10.7,50.4,4.6,40,11,0.275,39,0,0,39,0,1,1
-cleveland,Buckeye-Shaker Square,missed-trash,522,0,0.6,0.5,0.7,2.0,5.0,510,508,0.996,519,0,0,519,0,3,1
+cleveland,Buckeye-Shaker Square,missed-trash,520,0,0.6,0.5,0.7,2.0,5.0,508,506,0.996,517,0,0,517,0,3,1
 cleveland,Buckeye-Shaker Square,bulk-pickup,138,0,1.0,1.0,1.0,2.0,3.0,131,129,0.985,138,0,0,138,0,0,0
 cleveland,Buckeye-Shaker Square,trash-cart,594,0,3.1,2.8,4.0,9.0,7.0,591,466,0.788,593,0,0,593,0,1,1
 cleveland,Buckeye-Shaker Square,dirty-street,61,0,2.8,1.2,4.6,32.0,3.8,61,38,0.623,58,0,0,58,0,3,3
@@ -77,7 +77,7 @@ cleveland,Buckeye-Woodhill,dead-animal,50,0,0.9,0.8,1.0,1.8,2.5,50,48,0.96,50,0,
 cleveland,Central,pothole,50,0,18.9,10.5,24.1,48.6,5.0,50,5,0.1,47,0,0,47,0,3,3
 cleveland,Central,missed-trash,190,0,1.7,1.2,2.1,3.7,5.0,188,185,0.984,190,0,0,190,0,0,0
 cleveland,Central,trash-cart,109,0,4.0,3.0,5.0,9.1,7.0,108,84,0.778,109,0,0,109,0,0,0
-cleveland,Central,illegal-dumping,73,0,4.4,3.5,4.8,8.6,5.0,71,42,0.592,71,0,0,71,0,2,0
+cleveland,Central,illegal-dumping,73,0,4.4,3.6,4.8,8.6,5.0,71,42,0.592,71,0,0,71,0,2,0
 cleveland,Central,vacant-building,94,0,13.1,6.1,24.5,85.2,37.3,91,56,0.615,90,0,0,90,0,4,3
 cleveland,Central,dead-animal,42,0,1.0,0.9,1.1,2.1,2.6,42,41,0.976,42,0,0,42,0,0,0
 cleveland,Clark-Fulton,pothole,76,0,10.8,6.6,19.9,140.5,5.0,76,25,0.329,67,0,0,67,0,9,9
@@ -90,7 +90,7 @@ cleveland,Clark-Fulton,vacant-building,144,0,22.1,7.9,27.9,191.8,42.0,141,91,0.6
 cleveland,Clark-Fulton,property-condition,135,0,17.8,14.9,21.7,56.0,30.0,120,85,0.708,125,0,0,125,0,10,4
 cleveland,Clark-Fulton,tree-maintenance,61,0,28.0,14.8,54.8,195.8,42.0,57,33,0.579,59,0,0,59,0,2,1
 cleveland,Clark-Fulton,fallen-tree,52,0,2.8,1.8,4.6,13.9,1.0,52,19,0.365,52,0,0,52,0,0,0
-cleveland,Clark-Fulton,dead-animal,55,0,1.1,0.9,1.9,2.9,2.9,55,51,0.927,55,0,0,55,0,0,0
+cleveland,Clark-Fulton,dead-animal,56,0,1.1,0.9,1.9,2.9,2.9,55,51,0.927,55,0,0,55,0,1,0
 cleveland,Collinwood-Nottingham,pothole,99,0,34.7,19.6,78.5,,4.6,98,18,0.184,57,0,0,57,0,42,41
 cleveland,Collinwood-Nottingham,missed-trash,530,0,0.8,0.8,0.8,1.9,3.0,521,515,0.988,530,0,0,530,0,0,0
 cleveland,Collinwood-Nottingham,bulk-pickup,107,0,1.9,1.4,2.7,5.6,3.6,107,94,0.879,107,0,0,107,0,0,0
@@ -98,7 +98,7 @@ cleveland,Collinwood-Nottingham,trash-cart,728,0,3.0,2.3,3.1,8.9,7.0,721,588,0.8
 cleveland,Collinwood-Nottingham,dirty-street,79,0,1.7,1.3,3.0,,3.0,78,57,0.731,69,0,0,69,0,10,9
 cleveland,Collinwood-Nottingham,illegal-dumping,380,0,5.4,4.7,5.6,12.8,5.0,374,170,0.455,365,0,0,365,0,15,9
 cleveland,Collinwood-Nottingham,high-grass,96,0,9.0,7.8,13.8,61.8,,0,0,,93,0,0,93,0,3,0
-cleveland,Collinwood-Nottingham,vacant-building,468,0,34.9,31.9,39.8,77.0,42.0,462,263,0.569,452,0,0,452,0,16,12
+cleveland,Collinwood-Nottingham,vacant-building,468,0,35.2,31.9,39.8,77.9,42.0,462,263,0.569,452,0,0,452,0,16,12
 cleveland,Collinwood-Nottingham,property-condition,188,0,26.2,21.1,31.2,72.0,30.0,166,89,0.536,179,0,0,179,0,9,7
 cleveland,Collinwood-Nottingham,tree-maintenance,108,0,22.2,14.0,28.9,84.9,42.0,105,74,0.705,107,0,0,107,0,1,0
 cleveland,Collinwood-Nottingham,fallen-tree,65,0,1.6,1.1,2.8,11.8,1.0,65,28,0.431,65,0,0,65,0,0,0
@@ -106,11 +106,11 @@ cleveland,Collinwood-Nottingham,dead-animal,102,0,0.9,0.9,1.0,2.7,2.3,102,97,0.9
 cleveland,Cudell,pothole,142,0,20.4,12.0,28.9,252.6,5.0,142,28,0.197,119,0,0,119,0,23,23
 cleveland,Cudell,missed-trash,182,0,0.5,0.5,0.6,1.7,5.0,179,179,1.0,182,0,0,182,0,0,0
 cleveland,Cudell,bulk-pickup,50,0,1.0,0.9,1.1,2.7,3.0,48,46,0.958,49,0,0,49,0,1,1
-cleveland,Cudell,trash-cart,334,0,3.0,2.2,3.9,9.2,7.0,331,251,0.758,332,0,0,332,0,2,1
+cleveland,Cudell,trash-cart,333,0,3.0,2.2,3.9,9.2,7.0,330,250,0.758,331,0,0,331,0,2,1
 cleveland,Cudell,dirty-street,55,0,4.6,2.1,6.7,,5.0,55,31,0.564,45,0,0,45,0,10,10
 cleveland,Cudell,illegal-dumping,78,0,5.7,4.8,6.5,13.6,5.0,78,32,0.41,78,0,0,78,0,0,0
 cleveland,Cudell,high-grass,34,0,16.7,13.8,20.9,97.9,,0,0,,32,0,0,32,0,2,0
-cleveland,Cudell,vacant-building,154,0,4.1,2.7,15.5,129.1,31.8,147,102,0.694,153,0,0,153,0,1,0
+cleveland,Cudell,vacant-building,154,0,4.1,2.8,15.5,129.1,31.8,147,102,0.694,153,0,0,153,0,1,0
 cleveland,Cudell,property-condition,80,0,24.2,19.0,37.9,90.7,32.0,72,40,0.556,72,0,0,72,0,8,5
 cleveland,Cudell,tree-maintenance,35,0,49.7,19.6,75.6,159.6,42.0,33,15,0.455,34,0,0,34,0,1,1
 cleveland,Cudell,dead-animal,61,0,1.1,0.9,1.1,3.1,2.6,61,59,0.967,61,0,0,61,0,0,0
@@ -118,20 +118,20 @@ cleveland,Cuyahoga Valley,pothole,56,0,13.1,8.3,28.7,190.6,5.0,56,12,0.214,47,0,
 cleveland,Cuyahoga Valley,dirty-street,31,0,19.9,4.4,38.8,95.9,5.0,31,10,0.323,29,0,0,29,0,2,2
 cleveland,Detroit Shoreway,pothole,123,0,12.8,9.6,17.1,216.0,5.0,122,25,0.205,108,0,0,108,0,15,14
 cleveland,Detroit Shoreway,missed-trash,464,0,1.3,1.1,1.7,3.7,5.0,457,452,0.989,463,0,0,463,0,1,1
-cleveland,Detroit Shoreway,bulk-pickup,73,0,3.6,2.0,3.9,6.8,5.0,70,47,0.671,69,0,0,69,0,4,1
+cleveland,Detroit Shoreway,bulk-pickup,73,0,3.6,2.1,3.9,6.8,5.0,70,47,0.671,69,0,0,69,0,4,1
 cleveland,Detroit Shoreway,trash-cart,765,0,3.9,3.7,4.1,10.0,7.0,757,589,0.778,762,0,0,762,0,3,1
-cleveland,Detroit Shoreway,dirty-street,87,0,4.4,2.7,6.7,137.9,4.7,87,42,0.483,83,0,0,83,0,4,4
-cleveland,Detroit Shoreway,illegal-dumping,156,0,5.6,4.8,5.9,13.8,5.0,154,65,0.422,153,0,0,153,0,3,1
+cleveland,Detroit Shoreway,dirty-street,88,0,4.4,2.9,6.7,137.9,4.7,87,42,0.483,83,0,0,83,0,5,4
+cleveland,Detroit Shoreway,illegal-dumping,157,0,5.6,4.8,5.9,13.8,5.0,154,65,0.422,153,0,0,153,0,4,1
 cleveland,Detroit Shoreway,high-grass,56,0,16.7,13.0,22.1,68.6,,0,0,,53,0,0,53,0,3,0
 cleveland,Detroit Shoreway,vacant-building,282,0,5.0,4.0,7.2,147.1,9.4,275,189,0.687,269,0,0,269,0,13,11
 cleveland,Detroit Shoreway,property-condition,113,0,23.0,17.0,28.8,68.6,30.6,107,68,0.636,105,0,0,105,0,8,5
 cleveland,Detroit Shoreway,tree-maintenance,74,0,66.7,52.3,93.0,167.7,42.0,72,25,0.347,72,0,0,72,0,2,2
 cleveland,Detroit Shoreway,fallen-tree,53,0,1.8,0.8,2.7,8.3,1.0,53,32,0.604,53,0,0,53,0,0,0
-cleveland,Detroit Shoreway,dead-animal,71,0,1.0,0.9,1.3,2.9,2.6,70,67,0.957,70,0,0,70,0,1,0
-cleveland,Downtown,pothole,172,0,19.8,13.3,27.0,217.4,5.0,171,30,0.175,138,0,0,138,0,34,34
+cleveland,Detroit Shoreway,dead-animal,71,0,1.0,0.9,1.4,2.9,2.6,70,67,0.957,70,0,0,70,0,1,0
+cleveland,Downtown,pothole,172,0,19.8,13.3,27.5,217.4,5.0,171,30,0.175,138,0,0,138,0,34,34
 cleveland,Downtown,missed-trash,38,0,3.0,1.7,5.5,9.0,5.0,38,23,0.605,37,0,0,37,0,1,1
-cleveland,Downtown,dirty-street,88,0,4.8,4.4,11.7,127.3,4.5,87,41,0.471,79,0,0,79,0,9,8
-cleveland,Downtown,illegal-dumping,50,0,5.4,3.6,5.8,11.5,5.0,48,23,0.479,47,0,0,47,0,3,1
+cleveland,Downtown,dirty-street,88,0,5.4,4.4,11.7,127.3,4.5,87,41,0.471,79,0,0,79,0,9,8
+cleveland,Downtown,illegal-dumping,50,0,5.5,3.8,5.8,11.5,5.0,48,23,0.479,47,0,0,47,0,3,1
 cleveland,Downtown,property-condition,36,0,10.9,9.9,20.0,63.8,31.7,32,24,0.75,33,0,0,33,0,3,0
 cleveland,Downtown,traffic-signal,142,0,0.9,0.8,1.0,3.3,2.6,142,124,0.873,141,0,0,141,0,1,1
 cleveland,Downtown,damaged-sign,40,0,2.0,1.1,2.5,3.8,4.7,40,38,0.95,40,0,0,40,0,0,0
@@ -139,7 +139,7 @@ cleveland,Downtown,graffiti,42,0,12.4,9.5,18.7,62.8,3.8,42,11,0.262,39,0,0,39,0,
 cleveland,Downtown,dead-animal,35,0,1.1,0.7,1.2,2.6,2.0,35,35,1.0,35,0,0,35,0,0,0
 cleveland,Edgewater,pothole,119,0,18.0,14.5,22.0,,4.6,119,20,0.168,99,0,0,99,0,20,20
 cleveland,Edgewater,missed-trash,77,0,0.5,0.1,0.6,2.2,5.0,77,75,0.974,76,0,0,76,0,1,1
-cleveland,Edgewater,trash-cart,156,0,2.1,1.3,3.0,7.9,7.0,151,127,0.841,156,0,0,156,0,0,0
+cleveland,Edgewater,trash-cart,157,0,2.1,1.3,3.0,7.9,7.0,151,127,0.841,156,0,0,156,0,1,0
 cleveland,Edgewater,dirty-street,36,0,5.6,3.3,38.6,,4.9,35,15,0.429,29,0,0,29,0,7,7
 cleveland,Edgewater,illegal-dumping,33,0,3.8,2.7,6.7,9.9,4.8,32,17,0.531,32,0,0,32,0,1,0
 cleveland,Edgewater,vacant-building,37,0,54.7,20.7,101.7,140.0,32.6,37,16,0.432,34,0,0,34,0,3,3
@@ -158,21 +158,21 @@ cleveland,Euclid-Green,property-condition,87,0,38.8,32.0,40.8,110.1,31.6,86,33,0
 cleveland,Euclid-Green,fallen-tree,36,0,1.1,0.6,3.2,8.8,1.0,36,17,0.472,36,0,0,36,0,0,0
 cleveland,Euclid-Green,dead-animal,65,0,1.0,0.8,1.1,3.0,2.7,64,62,0.969,65,0,0,65,0,0,0
 cleveland,Fairfax,pothole,49,0,23.9,15.7,35.8,81.6,5.0,49,1,0.02,46,0,0,46,0,3,3
-cleveland,Fairfax,missed-trash,203,0,0.8,0.8,1.0,3.3,5.0,198,186,0.939,202,0,0,202,0,1,0
+cleveland,Fairfax,missed-trash,202,0,0.8,0.8,1.0,3.6,5.0,197,185,0.939,201,0,0,201,0,1,0
 cleveland,Fairfax,bulk-pickup,64,0,1.1,1.0,1.2,2.9,3.0,64,60,0.938,64,0,0,64,0,0,0
-cleveland,Fairfax,trash-cart,244,0,3.2,2.8,4.7,10.1,7.0,239,184,0.77,242,0,0,242,0,2,0
-cleveland,Fairfax,illegal-dumping,110,0,5.5,4.7,5.6,12.1,5.0,108,49,0.454,107,0,0,107,0,3,1
+cleveland,Fairfax,trash-cart,244,0,3.2,2.9,4.7,10.1,7.0,239,184,0.77,242,0,0,242,0,2,0
+cleveland,Fairfax,illegal-dumping,110,0,5.5,4.7,5.7,12.1,5.0,108,49,0.454,107,0,0,107,0,3,1
 cleveland,Fairfax,vacant-building,157,0,25.2,17.0,34.8,91.9,42.0,151,87,0.576,152,0,0,152,0,5,1
 cleveland,Fairfax,property-condition,30,0,34.9,19.9,61.9,119.1,30.7,29,13,,27,0,0,27,0,3,2
 cleveland,Fairfax,traffic-signal,49,0,0.8,0.4,0.9,3.9,2.6,49,46,0.939,49,0,0,49,0,0,0
 cleveland,Fairfax,tree-maintenance,48,0,34.8,18.0,55.1,87.1,42.0,48,28,0.583,48,0,0,48,0,0,0
 cleveland,Fairfax,fallen-tree,47,0,2.0,1.0,2.8,9.5,1.0,47,17,0.362,47,0,0,47,0,0,0
-cleveland,Fairfax,dead-animal,58,0,0.9,0.8,1.0,2.1,3.4,57,54,0.947,57,0,0,57,0,1,0
+cleveland,Fairfax,dead-animal,58,0,0.9,0.8,1.1,2.1,3.4,57,54,0.947,57,0,0,57,0,1,0
 cleveland,Glenville,pothole,150,0,30.6,15.6,41.0,,5.0,147,29,0.197,91,0,0,91,0,59,56
 cleveland,Glenville,missed-trash,954,0,0.8,0.8,0.8,2.2,5.0,929,906,0.975,952,0,0,952,0,2,0
 cleveland,Glenville,bulk-pickup,263,0,1.3,1.1,1.6,4.8,3.0,260,228,0.877,263,0,0,263,0,0,0
-cleveland,Glenville,trash-cart,1361,0,3.0,2.4,3.0,9.2,7.0,1348,1078,0.8,1356,0,0,1356,0,5,2
-cleveland,Glenville,dirty-street,98,0,5.7,2.7,7.9,,3.0,97,43,0.443,71,0,0,71,0,27,26
+cleveland,Glenville,trash-cart,1360,0,3.0,2.5,3.0,9.2,7.0,1347,1077,0.8,1355,0,0,1355,0,5,2
+cleveland,Glenville,dirty-street,98,0,5.7,2.7,8.5,,3.0,97,43,0.443,71,0,0,71,0,27,26
 cleveland,Glenville,illegal-dumping,486,0,4.9,4.7,5.6,10.6,5.0,481,232,0.482,477,0,0,477,0,9,4
 cleveland,Glenville,high-grass,121,0,9.1,7.7,12.8,62.6,,0,0,,115,0,0,115,0,6,0
 cleveland,Glenville,vacant-building,825,0,25.8,21.1,29.1,106.9,42.0,788,499,0.633,787,0,0,787,0,38,19
@@ -192,19 +192,19 @@ cleveland,Goodrich-Kirtland Pk,tree-maintenance,42,0,18.3,14.6,21.8,98.0,42.0,40
 cleveland,Goodrich-Kirtland Pk,fallen-tree,45,0,2.1,1.1,4.1,23.0,1.0,45,18,0.4,45,0,0,45,0,0,0
 cleveland,Hopkins,pothole,48,0,21.7,7.6,37.4,,5.0,48,8,0.167,32,0,0,32,0,16,16
 cleveland,Hough,pothole,74,0,19.1,8.7,26.0,68.4,5.0,74,17,0.23,70,0,0,70,0,4,4
-cleveland,Hough,missed-trash,359,0,0.8,0.7,0.9,3.1,5.0,356,344,0.966,359,0,0,359,0,0,0
+cleveland,Hough,missed-trash,356,0,0.8,0.8,0.9,3.1,5.0,353,341,0.966,356,0,0,356,0,0,0
 cleveland,Hough,bulk-pickup,88,0,2.2,1.7,3.9,8.9,3.0,86,52,0.605,87,0,0,87,0,1,0
-cleveland,Hough,trash-cart,342,0,3.1,2.3,4.0,9.1,7.0,341,265,0.777,341,0,0,341,0,1,0
+cleveland,Hough,trash-cart,341,0,3.1,2.3,4.0,9.2,7.0,340,264,0.776,340,0,0,340,0,1,0
 cleveland,Hough,dirty-street,37,0,2.3,1.7,5.6,87.9,3.9,37,23,0.622,36,0,0,36,0,1,1
 cleveland,Hough,illegal-dumping,187,0,5.6,5.1,5.8,14.4,5.0,185,76,0.411,183,0,0,183,0,4,2
-cleveland,Hough,vacant-building,331,0,51.2,39.2,56.9,127.1,42.0,322,140,0.435,317,0,0,317,0,14,11
+cleveland,Hough,vacant-building,332,0,51.2,39.2,56.9,127.1,42.0,322,140,0.435,317,0,0,317,0,15,11
 cleveland,Hough,property-condition,32,0,32.1,19.2,46.0,167.6,32.0,27,11,,26,0,0,26,0,6,3
 cleveland,Hough,tree-maintenance,103,0,23.3,16.1,37.1,114.1,42.0,100,61,0.61,100,0,0,100,0,3,1
 cleveland,Hough,fallen-tree,109,0,2.9,1.7,4.6,11.0,1.0,109,39,0.358,109,0,0,109,0,0,0
 cleveland,Hough,dead-animal,78,0,0.9,0.8,1.0,2.2,2.6,78,76,0.974,78,0,0,78,0,0,0
 cleveland,Jefferson,pothole,182,0,25.7,20.6,29.8,241.5,4.7,182,17,0.093,155,0,0,155,0,27,27
-cleveland,Jefferson,missed-trash,720,0,0.6,0.5,0.6,1.1,5.0,712,708,0.994,718,0,0,718,0,2,0
-cleveland,Jefferson,bulk-pickup,154,0,1.2,1.1,1.3,4.0,3.0,152,145,0.954,154,0,0,154,0,0,0
+cleveland,Jefferson,missed-trash,720,0,0.6,0.5,0.6,1.2,5.0,712,708,0.994,718,0,0,718,0,2,0
+cleveland,Jefferson,bulk-pickup,155,0,1.2,1.1,1.3,4.0,3.0,152,145,0.954,154,0,0,154,0,1,0
 cleveland,Jefferson,trash-cart,1002,0,2.1,2.0,2.2,8.1,7.0,988,845,0.855,997,0,0,997,0,5,0
 cleveland,Jefferson,dirty-street,54,0,3.4,1.8,5.7,184.2,3.8,52,29,0.558,46,0,0,46,0,8,7
 cleveland,Jefferson,illegal-dumping,80,0,4.5,3.6,5.0,10.6,4.7,80,44,0.55,78,0,0,78,0,2,2
@@ -215,12 +215,12 @@ cleveland,Jefferson,traffic-signal,39,0,0.7,0.3,1.7,3.5,2.1,39,37,0.949,39,0,0,3
 cleveland,Jefferson,damaged-sign,33,0,2.2,1.1,2.7,5.6,5.0,33,29,0.879,31,0,0,31,0,2,2
 cleveland,Jefferson,tree-maintenance,180,0,48.8,36.8,62.7,168.6,42.0,178,80,0.449,173,0,0,173,0,7,7
 cleveland,Jefferson,fallen-tree,105,0,1.0,0.7,1.6,5.7,1.5,105,76,0.724,105,0,0,105,0,0,0
-cleveland,Jefferson,dead-animal,85,0,1.0,0.9,1.1,2.9,3.5,85,80,0.941,85,0,0,85,0,0,0
-cleveland,Kamm's,pothole,564,0,16.7,14.0,19.0,251.6,5.0,563,83,0.147,476,0,0,476,0,88,87
+cleveland,Jefferson,dead-animal,86,0,1.0,0.9,1.1,2.9,3.6,85,80,0.941,85,0,0,85,0,1,0
+cleveland,Kamm's,pothole,563,0,16.7,14.0,18.9,251.6,5.0,562,83,0.148,475,0,0,475,0,88,87
 cleveland,Kamm's,missed-trash,786,0,0.5,0.4,0.5,0.9,3.0,782,780,0.997,786,0,0,786,0,0,0
 cleveland,Kamm's,bulk-pickup,188,0,1.2,1.1,1.6,3.8,3.5,188,182,0.968,188,0,0,188,0,0,0
-cleveland,Kamm's,trash-cart,1352,0,2.9,2.2,3.0,9.1,7.0,1342,1039,0.774,1349,0,0,1349,0,3,0
-cleveland,Kamm's,dirty-street,81,0,27.7,3.8,100.6,169.2,3.6,81,35,0.432,66,0,0,66,0,15,15
+cleveland,Kamm's,trash-cart,1351,0,2.9,2.2,3.0,9.1,7.0,1341,1038,0.774,1348,0,0,1348,0,3,0
+cleveland,Kamm's,dirty-street,81,0,27.7,3.8,100.6,183.2,3.6,81,35,0.432,66,0,0,66,0,15,15
 cleveland,Kamm's,illegal-dumping,37,0,4.8,3.7,5.8,11.5,5.0,35,18,0.514,34,0,0,34,0,3,1
 cleveland,Kamm's,high-grass,150,0,19.9,16.1,22.7,62.9,,0,0,,145,0,0,145,0,5,0
 cleveland,Kamm's,vacant-building,127,0,35.2,20.5,76.8,153.9,42.0,126,61,0.484,125,0,0,125,0,2,2
@@ -231,10 +231,10 @@ cleveland,Kamm's,tree-maintenance,288,0,25.0,17.8,38.6,164.7,42.0,278,156,0.561,
 cleveland,Kamm's,fallen-tree,133,0,0.7,0.6,0.8,6.7,1.5,133,102,0.767,133,0,0,133,0,0,0
 cleveland,Kamm's,dead-animal,129,0,0.9,0.9,1.1,2.8,2.5,129,125,0.969,129,0,0,129,0,0,0
 cleveland,Kinsman,pothole,68,0,21.6,14.0,33.1,129.7,5.0,68,12,0.176,58,0,0,58,0,10,10
-cleveland,Kinsman,missed-trash,325,0,0.9,0.9,1.0,3.3,5.0,320,319,0.997,325,0,0,325,0,0,0
+cleveland,Kinsman,missed-trash,324,0,0.9,0.9,1.0,3.3,5.0,319,318,0.997,324,0,0,324,0,0,0
 cleveland,Kinsman,bulk-pickup,56,0,1.1,1.0,1.2,2.8,5.0,56,53,0.946,56,0,0,56,0,0,0
 cleveland,Kinsman,trash-cart,267,0,4.1,3.1,4.3,10.1,7.0,260,196,0.754,265,0,0,265,0,2,0
-cleveland,Kinsman,dirty-street,30,0,2.0,1.4,15.7,47.9,3.7,30,19,0.633,29,0,0,29,0,1,1
+cleveland,Kinsman,dirty-street,31,0,2.6,1.4,15.7,98.0,3.9,30,19,0.633,29,0,0,29,0,2,1
 cleveland,Kinsman,illegal-dumping,214,0,5.6,4.7,5.7,11.7,5.0,213,94,0.441,211,0,0,211,0,3,2
 cleveland,Kinsman,vacant-building,165,0,25.8,12.7,28.9,71.1,32.5,162,103,0.636,159,0,0,159,0,6,4
 cleveland,Kinsman,property-condition,66,0,38.0,29.9,45.7,114.0,30.0,59,21,0.356,56,0,0,56,0,10,5
@@ -242,7 +242,7 @@ cleveland,Kinsman,tree-maintenance,31,0,25.1,11.1,40.9,60.0,42.0,30,20,0.667,31,
 cleveland,Kinsman,fallen-tree,36,0,1.8,1.2,3.2,9.6,1.0,36,16,0.444,36,0,0,36,0,0,0
 cleveland,Kinsman,dead-animal,68,0,0.9,0.8,1.0,1.9,2.7,68,68,1.0,68,0,0,68,0,0,0
 cleveland,Lee-Harvard,pothole,73,0,6.6,3.7,7.6,161.2,4.6,73,28,0.384,64,0,0,64,0,9,9
-cleveland,Lee-Harvard,missed-trash,977,0,0.3,0.2,0.3,1.1,3.0,971,970,0.999,977,0,0,977,0,0,0
+cleveland,Lee-Harvard,missed-trash,976,0,0.3,0.2,0.3,1.1,3.0,970,969,0.999,976,0,0,976,0,0,0
 cleveland,Lee-Harvard,bulk-pickup,94,0,3.1,3.0,3.2,4.3,5.0,94,87,0.926,94,0,0,94,0,0,0
 cleveland,Lee-Harvard,trash-cart,788,0,3.0,2.9,3.1,9.2,7.0,778,605,0.778,787,0,0,787,0,1,0
 cleveland,Lee-Harvard,dirty-street,37,0,1.6,0.2,4.3,45.1,3.0,37,26,0.703,37,0,0,37,0,0,0
@@ -250,7 +250,7 @@ cleveland,Lee-Harvard,illegal-dumping,96,0,4.9,4.6,5.7,9.7,5.0,96,42,0.438,96,0,
 cleveland,Lee-Harvard,high-grass,63,0,12.1,8.9,15.1,83.0,,0,0,,62,0,0,62,0,1,0
 cleveland,Lee-Harvard,vacant-building,151,0,41.1,22.1,51.9,158.9,42.0,149,70,0.47,128,0,0,128,0,23,21
 cleveland,Lee-Harvard,property-condition,106,0,30.8,28.9,34.7,97.8,30.0,96,41,0.427,96,0,0,96,0,10,7
-cleveland,Lee-Harvard,tree-maintenance,94,0,13.7,6.8,21.1,92.3,42.0,92,61,0.663,92,0,0,92,0,2,0
+cleveland,Lee-Harvard,tree-maintenance,94,0,13.7,6.8,21.1,93.3,42.0,92,61,0.663,92,0,0,92,0,2,0
 cleveland,Lee-Harvard,fallen-tree,110,0,1.9,1.2,2.7,9.4,1.0,110,46,0.418,110,0,0,110,0,0,0
 cleveland,Lee-Harvard,dead-animal,106,0,1.0,0.9,1.1,3.0,2.3,106,104,0.981,106,0,0,106,0,0,0
 cleveland,Lee-Seville,missed-trash,534,0,0.2,0.2,0.3,1.0,3.0,532,531,0.998,534,0,0,534,0,0,0
@@ -264,20 +264,20 @@ cleveland,Lee-Seville,fallen-tree,30,0,2.8,1.1,4.1,13.8,1.0,29,10,,28,0,0,28,0,2
 cleveland,Lee-Seville,dead-animal,58,0,1.1,0.9,1.2,3.0,3.6,58,56,0.966,58,0,0,58,0,0,0
 cleveland,Mount Pleasant,pothole,63,0,6.7,4.9,7.0,115.5,5.0,63,22,0.349,56,0,0,56,0,7,7
 cleveland,Mount Pleasant,missed-trash,936,0,0.7,0.7,0.8,2.0,3.0,925,918,0.992,936,0,0,936,0,0,0
-cleveland,Mount Pleasant,bulk-pickup,205,0,1.1,1.0,1.1,3.1,3.0,203,195,0.961,205,0,0,205,0,0,0
-cleveland,Mount Pleasant,trash-cart,1113,0,3.0,2.8,3.1,9.2,7.0,1095,852,0.778,1111,0,0,1111,0,2,1
+cleveland,Mount Pleasant,bulk-pickup,204,0,1.1,1.0,1.1,3.0,3.0,202,195,0.965,204,0,0,204,0,0,0
+cleveland,Mount Pleasant,trash-cart,1112,0,3.0,2.8,3.1,9.2,7.0,1093,850,0.778,1109,0,0,1109,0,3,1
 cleveland,Mount Pleasant,dirty-street,101,0,2.6,1.8,3.7,28.1,3.9,100,65,0.65,100,0,0,100,0,1,1
-cleveland,Mount Pleasant,illegal-dumping,527,0,5.6,5.4,5.7,12.4,5.0,526,221,0.42,516,0,0,516,0,11,10
+cleveland,Mount Pleasant,illegal-dumping,528,0,5.6,5.4,5.7,12.4,5.0,526,221,0.42,516,0,0,516,0,12,10
 cleveland,Mount Pleasant,high-grass,67,0,11.9,6.8,17.0,49.9,,0,0,,65,0,0,65,0,2,0
 cleveland,Mount Pleasant,vacant-building,497,0,19.7,11.1,26.2,76.9,32.6,480,289,0.602,460,0,0,460,0,37,26
 cleveland,Mount Pleasant,property-condition,273,0,33.9,27.1,36.7,98.0,31.0,234,105,0.449,242,0,0,242,0,31,8
 cleveland,Mount Pleasant,tree-maintenance,112,0,12.0,8.0,19.1,82.8,42.0,105,76,0.724,109,0,0,109,0,3,2
 cleveland,Mount Pleasant,fallen-tree,110,0,2.1,1.6,3.0,9.7,1.0,109,38,0.349,108,0,0,108,0,2,1
-cleveland,Mount Pleasant,dead-animal,196,0,0.9,0.8,0.9,2.6,2.2,196,191,0.974,196,0,0,196,0,0,0
+cleveland,Mount Pleasant,dead-animal,197,0,0.9,0.8,0.9,2.6,2.3,196,191,0.974,196,0,0,196,0,1,0
 cleveland,North Shore Collinwood,pothole,68,0,22.6,7.9,42.0,,5.0,68,13,0.191,43,0,0,43,0,25,25
 cleveland,North Shore Collinwood,missed-trash,747,0,0.8,0.8,0.8,1.9,3.0,736,728,0.989,747,0,0,747,0,0,0
 cleveland,North Shore Collinwood,bulk-pickup,138,0,3.0,2.7,3.2,5.0,5.0,138,125,0.906,138,0,0,138,0,0,0
-cleveland,North Shore Collinwood,trash-cart,807,0,3.0,2.8,3.1,8.9,7.0,798,646,0.81,806,0,0,806,0,1,0
+cleveland,North Shore Collinwood,trash-cart,806,0,3.0,2.8,3.1,8.9,7.0,797,645,0.809,805,0,0,805,0,1,0
 cleveland,North Shore Collinwood,dirty-street,31,0,1.8,1.2,5.6,,3.0,31,19,0.613,23,0,0,23,0,8,8
 cleveland,North Shore Collinwood,illegal-dumping,73,0,4.7,3.8,5.6,7.8,4.9,72,38,0.528,72,0,0,72,0,1,0
 cleveland,North Shore Collinwood,high-grass,115,0,11.0,8.0,13.5,49.9,,0,0,,113,0,0,113,0,2,0
@@ -286,12 +286,12 @@ cleveland,North Shore Collinwood,property-condition,112,0,28.6,22.9,35.2,92.0,30
 cleveland,North Shore Collinwood,tree-maintenance,77,0,25.1,13.2,43.0,130.2,42.0,72,38,0.528,76,0,0,76,0,1,1
 cleveland,North Shore Collinwood,fallen-tree,64,0,1.1,0.9,1.8,9.5,1.0,64,35,0.547,64,0,0,64,0,0,0
 cleveland,North Shore Collinwood,dead-animal,80,0,1.0,0.9,1.3,3.0,2.6,80,76,0.95,80,0,0,80,0,0,0
-cleveland,Ohio City,pothole,165,0,14.9,10.6,17.6,178.6,5.0,162,31,0.191,138,0,0,138,0,27,24
+cleveland,Ohio City,pothole,165,0,14.9,10.6,18.7,178.6,5.0,162,31,0.191,138,0,0,138,0,27,24
 cleveland,Ohio City,missed-trash,240,0,2.1,1.8,2.7,3.9,5.0,240,233,0.971,240,0,0,240,0,0,0
 cleveland,Ohio City,bulk-pickup,37,0,2.0,1.2,4.0,14.0,5.0,37,30,0.811,36,0,0,36,0,1,1
-cleveland,Ohio City,trash-cart,392,0,3.2,3.1,3.8,10.1,7.0,384,300,0.781,392,0,0,392,0,0,0
+cleveland,Ohio City,trash-cart,393,0,3.2,3.1,3.8,10.1,7.0,384,300,0.781,392,0,0,392,0,1,0
 cleveland,Ohio City,dirty-street,118,0,4.5,2.9,6.7,128.2,5.0,118,58,0.492,108,0,0,108,0,10,10
-cleveland,Ohio City,illegal-dumping,93,0,4.4,3.6,4.8,12.5,5.0,93,55,0.591,92,0,0,92,0,1,1
+cleveland,Ohio City,illegal-dumping,94,0,4.4,3.6,4.8,12.5,5.0,93,55,0.591,92,0,0,92,0,2,1
 cleveland,Ohio City,vacant-building,164,0,14.0,6.8,21.1,117.8,32.0,153,100,0.654,158,0,0,158,0,6,6
 cleveland,Ohio City,property-condition,94,0,26.0,19.9,33.0,91.1,30.5,87,49,0.563,89,0,0,89,0,5,3
 cleveland,Ohio City,traffic-signal,52,0,1.2,0.9,1.7,2.8,2.5,51,46,0.902,52,0,0,52,0,0,0
@@ -300,20 +300,20 @@ cleveland,Ohio City,tree-maintenance,118,0,61.5,31.3,85.1,162.8,42.0,116,49,0.42
 cleveland,Ohio City,fallen-tree,86,0,2.7,1.6,3.9,22.9,1.0,86,37,0.43,86,0,0,86,0,0,0
 cleveland,Ohio City,graffiti,47,0,16.9,7.9,27.7,58.8,4.0,47,11,0.234,41,0,0,41,0,6,6
 cleveland,Ohio City,dead-animal,66,0,1.0,0.8,1.3,3.0,2.8,66,63,0.955,66,0,0,66,0,0,0
-cleveland,Old Brooklyn,pothole,369,0,8.6,6.2,11.2,164.7,5.0,364,127,0.349,340,0,0,340,0,29,24
-cleveland,Old Brooklyn,missed-trash,1186,0,0.8,0.7,0.8,3.0,5.0,1167,1143,0.979,1176,0,0,1176,0,10,4
-cleveland,Old Brooklyn,bulk-pickup,264,0,1.1,1.1,1.2,4.9,5.0,256,225,0.879,263,0,0,263,0,1,0
-cleveland,Old Brooklyn,trash-cart,1878,0,3.3,3.1,3.9,8.5,7.0,1848,1516,0.82,1860,0,0,1860,0,18,2
+cleveland,Old Brooklyn,pothole,368,0,8.7,6.5,11.4,164.7,5.0,363,126,0.347,339,0,0,339,0,29,24
+cleveland,Old Brooklyn,missed-trash,1186,0,0.8,0.7,0.8,3.1,5.0,1167,1143,0.979,1176,0,0,1176,0,10,4
+cleveland,Old Brooklyn,bulk-pickup,264,0,1.1,1.1,1.2,5.0,5.0,256,225,0.879,263,0,0,263,0,1,0
+cleveland,Old Brooklyn,trash-cart,1877,0,3.3,3.1,3.9,8.6,7.0,1847,1515,0.82,1859,0,0,1859,0,18,2
 cleveland,Old Brooklyn,dirty-street,102,0,3.0,1.7,5.6,150.6,4.0,102,57,0.559,97,0,0,97,0,5,5
 cleveland,Old Brooklyn,illegal-dumping,89,0,4.7,3.8,5.5,17.4,5.0,88,46,0.523,88,0,0,88,0,1,0
 cleveland,Old Brooklyn,high-grass,154,0,11.4,7.2,14.1,58.0,,0,0,,146,0,0,146,0,8,0
-cleveland,Old Brooklyn,vacant-building,296,0,14.8,7.9,26.0,161.9,32.0,286,171,0.598,290,0,0,290,0,6,4
+cleveland,Old Brooklyn,vacant-building,296,0,14.8,7.9,26.7,161.9,32.0,286,171,0.598,290,0,0,290,0,6,4
 cleveland,Old Brooklyn,property-condition,278,0,26.6,22.9,32.7,89.0,30.0,268,141,0.526,268,0,0,268,0,10,8
-cleveland,Old Brooklyn,traffic-signal,64,0,1.0,0.8,1.2,3.6,2.6,64,56,0.875,64,0,0,64,0,0,0
+cleveland,Old Brooklyn,traffic-signal,63,0,1.0,0.8,1.2,3.6,2.5,63,55,0.873,63,0,0,63,0,0,0
 cleveland,Old Brooklyn,damaged-sign,51,0,1.5,0.9,2.0,3.5,4.9,50,48,0.96,50,0,0,50,0,1,0
 cleveland,Old Brooklyn,tree-maintenance,274,0,19.8,15.2,25.8,130.1,42.0,258,167,0.647,265,0,0,265,0,9,8
 cleveland,Old Brooklyn,fallen-tree,201,0,1.5,1.0,2.0,9.6,1.0,201,114,0.567,201,0,0,201,0,0,0
-cleveland,Old Brooklyn,dead-animal,225,0,1.1,1.0,1.1,3.0,2.7,224,212,0.946,225,0,0,225,0,0,0
+cleveland,Old Brooklyn,dead-animal,226,0,1.1,1.0,1.1,3.0,2.8,224,212,0.946,225,0,0,225,0,1,0
 cleveland,St.Clair-Superior,pothole,51,0,19.1,7.7,31.6,,5.0,51,15,0.294,42,0,0,42,0,9,9
 cleveland,St.Clair-Superior,missed-trash,347,0,1.5,1.1,1.9,3.7,5.0,345,340,0.986,347,0,0,347,0,0,0
 cleveland,St.Clair-Superior,bulk-pickup,55,0,2.0,1.3,2.2,8.9,5.0,55,47,0.855,55,0,0,55,0,0,0
@@ -321,7 +321,7 @@ cleveland,St.Clair-Superior,trash-cart,379,0,4.0,3.1,4.2,10.9,7.0,379,280,0.739,
 cleveland,St.Clair-Superior,dirty-street,36,0,3.8,2.4,5.0,30.8,3.5,36,20,0.556,35,0,0,35,0,1,1
 cleveland,St.Clair-Superior,illegal-dumping,271,0,5.3,4.6,5.6,14.6,4.6,270,123,0.456,259,0,0,259,0,12,11
 cleveland,St.Clair-Superior,high-grass,42,0,16.2,14.0,25.9,83.3,,0,0,,42,0,0,42,0,0,0
-cleveland,St.Clair-Superior,vacant-building,323,0,5.8,3.9,11.0,91.3,32.0,297,191,0.643,305,0,0,305,0,18,4
+cleveland,St.Clair-Superior,vacant-building,323,0,6.0,4.2,11.8,91.3,32.0,297,191,0.643,305,0,0,305,0,18,4
 cleveland,St.Clair-Superior,property-condition,98,0,26.6,22.7,28.9,72.9,30.0,88,53,0.602,90,0,0,90,0,8,4
 cleveland,St.Clair-Superior,tree-maintenance,81,0,13.0,7.1,19.2,96.0,42.0,79,57,0.722,79,0,0,79,0,2,2
 cleveland,St.Clair-Superior,fallen-tree,53,0,2.7,1.1,3.9,18.6,1.1,53,21,0.396,52,0,0,52,0,1,1
@@ -329,14 +329,14 @@ cleveland,St.Clair-Superior,dead-animal,73,0,0.9,0.9,1.0,2.0,2.5,71,70,0.986,73,
 cleveland,Stockyards,pothole,117,0,7.9,6.6,12.4,172.6,5.0,117,39,0.333,106,0,0,106,0,11,11
 cleveland,Stockyards,missed-trash,279,0,0.9,0.9,1.1,3.1,5.0,279,276,0.989,279,0,0,279,0,0,0
 cleveland,Stockyards,bulk-pickup,66,0,1.2,1.2,1.9,4.0,5.0,66,57,0.864,66,0,0,66,0,0,0
-cleveland,Stockyards,trash-cart,601,0,3.2,3.1,3.9,9.2,7.0,589,469,0.796,599,0,0,599,0,2,0
-cleveland,Stockyards,illegal-dumping,97,0,5.8,5.0,6.7,13.2,5.0,97,35,0.361,95,0,0,95,0,2,2
+cleveland,Stockyards,trash-cart,600,0,3.2,3.1,3.9,9.2,7.0,588,468,0.796,598,0,0,598,0,2,0
+cleveland,Stockyards,illegal-dumping,97,0,5.8,5.0,6.7,13.8,5.0,97,35,0.361,95,0,0,95,0,2,2
 cleveland,Stockyards,high-grass,58,0,14.3,11.8,20.8,49.0,,0,0,,55,0,0,55,0,3,0
 cleveland,Stockyards,vacant-building,245,0,3.5,2.8,5.2,141.2,30.0,243,170,0.7,233,0,0,233,0,12,11
 cleveland,Stockyards,property-condition,150,0,29.9,24.7,34.9,95.0,30.6,141,73,0.518,140,0,0,140,0,10,7
 cleveland,Stockyards,tree-maintenance,47,0,74.9,48.6,124.8,189.0,42.0,45,14,0.311,46,0,0,46,0,1,1
 cleveland,Stockyards,dead-animal,66,0,1.0,0.9,1.2,3.1,2.7,65,62,0.954,65,0,0,65,0,1,0
-cleveland,Tremont,pothole,138,0,7.6,6.6,9.7,153.9,5.0,137,45,0.328,120,0,0,120,0,18,17
+cleveland,Tremont,pothole,138,0,7.7,6.6,10.0,153.9,5.0,137,45,0.328,120,0,0,120,0,18,17
 cleveland,Tremont,missed-trash,201,0,0.8,0.6,0.9,2.7,5.0,201,201,1.0,201,0,0,201,0,0,0
 cleveland,Tremont,bulk-pickup,67,0,1.8,1.0,2.1,4.9,5.0,65,53,0.815,65,0,0,65,0,2,1
 cleveland,Tremont,trash-cart,423,0,3.0,2.9,3.1,7.2,7.0,420,373,0.888,423,0,0,423,0,0,0
@@ -355,7 +355,7 @@ cleveland,Union-Miles,trash-cart,1120,0,3.2,3.1,4.0,9.2,7.0,1111,859,0.773,1120,
 cleveland,Union-Miles,dirty-street,84,0,1.5,1.0,2.9,34.9,4.0,84,54,0.643,83,0,0,83,0,1,1
 cleveland,Union-Miles,illegal-dumping,474,0,5.0,4.7,5.6,11.4,5.0,462,223,0.483,458,0,0,458,0,16,4
 cleveland,Union-Miles,high-grass,78,0,10.9,6.8,13.6,26.8,,0,0,,76,0,0,76,0,2,0
-cleveland,Union-Miles,vacant-building,584,0,19.0,14.1,24.0,76.9,42.0,563,343,0.609,535,0,0,535,0,49,32
+cleveland,Union-Miles,vacant-building,584,0,19.0,14.1,24.6,76.9,42.0,563,343,0.609,535,0,0,535,0,49,32
 cleveland,Union-Miles,property-condition,267,0,29.8,26.0,35.0,98.9,30.0,235,118,0.502,240,0,0,240,0,27,4
 cleveland,Union-Miles,damaged-sign,40,0,1.0,0.8,1.4,3.8,5.0,40,40,1.0,40,0,0,40,0,0,0
 cleveland,Union-Miles,tree-maintenance,142,0,10.0,6.8,18.9,75.0,42.0,137,105,0.766,141,0,0,141,0,1,1
@@ -367,11 +367,11 @@ cleveland,University,trash-cart,67,0,2.4,2.1,4.7,9.2,7.0,67,48,0.716,67,0,0,67,0
 cleveland,University,dirty-street,34,0,3.5,1.7,5.4,101.8,4.9,34,22,0.647,31,0,0,31,0,3,3
 cleveland,University,illegal-dumping,30,0,5.4,4.4,7.5,12.3,5.0,30,15,0.5,30,0,0,30,0,0,0
 cleveland,University,traffic-signal,121,0,0.9,0.7,1.0,3.0,2.5,121,108,0.893,119,0,0,119,0,2,2
-cleveland,West Boulevard,pothole,177,0,8.9,6.5,13.8,,4.6,176,53,0.301,139,0,0,139,0,38,37
-cleveland,West Boulevard,missed-trash,666,0,0.8,0.7,0.8,3.0,5.0,655,648,0.989,660,0,0,660,0,6,0
-cleveland,West Boulevard,bulk-pickup,130,0,1.2,1.1,1.5,4.6,3.5,127,114,0.898,128,0,0,128,0,2,0
-cleveland,West Boulevard,trash-cart,1071,0,3.2,3.0,3.9,9.1,7.0,1060,836,0.789,1065,0,0,1065,0,6,3
-cleveland,West Boulevard,dirty-street,67,0,3.8,2.4,4.9,101.9,4.4,62,37,0.597,59,0,0,59,0,8,3
+cleveland,West Boulevard,pothole,177,0,9.3,6.5,13.8,,4.6,176,53,0.301,139,0,0,139,0,38,37
+cleveland,West Boulevard,missed-trash,664,0,0.8,0.7,0.8,3.2,5.0,653,646,0.989,658,0,0,658,0,6,0
+cleveland,West Boulevard,bulk-pickup,131,0,1.2,1.1,1.5,4.6,3.6,127,114,0.898,128,0,0,128,0,3,0
+cleveland,West Boulevard,trash-cart,1072,0,3.2,3.1,3.9,9.1,7.0,1059,835,0.788,1064,0,0,1064,0,8,3
+cleveland,West Boulevard,dirty-street,67,0,3.9,2.5,5.6,121.9,4.4,62,37,0.597,59,0,0,59,0,8,3
 cleveland,West Boulevard,illegal-dumping,127,0,5.5,4.8,5.9,11.9,5.0,121,55,0.455,121,0,0,121,0,6,0
 cleveland,West Boulevard,high-grass,108,0,14.1,12.9,17.2,47.3,,0,0,,106,0,0,106,0,2,0
 cleveland,West Boulevard,vacant-building,215,0,9.3,4.7,21.1,129.1,31.0,212,134,0.632,211,0,0,211,0,4,2

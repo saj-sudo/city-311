@@ -1,220 +1,221 @@
 city,area,service,requests,duplicates,median_days,median_low,median_high,p90_days,city_due_days,judged_against_due_date,met_due_date,share_on_time,closed,fixed,closed_without_work,closed_no_detail,transferred,still_open,open_past_due
-cincinnati,(citywide),pothole,7576,593,2.0,2.0,2.0,7.0,12.0,7347,7126,0.97,7550,0,0,7550,0,26,0
-cincinnati,(citywide),street-light,1484,47,1.0,1.0,1.0,6.0,7.0,1472,1381,0.938,1471,0,0,1471,0,13,9
-cincinnati,(citywide),missed-trash,5479,18,2.0,2.0,2.0,7.0,1.0,5466,2293,0.42,5457,0,0,5457,0,22,6
-cincinnati,(citywide),yard-waste,3663,19,2.0,2.0,2.0,7.0,7.0,3648,3424,0.939,3638,0,0,3638,0,25,10
-cincinnati,(citywide),bulk-pickup,15971,30,7.0,7.0,7.0,16.0,14.0,15483,13572,0.877,15665,0,0,15665,0,306,112
-cincinnati,(citywide),trash-cart,3976,36,7.0,7.0,7.0,33.0,21.0,3867,3303,0.854,3916,0,0,3916,0,60,9
-cincinnati,(citywide),illegal-dumping,6111,49,7.0,7.0,8.0,41.0,7.0,5984,2492,0.416,5880,0,0,5880,0,231,127
-cincinnati,(citywide),trash-on-property,3818,753,10.0,9.0,11.0,43.0,45.0,3444,3113,0.904,3625,0,0,3625,0,193,56
-cincinnati,(citywide),high-grass,3904,1014,14.0,14.0,15.0,46.0,45.0,3869,3490,0.902,3779,0,0,3779,0,125,108
-cincinnati,(citywide),water-leak,1224,1,1.0,1.0,1.0,3.0,14.0,1194,1194,1.0,1223,0,0,1223,0,1,0
-cincinnati,(citywide),vacant-building,429,68,,,,,72.0,374,53,0.142,72,0,0,72,0,357,310
-cincinnati,(citywide),property-condition,5209,352,98.0,85.0,112.0,,365.0,18,9,,2724,0,0,2724,0,2485,0
-cincinnati,(citywide),abandoned-vehicle,2896,365,11.0,10.0,11.0,63.0,21.0,2661,1957,0.735,2743,0,0,2743,0,153,86
-cincinnati,(citywide),parking,2785,531,44.0,42.0,47.0,171.0,30.0,2673,583,0.218,2742,0,0,2742,0,43,8
-cincinnati,(citywide),traffic-signal,2641,194,0.0,0.0,0.0,1.0,1.0,2638,2539,0.962,2637,0,0,2637,0,4,2
-cincinnati,(citywide),damaged-sign,2685,326,5.0,5.0,6.0,47.0,1.0,2677,639,0.239,2587,0,0,2587,0,98,83
-cincinnati,(citywide),street-repair,326,29,97.0,84.0,112.0,234.0,7.0,320,46,0.144,294,0,0,294,0,32,25
+cincinnati,(citywide),pothole,7579,594,2.0,2.0,2.0,7.0,12.0,7329,7108,0.97,7557,0,0,7557,0,22,0
+cincinnati,(citywide),street-light,1485,47,1.0,1.0,1.0,6.0,7.0,1472,1381,0.938,1473,0,0,1473,0,12,9
+cincinnati,(citywide),missed-trash,5482,18,2.0,2.0,2.0,7.0,1.0,5452,2288,0.42,5433,0,0,5433,0,49,10
+cincinnati,(citywide),yard-waste,3661,19,2.0,2.0,2.0,7.0,7.0,3643,3417,0.938,3632,0,0,3632,0,29,9
+cincinnati,(citywide),bulk-pickup,15951,30,7.0,7.0,7.0,16.0,14.0,15458,13550,0.877,15677,0,0,15677,0,274,117
+cincinnati,(citywide),trash-cart,3983,36,7.0,7.0,7.0,33.0,21.0,3873,3308,0.854,3916,0,0,3916,0,67,9
+cincinnati,(citywide),illegal-dumping,6105,49,7.0,7.0,8.0,41.0,7.0,5980,2504,0.419,5883,0,0,5883,0,222,129
+cincinnati,(citywide),trash-on-property,3813,753,10.0,9.0,11.0,43.0,45.0,3449,3118,0.904,3616,0,0,3616,0,197,57
+cincinnati,(citywide),high-grass,3905,1014,14.0,14.0,15.0,47.0,45.0,3871,3491,0.902,3779,0,0,3779,0,126,108
+cincinnati,(citywide),water-leak,1215,1,1.0,1.0,1.0,3.0,14.0,1189,1189,1.0,1214,0,0,1214,0,1,0
+cincinnati,(citywide),vacant-building,428,68,,,,,72.0,374,53,0.142,72,0,0,72,0,356,309
+cincinnati,(citywide),property-condition,5201,353,97.0,85.0,112.0,,365.0,10,7,,2719,0,0,2719,0,2482,0
+cincinnati,(citywide),abandoned-vehicle,2894,365,11.0,10.0,11.0,63.0,21.0,2665,1959,0.735,2735,0,0,2735,0,159,86
+cincinnati,(citywide),parking,2785,530,44.0,42.0,47.0,171.0,30.0,2672,586,0.219,2740,0,0,2740,0,45,8
+cincinnati,(citywide),traffic-signal,2639,192,0.0,0.0,0.0,1.0,1.0,2637,2538,0.962,2635,0,0,2635,0,4,2
+cincinnati,(citywide),damaged-sign,2676,324,5.0,5.0,6.0,43.0,1.0,2663,639,0.24,2570,0,0,2570,0,106,86
+cincinnati,(citywide),street-repair,325,29,97.0,83.0,111.0,234.0,7.0,319,46,0.144,293,0,0,293,0,32,26
 cincinnati,(citywide),sidewalk,614,68,309.0,288.0,,,550.0,0,0,,187,0,0,187,0,427,0
-cincinnati,(citywide),tree-maintenance,945,10,6.0,5.0,7.0,27.0,30.0,469,455,0.97,930,0,0,930,0,15,1
-cincinnati,(citywide),fallen-tree,1202,16,4.0,3.0,4.0,16.0,30.0,1181,1162,0.984,1196,0,0,1196,0,6,2
+cincinnati,(citywide),tree-maintenance,945,10,6.0,5.0,7.0,27.0,30.0,472,458,0.97,930,0,0,930,0,15,1
+cincinnati,(citywide),fallen-tree,1203,16,4.0,3.0,4.0,16.0,30.0,1182,1163,0.984,1196,0,0,1196,0,7,2
 cincinnati,(citywide),graffiti,395,2,7.0,6.0,8.0,72.0,30.0,375,291,0.776,383,0,0,383,0,12,6
-cincinnati,(citywide),dead-animal,1721,98,1.0,1.0,1.0,3.0,1.0,1719,1230,0.716,1718,0,0,1718,0,3,0
-cincinnati,Avondale,pothole,177,2,2.0,1.0,3.0,6.0,12.0,169,165,0.976,175,0,0,175,0,2,0
-cincinnati,Avondale,missed-trash,131,0,2.0,1.0,2.0,7.0,1.0,131,60,0.458,129,0,0,129,0,2,0
+cincinnati,(citywide),dead-animal,1721,98,1.0,1.0,1.0,3.0,1.0,1719,1232,0.717,1719,0,0,1719,0,2,0
+cincinnati,Avondale,pothole,177,2,2.0,1.0,3.0,6.0,12.0,169,165,0.976,177,0,0,177,0,0,0
+cincinnati,Avondale,missed-trash,129,0,2.0,1.0,2.0,7.0,1.0,129,59,0.457,127,0,0,127,0,2,2
 cincinnati,Avondale,yard-waste,69,0,1.0,1.0,2.0,3.0,7.0,67,64,0.955,67,0,0,67,0,2,0
-cincinnati,Avondale,bulk-pickup,664,2,6.0,5.0,6.0,13.0,14.0,637,611,0.959,655,0,0,655,0,9,3
-cincinnati,Avondale,trash-cart,56,0,6.0,6.0,8.0,45.0,21.0,56,49,0.875,56,0,0,56,0,0,0
-cincinnati,Avondale,illegal-dumping,352,3,6.0,5.0,6.0,27.0,7.0,346,176,0.509,333,0,0,333,0,19,14
-cincinnati,Avondale,trash-on-property,135,19,14.0,9.0,15.0,64.0,45.0,128,110,0.859,130,0,0,130,0,5,1
+cincinnati,Avondale,bulk-pickup,663,2,6.0,5.0,6.0,13.0,14.0,637,611,0.959,653,0,0,653,0,10,3
+cincinnati,Avondale,trash-cart,55,0,6.0,4.0,8.0,45.0,21.0,55,48,0.873,55,0,0,55,0,0,0
+cincinnati,Avondale,illegal-dumping,352,3,6.0,5.0,6.0,27.0,7.0,347,177,0.51,335,0,0,335,0,17,17
+cincinnati,Avondale,trash-on-property,133,19,14.0,9.0,15.0,64.0,45.0,126,108,0.857,128,0,0,128,0,5,1
 cincinnati,Avondale,high-grass,167,27,15.0,14.0,18.0,135.0,45.0,167,139,0.832,154,0,0,154,0,13,13
 cincinnati,Avondale,vacant-building,36,2,,,,,72.0,28,2,,2,0,0,2,0,34,26
-cincinnati,Avondale,property-condition,269,9,,68.0,,,365.0,1,0,,124,0,0,124,0,145,0
+cincinnati,Avondale,property-condition,268,9,,68.0,,,365.0,1,1,,124,0,0,124,0,144,0
 cincinnati,Avondale,abandoned-vehicle,68,4,8.0,6.0,13.0,32.0,21.5,62,52,0.839,62,0,0,62,0,6,2
 cincinnati,Avondale,parking,41,4,30.0,19.0,38.0,171.0,30.0,39,13,0.333,41,0,0,41,0,0,0
-cincinnati,Avondale,traffic-signal,71,5,0.0,0.0,0.0,1.0,1.0,71,67,0.944,71,0,0,71,0,0,0
+cincinnati,Avondale,traffic-signal,70,5,0.0,0.0,0.0,1.0,1.0,70,66,0.943,70,0,0,70,0,0,0
 cincinnati,Avondale,damaged-sign,94,6,4.0,3.0,5.0,24.0,1.0,94,22,0.234,91,0,0,91,0,3,3
-cincinnati,Avondale,dead-animal,37,4,1.0,1.0,1.0,4.0,1.0,36,27,0.75,36,0,0,36,0,1,0
+cincinnati,Avondale,dead-animal,37,4,1.0,1.0,1.0,4.0,1.0,37,28,0.757,37,0,0,37,0,0,0
 cincinnati,Avondale - North Avondale,pothole,43,2,1.0,1.0,3.0,5.0,12.0,33,33,1.0,43,0,0,43,0,0,0
-cincinnati,Avondale - North Avondale,missed-trash,56,1,2.0,1.0,3.0,7.0,1.0,56,25,0.446,56,0,0,56,0,0,0
-cincinnati,Avondale - North Avondale,bulk-pickup,208,0,6.0,5.0,6.0,12.0,14.0,204,197,0.966,207,0,0,207,0,1,0
+cincinnati,Avondale - North Avondale,missed-trash,55,1,2.0,1.0,3.0,7.0,1.0,55,25,0.455,55,0,0,55,0,0,0
+cincinnati,Avondale - North Avondale,bulk-pickup,212,0,6.0,5.0,6.0,12.0,14.0,205,198,0.966,207,0,0,207,0,5,0
 cincinnati,Avondale - North Avondale,trash-cart,47,1,7.0,6.0,11.0,25.0,21.0,43,38,0.884,45,0,0,45,0,2,0
-cincinnati,Avondale - North Avondale,illegal-dumping,97,1,6.0,4.0,8.0,24.0,7.0,94,41,0.436,93,0,0,93,0,4,2
-cincinnati,Avondale - North Avondale,trash-on-property,42,9,14.0,5.0,21.0,67.0,45.0,38,31,0.816,41,0,0,41,0,1,0
+cincinnati,Avondale - North Avondale,illegal-dumping,96,1,6.0,4.0,7.0,24.0,7.0,95,42,0.442,92,0,0,92,0,4,3
+cincinnati,Avondale - North Avondale,trash-on-property,41,9,14.0,4.0,21.0,67.0,45.0,37,31,0.838,40,0,0,40,0,1,0
 cincinnati,Avondale - North Avondale,high-grass,46,32,20.0,17.0,28.0,54.0,45.0,46,41,0.891,46,0,0,46,0,0,0
-cincinnati,Avondale - North Avondale,property-condition,93,0,65.0,28.0,118.0,,365.0,2,1,,56,0,0,56,0,37,0
-cincinnati,Bond Hill,pothole,244,29,2.0,2.0,2.0,6.0,12.0,238,235,0.987,242,0,0,242,0,2,0
-cincinnati,Bond Hill,street-light,61,5,1.0,1.0,1.0,3.0,7.0,61,58,0.951,61,0,0,61,0,0,0
-cincinnati,Bond Hill,missed-trash,252,0,2.0,2.0,2.0,7.0,1.0,252,103,0.409,252,0,0,252,0,0,0
+cincinnati,Avondale - North Avondale,property-condition,91,0,65.0,23.0,118.0,,365.0,0,0,,55,0,0,55,0,36,0
+cincinnati,Bond Hill,pothole,245,29,2.0,1.0,2.0,6.0,12.0,238,235,0.987,244,0,0,244,0,1,0
+cincinnati,Bond Hill,street-light,60,5,1.0,1.0,1.0,3.0,7.0,60,57,0.95,60,0,0,60,0,0,0
+cincinnati,Bond Hill,missed-trash,247,0,2.0,2.0,2.0,7.0,1.0,247,102,0.413,247,0,0,247,0,0,0
 cincinnati,Bond Hill,yard-waste,137,1,3.0,2.0,4.0,6.0,7.0,137,129,0.942,137,0,0,137,0,0,0
-cincinnati,Bond Hill,bulk-pickup,915,0,6.0,6.0,6.0,14.0,14.0,891,820,0.92,911,0,0,911,0,4,2
-cincinnati,Bond Hill,trash-cart,162,1,7.0,7.0,8.0,74.0,21.0,153,125,0.817,156,0,0,156,0,6,1
-cincinnati,Bond Hill,illegal-dumping,181,1,6.0,5.0,7.0,22.0,7.0,174,79,0.454,174,0,0,174,0,7,3
-cincinnati,Bond Hill,trash-on-property,91,10,11.0,6.0,15.0,69.0,45.0,78,68,0.872,90,0,0,90,0,1,0
+cincinnati,Bond Hill,bulk-pickup,912,0,6.0,6.0,6.0,14.0,14.0,887,817,0.921,908,0,0,908,0,4,2
+cincinnati,Bond Hill,trash-cart,161,1,7.0,7.0,8.0,74.0,21.0,152,124,0.816,155,0,0,155,0,6,1
+cincinnati,Bond Hill,illegal-dumping,182,1,6.0,5.0,7.0,22.0,7.0,176,79,0.449,174,0,0,174,0,8,3
+cincinnati,Bond Hill,trash-on-property,91,10,11.0,6.0,15.0,69.0,45.0,79,69,0.873,90,0,0,90,0,1,0
 cincinnati,Bond Hill,high-grass,101,41,18.0,15.0,21.0,62.0,45.0,101,90,0.891,98,0,0,98,0,3,3
 cincinnati,Bond Hill,property-condition,103,1,84.0,36.0,,,365.0,0,0,,56,0,0,56,0,47,0
 cincinnati,Bond Hill,abandoned-vehicle,97,6,7.0,5.0,10.0,38.0,21.0,89,76,0.854,92,0,0,92,0,5,1
 cincinnati,Bond Hill,parking,83,11,40.0,30.0,51.0,208.0,30.0,76,24,0.316,79,0,0,79,0,4,0
 cincinnati,Bond Hill,traffic-signal,98,11,0.0,0.0,0.0,2.0,1.0,98,94,0.959,98,0,0,98,0,0,0
-cincinnati,Bond Hill,damaged-sign,108,6,4.0,3.0,5.0,34.0,1.0,106,27,0.255,103,0,0,103,0,5,3
+cincinnati,Bond Hill,damaged-sign,106,6,4.0,3.0,4.0,23.0,1.0,106,27,0.255,101,0,0,101,0,5,3
 cincinnati,Bond Hill,tree-maintenance,52,0,8.0,5.0,13.0,30.0,365.0,21,21,,48,0,0,48,0,4,0
-cincinnati,Bond Hill,fallen-tree,42,0,6.0,3.0,8.0,16.0,30.0,41,41,1.0,41,0,0,41,0,1,0
+cincinnati,Bond Hill,fallen-tree,42,0,6.0,4.0,8.0,16.0,30.0,41,41,1.0,41,0,0,41,0,1,0
 cincinnati,Bond Hill,dead-animal,50,1,1.0,1.0,1.0,3.0,1.0,50,35,0.7,50,0,0,50,0,0,0
 cincinnati,CUF,pothole,144,13,1.0,1.0,2.0,6.0,12.0,136,132,0.971,144,0,0,144,0,0,0
 cincinnati,CUF,missed-trash,116,0,2.0,1.0,3.0,6.0,1.0,116,47,0.405,116,0,0,116,0,0,0
-cincinnati,CUF,yard-waste,56,0,2.0,2.0,4.0,10.0,7.0,56,49,0.875,53,0,0,53,0,3,3
-cincinnati,CUF,bulk-pickup,488,1,7.0,7.0,8.0,83.0,14.0,476,408,0.857,481,0,0,481,0,7,5
-cincinnati,CUF,trash-cart,65,1,7.0,5.0,9.0,46.0,21.0,64,52,0.812,63,0,0,63,0,2,0
-cincinnati,CUF,illegal-dumping,183,0,11.0,8.0,17.0,42.0,7.0,178,65,0.365,171,0,0,171,0,12,5
+cincinnati,CUF,yard-waste,56,0,2.0,2.0,4.0,9.0,7.0,56,49,0.875,54,0,0,54,0,2,2
+cincinnati,CUF,bulk-pickup,490,1,7.0,7.0,8.0,83.0,14.0,476,408,0.857,481,0,0,481,0,9,5
+cincinnati,CUF,trash-cart,65,1,7.0,5.0,9.0,46.0,21.0,63,51,0.81,62,0,0,62,0,3,1
+cincinnati,CUF,illegal-dumping,184,0,11.0,8.0,17.0,42.0,7.0,178,65,0.365,172,0,0,172,0,12,6
 cincinnati,CUF,trash-on-property,301,47,5.0,4.0,7.0,24.0,45.0,274,260,0.949,287,0,0,287,0,14,0
 cincinnati,CUF,high-grass,217,32,15.0,14.0,16.0,24.0,45.0,216,211,0.977,215,0,0,215,0,2,1
 cincinnati,CUF,water-leak,35,0,0.0,0.0,1.0,1.0,14.0,35,35,1.0,35,0,0,35,0,0,0
 cincinnati,CUF,property-condition,191,5,212.0,94.0,,,365.0,0,0,,90,0,0,90,0,101,0
 cincinnati,CUF,abandoned-vehicle,82,11,6.0,4.0,9.0,37.0,30.0,77,62,0.805,82,0,0,82,0,0,0
 cincinnati,CUF,parking,65,10,32.0,23.0,46.0,100.0,30.0,63,20,0.317,63,0,0,63,0,2,1
-cincinnati,CUF,damaged-sign,59,12,5.0,2.0,8.0,42.0,1.0,59,14,0.237,56,0,0,56,0,3,3
+cincinnati,CUF,damaged-sign,60,12,5.0,2.0,8.0,42.0,1.0,59,14,0.237,56,0,0,56,0,4,3
 cincinnati,CUF,graffiti,51,0,6.0,2.0,6.0,36.0,30.0,48,42,0.875,50,0,0,50,0,1,1
-cincinnati,CUF - Heights,pothole,70,3,2.0,1.0,2.0,7.0,12.0,65,62,0.954,68,0,0,68,0,2,0
+cincinnati,CUF - Heights,pothole,72,3,1.0,1.0,2.0,6.0,12.0,65,62,0.954,71,0,0,71,0,1,0
 cincinnati,CUF - Heights,bulk-pickup,65,1,8.0,5.0,10.0,14.0,14.0,65,59,0.908,64,0,0,64,0,1,1
 cincinnati,CUF - Heights,trash-on-property,47,9,5.0,2.0,16.0,26.0,45.0,46,44,0.957,47,0,0,47,0,0,0
 cincinnati,CUF - Heights,property-condition,38,3,116.0,20.0,,,365.0,0,0,,19,0,0,19,0,19,0
 cincinnati,California,pothole,60,8,2.0,1.0,3.0,7.0,12.0,58,56,0.966,60,0,0,60,0,0,0
-cincinnati,Camp Washington,pothole,108,5,1.0,1.0,2.0,8.0,12.0,107,104,0.972,108,0,0,108,0,0,0
+cincinnati,Camp Washington,pothole,107,5,1.0,1.0,2.0,8.0,12.0,106,103,0.972,107,0,0,107,0,0,0
 cincinnati,Camp Washington,bulk-pickup,45,1,7.0,6.0,8.0,17.0,14.0,44,38,0.864,45,0,0,45,0,0,0
-cincinnati,Camp Washington,illegal-dumping,148,1,7.0,6.0,8.0,36.0,7.0,146,61,0.418,143,0,0,143,0,5,3
+cincinnati,Camp Washington,illegal-dumping,148,1,7.0,6.0,8.0,36.0,7.0,146,61,0.418,145,0,0,145,0,3,1
 cincinnati,Camp Washington,trash-on-property,54,10,4.0,2.0,15.0,53.0,45.0,49,44,0.898,50,0,0,50,0,4,1
 cincinnati,Camp Washington,property-condition,43,5,,65.0,,,365.0,0,0,,15,0,0,15,0,28,0
-cincinnati,Camp Washington,abandoned-vehicle,57,7,13.0,10.0,15.0,75.0,21.0,55,38,0.691,52,0,0,52,0,5,5
+cincinnati,Camp Washington,abandoned-vehicle,58,7,13.0,10.0,15.0,75.0,21.0,56,39,0.696,52,0,0,52,0,6,5
 cincinnati,Camp Washington,parking,61,12,25.0,16.0,34.0,130.0,3.0,60,17,0.283,60,0,0,60,0,1,0
 cincinnati,Camp Washington,traffic-signal,32,2,0.0,0.0,1.0,2.0,1.0,32,28,0.875,32,0,0,32,0,0,0
-cincinnati,Camp Washington,damaged-sign,38,2,5.0,2.0,15.0,41.0,1.0,38,12,0.316,36,0,0,36,0,2,2
+cincinnati,Camp Washington,damaged-sign,38,2,5.0,2.0,15.0,41.0,1.0,38,12,0.316,37,0,0,37,0,1,1
 cincinnati,Carthage,pothole,69,1,2.0,1.0,3.0,6.0,12.0,68,66,0.971,69,0,0,69,0,0,0
-cincinnati,Carthage,missed-trash,60,2,2.0,1.0,3.0,6.0,1.0,60,23,0.383,60,0,0,60,0,0,0
-cincinnati,Carthage,bulk-pickup,185,0,6.0,5.0,7.0,20.0,14.0,183,165,0.902,185,0,0,185,0,0,0
+cincinnati,Carthage,missed-trash,59,2,2.0,1.0,3.0,7.0,1.0,59,23,0.39,59,0,0,59,0,0,0
+cincinnati,Carthage,bulk-pickup,182,0,6.0,5.0,7.0,20.0,14.0,181,163,0.901,182,0,0,182,0,0,0
 cincinnati,Carthage,trash-cart,38,0,6.0,3.0,7.0,38.0,21.0,36,32,0.889,37,0,0,37,0,1,0
-cincinnati,Carthage,illegal-dumping,180,0,8.0,7.0,9.0,53.0,7.0,177,69,0.39,173,0,0,173,0,7,4
+cincinnati,Carthage,illegal-dumping,180,0,8.0,7.0,9.0,53.0,7.0,176,69,0.392,172,0,0,172,0,8,4
 cincinnati,Carthage,trash-on-property,50,11,20.0,7.0,34.0,100.0,45.0,45,32,0.711,44,0,0,44,0,6,4
 cincinnati,Carthage,high-grass,39,18,19.0,14.0,34.0,48.0,45.0,39,34,0.872,39,0,0,39,0,0,0
 cincinnati,Carthage,property-condition,48,4,138.0,22.0,,,365.0,0,0,,25,0,0,25,0,23,0
-cincinnati,Carthage,abandoned-vehicle,66,10,6.0,5.0,12.0,52.0,21.0,57,53,0.93,59,0,0,59,0,7,2
+cincinnati,Carthage,abandoned-vehicle,65,10,6.0,5.0,12.0,52.0,21.0,57,52,0.912,58,0,0,58,0,7,2
 cincinnati,Carthage,parking,68,12,49.0,27.0,81.0,199.0,30.0,64,21,0.328,66,0,0,66,0,2,0
 cincinnati,Carthage,traffic-signal,30,2,0.0,0.0,0.0,1.0,1.0,30,29,0.967,30,0,0,30,0,0,0
 cincinnati,Carthage,damaged-sign,47,2,3.0,2.0,5.0,45.0,1.0,47,14,0.298,47,0,0,47,0,0,0
-cincinnati,Clifton,pothole,146,9,2.0,1.0,2.0,6.0,12.0,143,142,0.993,145,0,0,145,0,1,0
-cincinnati,Clifton,street-light,67,4,1.0,1.0,1.0,4.0,7.0,67,64,0.955,67,0,0,67,0,0,0
-cincinnati,Clifton,missed-trash,81,0,2.0,1.0,3.0,8.0,1.0,80,32,0.4,81,0,0,81,0,0,0
+cincinnati,Clifton,pothole,146,9,2.0,1.0,2.0,6.0,12.0,143,142,0.993,146,0,0,146,0,0,0
+cincinnati,Clifton,street-light,67,4,1.0,1.0,1.0,4.0,7.0,66,63,0.955,67,0,0,67,0,0,0
+cincinnati,Clifton,missed-trash,81,0,2.0,1.0,3.0,8.0,1.0,81,33,0.407,81,0,0,81,0,0,0
 cincinnati,Clifton,yard-waste,130,0,2.0,2.0,2.0,5.0,7.0,129,121,0.938,129,0,0,129,0,1,0
 cincinnati,Clifton,bulk-pickup,205,0,7.0,6.0,8.0,83.0,14.0,198,164,0.828,200,0,0,200,0,5,2
 cincinnati,Clifton,trash-cart,70,3,7.0,6.0,7.0,15.0,17.0,69,66,0.957,69,0,0,69,0,1,0
-cincinnati,Clifton,illegal-dumping,56,1,8.0,6.0,10.0,30.0,7.0,55,26,0.473,54,0,0,54,0,2,1
-cincinnati,Clifton,trash-on-property,68,8,4.0,4.0,9.0,24.0,45.0,62,60,0.968,67,0,0,67,0,1,0
+cincinnati,Clifton,illegal-dumping,55,1,8.0,5.0,13.0,30.0,7.0,55,26,0.473,54,0,0,54,0,1,0
+cincinnati,Clifton,trash-on-property,68,8,4.0,4.0,9.0,24.0,45.0,63,61,0.968,67,0,0,67,0,1,0
 cincinnati,Clifton,high-grass,49,7,7.0,3.0,14.0,37.0,45.0,48,46,0.958,48,0,0,48,0,1,1
-cincinnati,Clifton,property-condition,100,7,,27.0,,,365.0,0,0,,46,0,0,46,0,54,0
+cincinnati,Clifton,property-condition,101,7,,27.0,,,365.0,0,0,,46,0,0,46,0,55,0
 cincinnati,Clifton,abandoned-vehicle,48,1,6.0,4.0,9.0,51.0,25.5,46,38,0.826,47,0,0,47,0,1,1
-cincinnati,Clifton,parking,74,16,26.0,20.0,39.0,109.0,30.0,74,22,0.297,74,0,0,74,0,0,0
+cincinnati,Clifton,parking,75,16,28.0,20.0,39.0,109.0,30.0,74,22,0.297,74,0,0,74,0,1,0
 cincinnati,Clifton,traffic-signal,45,1,0.0,0.0,0.0,1.0,1.0,45,43,0.956,45,0,0,45,0,0,0
 cincinnati,Clifton,damaged-sign,72,7,5.0,4.0,7.0,43.0,1.0,72,15,0.208,71,0,0,71,0,1,1
 cincinnati,Clifton,fallen-tree,30,0,6.0,3.0,9.0,15.0,30.0,28,28,,30,0,0,30,0,0,0
-cincinnati,College Hill,pothole,353,12,1.0,1.0,1.0,4.0,12.0,330,327,0.991,351,0,0,351,0,2,0
+cincinnati,College Hill,pothole,352,13,1.0,1.0,1.0,4.0,12.0,330,327,0.991,352,0,0,352,0,0,0
 cincinnati,College Hill,street-light,43,0,1.0,0.0,1.0,2.0,7.0,43,42,0.977,43,0,0,43,0,0,0
-cincinnati,College Hill,missed-trash,431,0,2.0,1.0,3.0,6.0,1.0,431,201,0.466,431,0,0,431,0,0,0
+cincinnati,College Hill,missed-trash,434,0,2.0,1.0,3.0,6.0,1.0,431,201,0.466,432,0,0,432,0,2,0
 cincinnati,College Hill,yard-waste,292,1,3.0,3.0,4.0,7.0,7.0,292,265,0.908,292,0,0,292,0,0,0
-cincinnati,College Hill,bulk-pickup,1089,4,8.0,8.0,8.0,16.0,14.0,1055,902,0.855,1065,0,0,1065,0,24,3
-cincinnati,College Hill,trash-cart,244,1,7.0,7.0,7.0,31.0,21.0,239,205,0.858,240,0,0,240,0,4,2
-cincinnati,College Hill,illegal-dumping,117,1,7.0,5.0,8.0,35.0,7.0,117,54,0.462,114,0,0,114,0,3,3
+cincinnati,College Hill,bulk-pickup,1087,4,8.0,8.0,8.0,16.0,14.0,1052,902,0.857,1074,0,0,1074,0,13,5
+cincinnati,College Hill,trash-cart,245,1,7.0,7.0,7.0,35.0,21.0,241,207,0.859,239,0,0,239,0,6,2
+cincinnati,College Hill,illegal-dumping,117,1,7.0,5.0,8.0,35.0,7.0,117,54,0.462,115,0,0,115,0,2,2
 cincinnati,College Hill,trash-on-property,83,13,4.0,3.0,6.0,27.0,45.0,73,70,0.959,79,0,0,79,0,4,0
 cincinnati,College Hill,high-grass,151,33,5.0,4.0,13.0,20.0,45.0,151,145,0.96,148,0,0,148,0,3,3
 cincinnati,College Hill,property-condition,141,18,251.0,33.0,,,365.0,0,0,,65,0,0,65,0,76,0
-cincinnati,College Hill,abandoned-vehicle,109,9,7.0,6.0,9.0,51.0,21.0,104,79,0.76,107,0,0,107,0,2,1
-cincinnati,College Hill,parking,129,38,50.0,40.0,59.0,175.0,30.0,122,30,0.246,129,0,0,129,0,0,0
+cincinnati,College Hill,abandoned-vehicle,108,9,7.0,6.0,10.0,51.0,21.0,103,78,0.757,106,0,0,106,0,2,1
+cincinnati,College Hill,parking,128,38,49.0,40.0,58.0,175.0,30.0,122,31,0.254,128,0,0,128,0,0,0
 cincinnati,College Hill,traffic-signal,48,4,0.0,0.0,0.0,1.0,1.0,48,46,0.958,48,0,0,48,0,0,0
-cincinnati,College Hill,damaged-sign,51,7,5.0,3.0,6.0,44.0,1.0,51,14,0.275,48,0,0,48,0,3,0
+cincinnati,College Hill,damaged-sign,51,7,5.0,3.0,6.0,44.0,1.0,51,14,0.275,48,0,0,48,0,3,3
 cincinnati,College Hill,sidewalk,31,1,,202.0,,,550.0,0,0,,3,0,0,3,0,28,0
-cincinnati,College Hill,tree-maintenance,53,0,7.0,3.0,10.0,21.0,365.0,19,18,,53,0,0,53,0,0,0
+cincinnati,College Hill,tree-maintenance,53,0,7.0,3.0,10.0,21.0,365.0,20,19,,53,0,0,53,0,0,0
 cincinnati,College Hill,fallen-tree,40,0,8.0,3.0,11.0,23.0,30.0,39,37,0.949,40,0,0,40,0,0,0
 cincinnati,College Hill,dead-animal,77,4,1.0,1.0,1.0,3.0,1.0,77,58,0.753,77,0,0,77,0,0,0
 cincinnati,Columbia Tusculum,pothole,70,3,1.0,1.0,2.0,6.0,12.0,70,69,0.986,70,0,0,70,0,0,0
-cincinnati,Columbia Tusculum,missed-trash,37,0,3.0,1.0,5.0,12.0,1.0,36,13,0.361,36,0,0,36,0,1,0
+cincinnati,Columbia Tusculum,missed-trash,38,0,3.0,1.0,5.0,12.0,1.0,37,13,0.351,36,0,0,36,0,2,0
 cincinnati,Columbia Tusculum,yard-waste,73,1,1.0,1.0,2.0,4.0,7.0,73,71,0.973,73,0,0,73,0,0,0
-cincinnati,Columbia Tusculum,bulk-pickup,84,0,7.0,6.0,8.0,30.0,14.0,84,72,0.857,84,0,0,84,0,0,0
+cincinnati,Columbia Tusculum,bulk-pickup,83,0,7.0,6.0,8.0,30.0,14.0,83,71,0.855,83,0,0,83,0,0,0
 cincinnati,Columbia Tusculum,trash-cart,33,1,7.0,3.0,15.0,65.0,21.0,32,27,0.844,32,0,0,32,0,1,0
-cincinnati,Columbia Tusculum,water-leak,35,0,0.0,0.0,1.0,2.0,14.0,34,34,1.0,35,0,0,35,0,0,0
-cincinnati,Corryville,pothole,138,38,2.0,1.0,3.0,7.0,12.0,137,135,0.985,138,0,0,138,0,0,0
+cincinnati,Columbia Tusculum,water-leak,35,0,0.0,0.0,1.0,2.0,14.0,35,35,1.0,35,0,0,35,0,0,0
+cincinnati,Columbia Tusculum,property-condition,31,0,12.0,6.0,35.0,,365.0,0,0,,22,0,0,22,0,9,0
+cincinnati,Corryville,pothole,139,38,2.0,1.0,3.0,7.0,12.0,137,135,0.985,138,0,0,138,0,1,0
 cincinnati,Corryville,missed-trash,36,0,2.0,1.0,3.0,6.0,1.0,36,17,0.472,36,0,0,36,0,0,0
-cincinnati,Corryville,bulk-pickup,125,1,7.0,6.0,9.0,78.0,14.0,123,103,0.837,123,0,0,123,0,2,0
-cincinnati,Corryville,illegal-dumping,56,0,11.0,7.0,21.0,44.0,7.0,56,20,0.357,52,0,0,52,0,4,4
+cincinnati,Corryville,bulk-pickup,126,1,7.0,6.0,9.0,78.0,14.0,123,103,0.837,123,0,0,123,0,3,1
+cincinnati,Corryville,illegal-dumping,56,0,11.0,7.0,26.0,44.0,7.0,56,20,0.357,52,0,0,52,0,4,4
 cincinnati,Corryville,trash-on-property,30,11,3.0,2.0,15.0,19.0,45.0,28,27,,30,0,0,30,0,0,0
 cincinnati,Corryville,property-condition,65,2,38.0,14.0,272.0,,365.0,0,0,,38,0,0,38,0,27,0
 cincinnati,Corryville,abandoned-vehicle,43,0,5.0,3.0,6.0,40.0,21.0,43,37,0.86,43,0,0,43,0,0,0
 cincinnati,Corryville,parking,32,4,91.0,29.0,119.0,175.0,3.0,31,4,0.129,31,0,0,31,0,1,0
-cincinnati,Corryville,traffic-signal,62,6,0.0,0.0,0.0,1.0,1.0,62,59,0.952,62,0,0,62,0,0,0
-cincinnati,Corryville,damaged-sign,41,2,6.0,3.0,10.0,37.0,1.0,41,8,0.195,40,0,0,40,0,1,1
+cincinnati,Corryville,traffic-signal,60,5,0.0,0.0,0.0,1.0,1.0,60,57,0.95,60,0,0,60,0,0,0
+cincinnati,Corryville,damaged-sign,41,2,6.0,3.0,10.0,24.0,1.0,41,8,0.195,41,0,0,41,0,0,0
 cincinnati,Corryville - Heights,pothole,51,13,2.0,1.0,3.0,5.0,12.0,48,48,1.0,51,0,0,51,0,0,0
-cincinnati,Downtown,pothole,271,11,1.0,1.0,2.0,6.0,12.0,270,267,0.989,271,0,0,271,0,0,0
-cincinnati,Downtown,street-light,278,14,2.0,2.0,3.0,31.0,7.0,272,223,0.82,269,0,0,269,0,9,8
-cincinnati,Downtown,illegal-dumping,50,0,6.0,5.0,9.0,34.0,7.0,49,23,0.469,48,0,0,48,0,2,1
-cincinnati,Downtown,trash-on-property,48,9,14.0,8.0,19.0,49.0,45.0,45,40,0.889,46,0,0,46,0,2,1
+cincinnati,Downtown,pothole,270,11,1.0,1.0,2.0,6.0,12.0,269,266,0.989,270,0,0,270,0,0,0
+cincinnati,Downtown,street-light,278,14,2.0,2.0,3.0,31.0,7.0,275,226,0.822,270,0,0,270,0,8,8
+cincinnati,Downtown,illegal-dumping,50,0,6.0,5.0,9.0,34.0,7.0,50,24,0.48,49,0,0,49,0,1,1
+cincinnati,Downtown,trash-on-property,49,9,14.0,8.0,19.0,49.0,45.0,45,40,0.889,46,0,0,46,0,3,1
 cincinnati,Downtown,property-condition,32,3,18.0,8.0,53.0,237.0,365.0,0,0,,26,0,0,26,0,6,0
-cincinnati,Downtown,abandoned-vehicle,41,27,6.0,3.0,10.0,44.0,30.0,35,28,0.8,41,0,0,41,0,0,0
+cincinnati,Downtown,abandoned-vehicle,41,27,6.0,3.0,10.0,44.0,30.0,37,30,0.811,41,0,0,41,0,0,0
 cincinnati,Downtown,parking,35,32,21.0,10.0,24.0,57.0,3.0,34,13,0.382,35,0,0,35,0,0,0
-cincinnati,Downtown,traffic-signal,302,32,0.0,0.0,0.0,1.0,1.0,302,293,0.97,301,0,0,301,0,1,1
-cincinnati,Downtown,damaged-sign,65,13,7.0,6.0,9.0,56.0,1.0,64,13,0.203,60,0,0,60,0,5,4
+cincinnati,Downtown,traffic-signal,303,32,0.0,0.0,0.0,1.0,1.0,302,293,0.97,301,0,0,301,0,2,1
+cincinnati,Downtown,damaged-sign,66,13,7.0,6.0,10.0,56.0,1.0,65,13,0.2,60,0,0,60,0,6,4
 cincinnati,Downtown,sidewalk,38,13,79.0,16.0,112.0,194.0,550.0,0,0,,33,0,0,33,0,5,0
 cincinnati,East End,pothole,101,11,2.0,1.0,2.0,6.0,12.0,97,96,0.99,101,0,0,101,0,0,0
-cincinnati,East End,missed-trash,64,0,4.0,2.0,6.0,22.0,1.0,63,17,0.27,63,0,0,63,0,1,0
+cincinnati,East End,missed-trash,64,0,4.0,2.0,6.0,22.0,1.0,64,17,0.266,63,0,0,63,0,1,0
 cincinnati,East End,bulk-pickup,64,0,7.0,5.0,8.0,17.0,14.0,61,50,0.82,63,0,0,63,0,1,0
 cincinnati,East End,illegal-dumping,54,1,12.0,7.0,22.0,69.0,7.0,54,23,0.426,54,0,0,54,0,0,0
-cincinnati,East End,high-grass,31,35,14.0,1.0,17.0,22.0,45.0,30,30,1.0,30,0,0,30,0,1,0
-cincinnati,East End,property-condition,34,2,130.0,34.0,289.0,,365.0,1,0,,19,0,0,19,0,15,0
+cincinnati,East End,high-grass,31,35,14.0,1.0,17.0,22.0,45.0,31,30,0.968,30,0,0,30,0,1,0
+cincinnati,East End,property-condition,33,2,79.0,15.0,289.0,289.0,365.0,0,0,,19,0,0,19,0,14,0
 cincinnati,East End,abandoned-vehicle,33,3,13.0,2.0,23.0,69.0,21.0,30,22,0.733,30,0,0,30,0,3,2
-cincinnati,East Price Hill,pothole,191,5,1.0,1.0,1.0,4.0,12.0,187,186,0.995,191,0,0,191,0,0,0
+cincinnati,East Price Hill,pothole,190,5,1.0,1.0,1.0,4.0,12.0,186,185,0.995,190,0,0,190,0,0,0
 cincinnati,East Price Hill,street-light,31,0,1.0,0.0,1.0,2.0,7.0,31,31,1.0,31,0,0,31,0,0,0
-cincinnati,East Price Hill,missed-trash,251,2,2.0,1.0,2.0,8.0,1.0,251,120,0.478,250,0,0,250,0,1,1
-cincinnati,East Price Hill,yard-waste,92,0,2.0,1.0,2.0,6.0,7.0,91,88,0.967,91,0,0,91,0,1,0
-cincinnati,East Price Hill,bulk-pickup,911,4,6.0,5.0,6.0,15.0,14.0,891,803,0.901,892,0,0,892,0,19,10
-cincinnati,East Price Hill,trash-cart,142,1,7.0,7.0,8.0,46.0,21.0,134,112,0.836,140,0,0,140,0,2,0
-cincinnati,East Price Hill,illegal-dumping,488,5,8.0,7.0,9.0,30.0,7.0,479,176,0.367,477,0,0,477,0,11,4
-cincinnati,East Price Hill,trash-on-property,372,44,8.0,7.0,14.0,43.0,45.0,345,313,0.907,360,0,0,360,0,12,5
+cincinnati,East Price Hill,missed-trash,250,2,2.0,1.0,2.0,8.0,1.0,250,120,0.48,249,0,0,249,0,1,1
+cincinnati,East Price Hill,yard-waste,91,0,2.0,1.0,3.0,6.0,7.0,90,87,0.967,90,0,0,90,0,1,0
+cincinnati,East Price Hill,bulk-pickup,908,4,6.0,5.0,6.0,15.0,14.0,890,802,0.901,888,0,0,888,0,20,10
+cincinnati,East Price Hill,trash-cart,143,1,7.0,7.0,8.0,46.0,21.0,136,114,0.838,140,0,0,140,0,3,0
+cincinnati,East Price Hill,illegal-dumping,481,5,8.0,7.0,8.0,30.0,7.0,473,178,0.376,471,0,0,471,0,10,2
+cincinnati,East Price Hill,trash-on-property,372,44,8.0,7.0,14.0,43.0,45.0,347,315,0.908,360,0,0,360,0,12,5
 cincinnati,East Price Hill,high-grass,450,106,8.0,6.0,14.0,28.0,45.0,449,421,0.938,446,0,0,446,0,4,3
-cincinnati,East Price Hill,vacant-building,38,9,,,,,72.0,32,7,0.219,8,0,0,8,0,30,25
-cincinnati,East Price Hill,property-condition,303,28,,,,,365.0,2,0,,103,0,0,103,0,200,0
-cincinnati,East Price Hill,abandoned-vehicle,176,14,16.0,13.0,20.0,88.0,21.0,166,108,0.651,165,0,0,165,0,11,3
-cincinnati,East Price Hill,parking,136,21,47.0,37.0,57.0,133.0,3.0,130,18,0.138,132,0,0,132,0,4,0
+cincinnati,East Price Hill,vacant-building,39,9,,,,,72.0,32,7,0.219,8,0,0,8,0,31,25
+cincinnati,East Price Hill,property-condition,301,28,,,,,365.0,0,0,,103,0,0,103,0,198,0
+cincinnati,East Price Hill,abandoned-vehicle,176,14,16.0,13.0,20.0,85.0,21.0,166,108,0.651,167,0,0,167,0,9,3
+cincinnati,East Price Hill,parking,135,22,47.0,37.0,57.0,133.0,3.0,130,18,0.138,132,0,0,132,0,3,0
 cincinnati,East Price Hill,traffic-signal,61,3,0.0,0.0,0.0,1.0,1.0,61,61,1.0,61,0,0,61,0,0,0
-cincinnati,East Price Hill,damaged-sign,137,18,6.0,4.0,8.0,98.0,1.0,136,40,0.294,132,0,0,132,0,5,4
+cincinnati,East Price Hill,damaged-sign,132,18,6.0,3.0,8.0,63.0,1.0,131,40,0.305,127,0,0,127,0,5,3
 cincinnati,East Price Hill,fallen-tree,40,0,3.0,2.0,6.0,19.0,30.0,40,38,0.95,40,0,0,40,0,0,0
 cincinnati,East Price Hill,dead-animal,128,4,1.0,1.0,1.0,3.0,1.0,128,90,0.703,128,0,0,128,0,0,0
-cincinnati,East Walnut Hills,pothole,75,3,2.0,2.0,4.0,9.0,12.0,72,68,0.944,73,0,0,73,0,2,0
+cincinnati,East Walnut Hills,pothole,75,3,2.0,1.0,4.0,9.0,12.0,72,68,0.944,75,0,0,75,0,0,0
 cincinnati,East Walnut Hills,street-light,30,0,1.0,1.0,2.0,7.0,7.0,30,27,0.9,30,0,0,30,0,0,0
-cincinnati,East Walnut Hills,missed-trash,45,0,2.0,1.0,4.0,13.0,1.0,43,17,0.395,43,0,0,43,0,2,0
+cincinnati,East Walnut Hills,missed-trash,47,0,2.0,1.0,5.0,13.0,1.0,45,17,0.378,43,0,0,43,0,4,0
 cincinnati,East Walnut Hills,yard-waste,67,0,1.0,1.0,2.0,4.0,7.0,67,63,0.94,67,0,0,67,0,0,0
-cincinnati,East Walnut Hills,bulk-pickup,119,1,6.0,5.0,7.0,21.0,14.0,116,97,0.836,117,0,0,117,0,2,0
+cincinnati,East Walnut Hills,bulk-pickup,119,1,6.0,5.0,7.0,21.0,14.0,116,97,0.836,117,0,0,117,0,2,1
 cincinnati,East Walnut Hills,trash-cart,56,0,5.0,3.0,7.0,18.0,17.0,56,51,0.911,56,0,0,56,0,0,0
 cincinnati,East Walnut Hills,illegal-dumping,32,0,5.0,2.0,12.0,36.0,7.0,32,17,0.531,32,0,0,32,0,0,0
 cincinnati,East Walnut Hills,high-grass,32,10,5.0,3.0,21.0,47.0,45.0,32,29,0.906,32,0,0,32,0,0,0
-cincinnati,East Walnut Hills,property-condition,58,0,176.0,22.0,,,365.0,1,1,,26,0,0,26,0,32,0
-cincinnati,East Walnut Hills,abandoned-vehicle,45,2,10.0,7.0,19.0,77.0,30.0,40,28,0.7,40,0,0,40,0,5,4
+cincinnati,East Walnut Hills,property-condition,57,0,176.0,36.0,,,365.0,0,0,,25,0,0,25,0,32,0
+cincinnati,East Walnut Hills,abandoned-vehicle,46,2,10.0,7.0,19.0,77.0,30.0,40,28,0.7,40,0,0,40,0,6,4
 cincinnati,East Walnut Hills,parking,54,15,50.0,30.0,77.0,212.0,30.0,52,17,0.327,54,0,0,54,0,0,0
 cincinnati,East Walnut Hills,traffic-signal,36,1,0.0,0.0,0.0,1.0,1.0,36,36,1.0,36,0,0,36,0,0,0
 cincinnati,East Walnut Hills,damaged-sign,38,3,4.0,3.0,9.0,44.0,1.0,38,9,0.237,36,0,0,36,0,2,2
 cincinnati,East Westwood,missed-trash,33,0,1.0,1.0,3.0,6.0,1.0,33,17,0.515,33,0,0,33,0,0,0
-cincinnati,East Westwood,bulk-pickup,117,0,7.0,7.0,8.0,30.0,14.0,112,93,0.83,114,0,0,114,0,3,0
-cincinnati,East Westwood,illegal-dumping,71,2,7.0,5.0,11.0,44.0,7.0,71,28,0.394,70,0,0,70,0,1,1
+cincinnati,East Westwood,bulk-pickup,117,0,7.0,7.0,8.0,30.0,14.0,112,93,0.83,117,0,0,117,0,0,0
+cincinnati,East Westwood,illegal-dumping,71,2,7.0,5.0,11.0,42.0,7.0,71,28,0.394,71,0,0,71,0,0,0
 cincinnati,East Westwood,trash-on-property,49,12,15.0,9.0,18.0,154.0,45.0,39,32,0.821,46,0,0,46,0,3,0
 cincinnati,East Westwood,high-grass,57,16,14.0,3.0,17.0,42.0,45.0,57,52,0.912,54,0,0,54,0,3,3
 cincinnati,East Westwood,property-condition,58,2,,103.0,,,365.0,0,0,,23,0,0,23,0,35,0
-cincinnati,English Woods,illegal-dumping,31,0,6.0,3.0,8.0,12.0,7.0,28,17,,31,0,0,31,0,0,0
-cincinnati,Evanston,pothole,169,8,2.0,2.0,3.0,10.0,12.0,168,159,0.946,169,0,0,169,0,0,0
-cincinnati,Evanston,street-light,37,0,1.0,0.0,1.0,2.0,7.0,36,36,1.0,37,0,0,37,0,0,0
-cincinnati,Evanston,missed-trash,88,1,1.0,1.0,2.0,8.0,1.0,88,49,0.557,88,0,0,88,0,0,0
-cincinnati,Evanston,yard-waste,87,0,1.0,1.0,2.0,3.0,7.0,84,83,0.988,84,0,0,84,0,3,0
-cincinnati,Evanston,bulk-pickup,598,1,6.0,6.0,7.0,14.0,14.0,579,543,0.938,589,0,0,589,0,9,2
+cincinnati,English Woods,illegal-dumping,32,0,6.0,3.0,8.0,12.0,7.0,28,17,,31,0,0,31,0,1,0
+cincinnati,Evanston,pothole,168,8,2.0,2.0,3.0,10.0,12.0,167,158,0.946,168,0,0,168,0,0,0
+cincinnati,Evanston,street-light,37,0,1.0,0.0,1.0,2.0,7.0,37,37,1.0,37,0,0,37,0,0,0
+cincinnati,Evanston,missed-trash,87,1,1.0,1.0,2.0,8.0,1.0,87,48,0.552,87,0,0,87,0,0,0
+cincinnati,Evanston,yard-waste,85,0,1.0,1.0,2.0,3.0,7.0,82,81,0.988,82,0,0,82,0,3,0
+cincinnati,Evanston,bulk-pickup,597,1,6.0,6.0,7.0,14.0,14.0,577,541,0.938,587,0,0,587,0,10,2
 cincinnati,Evanston,trash-cart,62,0,7.0,7.0,11.0,26.0,21.0,59,51,0.864,60,0,0,60,0,2,1
-cincinnati,Evanston,illegal-dumping,104,0,9.0,7.0,16.0,63.0,7.0,101,33,0.327,99,0,0,99,0,5,2
-cincinnati,Evanston,trash-on-property,80,7,8.0,5.0,15.0,37.0,45.0,73,68,0.932,77,0,0,77,0,3,1
+cincinnati,Evanston,illegal-dumping,103,0,10.0,7.0,16.0,63.0,7.0,100,33,0.33,98,0,0,98,0,5,3
+cincinnati,Evanston,trash-on-property,79,7,9.0,5.0,16.0,37.0,45.0,73,68,0.932,76,0,0,76,0,3,1
 cincinnati,Evanston,high-grass,176,34,15.0,15.0,17.0,61.0,45.0,175,150,0.857,170,0,0,170,0,6,5
-cincinnati,Evanston,property-condition,152,15,203.0,85.0,,,365.0,0,0,,68,0,0,68,0,84,0
+cincinnati,Evanston,property-condition,152,15,233.0,85.0,,,365.0,0,0,,68,0,0,68,0,84,0
 cincinnati,Evanston,abandoned-vehicle,90,12,9.0,7.0,11.0,51.0,21.0,89,72,0.809,87,0,0,87,0,3,3
 cincinnati,Evanston,parking,85,11,50.0,38.0,59.0,163.0,30.0,78,18,0.231,83,0,0,83,0,2,0
 cincinnati,Evanston,traffic-signal,60,2,0.0,0.0,0.0,1.0,1.0,60,59,0.983,60,0,0,60,0,0,0
@@ -222,349 +223,348 @@ cincinnati,Evanston,damaged-sign,50,7,3.0,2.0,4.0,17.0,1.0,50,19,0.38,49,0,0,49,
 cincinnati,Evanston,dead-animal,43,4,1.0,1.0,1.0,3.0,1.0,43,30,0.698,43,0,0,43,0,0,0
 cincinnati,Hartwell,pothole,64,7,3.0,2.0,4.0,12.0,12.0,62,57,0.919,64,0,0,64,0,0,0
 cincinnati,Hartwell,missed-trash,81,1,2.0,2.0,2.0,8.0,1.0,81,27,0.333,81,0,0,81,0,0,0
-cincinnati,Hartwell,bulk-pickup,175,1,7.0,6.0,7.0,57.0,14.0,167,142,0.85,169,0,0,169,0,6,3
+cincinnati,Hartwell,bulk-pickup,174,1,7.0,6.0,7.0,57.0,14.0,166,141,0.849,168,0,0,168,0,6,3
 cincinnati,Hartwell,illegal-dumping,93,0,9.0,7.0,12.0,39.0,7.0,92,32,0.348,92,0,0,92,0,1,1
-cincinnati,Hartwell,trash-on-property,54,127,6.0,3.0,11.0,47.0,45.0,48,43,0.896,49,0,0,49,0,5,1
-cincinnati,Hartwell,property-condition,122,5,119.0,32.0,308.0,,365.0,0,0,,64,0,0,64,0,58,0
+cincinnati,Hartwell,trash-on-property,54,127,6.0,3.0,11.0,47.0,45.0,49,44,0.898,49,0,0,49,0,5,1
+cincinnati,Hartwell,property-condition,122,5,119.0,35.0,308.0,,365.0,0,0,,64,0,0,64,0,58,0
 cincinnati,Hartwell,abandoned-vehicle,31,6,9.0,3.0,19.0,30.0,30.0,29,26,,28,0,0,28,0,3,1
 cincinnati,Hartwell,damaged-sign,38,2,3.0,2.0,8.0,18.0,1.0,38,6,0.158,36,0,0,36,0,2,2
-cincinnati,Hyde Park,pothole,387,16,2.0,2.0,3.0,8.0,12.0,380,371,0.976,386,0,0,386,0,1,0
+cincinnati,Hyde Park,pothole,390,16,2.0,2.0,3.0,8.0,12.0,381,372,0.976,387,0,0,387,0,3,0
 cincinnati,Hyde Park,street-light,64,2,1.0,1.0,1.0,2.0,7.0,64,63,0.984,64,0,0,64,0,0,0
-cincinnati,Hyde Park,missed-trash,176,0,2.0,1.0,2.0,10.0,1.0,176,81,0.46,176,0,0,176,0,0,0
+cincinnati,Hyde Park,missed-trash,173,0,2.0,1.0,2.0,10.0,1.0,173,80,0.462,173,0,0,173,0,0,0
 cincinnati,Hyde Park,yard-waste,364,1,2.0,1.0,2.0,6.0,7.0,364,352,0.967,363,0,0,363,0,1,1
-cincinnati,Hyde Park,bulk-pickup,411,1,7.0,7.0,8.0,73.0,14.0,392,316,0.806,404,0,0,404,0,7,2
-cincinnati,Hyde Park,trash-cart,312,0,7.0,6.0,7.0,27.0,17.0,306,273,0.892,310,0,0,310,0,2,0
-cincinnati,Hyde Park,illegal-dumping,49,0,12.0,6.0,24.0,70.0,7.0,47,16,0.34,44,0,0,44,0,5,5
+cincinnati,Hyde Park,bulk-pickup,411,1,7.0,7.0,8.0,73.0,14.0,392,316,0.806,403,0,0,403,0,8,2
+cincinnati,Hyde Park,trash-cart,312,0,7.0,6.0,7.0,27.0,17.0,307,274,0.893,310,0,0,310,0,2,0
+cincinnati,Hyde Park,illegal-dumping,49,0,12.0,6.0,24.0,70.0,7.0,49,18,0.367,44,0,0,44,0,5,5
 cincinnati,Hyde Park,high-grass,57,1,7.0,5.0,9.0,61.0,45.0,57,49,0.86,56,0,0,56,0,1,1
-cincinnati,Hyde Park,water-leak,90,1,1.0,1.0,1.0,3.0,14.0,84,84,1.0,90,0,0,90,0,0,0
+cincinnati,Hyde Park,water-leak,90,1,1.0,1.0,1.0,3.0,14.0,86,86,1.0,90,0,0,90,0,0,0
 cincinnati,Hyde Park,property-condition,128,10,38.0,19.0,51.0,303.0,365.0,0,0,,89,0,0,89,0,39,0
 cincinnati,Hyde Park,abandoned-vehicle,53,5,5.0,4.0,11.0,54.0,29.0,51,36,0.706,51,0,0,51,0,2,2
 cincinnati,Hyde Park,parking,82,20,31.0,23.0,60.0,189.0,3.0,78,21,0.269,81,0,0,81,0,1,0
 cincinnati,Hyde Park,traffic-signal,120,3,0.0,0.0,0.0,1.0,1.0,120,118,0.983,120,0,0,120,0,0,0
-cincinnati,Hyde Park,damaged-sign,92,12,6.0,4.0,8.0,60.0,1.0,92,22,0.239,85,0,0,85,0,7,6
+cincinnati,Hyde Park,damaged-sign,93,12,6.0,4.0,8.0,60.0,1.0,92,22,0.239,85,0,0,85,0,8,7
 cincinnati,Hyde Park,sidewalk,66,6,,86.0,,,550.0,0,0,,14,0,0,14,0,52,0
 cincinnati,Hyde Park,tree-maintenance,63,1,2.0,1.0,4.0,15.0,34.0,31,31,1.0,63,0,0,63,0,0,0
 cincinnati,Hyde Park,fallen-tree,68,1,2.0,2.0,4.0,8.0,30.0,65,65,1.0,68,0,0,68,0,0,0
 cincinnati,Hyde Park,dead-animal,91,10,1.0,1.0,1.0,3.0,1.0,91,68,0.747,91,0,0,91,0,0,0
-cincinnati,Kennedy Heights,pothole,62,3,2.0,1.0,4.0,15.0,12.0,61,52,0.852,62,0,0,62,0,0,0
+cincinnati,Kennedy Heights,pothole,61,3,2.0,1.0,4.0,15.0,12.0,60,51,0.85,61,0,0,61,0,0,0
 cincinnati,Kennedy Heights,missed-trash,91,0,3.0,1.0,4.0,6.0,1.0,91,37,0.407,91,0,0,91,0,0,0
 cincinnati,Kennedy Heights,yard-waste,81,2,2.0,2.0,2.0,5.0,7.0,81,76,0.938,81,0,0,81,0,0,0
-cincinnati,Kennedy Heights,bulk-pickup,325,0,6.0,5.0,7.0,14.0,14.0,319,293,0.918,321,0,0,321,0,4,1
-cincinnati,Kennedy Heights,trash-cart,146,3,7.0,6.0,7.0,29.0,21.0,141,121,0.858,145,0,0,145,0,1,0
-cincinnati,Kennedy Heights,illegal-dumping,30,0,7.0,5.0,13.0,30.0,7.0,30,11,0.367,29,0,0,29,0,1,0
+cincinnati,Kennedy Heights,bulk-pickup,323,0,6.0,5.0,7.0,14.0,14.0,316,290,0.918,318,0,0,318,0,5,1
+cincinnati,Kennedy Heights,trash-cart,145,3,7.0,6.0,7.0,37.0,21.0,141,121,0.858,144,0,0,144,0,1,0
 cincinnati,Kennedy Heights,trash-on-property,35,7,9.0,3.0,14.0,22.0,45.0,32,31,0.969,32,0,0,32,0,3,1
 cincinnati,Kennedy Heights,high-grass,35,10,4.0,2.0,14.0,18.0,45.0,35,34,0.971,35,0,0,35,0,0,0
 cincinnati,Kennedy Heights,property-condition,64,2,87.0,12.0,,,365.0,0,0,,36,0,0,36,0,28,0
 cincinnati,Kennedy Heights,abandoned-vehicle,34,2,11.0,4.0,22.0,63.0,30.0,32,23,0.719,30,0,0,30,0,4,3
 cincinnati,Kennedy Heights,parking,39,7,38.0,24.0,99.0,194.0,3.0,36,8,0.222,38,0,0,38,0,1,0
-cincinnati,Kennedy Heights,damaged-sign,38,4,5.0,3.0,8.0,36.0,1.0,37,7,0.189,35,0,0,35,0,3,3
-cincinnati,Linwood,pothole,132,8,3.0,2.0,3.0,8.0,12.0,125,121,0.968,129,0,0,129,0,3,0
+cincinnati,Kennedy Heights,damaged-sign,38,4,5.0,3.0,8.0,36.0,1.0,38,8,0.211,35,0,0,35,0,3,3
+cincinnati,Linwood,pothole,130,8,3.0,2.0,3.0,8.0,12.0,123,119,0.967,130,0,0,130,0,0,0
 cincinnati,Linwood,bulk-pickup,92,0,7.0,6.0,8.0,14.0,14.0,90,81,0.9,92,0,0,92,0,0,0
 cincinnati,Linwood,illegal-dumping,51,1,15.0,8.0,19.0,45.0,7.0,49,17,0.347,49,0,0,49,0,2,0
-cincinnati,Lower Price Hill,pothole,86,8,2.0,2.0,3.0,7.0,12.0,83,81,0.976,84,0,0,84,0,2,0
-cincinnati,Lower Price Hill,bulk-pickup,75,0,6.0,4.0,7.0,41.0,14.0,75,66,0.88,73,0,0,73,0,2,2
-cincinnati,Lower Price Hill,illegal-dumping,144,1,6.0,5.0,7.0,43.0,7.0,138,63,0.457,139,0,0,139,0,5,2
+cincinnati,Lower Price Hill,pothole,86,8,2.0,2.0,3.0,7.0,12.0,83,81,0.976,86,0,0,86,0,0,0
+cincinnati,Lower Price Hill,bulk-pickup,74,0,6.0,4.0,7.0,41.0,14.0,74,65,0.878,72,0,0,72,0,2,2
+cincinnati,Lower Price Hill,illegal-dumping,146,1,6.0,5.0,7.0,43.0,7.0,138,64,0.464,139,0,0,139,0,7,2
 cincinnati,Lower Price Hill,trash-on-property,50,3,15.0,5.0,23.0,56.0,45.0,45,38,0.844,45,0,0,45,0,5,1
-cincinnati,Lower Price Hill,high-grass,39,5,14.0,5.0,18.0,106.0,45.0,39,34,0.872,36,0,0,36,0,3,3
+cincinnati,Lower Price Hill,high-grass,40,5,14.0,5.0,18.0,106.0,45.0,39,34,0.872,36,0,0,36,0,4,3
 cincinnati,Lower Price Hill,abandoned-vehicle,32,1,6.0,4.0,7.0,27.0,21.0,29,26,,32,0,0,32,0,0,0
 cincinnati,Lower Price Hill,damaged-sign,51,5,5.0,2.0,12.0,27.0,1.0,51,15,0.294,51,0,0,51,0,0,0
-cincinnati,Madisonville,pothole,268,22,2.0,2.0,2.0,8.0,12.0,258,245,0.95,267,0,0,267,0,1,0
+cincinnati,Madisonville,pothole,268,22,2.0,2.0,2.0,8.0,12.0,254,241,0.949,264,0,0,264,0,4,0
 cincinnati,Madisonville,street-light,32,0,0.0,0.0,0.0,1.0,7.0,32,32,1.0,32,0,0,32,0,0,0
-cincinnati,Madisonville,missed-trash,324,0,2.0,2.0,3.0,8.0,1.0,323,114,0.353,323,0,0,323,0,1,0
-cincinnati,Madisonville,yard-waste,229,1,2.0,2.0,2.0,5.0,7.0,228,216,0.947,228,0,0,228,0,1,0
-cincinnati,Madisonville,bulk-pickup,662,2,6.0,6.0,7.0,14.0,14.0,643,597,0.928,655,0,0,655,0,7,3
-cincinnati,Madisonville,trash-cart,156,1,7.0,6.0,7.0,37.0,21.0,154,129,0.838,153,0,0,153,0,3,1
-cincinnati,Madisonville,illegal-dumping,111,0,8.0,5.0,11.0,34.0,7.0,110,48,0.436,108,0,0,108,0,3,2
-cincinnati,Madisonville,trash-on-property,73,12,8.0,4.0,13.0,46.0,45.0,58,51,0.879,68,0,0,68,0,5,2
+cincinnati,Madisonville,missed-trash,324,0,2.0,2.0,3.0,8.0,1.0,324,114,0.352,323,0,0,323,0,1,0
+cincinnati,Madisonville,yard-waste,230,1,2.0,2.0,2.0,5.0,7.0,228,216,0.947,228,0,0,228,0,2,0
+cincinnati,Madisonville,bulk-pickup,656,2,7.0,6.0,7.0,14.0,14.0,636,591,0.929,648,0,0,648,0,8,3
+cincinnati,Madisonville,trash-cart,156,1,7.0,6.0,7.0,37.0,21.0,154,129,0.838,156,0,0,156,0,0,0
+cincinnati,Madisonville,illegal-dumping,113,0,8.0,5.0,11.0,36.0,7.0,111,49,0.441,108,0,0,108,0,5,3
+cincinnati,Madisonville,trash-on-property,74,12,8.0,4.0,13.0,46.0,45.0,58,51,0.879,68,0,0,68,0,6,2
 cincinnati,Madisonville,high-grass,110,18,13.0,7.0,15.0,33.0,45.0,110,104,0.945,108,0,0,108,0,2,2
 cincinnati,Madisonville,water-leak,39,0,1.0,0.0,1.0,3.0,14.0,38,38,1.0,39,0,0,39,0,0,0
-cincinnati,Madisonville,property-condition,171,13,124.0,69.0,161.0,,365.0,1,0,,98,0,0,98,0,73,0
+cincinnati,Madisonville,property-condition,169,14,111.0,68.0,157.0,,365.0,1,1,,101,0,0,101,0,68,0
 cincinnati,Madisonville,abandoned-vehicle,110,10,12.0,9.0,14.0,67.0,29.5,95,68,0.716,99,0,0,99,0,11,6
 cincinnati,Madisonville,parking,74,12,43.0,34.0,54.0,123.0,3.0,73,14,0.192,74,0,0,74,0,0,0
 cincinnati,Madisonville,traffic-signal,120,6,0.0,0.0,0.0,1.0,1.0,120,117,0.975,120,0,0,120,0,0,0
-cincinnati,Madisonville,damaged-sign,97,20,5.0,3.0,8.0,63.0,1.0,97,24,0.247,91,0,0,91,0,6,6
+cincinnati,Madisonville,damaged-sign,94,20,5.0,3.0,8.0,63.0,1.0,94,24,0.255,89,0,0,89,0,5,5
 cincinnati,Madisonville,tree-maintenance,62,3,2.0,2.0,4.0,13.0,30.0,34,34,1.0,62,0,0,62,0,0,0
 cincinnati,Madisonville,fallen-tree,88,1,3.0,1.0,3.0,12.0,30.0,87,87,1.0,88,0,0,88,0,0,0
-cincinnati,Madisonville,dead-animal,57,4,1.0,1.0,1.0,3.0,1.0,57,41,0.719,57,0,0,57,0,0,0
-cincinnati,Mount Adams,pothole,66,9,1.0,1.0,2.0,6.0,12.0,59,55,0.932,66,0,0,66,0,0,0
+cincinnati,Madisonville,dead-animal,56,4,1.0,1.0,1.0,3.0,1.0,56,41,0.732,56,0,0,56,0,0,0
+cincinnati,Mount Adams,pothole,65,9,1.0,1.0,2.0,6.0,12.0,58,54,0.931,65,0,0,65,0,0,0
 cincinnati,Mount Adams,missed-trash,44,0,1.0,1.0,2.0,6.0,1.0,44,23,0.523,44,0,0,44,0,0,0
-cincinnati,Mount Adams,bulk-pickup,67,0,5.0,4.0,6.0,22.0,14.0,64,56,0.875,65,0,0,65,0,2,1
+cincinnati,Mount Adams,bulk-pickup,67,0,5.0,4.0,6.0,22.0,14.0,63,55,0.873,64,0,0,64,0,3,1
 cincinnati,Mount Adams,trash-cart,41,1,7.0,6.0,8.0,14.0,17.0,40,36,0.9,41,0,0,41,0,0,0
 cincinnati,Mount Adams,water-leak,34,0,1.0,0.0,1.0,2.0,14.0,34,34,1.0,34,0,0,34,0,0,0
 cincinnati,Mount Adams,parking,43,7,36.0,20.0,54.0,75.0,30.0,41,14,0.341,42,0,0,42,0,1,0
 cincinnati,Mount Adams,graffiti,53,1,14.0,7.0,23.0,68.0,30.0,50,35,0.7,50,0,0,50,0,3,0
-cincinnati,Mount Airy,pothole,160,9,2.0,1.0,2.0,5.0,12.0,158,158,1.0,160,0,0,160,0,0,0
-cincinnati,Mount Airy,missed-trash,104,0,2.0,1.0,3.0,7.0,1.0,104,51,0.49,104,0,0,104,0,0,0
+cincinnati,Mount Airy,pothole,163,9,2.0,1.0,2.0,5.0,12.0,158,158,1.0,161,0,0,161,0,2,0
+cincinnati,Mount Airy,missed-trash,101,0,1.0,1.0,2.0,6.0,1.0,99,51,0.515,99,0,0,99,0,2,0
 cincinnati,Mount Airy,yard-waste,78,2,1.0,1.0,2.0,8.0,7.0,78,72,0.923,78,0,0,78,0,0,0
-cincinnati,Mount Airy,bulk-pickup,441,0,8.0,8.0,8.0,16.0,14.0,420,364,0.867,427,0,0,427,0,14,1
-cincinnati,Mount Airy,trash-cart,112,2,7.0,6.0,7.0,39.0,21.0,109,93,0.853,109,0,0,109,0,3,1
-cincinnati,Mount Airy,illegal-dumping,108,1,6.0,4.0,9.0,63.0,7.0,105,55,0.524,101,0,0,101,0,7,5
-cincinnati,Mount Airy,trash-on-property,64,5,4.0,3.0,5.0,22.0,45.0,53,50,0.943,58,0,0,58,0,6,1
+cincinnati,Mount Airy,bulk-pickup,444,0,8.0,7.0,8.0,16.0,14.0,421,365,0.867,438,0,0,438,0,6,1
+cincinnati,Mount Airy,trash-cart,112,2,7.0,6.0,7.0,39.0,21.0,110,93,0.845,109,0,0,109,0,3,1
+cincinnati,Mount Airy,illegal-dumping,108,1,6.0,4.0,9.0,63.0,7.0,107,55,0.514,103,0,0,103,0,5,3
+cincinnati,Mount Airy,trash-on-property,63,5,4.0,3.0,5.0,22.0,45.0,52,49,0.942,57,0,0,57,0,6,1
 cincinnati,Mount Airy,high-grass,49,23,15.0,4.0,15.0,60.0,45.0,49,42,0.857,44,0,0,44,0,5,5
-cincinnati,Mount Airy,property-condition,99,4,95.0,13.0,,,365.0,0,0,,52,0,0,52,0,47,0
+cincinnati,Mount Airy,property-condition,100,3,95.0,13.0,,,365.0,0,0,,52,0,0,52,0,48,0
 cincinnati,Mount Airy,abandoned-vehicle,52,1,6.0,4.0,8.0,38.0,21.0,49,40,0.816,52,0,0,52,0,0,0
 cincinnati,Mount Airy,parking,37,6,44.0,19.0,57.0,147.0,30.0,37,11,0.297,37,0,0,37,0,0,0
-cincinnati,Mount Airy,damaged-sign,54,5,3.0,3.0,4.0,24.0,1.0,54,12,0.222,53,0,0,53,0,1,1
+cincinnati,Mount Airy,damaged-sign,53,4,3.0,3.0,4.0,21.0,1.0,53,12,0.226,52,0,0,52,0,1,1
 cincinnati,Mount Airy,dead-animal,52,2,1.0,0.0,1.0,3.0,1.0,52,39,0.75,52,0,0,52,0,0,0
 cincinnati,Mount Auburn,pothole,123,11,1.0,1.0,2.0,8.0,12.0,120,112,0.933,123,0,0,123,0,0,0
 cincinnati,Mount Auburn,missed-trash,90,0,2.0,1.0,3.0,6.0,1.0,90,41,0.456,90,0,0,90,0,0,0
 cincinnati,Mount Auburn,yard-waste,50,0,2.0,1.0,3.0,6.0,7.0,50,45,0.9,49,0,0,49,0,1,1
-cincinnati,Mount Auburn,bulk-pickup,332,0,5.0,5.0,6.0,57.0,14.0,331,290,0.876,326,0,0,326,0,6,5
+cincinnati,Mount Auburn,bulk-pickup,330,0,5.0,5.0,6.0,57.0,14.0,329,288,0.875,324,0,0,324,0,6,5
 cincinnati,Mount Auburn,trash-cart,47,0,8.0,6.0,14.0,67.0,21.0,45,32,0.711,45,0,0,45,0,2,0
-cincinnati,Mount Auburn,illegal-dumping,116,0,12.0,7.0,15.0,39.0,7.0,114,43,0.377,112,0,0,112,0,4,3
+cincinnati,Mount Auburn,illegal-dumping,117,0,12.0,7.0,15.0,39.0,7.0,115,44,0.383,112,0,0,112,0,5,3
 cincinnati,Mount Auburn,trash-on-property,71,25,13.0,5.0,16.0,48.0,45.0,58,50,0.862,68,0,0,68,0,3,0
 cincinnati,Mount Auburn,high-grass,60,39,16.0,14.0,17.0,59.0,45.0,60,53,0.883,59,0,0,59,0,1,1
-cincinnati,Mount Auburn,water-leak,44,0,1.0,0.0,1.0,2.0,14.0,42,42,1.0,44,0,0,44,0,0,0
-cincinnati,Mount Auburn,property-condition,151,2,21.0,12.0,30.0,,365.0,0,0,,90,0,0,90,0,61,0
+cincinnati,Mount Auburn,water-leak,42,0,1.0,0.0,1.0,2.0,14.0,41,41,1.0,42,0,0,42,0,0,0
+cincinnati,Mount Auburn,property-condition,152,2,21.0,12.0,30.0,,365.0,0,0,,90,0,0,90,0,62,0
 cincinnati,Mount Auburn,abandoned-vehicle,113,37,18.0,11.0,25.0,77.0,30.0,106,61,0.575,112,0,0,112,0,1,1
-cincinnati,Mount Auburn,parking,94,26,28.0,23.0,33.0,71.0,30.0,93,31,0.333,94,0,0,94,0,0,0
-cincinnati,Mount Auburn,traffic-signal,48,5,0.0,0.0,0.0,1.0,1.0,47,46,0.979,48,0,0,48,0,0,0
+cincinnati,Mount Auburn,parking,95,26,29.0,23.0,33.0,71.0,30.0,93,31,0.333,94,0,0,94,0,1,0
+cincinnati,Mount Auburn,traffic-signal,48,5,0.0,0.0,0.0,1.0,1.0,48,47,0.979,48,0,0,48,0,0,0
 cincinnati,Mount Auburn,damaged-sign,59,4,6.0,4.0,8.0,50.0,1.0,59,11,0.186,57,0,0,57,0,2,2
-cincinnati,Mount Auburn,dead-animal,37,1,1.0,0.0,1.0,4.0,1.0,37,26,0.703,36,0,0,36,0,1,0
-cincinnati,Mount Lookout,pothole,101,8,3.0,2.0,3.0,9.0,12.0,99,96,0.97,101,0,0,101,0,0,0
+cincinnati,Mount Auburn,dead-animal,37,1,1.0,0.0,1.0,4.0,1.0,37,26,0.703,37,0,0,37,0,0,0
+cincinnati,Mount Lookout,pothole,101,8,3.0,2.0,3.0,9.0,12.0,100,97,0.97,101,0,0,101,0,0,0
 cincinnati,Mount Lookout,missed-trash,115,1,4.0,2.0,6.0,11.0,1.0,115,27,0.235,115,0,0,115,0,0,0
 cincinnati,Mount Lookout,yard-waste,139,2,1.0,1.0,2.0,7.0,7.0,139,136,0.978,139,0,0,139,0,0,0
-cincinnati,Mount Lookout,bulk-pickup,211,0,8.0,7.0,8.0,16.0,14.0,204,173,0.848,209,0,0,209,0,2,1
-cincinnati,Mount Lookout,trash-cart,149,0,7.0,6.0,7.0,72.0,17.0,141,117,0.83,147,0,0,147,0,2,0
+cincinnati,Mount Lookout,bulk-pickup,211,0,8.0,7.0,8.0,16.0,14.0,205,174,0.849,209,0,0,209,0,2,1
+cincinnati,Mount Lookout,trash-cart,149,0,7.0,6.0,7.0,72.0,17.0,143,119,0.832,147,0,0,147,0,2,0
 cincinnati,Mount Lookout,high-grass,30,7,14.0,8.0,18.0,26.0,45.0,30,28,0.933,29,0,0,29,0,1,1
 cincinnati,Mount Lookout,water-leak,40,0,1.0,0.0,1.0,2.0,14.0,38,38,1.0,40,0,0,40,0,0,0
-cincinnati,Mount Lookout,property-condition,47,9,19.0,11.0,35.0,,365.0,0,0,,38,0,0,38,0,9,0
-cincinnati,Mount Lookout,damaged-sign,37,7,4.0,1.0,13.0,66.0,1.0,36,12,0.333,35,0,0,35,0,2,1
-cincinnati,Mount Washington,pothole,237,19,2.0,1.0,2.0,7.0,12.0,234,229,0.979,237,0,0,237,0,0,0
-cincinnati,Mount Washington,missed-trash,295,1,3.0,2.0,3.0,7.0,1.0,289,94,0.325,288,0,0,288,0,7,1
+cincinnati,Mount Lookout,property-condition,48,9,20.0,11.0,35.0,,365.0,0,0,,38,0,0,38,0,10,0
+cincinnati,Mount Lookout,damaged-sign,37,7,4.0,2.0,13.0,66.0,1.0,37,12,0.324,35,0,0,35,0,2,1
+cincinnati,Mount Washington,pothole,233,19,2.0,1.0,3.0,7.0,12.0,230,225,0.978,233,0,0,233,0,0,0
+cincinnati,Mount Washington,missed-trash,301,1,3.0,2.0,3.0,7.0,1.0,295,94,0.319,288,0,0,288,0,13,1
 cincinnati,Mount Washington,yard-waste,133,0,2.0,1.0,2.0,3.0,7.0,133,128,0.962,133,0,0,133,0,0,0
-cincinnati,Mount Washington,bulk-pickup,594,1,7.0,6.0,7.0,15.0,14.0,570,504,0.884,589,0,0,589,0,5,2
-cincinnati,Mount Washington,trash-cart,225,1,7.0,6.0,7.0,21.0,17.0,222,207,0.932,224,0,0,224,0,1,0
+cincinnati,Mount Washington,bulk-pickup,593,1,7.0,6.0,7.0,15.0,14.0,573,507,0.885,588,0,0,588,0,5,2
+cincinnati,Mount Washington,trash-cart,225,1,7.0,6.0,7.0,21.0,17.0,223,208,0.933,224,0,0,224,0,1,0
 cincinnati,Mount Washington,illegal-dumping,30,0,19.0,12.0,27.0,66.0,7.0,30,9,0.3,28,0,0,28,0,2,2
 cincinnati,Mount Washington,high-grass,62,17,7.0,4.0,14.0,19.0,45.0,60,58,0.967,62,0,0,62,0,0,0
-cincinnati,Mount Washington,property-condition,131,10,33.0,22.0,50.0,,365.0,0,0,,87,0,0,87,0,44,0
+cincinnati,Mount Washington,property-condition,129,12,33.0,22.0,50.0,,365.0,1,1,,88,0,0,88,0,41,0
 cincinnati,Mount Washington,abandoned-vehicle,61,9,11.0,7.0,14.0,81.0,21.0,57,39,0.684,56,0,0,56,0,5,2
 cincinnati,Mount Washington,parking,51,11,51.0,35.0,74.0,132.0,3.0,48,6,0.125,51,0,0,51,0,0,0
 cincinnati,Mount Washington,traffic-signal,37,4,0.0,0.0,0.0,1.0,1.0,37,35,0.946,37,0,0,37,0,0,0
-cincinnati,Mount Washington,damaged-sign,68,17,5.0,2.0,6.0,51.0,1.0,68,16,0.235,68,0,0,68,0,0,0
+cincinnati,Mount Washington,damaged-sign,67,17,5.0,2.0,6.0,51.0,1.0,67,15,0.224,67,0,0,67,0,0,0
 cincinnati,Mount Washington,tree-maintenance,40,0,3.0,2.0,6.0,13.0,365.0,18,18,,39,0,0,39,0,1,0
 cincinnati,Mount Washington,fallen-tree,43,2,3.0,2.0,4.0,12.0,30.0,43,43,1.0,43,0,0,43,0,0,0
 cincinnati,Mount Washington,dead-animal,55,4,1.0,1.0,1.0,3.0,1.0,55,40,0.727,55,0,0,55,0,0,0
 cincinnati,North Avondale,pothole,68,4,4.0,3.0,5.0,14.0,12.0,66,55,0.833,68,0,0,68,0,0,0
-cincinnati,North Avondale,missed-trash,64,1,3.0,2.0,3.0,10.0,1.0,64,20,0.312,64,0,0,64,0,0,0
-cincinnati,North Avondale,yard-waste,41,0,3.0,2.0,3.0,3.0,7.0,40,38,0.95,40,0,0,40,0,1,0
-cincinnati,North Avondale,bulk-pickup,204,0,6.0,6.0,7.0,15.0,14.0,197,179,0.909,200,0,0,200,0,4,1
-cincinnati,North Avondale,trash-cart,97,2,7.0,7.0,8.0,31.0,21.0,93,79,0.849,94,0,0,94,0,3,0
-cincinnati,North Avondale,illegal-dumping,39,0,7.0,3.0,14.0,71.0,7.0,39,19,0.487,38,0,0,38,0,1,1
+cincinnati,North Avondale,missed-trash,63,1,3.0,2.0,3.0,10.0,1.0,63,20,0.317,63,0,0,63,0,0,0
+cincinnati,North Avondale,yard-waste,40,0,3.0,2.0,3.0,3.0,7.0,39,37,0.949,39,0,0,39,0,1,0
+cincinnati,North Avondale,bulk-pickup,202,0,6.0,6.0,7.0,15.0,14.0,196,178,0.908,198,0,0,198,0,4,1
+cincinnati,North Avondale,trash-cart,96,2,7.0,7.0,8.0,31.0,21.0,92,78,0.848,93,0,0,93,0,3,0
+cincinnati,North Avondale,illegal-dumping,39,0,7.0,3.0,14.0,71.0,7.0,39,19,0.487,39,0,0,39,0,0,0
 cincinnati,North Avondale,trash-on-property,36,2,10.0,6.0,26.0,75.0,45.0,35,30,0.857,35,0,0,35,0,1,0
 cincinnati,North Avondale,high-grass,32,6,14.0,6.0,27.0,43.0,45.0,32,29,0.906,32,0,0,32,0,0,0
 cincinnati,North Avondale,property-condition,79,3,,139.0,,,365.0,0,0,,30,0,0,30,0,49,0
-cincinnati,North Avondale,abandoned-vehicle,55,7,8.0,5.0,11.0,35.0,22.0,50,42,0.84,51,0,0,51,0,4,1
+cincinnati,North Avondale,abandoned-vehicle,54,7,8.0,5.0,11.0,48.0,22.0,50,42,0.84,50,0,0,50,0,4,1
 cincinnati,North Avondale,parking,40,7,45.0,25.0,64.0,194.0,30.0,40,9,0.225,40,0,0,40,0,0,0
 cincinnati,North Avondale,traffic-signal,58,5,0.0,0.0,0.0,1.0,1.0,58,55,0.948,58,0,0,58,0,0,0
 cincinnati,North Avondale,damaged-sign,40,9,6.0,3.0,8.0,21.0,1.0,40,6,0.15,40,0,0,40,0,0,0
-cincinnati,North Avondale,fallen-tree,30,0,5.0,3.0,10.0,14.0,30.0,30,30,1.0,30,0,0,30,0,0,0
+cincinnati,North Avondale,fallen-tree,31,0,5.0,3.0,10.0,20.0,30.0,30,30,1.0,30,0,0,30,0,1,0
 cincinnati,North Fairmount,pothole,32,1,1.0,1.0,1.0,5.0,12.0,31,31,1.0,32,0,0,32,0,0,0
-cincinnati,North Fairmount,missed-trash,50,0,1.0,1.0,3.0,7.0,1.0,50,26,0.52,50,0,0,50,0,0,0
-cincinnati,North Fairmount,bulk-pickup,151,0,8.0,7.0,8.0,15.0,14.0,145,126,0.869,149,0,0,149,0,2,0
+cincinnati,North Fairmount,missed-trash,50,0,1.0,1.0,3.0,7.0,1.0,49,26,0.531,50,0,0,50,0,0,0
+cincinnati,North Fairmount,bulk-pickup,152,0,7.0,7.0,8.0,15.0,14.0,146,127,0.87,151,0,0,151,0,1,0
 cincinnati,North Fairmount,illegal-dumping,199,5,8.0,7.0,10.0,38.0,7.0,194,71,0.366,192,0,0,192,0,7,2
 cincinnati,North Fairmount,trash-on-property,35,6,12.0,2.0,17.0,22.0,45.0,29,27,,34,0,0,34,0,1,0
 cincinnati,North Fairmount,high-grass,63,20,13.0,7.0,14.0,68.0,45.0,54,47,0.87,54,0,0,54,0,9,5
-cincinnati,North Fairmount,property-condition,33,6,79.0,8.0,,,365.0,0,0,,18,0,0,18,0,15,0
-cincinnati,Northside,pothole,180,7,2.0,1.0,2.0,8.0,12.0,175,169,0.966,179,0,0,179,0,1,0
+cincinnati,North Fairmount,property-condition,33,6,79.0,8.0,,,365.0,2,2,,18,0,0,18,0,15,0
+cincinnati,Northside,pothole,180,7,2.0,1.0,2.0,8.0,12.0,175,169,0.966,180,0,0,180,0,0,0
 cincinnati,Northside,street-light,40,1,1.0,1.0,1.0,2.0,7.0,40,40,1.0,40,0,0,40,0,0,0
-cincinnati,Northside,missed-trash,119,0,1.0,1.0,2.0,6.0,1.0,119,62,0.521,118,0,0,118,0,1,1
-cincinnati,Northside,yard-waste,106,0,1.0,1.0,2.0,7.0,7.0,105,100,0.952,105,0,0,105,0,1,0
-cincinnati,Northside,bulk-pickup,441,0,8.0,7.0,8.0,17.0,14.0,426,353,0.829,428,0,0,428,0,13,2
+cincinnati,Northside,missed-trash,120,0,1.0,1.0,2.0,6.0,1.0,119,62,0.521,118,0,0,118,0,2,1
+cincinnati,Northside,yard-waste,106,0,1.0,1.0,2.0,7.0,7.0,106,100,0.943,105,0,0,105,0,1,0
+cincinnati,Northside,bulk-pickup,442,0,8.0,7.0,8.0,17.0,14.0,429,356,0.83,438,0,0,438,0,4,2
 cincinnati,Northside,trash-cart,96,3,7.0,6.0,7.0,22.0,17.0,94,82,0.872,94,0,0,94,0,2,0
-cincinnati,Northside,illegal-dumping,168,2,5.0,5.0,7.0,24.0,7.0,166,80,0.482,166,0,0,166,0,2,0
+cincinnati,Northside,illegal-dumping,170,2,5.0,5.0,7.0,24.0,7.0,167,80,0.479,166,0,0,166,0,4,0
 cincinnati,Northside,trash-on-property,101,30,8.0,4.0,12.0,27.0,45.0,92,84,0.913,99,0,0,99,0,2,1
-cincinnati,Northside,high-grass,130,38,15.0,14.0,16.0,63.0,45.0,129,109,0.845,119,0,0,119,0,11,11
+cincinnati,Northside,high-grass,130,38,15.0,14.0,16.0,63.0,45.0,130,110,0.846,119,0,0,119,0,11,11
 cincinnati,Northside,water-leak,33,0,1.0,0.0,1.0,1.0,14.0,32,32,1.0,33,0,0,33,0,0,0
-cincinnati,Northside,property-condition,157,14,,182.0,,,365.0,0,0,,63,0,0,63,0,94,0
-cincinnati,Northside,abandoned-vehicle,155,25,14.0,12.0,15.0,41.0,30.0,136,106,0.779,144,0,0,144,0,11,7
+cincinnati,Northside,property-condition,157,14,,182.0,,,365.0,1,0,,63,0,0,63,0,94,0
+cincinnati,Northside,abandoned-vehicle,157,25,14.0,12.0,15.0,41.0,30.0,137,106,0.774,144,0,0,144,0,13,7
 cincinnati,Northside,parking,123,30,54.0,42.0,67.0,205.0,3.0,118,24,0.203,123,0,0,123,0,0,0
 cincinnati,Northside,traffic-signal,84,9,0.0,0.0,0.0,1.0,1.0,84,81,0.964,84,0,0,84,0,0,0
-cincinnati,Northside,damaged-sign,90,11,5.0,3.0,7.0,20.0,1.0,89,19,0.213,89,0,0,89,0,1,0
+cincinnati,Northside,damaged-sign,90,11,5.0,3.0,7.0,20.0,1.0,90,19,0.211,89,0,0,89,0,1,0
 cincinnati,Northside,tree-maintenance,35,1,8.0,3.0,11.0,26.0,30.0,19,17,,35,0,0,35,0,0,0
 cincinnati,Northside,fallen-tree,43,0,4.0,2.0,7.0,10.0,30.0,42,41,0.976,42,0,0,42,0,1,0
 cincinnati,Northside,graffiti,61,0,5.0,4.0,7.0,23.0,30.0,58,56,0.966,61,0,0,61,0,0,0
 cincinnati,Northside,dead-animal,89,10,1.0,1.0,1.0,3.0,1.0,89,64,0.719,89,0,0,89,0,0,0
 cincinnati,OTR,pothole,108,11,2.0,1.0,2.0,7.0,12.0,107,103,0.963,108,0,0,108,0,0,0
-cincinnati,OTR,street-light,60,1,2.0,1.0,3.0,7.0,7.0,60,56,0.933,60,0,0,60,0,0,0
-cincinnati,OTR,missed-trash,95,0,1.0,1.0,2.0,6.0,1.0,95,50,0.526,95,0,0,95,0,0,0
-cincinnati,OTR,bulk-pickup,70,0,6.0,5.0,7.0,77.0,14.0,68,55,0.809,69,0,0,69,0,1,1
+cincinnati,OTR,street-light,61,1,2.0,1.0,3.0,7.0,7.0,60,56,0.933,61,0,0,61,0,0,0
+cincinnati,OTR,missed-trash,95,0,1.0,1.0,2.0,6.0,1.0,94,50,0.532,94,0,0,94,0,1,0
+cincinnati,OTR,bulk-pickup,69,0,6.0,5.0,7.0,77.0,14.0,67,54,0.806,68,0,0,68,0,1,1
 cincinnati,OTR,illegal-dumping,202,2,7.0,6.0,9.0,34.0,7.0,202,91,0.45,199,0,0,199,0,3,3
-cincinnati,OTR,trash-on-property,113,33,12.0,7.0,14.0,30.0,45.0,103,96,0.932,112,0,0,112,0,1,0
+cincinnati,OTR,trash-on-property,113,33,12.0,7.0,15.0,30.0,45.0,104,97,0.933,112,0,0,112,0,1,0
 cincinnati,OTR,high-grass,56,38,18.0,14.0,20.0,107.0,45.0,56,48,0.857,53,0,0,53,0,3,3
 cincinnati,OTR,property-condition,177,5,45.0,26.0,108.0,,365.0,0,0,,114,0,0,114,0,63,0
-cincinnati,OTR,abandoned-vehicle,78,27,17.0,11.0,27.0,132.0,21.0,73,41,0.562,75,0,0,75,0,3,2
+cincinnati,OTR,abandoned-vehicle,79,27,17.0,11.0,27.0,132.0,21.0,73,41,0.562,75,0,0,75,0,4,2
 cincinnati,OTR,parking,82,20,37.0,30.0,43.0,88.0,3.0,81,22,0.272,81,0,0,81,0,1,1
-cincinnati,OTR,traffic-signal,51,5,0.0,0.0,0.0,1.0,1.0,51,51,1.0,51,0,0,51,0,0,0
-cincinnati,OTR,damaged-sign,78,11,6.0,5.0,11.0,31.0,1.0,78,18,0.231,76,0,0,76,0,2,2
-cincinnati,Oakley,pothole,339,28,2.0,2.0,3.0,9.0,12.0,332,325,0.979,339,0,0,339,0,0,0
+cincinnati,OTR,traffic-signal,50,4,0.0,0.0,0.0,1.0,1.0,50,50,1.0,50,0,0,50,0,0,0
+cincinnati,OTR,damaged-sign,79,11,6.0,5.0,11.0,31.0,1.0,78,18,0.231,76,0,0,76,0,3,2
+cincinnati,Oakley,pothole,344,28,2.0,2.0,3.0,9.0,12.0,333,326,0.979,339,0,0,339,0,5,0
 cincinnati,Oakley,street-light,40,1,1.0,0.0,1.0,2.0,7.0,39,39,1.0,39,0,0,39,0,1,0
 cincinnati,Oakley,missed-trash,116,0,2.0,2.0,3.0,12.0,1.0,116,46,0.397,116,0,0,116,0,0,0
-cincinnati,Oakley,yard-waste,134,0,2.0,2.0,2.0,7.0,7.0,134,124,0.925,133,0,0,133,0,1,1
-cincinnati,Oakley,bulk-pickup,367,0,8.0,7.0,8.0,21.0,14.0,355,298,0.839,363,0,0,363,0,4,2
-cincinnati,Oakley,trash-cart,171,2,6.0,5.0,7.0,32.0,21.0,169,145,0.858,170,0,0,170,0,1,0
+cincinnati,Oakley,yard-waste,135,0,2.0,2.0,2.0,7.0,7.0,134,124,0.925,133,0,0,133,0,2,1
+cincinnati,Oakley,bulk-pickup,365,0,8.0,7.0,8.0,21.0,14.0,355,297,0.837,361,0,0,361,0,4,2
+cincinnati,Oakley,trash-cart,174,2,6.0,5.0,7.0,32.0,17.0,169,145,0.858,170,0,0,170,0,4,0
 cincinnati,Oakley,illegal-dumping,68,0,6.0,4.0,9.0,41.0,7.0,66,32,0.485,66,0,0,66,0,2,2
-cincinnati,Oakley,trash-on-property,61,4,8.0,4.0,13.0,31.0,45.0,57,52,0.912,60,0,0,60,0,1,1
+cincinnati,Oakley,trash-on-property,60,3,8.0,4.0,14.0,31.0,45.0,58,53,0.914,59,0,0,59,0,1,1
 cincinnati,Oakley,high-grass,83,17,5.0,3.0,8.0,35.0,45.0,83,78,0.94,80,0,0,80,0,3,3
-cincinnati,Oakley,water-leak,72,0,1.0,0.0,1.0,2.0,14.0,72,72,1.0,72,0,0,72,0,0,0
-cincinnati,Oakley,property-condition,188,9,29.0,19.0,40.0,,365.0,1,1,,134,0,0,134,0,54,0
-cincinnati,Oakley,abandoned-vehicle,59,5,10.0,6.0,13.0,70.0,21.0,51,39,0.765,58,0,0,58,0,1,1
-cincinnati,Oakley,parking,40,2,46.0,38.0,58.0,227.0,3.0,36,4,0.111,38,0,0,38,0,2,0
+cincinnati,Oakley,water-leak,72,0,1.0,0.0,1.0,2.0,14.0,71,71,1.0,71,0,0,71,0,1,0
+cincinnati,Oakley,property-condition,187,9,29.0,20.0,40.0,,365.0,1,0,,133,0,0,133,0,54,0
+cincinnati,Oakley,abandoned-vehicle,60,5,10.0,6.0,13.0,70.0,21.0,52,40,0.769,58,0,0,58,0,2,1
+cincinnati,Oakley,parking,39,2,43.0,38.0,58.0,227.0,3.0,35,4,0.114,37,0,0,37,0,2,0
 cincinnati,Oakley,traffic-signal,81,3,0.0,0.0,0.0,1.0,1.0,81,80,0.988,80,0,0,80,0,1,1
-cincinnati,Oakley,damaged-sign,69,4,4.0,2.0,6.0,37.0,1.0,69,21,0.304,68,0,0,68,0,1,1
+cincinnati,Oakley,damaged-sign,70,4,4.0,2.0,6.0,37.0,1.0,69,21,0.304,68,0,0,68,0,2,1
 cincinnati,Oakley,tree-maintenance,35,0,4.0,2.0,6.0,17.0,365.0,15,15,,35,0,0,35,0,0,0
 cincinnati,Oakley,dead-animal,53,4,1.0,1.0,2.0,3.0,1.0,53,28,0.528,53,0,0,53,0,0,0
 cincinnati,Paddock Hills,pothole,93,10,2.0,2.0,3.0,9.0,12.0,91,83,0.912,93,0,0,93,0,0,0
-cincinnati,Paddock Hills,bulk-pickup,95,0,7.0,6.0,8.0,18.0,14.0,93,80,0.86,94,0,0,94,0,1,0
+cincinnati,Paddock Hills,bulk-pickup,96,0,7.0,6.0,8.0,18.0,14.0,93,80,0.86,94,0,0,94,0,2,0
 cincinnati,Paddock Hills,traffic-signal,33,8,0.0,0.0,0.0,1.0,1.0,33,33,1.0,33,0,0,33,0,0,0
+cincinnati,Pendleton,property-condition,30,4,143.0,52.0,,,365.0,0,0,,14,0,0,14,0,16,0
 cincinnati,Pleasant Ridge,pothole,164,9,3.0,2.0,4.0,13.0,12.0,163,147,0.902,164,0,0,164,0,0,0
 cincinnati,Pleasant Ridge,street-light,42,0,0.0,0.0,1.0,2.0,7.0,42,42,1.0,42,0,0,42,0,0,0
-cincinnati,Pleasant Ridge,missed-trash,79,0,2.0,2.0,3.0,8.0,1.0,79,29,0.367,79,0,0,79,0,0,0
+cincinnati,Pleasant Ridge,missed-trash,77,0,2.0,2.0,3.0,8.0,1.0,77,28,0.364,77,0,0,77,0,0,0
 cincinnati,Pleasant Ridge,yard-waste,117,0,3.0,2.0,4.0,8.0,7.0,117,104,0.889,117,0,0,117,0,0,0
-cincinnati,Pleasant Ridge,bulk-pickup,407,0,7.0,6.0,7.0,31.0,14.0,396,346,0.874,399,0,0,399,0,8,4
+cincinnati,Pleasant Ridge,bulk-pickup,408,0,7.0,6.0,7.0,31.0,14.0,396,346,0.874,397,0,0,397,0,11,4
 cincinnati,Pleasant Ridge,trash-cart,117,1,7.0,6.0,7.0,27.0,17.0,116,103,0.888,116,0,0,116,0,1,0
-cincinnati,Pleasant Ridge,illegal-dumping,40,0,21.0,6.0,24.0,43.0,7.0,38,17,0.447,34,0,0,34,0,6,4
+cincinnati,Pleasant Ridge,illegal-dumping,39,0,21.0,4.0,24.0,43.0,7.0,37,16,0.432,33,0,0,33,0,6,4
 cincinnati,Pleasant Ridge,trash-on-property,37,4,4.0,2.0,7.0,29.0,45.0,33,30,0.909,36,0,0,36,0,1,0
 cincinnati,Pleasant Ridge,high-grass,69,32,5.0,2.0,8.0,18.0,45.0,69,68,0.986,69,0,0,69,0,0,0
 cincinnati,Pleasant Ridge,water-leak,32,0,1.0,0.0,1.0,2.0,14.0,32,32,1.0,32,0,0,32,0,0,0
 cincinnati,Pleasant Ridge,property-condition,107,5,21.0,14.0,33.0,,365.0,0,0,,73,0,0,73,0,34,0
-cincinnati,Pleasant Ridge,abandoned-vehicle,85,13,13.0,9.0,18.0,75.0,30.0,77,57,0.74,80,0,0,80,0,5,2
-cincinnati,Pleasant Ridge,parking,82,38,87.0,45.0,104.0,224.0,3.0,81,14,0.173,82,0,0,82,0,0,0
+cincinnati,Pleasant Ridge,abandoned-vehicle,83,13,15.0,9.0,18.0,77.0,30.0,75,55,0.733,78,0,0,78,0,5,2
+cincinnati,Pleasant Ridge,parking,81,38,87.0,45.0,103.0,222.0,3.0,80,14,0.175,81,0,0,81,0,0,0
 cincinnati,Pleasant Ridge,traffic-signal,81,6,0.0,0.0,0.0,1.0,1.0,81,76,0.938,81,0,0,81,0,0,0
-cincinnati,Pleasant Ridge,damaged-sign,59,14,6.0,4.0,8.0,63.0,1.0,59,11,0.186,58,0,0,58,0,1,0
+cincinnati,Pleasant Ridge,damaged-sign,59,14,6.0,4.0,8.0,63.0,1.0,59,11,0.186,58,0,0,58,0,1,1
 cincinnati,Pleasant Ridge,sidewalk,30,7,,288.0,,,550.0,0,0,,5,0,0,5,0,25,0
 cincinnati,Pleasant Ridge,tree-maintenance,47,3,9.0,5.0,14.0,48.0,30.0,26,23,,45,0,0,45,0,2,0
 cincinnati,Pleasant Ridge,dead-animal,58,1,1.0,0.0,1.0,2.0,1.0,58,42,0.724,58,0,0,58,0,0,0
-cincinnati,Queensgate,pothole,209,27,1.0,1.0,2.0,6.0,12.0,208,197,0.947,209,0,0,209,0,0,0
+cincinnati,Queensgate,pothole,210,27,1.0,1.0,2.0,6.0,12.0,208,197,0.947,210,0,0,210,0,0,0
 cincinnati,Queensgate,illegal-dumping,36,0,6.0,4.0,9.0,28.0,7.0,36,20,0.556,36,0,0,36,0,0,0
-cincinnati,Queensgate,traffic-signal,39,2,0.0,0.0,1.0,1.0,1.0,38,37,0.974,38,0,0,38,0,1,0
+cincinnati,Queensgate,traffic-signal,39,2,0.0,0.0,0.0,1.0,1.0,39,38,0.974,39,0,0,39,0,0,0
 cincinnati,Riverside,pothole,33,3,2.0,1.0,4.0,6.0,12.0,32,32,1.0,33,0,0,33,0,0,0
-cincinnati,Riverside,bulk-pickup,67,0,5.0,4.0,6.0,24.0,14.0,64,58,0.906,65,0,0,65,0,2,1
+cincinnati,Riverside,bulk-pickup,67,0,5.0,4.0,6.0,24.0,14.0,65,58,0.892,65,0,0,65,0,2,1
 cincinnati,Riverside,illegal-dumping,45,0,8.0,6.0,11.0,47.0,7.0,45,19,0.422,45,0,0,45,0,0,0
 cincinnati,Roselawn,pothole,136,15,3.0,2.0,3.0,10.0,12.0,135,127,0.941,136,0,0,136,0,0,0
 cincinnati,Roselawn,street-light,39,1,1.0,0.0,1.0,3.0,7.0,39,39,1.0,39,0,0,39,0,0,0
-cincinnati,Roselawn,missed-trash,174,1,2.0,2.0,3.0,9.0,1.0,174,67,0.385,174,0,0,174,0,0,0
+cincinnati,Roselawn,missed-trash,173,1,2.0,2.0,3.0,9.0,1.0,173,66,0.382,173,0,0,173,0,0,0
 cincinnati,Roselawn,yard-waste,72,2,3.0,2.0,3.0,6.0,7.0,72,68,0.944,70,0,0,70,0,2,2
-cincinnati,Roselawn,bulk-pickup,549,0,7.0,6.0,7.0,31.0,14.0,531,460,0.866,536,0,0,536,0,13,5
-cincinnati,Roselawn,trash-cart,105,1,7.0,6.0,7.0,23.0,17.0,102,91,0.892,103,0,0,103,0,2,0
-cincinnati,Roselawn,illegal-dumping,119,0,7.0,5.0,8.0,41.0,7.0,116,54,0.466,109,0,0,109,0,10,7
-cincinnati,Roselawn,trash-on-property,105,18,17.0,10.0,20.0,55.0,45.0,91,79,0.868,96,0,0,96,0,9,1
+cincinnati,Roselawn,bulk-pickup,548,0,7.0,6.0,7.0,32.0,14.0,531,460,0.866,534,0,0,534,0,14,5
+cincinnati,Roselawn,trash-cart,106,1,7.0,6.0,7.0,23.0,17.0,102,91,0.892,103,0,0,103,0,3,0
+cincinnati,Roselawn,illegal-dumping,119,0,7.0,5.0,8.0,41.0,7.0,116,54,0.466,109,0,0,109,0,10,6
+cincinnati,Roselawn,trash-on-property,105,18,17.0,10.0,21.0,55.0,45.0,92,80,0.87,96,0,0,96,0,9,1
 cincinnati,Roselawn,high-grass,78,9,25.0,18.0,29.0,57.0,45.0,78,63,0.808,77,0,0,77,0,1,1
-cincinnati,Roselawn,property-condition,104,1,,50.0,,,365.0,2,1,,43,0,0,43,0,61,0
-cincinnati,Roselawn,abandoned-vehicle,57,5,7.0,5.0,14.0,62.0,21.0,48,33,0.688,48,0,0,48,0,9,2
+cincinnati,Roselawn,property-condition,103,1,,50.0,,,365.0,0,0,,42,0,0,42,0,61,0
+cincinnati,Roselawn,abandoned-vehicle,57,5,8.0,5.0,14.0,62.0,21.0,48,33,0.688,48,0,0,48,0,9,2
 cincinnati,Roselawn,parking,56,16,51.0,32.0,56.0,186.0,30.0,51,12,0.235,52,0,0,52,0,4,0
 cincinnati,Roselawn,traffic-signal,62,5,0.0,0.0,0.0,1.0,1.0,62,61,0.984,62,0,0,62,0,0,0
-cincinnati,Roselawn,damaged-sign,47,4,5.0,2.0,8.0,56.0,1.0,47,9,0.191,43,0,0,43,0,4,2
+cincinnati,Roselawn,damaged-sign,45,4,4.0,2.0,7.0,17.0,1.0,44,9,0.205,40,0,0,40,0,5,4
 cincinnati,Roselawn,sidewalk,66,3,,,,,550.0,0,0,,15,0,0,15,0,51,0
 cincinnati,Roselawn,tree-maintenance,45,0,7.0,5.0,9.0,26.0,365.0,13,13,,43,0,0,43,0,2,0
-cincinnati,Sayler Park,pothole,121,36,1.0,1.0,2.0,5.0,12.0,114,113,0.991,119,0,0,119,0,2,0
+cincinnati,Sayler Park,pothole,122,36,1.0,1.0,2.0,5.0,12.0,114,113,0.991,121,0,0,121,0,1,0
 cincinnati,Sayler Park,missed-trash,46,0,3.0,2.0,4.0,9.0,1.0,46,14,0.304,46,0,0,46,0,0,0
 cincinnati,Sayler Park,yard-waste,60,0,3.0,2.0,5.0,9.0,7.0,60,51,0.85,60,0,0,60,0,0,0
-cincinnati,Sayler Park,bulk-pickup,185,1,5.0,5.0,6.0,58.0,14.0,177,148,0.836,179,0,0,179,0,6,3
+cincinnati,Sayler Park,bulk-pickup,185,1,5.0,5.0,6.0,58.0,14.0,178,149,0.837,179,0,0,179,0,6,3
 cincinnati,Sayler Park,trash-cart,53,0,8.0,7.0,10.0,77.0,21.0,51,41,0.804,52,0,0,52,0,1,0
 cincinnati,Sayler Park,high-grass,65,21,10.0,5.0,14.0,19.0,45.0,65,63,0.969,65,0,0,65,0,0,0
-cincinnati,Sedamsville,missed-trash,32,0,2.0,1.0,3.0,10.0,1.0,31,14,0.452,31,0,0,31,0,1,0
+cincinnati,Sedamsville,missed-trash,32,0,2.0,1.0,3.0,10.0,1.0,32,14,0.438,31,0,0,31,0,1,0
 cincinnati,Sedamsville,bulk-pickup,50,0,5.0,4.0,7.0,37.0,14.0,48,42,0.875,48,0,0,48,0,2,2
-cincinnati,Sedamsville,illegal-dumping,43,0,20.0,10.0,46.0,90.0,7.0,41,11,0.268,40,0,0,40,0,3,0
+cincinnati,Sedamsville,illegal-dumping,43,0,19.0,8.0,43.0,77.0,7.0,41,11,0.268,41,0,0,41,0,2,0
 cincinnati,Sedamsville,trash-on-property,40,4,8.0,4.0,17.0,88.0,45.0,37,32,0.865,37,0,0,37,0,3,0
 cincinnati,Sedamsville,high-grass,46,9,16.0,4.0,17.0,27.0,45.0,46,42,0.913,46,0,0,46,0,0,0
-cincinnati,South Cumminsville,bulk-pickup,103,0,8.0,7.0,9.0,66.0,14.0,100,77,0.77,101,0,0,101,0,2,0
-cincinnati,South Cumminsville,illegal-dumping,58,2,5.0,3.0,10.0,30.0,7.0,58,34,0.586,56,0,0,56,0,2,2
-cincinnati,South Cumminsville,trash-on-property,30,10,15.0,4.0,18.0,57.0,45.0,27,24,,28,0,0,28,0,2,0
+cincinnati,South Cumminsville,bulk-pickup,106,0,8.0,7.0,9.0,66.0,14.0,100,77,0.77,103,0,0,103,0,3,0
+cincinnati,South Cumminsville,illegal-dumping,58,2,5.0,3.0,9.0,34.0,7.0,57,34,0.596,55,0,0,55,0,3,2
 cincinnati,South Cumminsville,high-grass,54,18,19.0,13.0,37.0,154.0,45.0,54,34,0.63,38,0,0,38,0,16,16
-cincinnati,South Fairmount,pothole,108,12,2.0,1.0,3.0,7.0,12.0,102,101,0.99,107,0,0,107,0,1,0
+cincinnati,South Fairmount,pothole,108,12,2.0,1.0,2.0,7.0,12.0,102,101,0.99,108,0,0,108,0,0,0
 cincinnati,South Fairmount,missed-trash,145,2,2.0,1.0,2.0,7.0,1.0,145,68,0.469,145,0,0,145,0,0,0
-cincinnati,South Fairmount,bulk-pickup,222,0,7.0,6.0,7.0,55.0,14.0,217,181,0.834,217,0,0,217,0,5,1
-cincinnati,South Fairmount,illegal-dumping,326,6,8.0,7.0,11.0,44.0,7.0,322,117,0.363,320,0,0,320,0,6,2
-cincinnati,South Fairmount,trash-on-property,160,33,14.0,11.0,14.0,41.0,45.0,137,126,0.92,150,0,0,150,0,10,3
+cincinnati,South Fairmount,bulk-pickup,222,0,7.0,6.0,7.0,55.0,14.0,217,181,0.834,219,0,0,219,0,3,1
+cincinnati,South Fairmount,illegal-dumping,325,6,8.0,7.0,11.0,44.0,7.0,321,117,0.364,319,0,0,319,0,6,2
+cincinnati,South Fairmount,trash-on-property,159,33,14.0,11.0,14.0,39.0,45.0,137,127,0.927,149,0,0,149,0,10,3
 cincinnati,South Fairmount,high-grass,92,36,14.0,14.0,15.0,58.0,45.0,87,78,0.897,89,0,0,89,0,3,0
 cincinnati,South Fairmount,property-condition,79,8,,,,,365.0,0,0,,26,0,0,26,0,53,0
 cincinnati,South Fairmount,abandoned-vehicle,45,1,14.0,10.0,20.0,79.0,21.0,42,29,0.69,41,0,0,41,0,4,3
 cincinnati,South Fairmount,parking,30,5,39.0,19.0,61.0,203.0,30.0,26,3,,30,0,0,30,0,0,0
-cincinnati,South Fairmount,damaged-sign,46,7,5.0,2.0,18.0,49.0,1.0,46,13,0.283,45,0,0,45,0,1,1
+cincinnati,South Fairmount,damaged-sign,47,7,5.0,2.0,18.0,49.0,1.0,46,13,0.283,45,0,0,45,0,2,1
 cincinnati,South Fairmount,dead-animal,30,2,1.0,0.0,1.0,2.0,1.0,30,21,0.7,30,0,0,30,0,0,0
-cincinnati,South Fairmount - Westwood,missed-trash,88,0,3.0,2.0,3.0,7.0,1.0,88,32,0.364,88,0,0,88,0,0,0
-cincinnati,South Fairmount - Westwood,bulk-pickup,172,1,8.0,8.0,9.0,48.0,14.0,170,130,0.765,170,0,0,170,0,2,1
-cincinnati,South Fairmount - Westwood,property-condition,47,3,,15.0,,,365.0,0,0,,20,0,0,20,0,27,0
-cincinnati,Spring Grove - Winton Hills,illegal-dumping,34,0,9.0,4.0,25.0,62.0,7.0,33,14,0.424,33,0,0,33,0,1,0
+cincinnati,South Fairmount - Westwood,missed-trash,89,0,3.0,2.0,3.0,7.0,1.0,88,32,0.364,88,0,0,88,0,1,0
+cincinnati,South Fairmount - Westwood,bulk-pickup,171,1,8.0,8.0,9.0,48.0,14.0,170,129,0.759,169,0,0,169,0,2,1
+cincinnati,South Fairmount - Westwood,property-condition,47,2,,15.0,,,365.0,0,0,,20,0,0,20,0,27,0
+cincinnati,Spring Grove - Winton Hills,illegal-dumping,35,0,9.0,4.0,25.0,62.0,7.0,33,14,0.424,33,0,0,33,0,2,0
 cincinnati,Spring Grove Village,pothole,83,7,2.0,1.0,3.0,8.0,12.0,81,78,0.963,83,0,0,83,0,0,0
-cincinnati,Spring Grove Village,missed-trash,71,1,1.0,1.0,4.0,7.0,1.0,71,36,0.507,71,0,0,71,0,0,0
+cincinnati,Spring Grove Village,missed-trash,72,1,1.0,1.0,4.0,7.0,1.0,71,36,0.507,71,0,0,71,0,1,0
 cincinnati,Spring Grove Village,yard-waste,39,0,2.0,1.0,3.0,6.0,7.0,39,38,0.974,39,0,0,39,0,0,0
-cincinnati,Spring Grove Village,bulk-pickup,164,0,8.0,8.0,9.0,17.0,14.0,161,128,0.795,161,0,0,161,0,3,1
+cincinnati,Spring Grove Village,bulk-pickup,164,0,8.0,8.0,9.0,17.0,14.0,160,127,0.794,162,0,0,162,0,2,1
 cincinnati,Spring Grove Village,trash-cart,36,0,7.0,4.0,13.0,79.0,21.0,36,28,0.778,36,0,0,36,0,0,0
-cincinnati,Spring Grove Village,illegal-dumping,61,0,6.0,5.0,8.0,39.0,7.0,58,31,0.534,56,0,0,56,0,5,2
+cincinnati,Spring Grove Village,illegal-dumping,59,0,6.0,5.0,7.0,31.0,7.0,59,34,0.576,58,0,0,58,0,1,1
 cincinnati,Spring Grove Village,trash-on-property,36,5,6.0,2.0,10.0,17.0,45.0,31,31,1.0,36,0,0,36,0,0,0
 cincinnati,Spring Grove Village,high-grass,39,9,14.0,4.0,16.0,23.0,45.0,39,37,0.949,39,0,0,39,0,0,0
 cincinnati,Spring Grove Village,property-condition,36,6,,195.0,,,365.0,0,0,,10,0,0,10,0,26,0
-cincinnati,Spring Grove Village,abandoned-vehicle,70,11,8.0,6.0,9.0,45.0,30.0,59,52,0.881,68,0,0,68,0,2,1
+cincinnati,Spring Grove Village,abandoned-vehicle,70,11,8.0,6.0,9.0,45.0,30.0,61,54,0.885,68,0,0,68,0,2,1
 cincinnati,Spring Grove Village,parking,40,10,92.0,56.0,133.0,206.0,16.5,39,7,0.179,39,0,0,39,0,1,0
 cincinnati,Spring Grove Village,traffic-signal,37,3,0.0,0.0,0.0,2.0,1.0,37,35,0.946,37,0,0,37,0,0,0
 cincinnati,Spring Grove Village,damaged-sign,40,8,2.0,1.0,6.0,19.0,1.0,40,17,0.425,40,0,0,40,0,0,0
 cincinnati,Walnut Hills,pothole,348,29,2.0,1.0,2.0,8.0,12.0,342,332,0.971,348,0,0,348,0,0,0
 cincinnati,Walnut Hills,street-light,31,1,1.0,0.0,1.0,2.0,7.0,31,30,0.968,31,0,0,31,0,0,0
-cincinnati,Walnut Hills,missed-trash,79,1,2.0,2.0,5.0,14.0,1.0,79,28,0.354,79,0,0,79,0,0,0
+cincinnati,Walnut Hills,missed-trash,80,1,2.0,2.0,5.0,14.0,1.0,79,28,0.354,79,0,0,79,0,1,0
 cincinnati,Walnut Hills,yard-waste,63,0,2.0,1.0,2.0,5.0,7.0,62,60,0.968,62,0,0,62,0,1,0
-cincinnati,Walnut Hills,bulk-pickup,260,1,6.0,6.0,7.0,21.0,14.0,250,216,0.864,255,0,0,255,0,5,4
-cincinnati,Walnut Hills,trash-cart,67,0,7.0,5.0,9.0,23.0,21.0,62,55,0.887,65,0,0,65,0,2,0
-cincinnati,Walnut Hills,illegal-dumping,330,5,8.0,7.0,13.0,51.0,7.0,323,127,0.393,318,0,0,318,0,12,5
-cincinnati,Walnut Hills,trash-on-property,102,26,5.0,3.0,9.0,35.0,45.0,91,87,0.956,100,0,0,100,0,2,0
+cincinnati,Walnut Hills,bulk-pickup,259,1,6.0,6.0,7.0,35.0,14.0,249,215,0.863,253,0,0,253,0,6,4
+cincinnati,Walnut Hills,trash-cart,67,0,7.0,5.0,8.0,23.0,21.0,63,56,0.889,66,0,0,66,0,1,0
+cincinnati,Walnut Hills,illegal-dumping,330,5,8.0,7.0,13.0,51.0,7.0,322,127,0.394,317,0,0,317,0,13,12
+cincinnati,Walnut Hills,trash-on-property,101,27,5.0,3.0,9.0,35.0,45.0,90,86,0.956,99,0,0,99,0,2,0
 cincinnati,Walnut Hills,high-grass,90,21,13.0,6.0,18.0,117.0,45.0,89,70,0.787,85,0,0,85,0,5,5
 cincinnati,Walnut Hills,water-leak,108,0,1.0,1.0,1.0,3.0,14.0,107,107,1.0,108,0,0,108,0,0,0
-cincinnati,Walnut Hills,property-condition,184,4,20.0,13.0,88.0,,365.0,1,1,,111,0,0,111,0,73,0
-cincinnati,Walnut Hills,abandoned-vehicle,71,3,8.0,5.0,10.0,56.0,21.0,64,53,0.828,68,0,0,68,0,3,2
+cincinnati,Walnut Hills,property-condition,183,4,20.0,13.0,93.0,,365.0,0,0,,110,0,0,110,0,73,0
+cincinnati,Walnut Hills,abandoned-vehicle,71,3,8.0,5.0,10.0,56.0,21.0,67,56,0.836,68,0,0,68,0,3,2
 cincinnati,Walnut Hills,parking,71,10,47.0,34.0,61.0,157.0,3.0,69,12,0.174,71,0,0,71,0,0,0
-cincinnati,Walnut Hills,traffic-signal,102,7,0.0,0.0,0.0,2.0,1.0,101,96,0.95,101,0,0,101,0,1,0
-cincinnati,Walnut Hills,damaged-sign,93,6,6.0,3.0,8.0,55.0,1.0,93,19,0.204,85,0,0,85,0,8,8
-cincinnati,Walnut Hills,fallen-tree,35,0,2.0,1.0,5.0,15.0,30.0,31,31,1.0,35,0,0,35,0,0,0
+cincinnati,Walnut Hills,traffic-signal,103,7,0.0,0.0,0.0,2.0,1.0,102,97,0.951,102,0,0,102,0,1,0
+cincinnati,Walnut Hills,damaged-sign,92,6,6.0,4.0,8.0,55.0,1.0,92,19,0.207,84,0,0,84,0,8,8
+cincinnati,Walnut Hills,fallen-tree,35,0,2.0,1.0,5.0,15.0,30.0,32,32,1.0,35,0,0,35,0,0,0
 cincinnati,West End,pothole,195,19,1.0,1.0,2.0,9.0,12.0,192,183,0.953,195,0,0,195,0,0,0
 cincinnati,West End,street-light,62,3,1.0,1.0,2.0,7.0,7.0,61,55,0.902,62,0,0,62,0,0,0
-cincinnati,West End,missed-trash,43,1,2.0,1.0,3.0,7.0,1.0,43,17,0.395,42,0,0,42,0,1,0
-cincinnati,West End,bulk-pickup,87,0,6.0,4.0,7.0,108.0,14.0,82,62,0.756,84,0,0,84,0,3,1
-cincinnati,West End,illegal-dumping,238,2,8.0,7.0,11.0,39.0,7.0,225,85,0.378,220,0,0,220,0,18,8
-cincinnati,West End,trash-on-property,121,13,10.0,5.0,15.0,29.0,45.0,115,106,0.922,111,0,0,111,0,10,8
+cincinnati,West End,missed-trash,43,1,2.0,1.0,3.0,7.0,1.0,43,17,0.395,42,0,0,42,0,1,1
+cincinnati,West End,bulk-pickup,87,0,6.0,5.0,7.0,108.0,14.0,84,64,0.762,84,0,0,84,0,3,1
+cincinnati,West End,illegal-dumping,238,2,7.0,7.0,11.0,39.0,7.0,225,85,0.378,224,0,0,224,0,14,10
+cincinnati,West End,trash-on-property,121,13,10.0,5.0,15.0,29.0,45.0,115,106,0.922,111,0,0,111,0,10,9
 cincinnati,West End,high-grass,107,33,16.0,14.0,18.0,25.0,45.0,107,102,0.953,105,0,0,105,0,2,2
-cincinnati,West End,property-condition,163,9,34.0,16.0,57.0,,365.0,1,0,,104,0,0,104,0,59,0
-cincinnati,West End,abandoned-vehicle,55,6,10.0,7.0,23.0,59.0,21.0,53,34,0.642,54,0,0,54,0,1,0
+cincinnati,West End,property-condition,162,9,31.0,16.0,57.0,,365.0,0,0,,104,0,0,104,0,58,0
+cincinnati,West End,abandoned-vehicle,54,6,10.0,7.0,26.0,59.0,21.0,52,33,0.635,53,0,0,53,0,1,0
 cincinnati,West End,parking,58,5,36.0,29.0,45.0,120.0,22.0,55,12,0.218,57,0,0,57,0,1,1
 cincinnati,West End,traffic-signal,138,8,0.0,0.0,0.0,1.0,1.0,138,135,0.978,138,0,0,138,0,0,0
-cincinnati,West End,damaged-sign,84,5,4.0,2.0,6.0,37.0,1.0,83,29,0.349,81,0,0,81,0,3,2
-cincinnati,West Price Hill,pothole,257,11,1.0,1.0,2.0,4.0,12.0,241,239,0.992,257,0,0,257,0,0,0
+cincinnati,West End,damaged-sign,84,5,4.0,2.0,6.0,37.0,1.0,84,29,0.345,81,0,0,81,0,3,2
+cincinnati,West Price Hill,pothole,259,11,1.0,1.0,2.0,4.0,12.0,241,239,0.992,257,0,0,257,0,2,0
 cincinnati,West Price Hill,street-light,56,0,1.0,1.0,1.0,4.0,7.0,55,53,0.964,56,0,0,56,0,0,0
-cincinnati,West Price Hill,missed-trash,513,2,2.0,2.0,2.0,8.0,1.0,513,225,0.439,510,0,0,510,0,3,2
-cincinnati,West Price Hill,yard-waste,221,0,1.0,1.0,1.0,3.0,7.0,218,216,0.991,218,0,0,218,0,3,0
-cincinnati,West Price Hill,bulk-pickup,1462,3,5.0,5.0,6.0,14.0,14.0,1420,1301,0.916,1417,0,0,1417,0,45,28
-cincinnati,West Price Hill,trash-cart,337,3,8.0,7.0,8.0,51.0,21.0,332,263,0.792,335,0,0,335,0,2,1
-cincinnati,West Price Hill,illegal-dumping,413,2,7.0,6.0,8.0,34.0,7.0,400,180,0.45,395,0,0,395,0,18,9
-cincinnati,West Price Hill,trash-on-property,422,62,14.0,10.0,15.0,67.0,45.0,387,337,0.871,380,0,0,380,0,42,18
+cincinnati,West Price Hill,missed-trash,512,2,2.0,2.0,2.0,8.0,1.0,512,225,0.439,509,0,0,509,0,3,3
+cincinnati,West Price Hill,yard-waste,220,0,1.0,1.0,1.0,3.0,7.0,217,215,0.991,217,0,0,217,0,3,0
+cincinnati,West Price Hill,bulk-pickup,1462,3,5.0,5.0,6.0,14.0,14.0,1418,1299,0.916,1414,0,0,1414,0,48,28
+cincinnati,West Price Hill,trash-cart,337,3,8.0,7.0,8.0,49.0,21.0,331,262,0.792,335,0,0,335,0,2,1
+cincinnati,West Price Hill,illegal-dumping,414,2,7.0,6.0,8.0,34.0,7.0,398,180,0.452,397,0,0,397,0,17,6
+cincinnati,West Price Hill,trash-on-property,423,62,14.0,11.0,15.0,67.0,45.0,389,337,0.866,379,0,0,379,0,44,18
 cincinnati,West Price Hill,high-grass,391,93,15.0,14.0,16.0,57.0,45.0,388,338,0.871,380,0,0,380,0,11,9
-cincinnati,West Price Hill,water-leak,56,0,1.0,0.0,1.0,3.0,14.0,56,56,1.0,56,0,0,56,0,0,0
-cincinnati,West Price Hill,property-condition,390,37,145.0,44.0,,,365.0,1,1,,191,0,0,191,0,199,0
-cincinnati,West Price Hill,abandoned-vehicle,255,35,14.0,11.0,15.0,56.0,21.0,224,152,0.679,251,0,0,251,0,4,0
-cincinnati,West Price Hill,parking,282,36,59.0,53.0,69.0,204.0,3.0,272,38,0.14,276,0,0,276,0,6,4
+cincinnati,West Price Hill,water-leak,55,0,1.0,0.0,1.0,3.0,14.0,55,55,1.0,55,0,0,55,0,0,0
+cincinnati,West Price Hill,property-condition,391,37,148.0,43.0,,,365.0,2,1,,190,0,0,190,0,201,0
+cincinnati,West Price Hill,abandoned-vehicle,255,35,14.0,11.0,15.0,56.0,21.0,224,152,0.679,250,0,0,250,0,5,0
+cincinnati,West Price Hill,parking,282,36,59.0,53.0,69.0,204.0,3.0,273,39,0.143,276,0,0,276,0,6,4
 cincinnati,West Price Hill,traffic-signal,131,10,0.0,0.0,0.0,1.0,1.0,131,125,0.954,131,0,0,131,0,0,0
-cincinnati,West Price Hill,damaged-sign,164,24,8.0,7.0,11.0,70.0,1.0,164,37,0.226,156,0,0,156,0,8,7
+cincinnati,West Price Hill,damaged-sign,162,23,8.0,7.0,10.0,63.0,1.0,161,37,0.23,153,0,0,153,0,9,8
 cincinnati,West Price Hill,tree-maintenance,39,0,7.0,3.0,9.0,23.0,365.0,18,18,,39,0,0,39,0,0,0
 cincinnati,West Price Hill,fallen-tree,59,0,6.0,3.0,6.0,20.0,30.0,58,57,0.983,59,0,0,59,0,0,0
-cincinnati,West Price Hill,dead-animal,115,1,1.0,1.0,1.0,3.0,1.0,115,89,0.774,115,0,0,115,0,0,0
-cincinnati,Westwood,pothole,626,59,1.0,1.0,1.0,5.0,12.0,601,600,0.998,623,0,0,623,0,3,0
-cincinnati,Westwood,street-light,50,0,1.0,0.0,1.0,2.0,7.0,50,49,0.98,50,0,0,50,0,0,0
-cincinnati,Westwood,missed-trash,551,0,2.0,1.0,2.0,6.0,1.0,551,259,0.47,550,0,0,550,0,1,1
-cincinnati,Westwood,yard-waste,359,0,2.0,1.0,2.0,7.0,7.0,359,333,0.928,359,0,0,359,0,0,0
-cincinnati,Westwood,bulk-pickup,1532,3,8.0,8.0,8.0,24.0,14.0,1477,1232,0.834,1493,0,0,1493,0,39,4
-cincinnati,Westwood,trash-cart,406,2,7.0,7.0,7.0,29.0,21.0,396,342,0.864,400,0,0,400,0,6,2
-cincinnati,Westwood,illegal-dumping,389,1,8.0,7.0,9.0,39.0,7.0,387,137,0.354,381,0,0,381,0,8,6
-cincinnati,Westwood,trash-on-property,296,43,14.0,10.0,14.0,31.0,45.0,261,243,0.931,285,0,0,285,0,11,0
+cincinnati,West Price Hill,dead-animal,114,1,1.0,1.0,1.0,3.0,1.0,114,89,0.781,114,0,0,114,0,0,0
+cincinnati,Westwood,pothole,624,59,1.0,1.0,1.0,5.0,12.0,597,596,0.998,622,0,0,622,0,2,0
+cincinnati,Westwood,street-light,51,0,1.0,0.0,1.0,2.0,7.0,50,49,0.98,51,0,0,51,0,0,0
+cincinnati,Westwood,missed-trash,560,0,2.0,1.0,2.0,6.0,1.0,550,259,0.471,550,0,0,550,0,10,1
+cincinnati,Westwood,yard-waste,360,0,2.0,1.0,2.0,7.0,7.0,359,333,0.928,359,0,0,359,0,1,0
+cincinnati,Westwood,bulk-pickup,1530,3,8.0,8.0,8.0,22.0,14.0,1473,1229,0.834,1512,0,0,1512,0,18,5
+cincinnati,Westwood,trash-cart,409,2,7.0,7.0,7.0,29.0,21.0,395,341,0.863,401,0,0,401,0,8,2
+cincinnati,Westwood,illegal-dumping,389,1,8.0,7.0,9.0,39.0,7.0,386,137,0.355,380,0,0,380,0,9,6
+cincinnati,Westwood,trash-on-property,296,43,14.0,10.0,14.0,31.0,45.0,262,244,0.931,286,0,0,286,0,10,0
 cincinnati,Westwood,high-grass,286,47,15.0,14.0,16.0,31.0,45.0,282,263,0.933,278,0,0,278,0,8,5
-cincinnati,Westwood,water-leak,96,0,1.0,0.0,1.0,3.0,14.0,91,91,1.0,95,0,0,95,0,1,0
-cincinnati,Westwood,property-condition,449,59,94.0,44.0,143.0,,365.0,3,2,,245,0,0,245,0,204,0
-cincinnati,Westwood,abandoned-vehicle,230,23,13.0,9.0,18.0,82.0,21.0,209,135,0.646,212,0,0,212,0,18,13
-cincinnati,Westwood,parking,235,34,56.0,47.0,71.0,155.0,3.0,231,33,0.143,233,0,0,233,0,2,1
+cincinnati,Westwood,water-leak,96,0,1.0,0.0,1.0,3.0,14.0,92,92,1.0,96,0,0,96,0,0,0
+cincinnati,Westwood,property-condition,449,59,94.0,44.0,144.0,,365.0,0,0,,243,0,0,243,0,206,0
+cincinnati,Westwood,abandoned-vehicle,229,23,13.0,9.0,18.0,82.0,21.0,208,134,0.644,211,0,0,211,0,18,13
+cincinnati,Westwood,parking,237,33,55.0,47.0,68.0,153.0,3.0,230,33,0.143,233,0,0,233,0,4,1
 cincinnati,Westwood,traffic-signal,184,17,0.0,0.0,0.0,1.0,1.0,184,174,0.946,184,0,0,184,0,0,0
-cincinnati,Westwood,damaged-sign,177,26,7.0,5.0,8.0,47.0,1.0,177,35,0.198,173,0,0,173,0,4,4
+cincinnati,Westwood,damaged-sign,177,26,7.0,5.0,8.0,45.0,1.0,175,35,0.2,171,0,0,171,0,6,4
 cincinnati,Westwood,sidewalk,36,4,,198.0,,,550.0,0,0,,7,0,0,7,0,29,0
 cincinnati,Westwood,tree-maintenance,87,1,11.0,8.0,15.0,36.0,30.0,44,43,0.977,86,0,0,86,0,1,0
 cincinnati,Westwood,fallen-tree,134,5,3.0,2.0,4.0,14.0,30.0,131,131,1.0,134,0,0,134,0,0,0
-cincinnati,Westwood,dead-animal,164,5,1.0,1.0,1.0,3.0,1.0,163,120,0.736,163,0,0,163,0,1,0
-cincinnati,Winton Hills,pothole,39,2,3.0,2.0,5.0,9.0,12.0,36,36,1.0,39,0,0,39,0,0,0
+cincinnati,Westwood,dead-animal,164,5,1.0,1.0,1.0,3.0,1.0,164,121,0.738,164,0,0,164,0,0,0
+cincinnati,Winton Hills,pothole,38,2,3.0,2.0,5.0,9.0,12.0,35,35,1.0,38,0,0,38,0,0,0
 cincinnati,Winton Hills,illegal-dumping,76,1,8.0,5.0,10.0,63.0,7.0,75,31,0.413,73,0,0,73,0,3,2
 cincinnati,Winton Hills,property-condition,62,1,,74.0,,,365.0,0,0,,23,0,0,23,0,39,0
